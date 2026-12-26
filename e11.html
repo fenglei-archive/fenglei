@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>学生抗议法语区教育改革 · 全球工人学生斗争纪事与革命文献库</title>
+<style>
+:root{--paper:#F7F3EA;--ink:#182428;--muted:#5E6E74;--line:#E2DACA;--card:#FFFFFF;--blue:#2F6DAE;--red:#B3425A}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:"Noto Sans CJK SC","Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.55;padding-bottom:60px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 14px}
+header{padding:24px 0 8px}
+h1{font-size:25px;margin:0;letter-spacing:.5px}
+.sub{color:var(--muted);font-size:12.5px;margin-top:6px}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.btn,.toolbar a,.toolbar button{font:inherit;font-size:12.5px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 12px;color:var(--ink);cursor:pointer;text-decoration:none}
+.btn:hover{border-color:#B9AE97}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:8px;margin:14px 0 16px}
+.kpi{background:var(--card);border-radius:12px;padding:10px 12px}
+.kpi b{display:block;font-size:22px;line-height:1.2}
+.kpi span{font-size:11px;color:var(--muted)}
+.kpi small{display:block;font-size:10px;color:#96A0A4;margin-top:2px}
+h2{font-size:15px;margin:24px 0 10px;display:flex;align-items:center;gap:8px}
+h2::before{content:"";width:4px;height:16px;border-radius:2px;background:var(--red)}
+.chart{background:var(--card);border-radius:14px;padding:12px 14px}
+.chartt{font-size:12px;color:#8A9499;margin-bottom:6px;font-weight:600}
+.brow{display:flex;align-items:center;gap:8px;padding:4px 0;font-size:12.5px}
+.brow .lab{width:86px;flex:none;color:var(--ink)}
+.brow .track{flex:1;height:14px;background:#F1ECE0;border-radius:7px;overflow:hidden}
+.brow .fill{height:100%;border-radius:7px}
+.brow .val{width:66px;text-align:right;color:var(--muted);font-size:11.5px;flex:none}
+.two{display:grid;grid-template-columns:1fr;gap:14px}
+@media(min-width:760px){.two{grid-template-columns:1.25fr .75fr}}
+/* timeline */
+.tlwrap{position:relative;height:150px;display:flex;gap:6px;align-items:flex-end;padding:18px 4px 0}
+.tlcol{flex:1;border:0;background:transparent;padding:0;cursor:pointer;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;min-width:0}
+.tlcol .tlbar{display:block;width:100%;max-width:36px;background:#D9822B;border-radius:5px 5px 0 0;min-height:0}
+.tlcol .tlnum{font-size:10px;color:var(--muted);margin-bottom:2px}
+.tlcol .tllab{font-size:10.5px;color:var(--muted);margin-top:4px}
+.tlcol.on .tlbar{background:#B3425A}
+.tlcol.on .tllab{color:#182428;font-weight:700}
+.tlnote{font-size:11px;color:#8A9499;margin-top:8px}
+/* map */
+.mapwrap{background:var(--card);border-radius:14px;padding:10px}
+.mapwrap svg{width:100%;height:auto;display:block;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.mapbox{position:relative}
+.mapctl{position:absolute;right:8px;top:8px;display:flex;flex-direction:column;gap:6px;z-index:3}
+.mbtn{width:34px;height:34px;border-radius:9px;border:1px solid var(--line);background:#fff;font-size:16px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.mappick{display:flex;align-items:center;gap:8px;font-size:12px;color:#5E6E74;margin-top:10px;flex-wrap:wrap}
+.mappick select{flex:1;min-width:150px}
+.mcountry{cursor:pointer}
+.mcountry:hover{opacity:.75}
+.maplegend{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:11px;color:var(--muted);padding:6px 4px 0}
+.lg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-2px}
+/* filters */
+.sticky{position:sticky;top:0;z-index:20;background:rgba(247,243,234,.96);backdrop-filter:blur(6px);padding:8px 0 6px;border-bottom:1px solid var(--line);margin-bottom:6px}
+.search{width:100%;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:#fff;font-size:14px;outline:none}
+.frow{display:flex;align-items:flex-start;gap:8px;margin-top:6px}
+.flab{flex:none;width:58px;font-size:11.5px;color:#8A9499;padding-top:5px}
+.chips{display:flex;flex-wrap:wrap;gap:5px;flex:1}
+.chip{font-size:11.5px;padding:3px 9px;border-radius:20px;background:#EDE7DA;color:#4A5A60;cursor:pointer;border:none;white-space:nowrap}
+.chip.on{background:var(--ink);color:#fff}
+.sel{font:inherit;font-size:12px;padding:4px 8px;border-radius:9px;border:1px solid var(--line);background:#fff;color:var(--ink)}
+.count{font-size:12px;color:var(--muted);margin:8px 2px}
+.grid{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:760px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border-radius:14px;padding:12px 14px;border-left:4px solid var(--muted);scroll-margin-top:150px}
+.card.hide{display:none}
+.card.flash{box-shadow:0 0 0 3px #D9822B}
+.card .top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:11.5px}
+.badge{color:#fff;padding:1px 8px;border-radius:10px;font-size:10.5px}
+.actor{margin-left:auto;color:var(--muted);font-size:11px}
+.card h3{font-size:14.5px;margin:6px 0 4px}
+.card h3 a{color:inherit;text-decoration:none}
+.card h3 a:hover{text-decoration:underline}
+.card .country{font-size:12px;color:var(--muted);margin-bottom:2px}
+.meta{font-size:11px;color:#8A9499;margin:0 0 2px}
+.card .detail{font-size:12px;color:#546268;margin-top:4px}
+.detail.clamp .dtext{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.more{margin-left:4px;font-size:11px;color:#8A9499;background:none;border:0;cursor:pointer;padding:0;text-decoration:underline;text-underline-offset:2px}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.tag{font-size:10.5px;padding:1px 7px;border-radius:8px;background:#F3EDE0;color:#6B5836;border:1px solid #EADFC8;cursor:pointer}
+.srcs{margin-top:9px;padding-top:8px;border-top:1px dashed #EDE7DA;font-size:11px;line-height:1.7;color:#8A9499;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.srclab,.rellab{color:#96A0A4;flex:none;margin-right:2px}
+.srcs a{color:var(--blue);text-decoration:none;border-bottom:1px dotted #9DB9D8}
+.mb{font-size:9px;padding:0 4px;border-radius:4px;margin-left:3px;vertical-align:1px}
+.m相关{background:#F1E7D2;color:#7A5B22}
+.m背景{background:#E5EEF5;color:#2F5F8E}
+.rel{margin-top:7px;font-size:11px;color:#8A9499;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.rel a{color:#2F6DAE;text-decoration:none;border-bottom:1px dotted #9DB9D8}
+.cfb{margin-top:6px;font-size:11px}
+.cfb a{color:#96A0A4;text-decoration:none;border-bottom:1px dotted #C3CBCF}
+.authors{font-size:12px;color:#4A5A60;line-height:1.9}
+.authors code{background:#F3EDE0;padding:2px 6px;border-radius:6px;font-size:11.5px;word-break:break-all}
+.clog{font-size:12px;color:#4A5A60;line-height:1.9}
+.clog b{color:#182428}
+dialog#shareDlg{border:none;border-radius:16px;padding:18px;max-width:min(92vw,320px);text-align:center;box-shadow:0 10px 40px rgba(0,0,0,.25)}
+dialog#shareDlg img{width:200px;height:200px}
+dialog#shareDlg p{font-size:12px;word-break:break-all;color:#4A5A60}
+#topBtn{position:fixed;left:14px;bottom:16px;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:18px;display:none;cursor:pointer;z-index:30;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+#topBtn.show{display:block}
+.enbanner{display:none;background:#EDE7DA;border-radius:10px;padding:8px 12px;font-size:12px;color:#4A5A60;margin:10px 0}
+body.en .enbanner{display:block}
+footer{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}
+
+.banner{text-align:center;margin:0 0 8px}
+.banner img{height:76px;max-width:100%;width:auto}
+.wordmark{text-align:center;margin:2px 0 8px}
+.wordmark img{height:56px;width:auto;max-width:56%}
+.mainnav{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 6px;border-bottom:1px solid var(--line);padding-bottom:8px}
+.mainnav a{font-size:13px;color:#4A5A60;text-decoration:none;padding:4px 10px;border-radius:8px}
+.mainnav a.on{background:#182428;color:#fff}
+.entry-grid{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:760px){.entry-grid{grid-template-columns:1fr 1fr}}
+.entry{display:block;background:#fff;border-radius:14px;padding:14px;text-decoration:none;color:inherit;border-left:4px solid #B3425A}
+.entry b{font-size:15px;color:#182428}
+.entry span{display:block;font-size:12px;color:#5E6E74;margin-top:4px}
+.plainlist{font-size:13px;line-height:1.9;color:#4A5A60;padding-left:18px}
+.plainlist a{color:#2F6DAE}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="banner"><img src="assets/marx-engels-lenin-stalin-mao.svg" alt="马克思 恩格斯 列宁 斯大林 毛泽东"></div><div class="wordmark"><img src="assets/fenglei-mao.png?v=2" alt="风雷（毛体）"></div>
+  <h1>全球工人学生斗争纪事与革命文献库</h1>
+  <div class="sub">覆盖 2026 年 · 据公开报道整理 · 63 个国家/地区 + 6 组跨国联合行动 · v2.5 · 更新 2026-12-26</div>
+</header>
+<nav class="mainnav"><a href="index.html" class="">首页</a><a href="events.html" class="on">斗争纪事</a><a href="flash.html" class="">快讯</a><a href="songs.html" class="">红色歌曲</a><a href="library.html" class="">经典文献</a><a href="about.html" class="">关于</a></nav>
+<div class="chart" style="font-size:13px;line-height:1.9;color:#4A5A60">
+<p><a href="events.html#e11">← 返回斗争纪事</a></p>
+<h2 style="margin:4px 0 6px">学生抗议法语区教育改革</h2>
+<p style="color:#182428">比利时 · 欧洲 · 日期：2026-11-17 · 规模：约3200人 · 行动者：学生主导</p>
+<p>经费削减、学费上涨</p>
+<div class="tags"><span class="tag">教育与科研</span></div>
+</div>
+
+<h2>来源</h2>
+<div class="chart"><ul style="font-size:12px;line-height:1.9;color:#4A5A60"><li><a href="http://ex.chinadaily.com.cn/exchange/partners/70/rss/channel/www/columns/y38633/stories/WS6b0561ace4b03ebf8519e6af.html" target="_blank" rel="noopener">新华社（经 China Daily）：比利时教育经费改革引发学生抗议</a> <span style="color:#8A9499">· 2026-11-24 · 通讯社 · 直接</span></li></ul></div>
+<h2>相关事件</h2>
+<div class="chart"><ul class="plainlist"><li><a href="e12.html">农民抗议南共市贸易协定</a> <span style="color:#8A9499">· 比利时</span></li><li><a href="e1.html">学生罢课与高中封锁</a> <span style="color:#8A9499">· 法国</span></li><li><a href="e3.html">Z世代反征兵与反军事化</a> <span style="color:#8A9499">· 德国</span></li></ul></div>
+<footer>WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · v2.5 · 数据截至 2026-12-26 · https://fenglei-archive.github.io/protest-atlas/</footer>
+</div>
+<button id="topBtn" title="回到顶部">↑</button>
+<script>(function(){var b=document.getElementById('topBtn');window.addEventListener('scroll',function(){b.classList.toggle('show',window.scrollY>600);});b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();</script>
+</body>
+</html>

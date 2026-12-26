@@ -331,7 +331,7 @@ for i, e in enumerate(events):
         f'style="border-left-color:{REGION_COLORS[e["r"]]}">'
         f'<div class="top"><span class="badge" style="background:{REGION_COLORS[e["r"]]}">{esc(e["r"])}</span>'
         f'<span class="actor">{esc(e["a"])}主导</span></div>'
-        f'<div class="country">{esc(e["c"])}</div><h3>{esc(e["t"])}</h3>{meta_line(e)}{detail}'
+        f'<div class="country">{esc(e["c"])}</div><h3><a href="e{e["id"]}.html">{esc(e["t"])}</a></h3>{meta_line(e)}{detail}'
         f'<div class="tags">{tags}</div>{src_links(e)}{rel_html}{fb_html}</div>')
 cards_html = "\n".join(cards_html)
 
@@ -483,6 +483,8 @@ h2::before{{content:"";width:4px;height:16px;border-radius:2px;background:var(--
 .badge{{color:#fff;padding:1px 8px;border-radius:10px;font-size:10.5px}}
 .actor{{margin-left:auto;color:var(--muted);font-size:11px}}
 .card h3{{font-size:14.5px;margin:6px 0 4px}}
+.card h3 a{{color:inherit;text-decoration:none}}
+.card h3 a:hover{{text-decoration:underline}}
 .card .country{{font-size:12px;color:var(--muted);margin-bottom:2px}}
 .meta{{font-size:11px;color:#8A9499;margin:0 0 2px}}
 .card .detail{{font-size:12px;color:#546268;margin-top:4px}}
@@ -1047,25 +1049,97 @@ _about_body = f'''<h2>立场声明</h2>
 (ROOT / "library.html").write_text(_page("经典文献 · " + _name, "library.html", _library_body), encoding="utf-8")
 (ROOT / "about.html").write_text(_page("关于 · " + _name, "about.html", _about_body), encoding="utf-8")
 
-# 快讯（待核实候选）
+# ================= 事件详情页 =================
+def _detail_page(e):
+    srcs = "".join(
+        f'<li><a href="{esc(x.get("url",""), quote=True)}" target="_blank" rel="noopener">{esc(x.get("pub",""))}：{esc(x.get("title",""))}</a> '
+        f'<span style="color:#8A9499">· {esc(x.get("date",""))} · {esc(x.get("kind",""))}'
+        f'{" · " + esc(x.get("match","")) if x.get("match") else ""}</span></li>'
+        for x in e.get("srcs", []))
+    media = e.get("media") or []
+    media_html = ""
+    if media:
+        figs = []
+        for m in media:
+            u = m.get("url", "") if isinstance(m, dict) else str(m)
+            cap = m.get("caption", "") if isinstance(m, dict) else ""
+            credit = m.get("credit", "") if isinstance(m, dict) else ""
+            figs.append(f'<figure style="margin:12px 0"><img src="{esc(u, quote=True)}" alt="{esc(cap)}" loading="lazy" '
+                        f'style="max-width:100%;border-radius:10px"><figcaption style="font-size:11px;color:#8A9499;margin-top:4px">'
+                        f'{esc(cap)}{" · " + esc(credit) if credit else ""}</figcaption></figure>')
+        media_html = '<h2>图片</h2><div class="chart">' + "".join(figs) + "</div>"
+    rel = related_for(e["id"])
+    rel_html = "".join(f'<li><a href="e{j}.html">{esc(events[j]["t"])}</a> <span style="color:#8A9499">· {esc(events[j]["c"])}</span></li>' for j in rel)
+    tags = " ".join(f'<span class="tag">{esc(t)}</span>' for t in e.get("th", []))
+    meta = []
+    if e.get("date"): meta.append("日期：" + e["date"])
+    if e.get("st"): meta.append("规模：" + e["st"])
+    meta.append("行动者：" + e.get("a", "") + "主导")
+    return f'''<div class="chart" style="font-size:13px;line-height:1.9;color:#4A5A60">
+<p><a href="events.html#e{ e["id"] }">← 返回斗争纪事</a></p>
+<h2 style="margin:4px 0 6px">{esc(e["t"])}</h2>
+<p style="color:#182428">{esc(e["c"])} · {esc(e["r"])} · {" · ".join(esc(x) for x in meta)}</p>
+<p>{esc(e["d"])}</p>
+<div class="tags">{tags}</div>
+</div>
+{media_html}
+<h2>来源</h2>
+<div class="chart"><ul style="font-size:12px;line-height:1.9;color:#4A5A60">{srcs or "<li>暂无来源</li>"}</ul></div>
+<h2>相关事件</h2>
+<div class="chart"><ul class="plainlist">{rel_html or "<li>暂无</li>"}</ul></div>'''
+
+for _e in events:
+    (ROOT / f"e{_e['id']}.html").write_text(
+        _page(f'{_e["t"]} · {_name}', "events.html", _detail_page(_e)), encoding="utf-8")
+
+# 快讯（待核实候选 + 审核状态）
 _cand_path = ROOT / "data" / "candidates" / "latest.json"
+_status_path = ROOT / "data" / "candidates" / "status.json"
 _cand = {"items": [], "count": 0, "fetched_at": "", "source": ""}
 if _cand_path.exists():
     try:
         _cand = json.loads(_cand_path.read_text(encoding="utf-8"))
     except Exception:
         pass
-_rows = "".join(
-    f'<li><a href="{esc(it.get("link",""), quote=True)}" target="_blank" rel="noopener">{esc(it.get("title",""))}</a> '
-    f'<span style="color:#8A9499">— {esc(it.get("source",""))} · {esc(it.get("published",""))} · {esc(it.get("lang",""))}</span></li>'
-    for it in _cand.get("items", [])[:80])
+_status = {}
+if _status_path.exists():
+    try:
+        _status = json.loads(_status_path.read_text(encoding="utf-8"))
+    except Exception:
+        pass
+def _cst(it):
+    return (_status.get(it.get("id", ""), {}) or {}).get("status") or it.get("status") or "待核实"
+def _cli(it):
+    st = _cst(it)
+    col = "#2E7D32" if st == "已确认" else ("#8A9499" if st == "已驳回" else "#B3425A")
+    return (f'<li><span style="color:{col};font-size:11px">[{esc(st)}]</span> '
+            f'<a href="{esc(it.get("link",""), quote=True)}" target="_blank" rel="noopener">{esc(it.get("title",""))}</a> '
+            f'<span style="color:#8A9499">— {esc(it.get("source",""))} · {esc(it.get("published",""))} · <code>{esc(it.get("id",""))}</code></span></li>')
+_zh_items = [it for it in _cand.get("items", []) if it.get("lang") == "zh" and _cst(it) != "已驳回"]
+_fo_items = [it for it in _cand.get("items", []) if it.get("lang") != "zh" and _cst(it) != "已驳回"]
+_zh_items.sort(key=lambda x: x.get("published", ""), reverse=True)
+_fo_items.sort(key=lambda x: x.get("published", ""), reverse=True)
+_zh_rows = "".join(_cli(it) for it in _zh_items[:100])
+_fo_rows = "".join(_cli(it) for it in _fo_items[:80])
+_conf_items = [v for v in _status.values() if (v or {}).get("status") == "已确认"]
+_conf_rows = "".join(
+    f'<li><a href="{esc(v.get("link",""), quote=True)}" target="_blank" rel="noopener">{esc(v.get("title",""))}</a> '
+    f'<span style="color:#8A9499">— {esc(v.get("source",""))}</span></li>' for v in _conf_items[:60])
 _flash_body = f'''<h2>快讯 · 待核实</h2>
 <div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
-<p><b>自动采集的候选报道，未经人工核实</b>：可能重复、失焦或误报；确认后会写入「斗争纪事」。</p>
-<p>采集时间：{esc(_cand.get("fetched_at",""))} · 来源：{esc(_cand.get("source",""))} · 共 {_cand.get("count",0)} 条</p>
+<p><b>自动采集的候选报道，未经人工核实</b>：可能重复、失焦或误报。中文候选优先展示，外语候选折叠在下方（未翻译）。</p>
+<p>采集时间：{esc(_cand.get("fetched_at",""))} · 来源：{esc(_cand.get("source",""))} · 共 {_cand.get("count",0)} 条（中文 {len(_zh_items)} / 外语 {len(_fo_items)}）</p>
+<p>审核方式：在 <a href="https://github.com/fenglei-archive/protest-atlas/issues" target="_blank" rel="noopener" style="color:#2F6DAE">GitHub Issue</a> 中评论 <code>确认 &lt;id&gt;</code> 或 <code>驳回 &lt;id&gt;</code>（一行一个）。确认后由人工整理进「斗争纪事」。</p>
 </div>
-<div class="chart">{("<ol class='plainlist'>" + _rows + "</ol>") if _rows else "<p style='font-size:12.5px;color:#8A9499'>暂无候选，等待下一次采集。</p>"}</div>'''
+<h2>中文候选</h2>
+<div class="chart">{("<ol class='plainlist'>" + _zh_rows + "</ol>") if _zh_rows else "<p style='font-size:12.5px;color:#8A9499'>暂无中文候选。</p>"}</div>
+<details class="chart" style="margin-top:10px"><summary style="cursor:pointer;font-size:12.5px;color:#5E6E74">外语候选（{len(_fo_items)} 条，未翻译，点击展开）</summary>
+{(("<ol class='plainlist'>" + _fo_rows + "</ol>") if _fo_rows else "<p style='font-size:12.5px;color:#8A9499'>暂无。</p>")}
+</details>
+<h2>已确认（待整理进事件库）</h2>
+<div class="chart">{("<ol class='plainlist'>" + _conf_rows + "</ol>") if _conf_rows else "<p style='font-size:12.5px;color:#8A9499'>暂无已确认条目。</p>"}</div>'''
 (ROOT / "flash.html").write_text(_page("快讯 · " + _name, "flash.html", _flash_body), encoding="utf-8")
+
 if len(data_files) == 1 and data_files[0].name == "2026.json":
     data_files[0].write_text(json.dumps(site_data, ensure_ascii=False, indent=1), encoding="utf-8")
 print("site written", len(html), "events", len(events), "pages: index/events/songs/library/about")
