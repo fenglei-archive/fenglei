@@ -15,7 +15,7 @@ SITE_URL = "https://ok20090704-jpg.github.io/protest-atlas/"
 MIRROR_URL = "https://protest-atlas-2026.deed.page/"
 FEEDBACK_EMAIL = "ok20090704@outlook.com"
 from urllib.parse import quote
-VERSION = "v2.4"
+VERSION = "v2.5"
 UPDATED = "2026-12-26"
 esc = H.escape
 
@@ -1022,6 +1022,7 @@ _about_body = f'''<h2>立场声明</h2>
 </div>
 <h2>修订日志</h2>
 <div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
+<b>v2.5</b>：多页面布局 + 顶部导航；页首加入马恩列斯毛五人画像（CC0）。<br>
 <b>v2.4</b>：网站定名“{_name}”。<br>
 <b>v2.3</b>：更名为“风雷 · 全球工人学生斗争与革命文献库”。<br>
 <b>v2.2</b>：站名去掉年份限定；章节编号修复；术语“行动条目”改为“事件记录”；主域名切到 GitHub Pages；新增立场声明。<br>
