@@ -931,7 +931,7 @@ EXTRA_CSS = """
 """
 html = html.replace("</style>", EXTRA_CSS + "\n</style>", 1)
 
-NAVMENU = [("index.html","首页"),("events.html","斗争纪事"),("songs.html","红色歌曲"),("library.html","经典文献"),("about.html","关于")]
+NAVMENU = [("index.html","首页"),("events.html","斗争纪事"),("flash.html","快讯"),("songs.html","红色歌曲"),("library.html","经典文献"),("about.html","关于")]
 def nav_html(active):
     return '<nav class="mainnav">' + "".join(
         f'<a href="{u}" class="{"on" if u==active else ""}">{t}</a>' for u,t in NAVMENU) + '</nav>'
@@ -986,6 +986,7 @@ _index_body = f'''<div class="chart" style="margin:6px 0 14px;font-size:12.5px;l
 <h2>栏目</h2>
 <div class="entry-grid">
   <a class="entry" href="events.html"><b>斗争纪事</b><span>事件记录 · 世界地图 · 时间线 · 按区域/年份/主题筛选</span></a>
+  <a class="entry" href="flash.html"><b>快讯 · 待核实</b><span>自动采集的候选报道（每日更新，未核实）</span></a>
   <a class="entry" href="songs.html"><b>红色歌曲</b><span>各国工人运动与革命歌曲（筹备中）</span></a>
   <a class="entry" href="library.html"><b>经典文献</b><span>马列毛主义经典著作与理论导读（筹备中）</span></a>
   <a class="entry" href="about.html"><b>关于本站</b><span>立场声明 · 口径说明 · 引用格式 · 修订日志 · 反馈</span></a>
@@ -1045,6 +1046,26 @@ _about_body = f'''<h2>立场声明</h2>
 (ROOT / "songs.html").write_text(_page("红色歌曲 · " + _name, "songs.html", _songs_body), encoding="utf-8")
 (ROOT / "library.html").write_text(_page("经典文献 · " + _name, "library.html", _library_body), encoding="utf-8")
 (ROOT / "about.html").write_text(_page("关于 · " + _name, "about.html", _about_body), encoding="utf-8")
+
+# 快讯（待核实候选）
+_cand_path = ROOT / "data" / "candidates" / "latest.json"
+_cand = {"items": [], "count": 0, "fetched_at": "", "source": ""}
+if _cand_path.exists():
+    try:
+        _cand = json.loads(_cand_path.read_text(encoding="utf-8"))
+    except Exception:
+        pass
+_rows = "".join(
+    f'<li><a href="{esc(it.get("link",""), quote=True)}" target="_blank" rel="noopener">{esc(it.get("title",""))}</a> '
+    f'<span style="color:#8A9499">— {esc(it.get("source",""))} · {esc(it.get("published",""))} · {esc(it.get("lang",""))}</span></li>'
+    for it in _cand.get("items", [])[:80])
+_flash_body = f'''<h2>快讯 · 待核实</h2>
+<div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
+<p><b>自动采集的候选报道，未经人工核实</b>：可能重复、失焦或误报；确认后会写入「斗争纪事」。</p>
+<p>采集时间：{esc(_cand.get("fetched_at",""))} · 来源：{esc(_cand.get("source",""))} · 共 {_cand.get("count",0)} 条</p>
+</div>
+<div class="chart">{("<ol class='plainlist'>" + _rows + "</ol>") if _rows else "<p style='font-size:12.5px;color:#8A9499'>暂无候选，等待下一次采集。</p>"}</div>'''
+(ROOT / "flash.html").write_text(_page("快讯 · " + _name, "flash.html", _flash_body), encoding="utf-8")
 if len(data_files) == 1 and data_files[0].name == "2026.json":
     data_files[0].write_text(json.dumps(site_data, ensure_ascii=False, indent=1), encoding="utf-8")
 print("site written", len(html), "events", len(events), "pages: index/events/songs/library/about")
