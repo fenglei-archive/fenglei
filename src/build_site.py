@@ -15,7 +15,7 @@ SITE_URL = "https://ok20090704-jpg.github.io/protest-atlas/"
 MIRROR_URL = "https://protest-atlas-2026.deed.page/"
 FEEDBACK_EMAIL = "ok20090704@outlook.com"
 from urllib.parse import quote
-VERSION = "v2.3"
+VERSION = "v2.4"
 UPDATED = "2026-12-26"
 esc = H.escape
 
@@ -360,7 +360,7 @@ data_json = json.dumps(site_data, ensure_ascii=False).replace("</", "<\\/")
 
 # ---------- HTML ----------
 EN = {
- "风雷 · 全球工人学生斗争与革命文献库": "Fenglei · Global Worker-Student Struggles & Revolutionary Archives",
+ "全球工人学生斗争纪事与革命文献库": "Chronicle of Global Worker-Student Struggles & Revolutionary Archives",
  "截至 2026-12-26 · 据公开报道整理 · 63 个国家/地区 + 6 组跨国联合行动": "As of 2026-12-26 · Compiled from public reporting · 63 countries/regions + 6 global actions",
  "国家 / 地区": "Countries / regions", "事件记录": "Actions", "工人主导": "Worker-led",
  "学生主导": "Student-led", "公民 / 混合": "Citizens / mixed",
@@ -407,10 +407,10 @@ html = f"""<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>风雷 · 全球工人学生斗争与革命文献库</title>
-<meta name="description" content="风雷 · 全球工人学生斗争与革命文献库：收录全球工人与学生斗争记录、红色歌曲与马列毛主义文献，可按区域、年份、主题筛选，每条附来源。">
-<meta property="og:title" content="风雷 · 全球工人学生斗争与革命文献库">
-<meta property="og:description" content="风雷 · 全球工人学生斗争与革命文献库：跨年份、可筛选，来源随事件卡片附上。">
+<title>全球工人学生斗争纪事与革命文献库</title>
+<meta name="description" content="全球工人学生斗争纪事与革命文献库：收录全球工人与学生斗争记录、红色歌曲与马列毛主义文献，可按区域、年份、主题筛选，每条附来源。">
+<meta property="og:title" content="全球工人学生斗争纪事与革命文献库">
+<meta property="og:description" content="全球工人学生斗争纪事与革命文献库：跨年份、可筛选，来源随事件卡片附上。">
 <meta property="og:image" content="{SITE_URL}og.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
@@ -517,7 +517,7 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
 <body>
 <div class="wrap">
 <header>
-  <h1{i18n("风雷 · 全球工人学生斗争与革命文献库")}>风雷 · 全球工人学生斗争与革命文献库</h1>
+  <h1{i18n("全球工人学生斗争纪事与革命文献库")}>全球工人学生斗争纪事与革命文献库</h1>
   <div class="sub">覆盖 {year_label} 年 · 据公开报道整理 · {len(countries)} 个国家/地区 + {reg_cnt["全球"]} 组跨国联合行动 · {VERSION} · 更新 {UPDATED}</div>
   <div class="toolbar">
     <button class="btn" id="shareBtn">{esc("分享 / 二维码")}</button>
@@ -612,12 +612,12 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
 <h2{i18n("07 / 引用 · 修订 · 反馈")}>07 / 引用 · 修订 · 反馈</h2>
 <div class="chart">
   <div class="authors"><b>引用本文</b><br>
-    <code id="citeText">《风雷 · 全球工人学生斗争与革命文献库》，{VERSION}，数据截至 2026-12-26，{SITE_URL}</code>
+    <code id="citeText">《全球工人学生斗争纪事与革命文献库》，{VERSION}，数据截至 2026-12-26，{SITE_URL}</code>
     <button class="btn" id="copyCite" style="margin-left:6px">复制</button><br>
     引用具体条目时，请同时引用卡片底部所列原始报道。
   </div>
   <div class="clog" style="margin-top:12px"><b>修订日志</b><br>
-    <b>v2.3（2026-12-26）</b>：网站更名为“风雷 · 全球工人学生斗争与革命文献库”；为后续“红色歌曲”“马列毛主义经典著作”栏目留出命名空间。<br>
+    <b>v2.3（2026-12-26）</b>：网站更名为“全球工人学生斗争纪事与革命文献库”；为后续“红色歌曲”“马列毛主义经典著作”栏目留出命名空间。<br>
     <b>v2.2（2026-12-26）</b>：站名去掉“2026”限定；副标题覆盖年份；章节编号修复为 01–07 并补图题；术语“行动条目”改为“事件记录”；主域名切到 GitHub Pages、deed.page 作镜像；新增立场声明。<br>
     <b>v2.1（2026-12-26）</b>：新增年份筛选；构建改为读取 data/*.json（支持多年份合并），时间线改为“年-月”；筛选区各项加标签（区域/行动者/主题/规模/年份）。<br>
     <b>v2.0（2026-12-26）</b>：补全日期与规模字段；新增时间线、世界地图、主题/规模/月份筛选与排序、标签点击筛选、相关事件、分享二维码、CSV/JSON 导出、界面英文；来源匹配度标注；链接体检。<br>
@@ -628,7 +628,7 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
   <div style="margin-top:10px;font-size:12px;color:#4A5A60"><a href="mailto:ok20090704@outlook.com?subject=%E6%8A%97%E8%AE%AE%E5%9B%BE%E8%B0%B1%E7%BA%A0%E9%94%99%E4%B8%8E%E8%A1%A5%E5%85%85&body=%E6%83%B3%E5%8F%8D%E9%A6%88%E7%9A%84%E6%9D%A1%E7%9B%AE%E7%BC%96%E5%8F%B7%EF%BC%88%E5%A6%82E128%EF%BC%89%EF%BC%9A%0A%E9%97%AE%E9%A2%98%E6%88%96%E8%A1%A5%E5%85%85%EF%BC%9A%0A%E6%9D%A5%E6%BA%90%E9%93%BE%E6%8E%A5%EF%BC%9A%0A" style="color:#2F6DAE">反馈 / 纠错</a>：请在邮件中写明条目编号（如 #E128）、问题与来源链接。反馈邮箱：<b>ok20090704@outlook.com</b>（点击后邮件应用的收件人、主题与模板已预填）。</div>
 </div>
 
-<footer>FENGLEI · WORKER-STUDENT STRUGGLES &amp; REVOLUTIONARY ARCHIVES · {VERSION} · 数据截至 {UPDATED} · 来源 {len(SOURCES)} 条 · {SITE_URL} · 镜像 {MIRROR_URL}</footer>
+<footer>WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · {VERSION} · 数据截至 {UPDATED} · 来源 {len(SOURCES)} 条 · {SITE_URL} · 镜像 {MIRROR_URL}</footer>
 </div>
 
 <dialog id="shareDlg">
