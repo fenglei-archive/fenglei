@@ -1,0 +1,184 @@
+{
+ "version": "v2.5",
+ "updated": "2026-12-27",
+ "url": "https://fenglei-archive.github.io/protest-atlas/",
+ "years": [
+  "2020"
+ ],
+ "events": [
+  {
+   "id": 0,
+   "r": "美洲",
+   "c": "美国",
+   "t": "乔治·弗洛伊德之死抗议",
+   "a": "公民",
+   "th": [
+    "其他",
+    "政治与反腐"
+   ],
+   "d": "非裔男子乔治·弗洛伊德遭警察暴力执法死亡，引发全美及多国反种族歧视抗议。",
+   "date": "2020-05-26",
+   "st": "数十万人（全国）",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "维基百科",
+     "title": "George Floyd protests",
+     "url": "https://en.wikipedia.org/wiki/George_Floyd_protests",
+     "date": "2020",
+     "kind": "百科",
+     "match": "背景"
+    },
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2020",
+   "media": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Floyd_protest_in_Grand_Army_Plaza_June_7_%2872992%29.jpg?width=900",
+     "caption": "纽约大军团广场的乔治·弗洛伊德抗议（2020年6月7日）",
+     "credit": "Rhododendrites / Wikimedia Commons, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "r": "欧洲",
+   "c": "白俄罗斯",
+   "t": "反卢卡申科抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "总统选举后爆发大规模抗议，反对卢卡申科连任，要求重新选举。",
+   "date": "2020-08-09",
+   "st": "数十万人（全国）",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "维基百科",
+     "title": "2020–2021 Belarusian protests",
+     "url": "https://en.wikipedia.org/wiki/2020–2021_Belarusian_protests",
+     "date": "2020",
+     "kind": "百科",
+     "match": "背景"
+    },
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2020"
+  },
+  {
+   "id": 2,
+   "r": "亚洲",
+   "c": "泰国",
+   "t": "学生民主抗议",
+   "a": "学生",
+   "th": [
+    "政治与反腐",
+    "教育与科研"
+   ],
+   "d": "学生发起反政府集会，要求解散议会、改革君主制。",
+   "date": "2020-07-18",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "维基百科",
+     "title": "2020–2021 Thai protests",
+     "url": "https://en.wikipedia.org/wiki/2020–2021_Thai_protests",
+     "date": "2020",
+     "kind": "百科",
+     "match": "背景"
+    },
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2020"
+  },
+  {
+   "id": 3,
+   "r": "亚洲",
+   "c": "印度",
+   "t": "农民反对农业法抗议",
+   "a": "工人",
+   "th": [
+    "农业与贸易"
+   ],
+   "d": "旁遮普等地农民向德里进军，反对三项农业改革法。",
+   "date": "2020-11-26",
+   "st": "数十万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "维基百科",
+     "title": "2020–2021 Indian farmers' protest",
+     "url": "https://en.wikipedia.org/wiki/2020–2021_Indian_farmers'_protest",
+     "date": "2020",
+     "kind": "百科",
+     "match": "背景"
+    },
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2020"
+  },
+  {
+   "id": 4,
+   "r": "非洲",
+   "c": "尼日利亚",
+   "t": "#EndSARS 抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "抗议警察暴力，要求解散特别反抢劫行动队（SARS）。",
+   "date": "2020-10-08",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "维基百科",
+     "title": "EndSARS",
+     "url": "https://en.wikipedia.org/wiki/EndSARS",
+     "date": "2020",
+     "kind": "百科",
+     "match": "背景"
+    },
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2020"
+  }
+ ]
+}
