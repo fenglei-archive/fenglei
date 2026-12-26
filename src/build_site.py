@@ -33,10 +33,21 @@ def match_type(ev_idx, s_idx):
         return "相关"
     return "直接"
 
-# ---------- 事件数据：优先读 data/2026.json，否则回退到 Python 数据模块 ----------
-DATA_JSON = ROOT / "data" / "2026.json"
-if DATA_JSON.exists():
-    events = json.loads(DATA_JSON.read_text(encoding="utf-8"))["events"]
+# ---------- 事件数据：读取 data/*.json（按年份多文件），否则回退到 Python 数据模块 ----------
+DATA_DIR = ROOT / "data"
+data_files = sorted(DATA_DIR.glob("*.json")) if DATA_DIR.exists() else []
+if data_files:
+    events = []
+    for p in data_files:
+        d = json.loads(p.read_text(encoding="utf-8"))
+        evs = d.get("events", []) if isinstance(d, dict) else d
+        for e in evs:
+            if not e.get("y"):
+                e["y"] = (e.get("date") or "")[:4] or p.stem
+            events.append(e)
+    for i, e in enumerate(events):
+        e["id"] = i
+    years = sorted({e["y"] for e in events})
 else:
     events = []
     for i, e in enumerate(E):
@@ -47,7 +58,9 @@ else:
             srcs.append({"pub": pub, "title": title, "url": url, "date": sd, "kind": kind,
                          "match": match_type(i, si)})
         events.append({"id": i, "r": e[0], "c": e[1], "t": e[2], "a": e[3], "th": e[4],
-                       "d": e[5], "date": date, "st": scale_text, "tier": tier, "srcs": srcs})
+                       "d": e[5], "date": date, "st": scale_text, "tier": tier, "srcs": srcs,
+                       "y": (date or "")[:4] or "2026"})
+    years = sorted({e["y"] for e in events})
 
 # ---------- 汇总 ----------
 reg_cnt = collections.Counter(e["r"] for e in events)
@@ -74,8 +87,10 @@ total = len(events)
 tier_rank = {"百人级":1, "千人级":2, "万人级":3, "":0}
 month_cnt = collections.Counter()
 for e in events:
-    if e["date"] and len(e["date"]) >= 7:
-        month_cnt[e["date"][5:7]] += 1
+    d = e.get("date") or ""
+    if len(d) >= 7:
+        month_cnt[d[:7]] += 1
+month_keys = sorted(month_cnt)
 no_month = total - sum(month_cnt.values())
 
 # ---------- 静态图表 ----------
@@ -105,12 +120,13 @@ actor_chart = bar_rows([("工人", act_cnt["工人"], ACTOR_COLORS["工人"]),
 # 时间线
 mmax = max(month_cnt.values()) if month_cnt else 1
 tl = []
-for m in range(1, 13):
-    k = f"{m:02d}"; n = month_cnt.get(k, 0)
+for k in month_keys:
+    n = month_cnt[k]
     h = max(4, round(n / mmax * 100)) if n else 0
-    tl.append(f'<button class="tlcol" data-month="{m}" title="{m} 月 · {n} 条">'
+    label = k[2:4] + "/" + k[5:7]
+    tl.append(f'<button class="tlcol" data-month="{k}" title="{k} · {n} 条">'
               f'<span class="tlnum">{n or ""}</span>'
-              f'<span class="tlbar" style="height:{h}%"></span><span class="tllab">{m}月</span></button>')
+              f'<span class="tlbar" style="height:{h}%"></span><span class="tllab">{label}</span></button>')
 timeline_html = "".join(tl)
 
 # ---------- 世界地图 ----------
@@ -306,7 +322,8 @@ for i, e in enumerate(events):
     cards_html.append(
         f'<div class="card" id="e{i}" data-r="{esc(e["r"])}" data-a="{esc(e["a"])}" '
         f'data-th="{esc("|".join(e["th"]))}" data-s="{esc(e["tier"])}" '
-        f'data-m="{esc(e["date"][5:7] if e["date"] and len(e["date"])>=7 else "")}" '
+        f'data-m="{esc(e["date"][:7] if e["date"] and len(e["date"])>=7 else "")}" '
+        f'data-y="{esc(e.get("y",""))}" '
         f'data-q="{esc(q)}" data-date="{esc(e["date"] or "")}" data-rank="{tier_rank[e["tier"]]}" '
         f'style="border-left-color:{REGION_COLORS[e["r"]]}">'
         f'<div class="top"><span class="badge" style="background:{REGION_COLORS[e["r"]]}">{esc(e["r"])}</span>'
@@ -327,14 +344,15 @@ region_chips = chips("region", ["全部"] + REGIONS + ["全球"])
 actor_chips = chips("actor", ["全部", "工人", "学生", "公民"])
 theme_chips = chips("theme", ["全部"] + theme_order)
 scale_chips = chips("scale", ["全部", "万人级", "千人级", "百人级", "未注明"])
+year_chips = chips("year", ["全部"] + years)
 month_opts = '<option value="">全部月份</option>' + "".join(
-    f'<option value="{m}">{m}月</option>' for m in range(1, 13))
+    f'<option value="{k}">{k}</option>' for k in month_keys)
 
 # ---------- 分享资源 ----------
 qr_b64 = base64.b64encode((BASE / "qr.png").read_bytes()).decode()
 
 # ---------- 站点数据 ----------
-site_data = {"version": VERSION, "updated": UPDATED, "url": SITE_URL, "events": events}
+site_data = {"version": VERSION, "updated": UPDATED, "url": SITE_URL, "years": years, "events": events}
 data_json = json.dumps(site_data, ensure_ascii=False).replace("</", "<\\/")
 
 # ---------- HTML ----------
@@ -559,6 +577,7 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
   <div class="frow"><div class="chips" data-group="actor">{actor_chips}</div></div>
   <div class="frow"><div class="chips" data-group="theme">{theme_chips}</div></div>
   <div class="frow"><div class="chips" data-group="scale">{scale_chips}</div></div>
+  <div class="frow"><div class="chips" data-group="year">{year_chips}</div></div>
   <div class="frow">
     <select class="sel" id="monthSel" style="flex:1">{month_opts}</select>
     <select class="sel" id="sortSel" style="flex:1">
@@ -615,7 +634,7 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
   var DATA = JSON.parse(document.getElementById('site-data').textContent);
   var cards = Array.prototype.slice.call(document.querySelectorAll('#grid .card'));
   var grid = document.getElementById('grid');
-  var state = {{region:'全部', actor:'全部', theme:'全部', scale:'全部', month:'', q:''}};
+  var state = {{region:'全部', actor:'全部', theme:'全部', scale:'全部', year:'全部', month:'', q:''}};
   var sortMode = 'default';
   var countEl = document.getElementById('count');
   var searchEl = document.getElementById('search');
@@ -655,7 +674,7 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
   searchEl.addEventListener('input', function(){{ state.q = (searchEl.value||'').trim().toLowerCase(); apply(); }});
 
   document.getElementById('clearBtn').addEventListener('click', function(){{
-    state = {{region:'全部', actor:'全部', theme:'全部', scale:'全部', month:'', q:''}};
+    state = {{region:'全部', actor:'全部', theme:'全部', scale:'全部', year:'全部', month:'', q:''}};
     searchEl.value=''; monthSel.value=''; sortSel.value='default'; sortMode='default';
     if(countrySel) countrySel.value='';
     Array.prototype.forEach.call(document.querySelectorAll('.chip'), function(c){{
@@ -796,6 +815,7 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
         && (state.actor==='全部' || c.getAttribute('data-a')===state.actor)
         && (state.theme==='全部' || c.getAttribute('data-th').split('|').indexOf(state.theme)>=0)
         && (state.scale==='全部' || (state.scale==='未注明' ? !c.getAttribute('data-s') : c.getAttribute('data-s')===state.scale))
+        && (state.year==='全部' || c.getAttribute('data-y')===state.year)
         && (!state.month || c.getAttribute('data-m')===state.month)
         && (!state.q || c.getAttribute('data-q').indexOf(state.q)>=0);
       c.classList.toggle('hide', !ok);
@@ -881,5 +901,6 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
 
 (ROOT / "data").mkdir(exist_ok=True)
 (ROOT / "index.html").write_text(html, encoding="utf-8")
-(ROOT / "data" / "2026.json").write_text(json.dumps(site_data, ensure_ascii=False, indent=1), encoding="utf-8")
+if len(data_files) == 1 and data_files[0].name == "2026.json":
+    data_files[0].write_text(json.dumps(site_data, ensure_ascii=False, indent=1), encoding="utf-8")
 print("site written", len(html), "events", len(events), "mappaths", len(paths))
