@@ -936,7 +936,7 @@ def nav_html(active):
     return '<nav class="mainnav">' + "".join(
         f'<a href="{u}" class="{"on" if u==active else ""}">{t}</a>' for u,t in NAVMENU) + '</nav>'
 
-BANNER = '<div class="banner"><img src="assets/marx-engels-lenin-stalin-mao.svg" alt="马克思 恩格斯 列宁 斯大林 毛泽东"></div><div class="wordmark"><img src="assets/fenglei-mao.png" alt="风雷（毛体）"></div>'
+BANNER = '<div class="banner"><img src="assets/marx-engels-lenin-stalin-mao.svg" alt="马克思 恩格斯 列宁 斯大林 毛泽东"></div><div class="wordmark"><img src="assets/fenglei-mao.png?v=2" alt="风雷（毛体）"></div>'
 html = html.replace("<header>", "<header>\n  " + BANNER, 1)
 html = html.replace("</header>", "</header>\n" + nav_html("events.html"), 1)
 
