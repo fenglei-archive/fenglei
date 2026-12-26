@@ -307,7 +307,9 @@ def meta_line(e):
     return '<div class="meta">' + " · ".join(esc(p) for p in parts) + "</div>"
 
 cards_html = []
-for i, e in enumerate(events):
+_card_order = sorted(range(len(events)), key=lambda k: (events[k].get("date") or "", k), reverse=True)
+for i in _card_order:
+    e = events[i]
     q = (e["c"] + " " + e["t"] + " " + e["d"] + " " + " ".join(e["th"]) + " " + e["a"] + " " +
          " ".join(s["pub"] for s in e["srcs"]) + " " + (e["st"] or "") + " " + (e["date"] or "")).lower()
     tags = "".join(f'<span class="tag" data-th="{esc(t)}">{esc(t)}</span>' for t in e["th"])
@@ -602,7 +604,7 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
   <div class="frow">
     <select class="sel" id="monthSel" style="flex:1">{month_opts}</select>
     <select class="sel" id="sortSel" style="flex:1">
-      <option value="default">默认排序</option><option value="date">日期（新→旧）</option><option value="scale">规模（大→小）</option>
+      <option value="default">默认排序（新→旧）</option><option value="date">日期（新→旧）</option><option value="scale">规模（大→小）</option>
     </select>
     <button class="btn" id="clearBtn">{esc("清除筛选")}</button>
   </div>
@@ -867,7 +869,11 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
     }} else if(sortMode === 'scale'){{
       arr.sort(function(a,b){{ return (+b.getAttribute('data-rank')) - (+a.getAttribute('data-rank')); }});
     }} else {{
-      arr.sort(function(a,b){{ return (+a.id.slice(1)) - (+b.id.slice(1)); }});
+      arr.sort(function(a,b){{
+        var da = a.getAttribute('data-date') || '', db = b.getAttribute('data-date') || '';
+        if (da !== db) return db.localeCompare(da);
+        return (+b.id.slice(1)) - (+a.id.slice(1));
+      }});
     }}
     arr.forEach(function(c){{ grid.appendChild(c); }});
     countEl.textContent = '共 ' + shown + ' 条' + (state.region!=='全部'?' · 区域：'+state.region:'')
