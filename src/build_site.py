@@ -87,6 +87,8 @@ for r in REGIONS:
     rc[r] = len(s)
 rc["亚洲"] += 1
 total = len(events)
+n_src = sum(len(e.get("srcs", [])) for e in events)
+n_regions = len([r for r in REGIONS if r != "全球" and reg_cnt.get(r)])
 tier_rank = {"百人级":1, "千人级":2, "万人级":3, "":0}
 month_cnt = collections.Counter()
 for e in events:
@@ -541,11 +543,11 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
 </div>
 
 <div class="kpis">
-  <div class="kpi"><b>63</b><span{i18n("国家 / 地区")}>国家 / 地区</span><small{i18n("跨越 6 个大区")}>跨越 6 个大区</small></div>
-  <div class="kpi"><b>148</b><span{i18n("事件记录")}>事件记录</span><small{i18n("含 6 组跨国行动")}>含 6 组跨国行动</small></div>
-  <div class="kpi"><b>{act_cnt["工人"]}</b><span{i18n("工人主导")}>工人主导</span><small>占比 {round(act_cnt["工人"]/total*100)}%</small></div>
-  <div class="kpi"><b>{act_cnt["学生"]}</b><span{i18n("学生主导")}>学生主导</span><small>占比 {round(act_cnt["学生"]/total*100)}%</small></div>
-  <div class="kpi"><b>{act_cnt["公民"]}</b><span{i18n("公民 / 混合")}>公民 / 混合</span><small>占比 {round(act_cnt["公民"]/total*100)}%</small></div>
+  <div class="kpi"><b id="kpiCountries">{len(countries)}</b><span{i18n("国家 / 地区")}>国家 / 地区</span><small id="kpiRegions">跨越 {n_regions} 个大区</small></div>
+  <div class="kpi"><b id="kpiEvents">{total}</b><span{i18n("事件记录")}>事件记录</span><small id="kpiOps">含 {reg_cnt["全球"]} 组跨国行动</small></div>
+  <div class="kpi"><b id="kpiWorker">{act_cnt["工人"]}</b><span{i18n("工人主导")}>工人主导</span><small id="kpiWorkerPct">占比 {round(act_cnt["工人"]/total*100)}%</small></div>
+  <div class="kpi"><b id="kpiStudent">{act_cnt["学生"]}</b><span{i18n("学生主导")}>学生主导</span><small id="kpiStudentPct">占比 {round(act_cnt["学生"]/total*100)}%</small></div>
+  <div class="kpi"><b id="kpiCitizen">{act_cnt["公民"]}</b><span{i18n("公民 / 混合")}>公民 / 混合</span><small id="kpiCitizenPct">占比 {round(act_cnt["公民"]/total*100)}%</small></div>
 </div>
 
 <h2{i18n("01 / 事件记录 · 按区域与诉求")}>01 / 事件记录 · 按区域与诉求</h2>
@@ -615,8 +617,8 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
 <div class="chart" style="font-size:12px;line-height:1.8;color:#4A5A60">
   <b>每条报道来源已直接标在对应事件卡片底部</b>（点击发布方可打开原文）；来源分「直接」「相关」「背景」三级。<br>
   中国（含台港澳）仅收录规模 100 人以上、有公开报道可查证的行动，共 20 条（大陆 10 · 台湾 9 · 香港 1）；澳门 2026 年未检索到百人以上记录（<a href="https://hojemacau.com.mo/wp-content/uploads/2026/05/HM-8-5-26.pdf" target="_blank" rel="noopener" style="color:#2F6DAE">Hoje Macau 关于当年五一无示威的报道</a>）。<br>
-  <b>统计口径</b>：以事件记录为单位，一条多国联合行动计 1 条（含 6 组跨国行动）；国家/地区数 63 个（含中国、中国澳门，澳门 0 条）。日期与规模取自所附来源；未注明者为空白。主题、行动者归类为编表判断，未作独立核验。<br>
-  <span style="font-size:11px;color:#8A9499">来源链接体检（2026-12-26）：138 条中 73 条在本地网络直接可达，22 条被站点反爬拦截（403），其余因网络限制超时/不可达（非必然失效）；1 条 404 已替换为可用来源。</span>
+  <b>统计口径</b>：以事件记录为单位，一条多国联合行动计 1 条（含 {reg_cnt["全球"]} 组跨国行动）；国家/地区数 {len(countries)} 个（含中国、中国澳门，澳门 0 条）。日期与规模取自所附来源；未注明者为空白。主题、行动者归类为编表判断，未作独立核验。<br>
+  <span style="font-size:11px;color:#8A9499">来源链接体检于 2026-12-26 对当时条目抽查：138 条中 73 条本地网络直接可达，22 条被站点反爬拦截（403），其余因网络限制超时/不可达（非必然失效）；1 条 404 已替换。此前新增历史条目的来源尚未逐条体检。当前来源共 {n_src} 条。</span>
 </div>
 
 <h2{i18n("07 / 引用 · 修订 · 反馈")}>07 / 引用 · 修订 · 反馈</h2>
@@ -930,6 +932,25 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
   topBtn.addEventListener('click', function(){{ window.scrollTo({{top:0, behavior:'smooth'}}); }});
 
   apply();
+
+  // 事件数据实时刷新：stats.json 一更新，KPI 立即跟随（绕过页面/浏览器缓存）
+  try {{
+    if (window.fetch) {{
+      fetch('data/stats.json?t=' + Date.now(), {{cache: 'no-store'}})
+        .then(function(r){{ return r.ok ? r.json() : null; }})
+        .then(function(s){{
+          if (!s || !s.total) return;
+          function st(id, v){{ var el = document.getElementById(id); if (el) el.textContent = v; }}
+          st('kpiCountries', s.countries); st('kpiEvents', s.total);
+          st('kpiRegions', '跨越 ' + s.region_count + ' 个大区');
+          st('kpiOps', '含 ' + s.operations + ' 组跨国行动');
+          st('kpiWorker', s.worker); st('kpiStudent', s.student); st('kpiCitizen', s.citizen);
+          st('kpiWorkerPct', '占比 ' + Math.round(s.worker / s.total * 100) + '%');
+          st('kpiStudentPct', '占比 ' + Math.round(s.student / s.total * 100) + '%');
+          st('kpiCitizenPct', '占比 ' + Math.round(s.citizen / s.total * 100) + '%');
+        }}).catch(function(){{}});
+    }}
+  }} catch (e) {{}}
 }})();
 </script>
 </body>
@@ -1003,7 +1024,7 @@ _index_body = f'''<div class="chart" style="margin:6px 0 14px;font-size:12.5px;l
 </div>
 <div class="kpis">
   <div class="kpi"><b>{len(events)}</b><span>事件记录</span><small>覆盖 {year_label} 年</small></div>
-  <div class="kpi"><b>{len(countries)}</b><span>国家 / 地区</span><small>跨越 6 个大区</small></div>
+  <div class="kpi"><b>{len(countries)}</b><span>国家 / 地区</span><small>跨越 {n_regions} 个大区</small></div>
   <div class="kpi"><b>{len(SOURCES)}</b><span>来源</span><small>直接 / 相关 / 背景</small></div>
   <div class="kpi"><b>{len(years)}</b><span>收录年份</span><small>{year_label}</small></div>
 </div>
@@ -1164,4 +1185,8 @@ _flash_body = f'''<h2>快讯 · 待核实</h2>
 
 if len(data_files) == 1 and data_files[0].name == "2026.json":
     data_files[0].write_text(json.dumps(site_data, ensure_ascii=False, indent=1), encoding="utf-8")
+_stats = {"total": total, "countries": len(countries), "worker": act_cnt["工人"],
+          "student": act_cnt["学生"], "citizen": act_cnt["公民"],
+          "region_count": n_regions, "operations": reg_cnt.get("全球", 0), "updated": UPDATED}
+(ROOT / "data" / "stats.json").write_text(json.dumps(_stats, ensure_ascii=False, indent=1), encoding="utf-8")
 print("site written", len(html), "events", len(events), "pages: index/events/songs/library/about")
