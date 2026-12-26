@@ -1,0 +1,58 @@
+name: collect-candidates-backup
+
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: collect-candidates-backup
+  cancel-in-progress: false
+
+jobs:
+  collect-backup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check recent collect
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          LAST=$(gh run list --workflow=collect.yml --status success --limit 1 --json updatedAt -q '.[0].updatedAt' 2>/dev/null || true)
+          echo "last=$LAST"
+          SKIP=false
+          if [ -n "$LAST" ]; then
+            LAST_TS=$(date -d "$LAST" +%s)
+            NOW=$(date +%s)
+            DIFF=$(( (NOW - LAST_TS) / 60 ))
+            echo "diff_minutes=$DIFF"
+            if [ "$DIFF" -lt 180 ]; then SKIP=true; fi
+          fi
+          echo "skip=$SKIP" >> "$GITHUB_OUTPUT"
+      - name: Collect candidates
+        if: steps.check.outputs.skip != 'true'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python src/collect.py
+      - name: Rebuild site
+        if: steps.check.outputs.skip != 'true'
+        run: python src/build_site.py
+      - name: Commit
+        if: steps.check.outputs.skip != 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- data/candidates/latest.json '*.html'
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: candidate flash update (backup) [skip ci]"
+            git pull --rebase origin main
+            git push
+          fi
