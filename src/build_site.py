@@ -1057,7 +1057,7 @@ _library_body = '''<h2>经典文献</h2>
 <div class="chart" style="font-size:13px;line-height:1.9;color:#4A5A60">
 <p>栏目筹备中：收录马克思列宁主义、毛泽东思想经典著作的全文链接、导读与专题分类。</p>
 <p>首批拟收录：《共产党宣言》《工资、价格和利润》《帝国主义是资本主义的最高阶段》《国家与革命》《实践论》《矛盾论》《新民主主义论》。</p>
-<p>可先访问 <a href="https://www.marxists.org/chinese/" target="_blank" rel="noopener" style="color:#2F6DAE">中文马克思主义文库</a> 阅读原文。</p>
+<p>可先访问 <a href="https://marxism.forum/" target="_blank" rel="noopener" style="color:#2F6DAE">马列毛主义研习社</a> 阅读原文。</p>
 </div>'''
 
 _about_body = f'''<h2>立场声明</h2>
