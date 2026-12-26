@@ -1,0 +1,174 @@
+{
+ "version": "v2.5",
+ "updated": "2026-12-27",
+ "url": "https://fenglei-archive.github.io/protest-atlas/",
+ "years": [
+  "2023"
+ ],
+ "events": [
+  {
+   "id": 0,
+   "r": "欧洲",
+   "c": "法国",
+   "t": "养老金改革抗议",
+   "a": "工人",
+   "th": [
+    "养老金与社保"
+   ],
+   "d": "反对养老金改革的大规模罢工与游行，参与人数达百万。",
+   "date": "2023-01-19",
+   "st": "百万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "维基百科",
+     "title": "2023 French pension reform strikes",
+     "url": "https://en.wikipedia.org/wiki/2023_French_pension_reform_protests",
+     "date": "2023",
+     "kind": "百科",
+     "match": "背景"
+    },
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2023",
+   "media": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Manifestation_R%C3%A9forme_des_retraites_2023_Chamb%C3%A9ry_11-f%C3%A9v_%28d%C3%A9part%29_2.JPG?width=900",
+     "caption": "法国尚贝里的养老金改革抗议（2023年2月11日）",
+     "credit": "Florian Pépellin / Wikimedia Commons, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "r": "中东",
+   "c": "以色列",
+   "t": "司法改革抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "反对政府司法改革的大规模抗议。",
+   "date": "2023-01-07",
+   "st": "数十万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "维基百科",
+     "title": "2023 Israeli judicial reform protests",
+     "url": "https://en.wikipedia.org/wiki/2023_Israeli_judicial_reform_protests",
+     "date": "2023",
+     "kind": "百科",
+     "match": "背景"
+    },
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2023"
+  },
+  {
+   "id": 2,
+   "r": "美洲",
+   "c": "美国",
+   "t": "编剧罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "美国编剧协会（WGA）罢工，要求提高薪酬并规范AI使用。",
+   "date": "2023-05-02",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "维基百科",
+     "title": "2023 Writers Guild of America strike",
+     "url": "https://en.wikipedia.org/wiki/2023_Writers_Guild_of_America_strike",
+     "date": "2023",
+     "kind": "百科",
+     "match": "背景"
+    },
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2023"
+  },
+  {
+   "id": 3,
+   "r": "美洲",
+   "c": "美国",
+   "t": "演员罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "SAG-AFTRA 罢工，要求提高薪资与流媒体分成。",
+   "date": "2023-07-14",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "维基百科",
+     "title": "2023 SAG-AFTRA strike",
+     "url": "https://en.wikipedia.org/wiki/2023_SAG-AFTRA_strike",
+     "date": "2023",
+     "kind": "百科",
+     "match": "背景"
+    },
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2023"
+  },
+  {
+   "id": 4,
+   "r": "非洲",
+   "c": "肯尼亚",
+   "t": "反对财税抗议",
+   "a": "公民",
+   "th": [
+    "生活成本与燃油"
+   ],
+   "d": "反对提高税收的抗议活动。",
+   "date": "2023-07-12",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2023"
+  }
+ ]
+}
