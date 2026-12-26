@@ -11,6 +11,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: rebuild-site
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -28,5 +32,6 @@ jobs:
           git add index.html data/2026.json
           if ! git diff --cached --quiet; then
             git commit -m "chore: rebuild site [skip ci]"
+            git pull --rebase origin main
             git push
           fi
