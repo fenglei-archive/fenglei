@@ -120,16 +120,16 @@ actor_chart = bar_rows([("工人", act_cnt["工人"], ACTOR_COLORS["工人"]),
                         ("公民 / 混合", act_cnt["公民"], ACTOR_COLORS["公民"])],
                        max(act_cnt.values()))
 
-# 时间线
-mmax = max(month_cnt.values()) if month_cnt else 1
+# 时间线（按年份聚合，避免 2020–2026 月份标签挤在一起）
+year_cnt = collections.Counter(e.get("y", "") for e in events)
+ymax = max(year_cnt.values()) if year_cnt else 1
 tl = []
-for k in month_keys:
-    n = month_cnt[k]
-    h = max(4, round(n / mmax * 100)) if n else 0
-    label = k[2:4] + "/" + k[5:7]
-    tl.append(f'<button class="tlcol" data-month="{k}" title="{k} · {n} 条">'
+for yk in sorted(year_cnt):
+    n = year_cnt[yk]
+    h = max(6, round((n / ymax) ** 0.5 * 100)) if n else 0
+    tl.append(f'<button class="tlcol" data-year="{yk}" title="{yk} · {n} 条">'
               f'<span class="tlnum">{n or ""}</span>'
-              f'<span class="tlbar" style="height:{h}%"></span><span class="tllab">{label}</span></button>')
+              f'<span class="tlbar" style="height:{h}%"></span><span class="tllab">{yk}</span></button>')
 timeline_html = "".join(tl)
 
 # ---------- 世界地图 ----------
@@ -367,7 +367,7 @@ EN = {
  "跨越 6 个大区": "Across 6 macro-regions", "含 6 组跨国行动": "Incl. 6 global actions",
  "01 / 事件记录 · 按区域与诉求与诉求": "01 / Events by region & demand", "02 / 行动者构成": "02 / Actors",
  "03 / 主要诉求 · 提及该主题的事件记录数": "03 / Main demands (mentions)",
- "03 / 时间线 · 按月份": "03 / Timeline by month",
+ "03 / 时间线 · 按年份": "03 / Timeline by year",
  "04 / 地理分布 · 按国家/地区": "04 / Geographic distribution",
  "05 / 筛选与全部事件记录": "05 / Filter & all events",
  "06 / 口径说明": "06 / Method note",
@@ -554,10 +554,10 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
 <h2{i18n("02 / 行动者构成")}>02 / 行动者构成</h2>
 <div class="chart">{actor_chart}</div>
 
-<h2{i18n("03 / 时间线 · 按月份")}>03 / 时间线 · 按月份</h2>
+<h2{i18n("03 / 时间线 · 按年份")}>03 / 时间线 · 按年份</h2>
 <div class="chart">
   <div class="tlwrap" id="timeline">{timeline_html}</div>
-  <div class="tlnote">点击月份可筛选列表；未注明月份 {no_month} 条不计入。日期取自报道，月内具体日期见卡片。</div>
+  <div class="tlnote">点击年份可筛选列表；更细的月份可在下方“月份”下拉里选择。日期取自报道，具体日期见卡片。</div>
 </div>
 
 <h2{i18n("04 / 地理分布 · 按国家/地区")}>04 / 地理分布 · 按国家/地区</h2>
@@ -664,25 +664,30 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
       var b = ev.target.closest('.chip'); if(!b) return;
       state[key] = b.getAttribute('data-v');
       Array.prototype.forEach.call(g.querySelectorAll('.chip'), function(c){{ c.classList.toggle('on', c === b); }});
+      if(key === 'year'){{ syncYearChips(); }}
       apply();
     }});
   }});
 
-  // 时间线
+  // 时间线（按年份）
   var tlcols = document.querySelectorAll('#timeline .tlcol');
+  function syncYearChips(){{
+    Array.prototype.forEach.call(document.querySelectorAll('.chips[data-group="year"] .chip'), function(c){{
+      c.classList.toggle('on', c.getAttribute('data-v') === state.year);
+    }});
+    Array.prototype.forEach.call(tlcols, function(x){{ x.classList.toggle('on', x.getAttribute('data-year') === state.year); }});
+  }}
   Array.prototype.forEach.call(tlcols, function(c){{
     c.addEventListener('click', function(){{
-      var m = c.getAttribute('data-month');
-      state.month = (monthSel.value === m) ? '' : m;
-      monthSel.value = state.month;
-      Array.prototype.forEach.call(tlcols, function(x){{ x.classList.toggle('on', x === c && state.month); }});
+      var yv = c.getAttribute('data-year');
+      state.year = (state.year === yv) ? '全部' : yv;
+      syncYearChips();
       apply();
       sview(document.getElementById('filterbar'), {{behavior:'smooth'}});
     }});
   }});
   monthSel.addEventListener('change', function(){{
     state.month = monthSel.value;
-    Array.prototype.forEach.call(tlcols, function(x){{ x.classList.toggle('on', x.getAttribute('data-month') === state.month && state.month); }});
     apply();
   }});
   sortSel.addEventListener('change', function(){{ sortMode = sortSel.value; apply(); }});
