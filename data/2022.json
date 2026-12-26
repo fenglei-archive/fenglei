@@ -1,0 +1,161 @@
+{
+ "version": "v2.5",
+ "updated": "2026-12-27",
+ "url": "https://fenglei-archive.github.io/protest-atlas/",
+ "years": [
+  "2022"
+ ],
+ "events": [
+  {
+   "id": 0,
+   "r": "亚洲",
+   "c": "伊朗",
+   "t": "阿米尼之死抗议",
+   "a": "公民",
+   "th": [
+    "其他",
+    "政治与反腐"
+   ],
+   "d": "马赫萨·阿米尼在拘留期间死亡，引发全国及多国声援抗议。",
+   "date": "2022-09-16",
+   "st": "数十万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "维基百科",
+     "title": "Mahsa Amini protests",
+     "url": "https://en.wikipedia.org/wiki/Mahsa_Amini_protests",
+     "date": "2022",
+     "kind": "百科",
+     "match": "背景"
+    },
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2022",
+   "media": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Target_Ayatollah_Ali_Khamenei_-_52543788447.jpg?width=900",
+     "caption": "伦敦特拉法加广场声援伊朗抗议者的集会（2022年12月3日）",
+     "credit": "Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "r": "亚洲",
+   "c": "斯里兰卡",
+   "t": "经济危机抗议",
+   "a": "公民",
+   "th": [
+    "生活成本与燃油",
+    "政治与反腐"
+   ],
+   "d": "经济危机引发持续抗议，要求总统下台。",
+   "date": "2022-03-09",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "维基百科",
+     "title": "2022 Sri Lankan protests",
+     "url": "https://en.wikipedia.org/wiki/2022_Sri_Lankan_protests",
+     "date": "2022",
+     "kind": "百科",
+     "match": "背景"
+    },
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2022"
+  },
+  {
+   "id": 2,
+   "r": "亚洲",
+   "c": "哈萨克斯坦",
+   "t": "一月抗议",
+   "a": "公民",
+   "th": [
+    "生活成本与燃油",
+    "政治与反腐"
+   ],
+   "d": "燃油价格上涨引发抗议并演变为骚乱。",
+   "date": "2022-01-02",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2022"
+  },
+  {
+   "id": 3,
+   "r": "欧洲",
+   "c": "英国",
+   "t": "罢工潮",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "铁路、邮政、医护等多行业罢工，要求加薪。",
+   "date": "2022-06-21",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2022"
+  },
+  {
+   "id": 4,
+   "r": "亚洲",
+   "c": "韩国",
+   "t": "货运卡车司机罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "卡车司机罢工反对燃油补贴到期与运费制度。",
+   "date": "2022-11-24",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2022"
+  }
+ ]
+}
