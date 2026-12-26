@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-26 15:21 UTC",
+ "fetched_at": "2026-12-26 15:22 UTC",
  "source": "Google News RSS（多语言关键词自动采集）",
  "note": "自动采集的候选报道，未经人工核实；可能重复、失焦或误报，仅供审核线索。",
- "count": 96,
+ "count": 120,
  "items": [
   {
    "title": "Não é só Lisboa. Bragança também enfrenta greve e lixo acumula nas ruas - Diário de Notícias",
@@ -52,6 +52,16 @@
    "query": "greve trabalhadores",
    "lang": "pt",
    "id": "54c43de23586",
+   "status": "待核实"
+  },
+  {
+   "title": "Anganwadi workers’ strike likely to end, hints association president - ThePrint",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOS1JJSVhhOVQ5S2pMcUczTy0zeGF2RlhmVFB1TFhFTkZMWnBMTndoTVIwZHMyS1l5TWpQam1vVWxpQzQ1VHFQTDJjNnJjaHJxLVU4VDlQejJpd3NibXhFVGdvdDFDcHBEZEpFSUhKcmxHbmNodC1QcFQ3S1NKekQ2eXlLOHdubWliSjgxN1h0ZGdiTEV6anpvWnVyMVFsdWUyNHJR0gGoAUFVX3lxTE1aX24xQ3FDUFd0S044VHlFeFpzc3FXZU1iOGFfN2FITFI0QXVncWc0VTE2T0JtZy1nYTczUUR5U1dYbTNwVjRBcTBUczFiVkZGNWwyMlpNcHFSWFFLeDhDSnBZWXJsMGxhTjJYZlg4aGVsRkVJSVBKYjZMZlFxU2RLeWJYcWVZdUhldFJHQnRpYXpFMWdKYnJYU1FxbUtJaFo0OGR3c1l3Wg?oc=5",
+   "source": "ThePrint",
+   "published": "2026-12-26 12:52",
+   "query": "workers strike",
+   "lang": "en",
+   "id": "f0371045777b",
    "status": "待核实"
   },
   {
@@ -145,6 +155,16 @@
    "status": "待核实"
   },
   {
+   "title": "When trams and buses halted and mounted police led charges on Royal Mile - Edinburgh News",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbVZwT3A1WE1TMUIwa2FCbTFOaHE1RXIxcXI5YW9jY1F3VWhBMFRsZHZRZDZDcFQteUt3aFJ4YVlTcFE2dHBpU2V1dmJSZ3FZSnBJN21sNkJ5WWZtVzNWLUFwemNqalItVWNHM0d5YldlTmRfNGE5bEVfaVJ1Y0ZUT3NwUHU3TVFWdmNfQ292TUpSc0tLVElCX2o3T1YwUGRtVTFXcDNyZFBWeG5BaU96LXNXZng2LTZleDRuajRXUmY4Zw?oc=5",
+   "source": "Edinburgh News",
+   "published": "2026-12-26 06:00",
+   "query": "general strike",
+   "lang": "en",
+   "id": "8fd888de13d8",
+   "status": "待核实"
+  },
+  {
    "title": "Middle, high school students to join protests against chief justice’s impeachment - Korea JoongAng Daily",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZnFicWpLdzYyaTBfSHJyVGhiVURrTHdBaDNjSkJZUDBrT1FCWldVMC1KVXZfOHIyLXc0TVlsWE84RU5wWngzNEdESGhzT2F5WDFxUnE3NDR1VWhPdlJUbkgzY3lVXzZhQlBCUUdxQW1WazVhcTNNdld3VHNjd3AweTBVeGpJZ0pRR2dlVU5uME1lcFVyMlBTYkpBdkk2REMwa25aNTdGLS1sN0R6QldwNklKTWtCZG13TDVNb1QtX2tKdnp0eXJSSg?oc=5",
    "source": "Korea JoongAng Daily",
@@ -195,6 +215,26 @@
    "status": "待核实"
   },
   {
+   "title": "Teamsters Local 701: Bimbo Bakeries strike possible in East Brunswick - NJ.com",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcldUelRKNllsMGo4UU9jMlZWUVNkX3gtNEFpX2ZsYnNpdHRJWDNsT2pFUHBjdEhsQ0lZUGhmSGhVVWZqT3QzYzVSU1lQU2NGeDdCUkJQN2FQdlppZjhLQVNnT1ppWHdvVWIzcW91MVFNN1VSVHhsTWhObmRrYnY1QjN3YVpwTkJ5cXdnYWhxZ05QbjNFNWlxRFBoaDRDNkk?oc=5",
+   "source": "NJ.com",
+   "published": "2026-12-25 21:21",
+   "query": "workers strike",
+   "lang": "en",
+   "id": "0ecff1c8d6b3",
+   "status": "待核实"
+  },
+  {
+   "title": "Spain’s Delivery Couriers Called to First Nationwide Strike - International Business Times",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VQ0FJZ1RSNThUMjE0R2JXN0lldDY1VjFaY0dGM09FVzhFYzM0VmFOSXMxNG5aMXZCd0c3UzRyT0lzX2lRSVRUcVFOX2JDa1JEVnBPaFN0QTAtbmFyS3BRWjNCYUFVU2Q3UHNmaWZMUQ?oc=5",
+   "source": "International Business Times",
+   "published": "2026-12-25 20:32",
+   "query": "workers strike",
+   "lang": "en",
+   "id": "79000df14be6",
+   "status": "待核实"
+  },
+  {
    "title": "CNT convoca una huelga para el día 31 de diciembre en los teatros Goya y Condal de Barcelona - La Vanguardia",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQajdRWFVOUExmQ0NsZ1hQYVgwVjc2UUZVNDNXY2JXcGtYWU5ERWo4RzN1VklHckhXZDJyWlJDR1NIQTlmUGFyNGpJWGJLS2lJeE9aY1pEQ29DSnJsZTZ4WF9kaGpoMjdRLTJGSTA2bWdOd3BvaWVrMEJ1MTRfSDl1TkFENDBBMllfY2hUVWRfTlVfVkpTaEh5bGV1SXZvQmktY3pneDdNY3ZaSmQza0FLaWV2UUpTRktuSHllYWFibGExTmvSAcgBQVVfeXFMUG1vdVJscFNyRE56ZW5aMFZmaVlNSXlrTnFIM25IbTNRVkJjbnhPd3pLNEV4V19mU2taOEd2YTdHZUdHVU1tNHI5ZkhoejZ5VzFCU0hGaFlJSG15cENsdVdsMVBYTjlRTVN2Um9MbEN5Z2RVSGFZTkFDZnBqdE93dTc4WU94d3UwZDh2b3NYb0VnYjl5UVhwUWItNUxabURaNW0zYjNsaVhyWGNuTDRvalNGZHYxd2hRdFdwclB2T1lBNU4wcGp6OEY?oc=5",
    "source": "La Vanguardia",
@@ -222,6 +262,66 @@
    "query": "huelga trabajadores",
    "lang": "es",
    "id": "1ee9014383ee",
+   "status": "待核实"
+  },
+  {
+   "title": "California nurses strike against understaffing, unsafe use of AI - The Militant",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYUt5ZmR2Ym5WWFp2NlY5YlNNa29IMEJVRk8xZktSU1JESDNuVTN5MkZ3RWcySjl4aXdVdXpkc0dSdFZWakl2c3cyVnVQeGY2Z0kyaE8zUUFZLUw0dHo0aHZBUTFxMF8wRWhfZnlsblZhVlRnNUJrZE5OaVFuUk9YZEVHYzZvbl90ZHMxbUJZeHQzelprdVRLY1JUYjZWSnZH?oc=5",
+   "source": "The Militant",
+   "published": "2026-12-25 17:09",
+   "query": "workers strike",
+   "lang": "en",
+   "id": "ffb09734d71e",
+   "status": "待核实"
+  },
+  {
+   "title": "Build support for locked-out BP oil workers in Indiana! - The Militant",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPekRmOVVsMHFlVHI4NGp4eldPUHpWQ1hZU202UWJoaUQ5M0xDTU9yNjlMQnRkN042Z1hHMklpeHJIeG9QX2M5RnBnc01heFY2VzNUYzczQkYxa3lJVmszbi1SN2N6Ri03QTBTLVZ1Q3YyYjFiLV9EZ0ZFRTc2ZkNqMkYxSExrUm93MWdOV0lFLWw3LWdv?oc=5",
+   "source": "The Militant",
+   "published": "2026-12-25 17:09",
+   "query": "workers strike",
+   "lang": "en",
+   "id": "00aad41809bb",
+   "status": "待核实"
+  },
+  {
+   "title": "Socialist Workers Party holds its 50th convention - The Militant",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTkVreTdXcktrVmJwbzdvc2RuM0ZXYWlEdDFlQi1VZlF6VVpwbHJJcXp3RW1nV0s0a2U4OVk1MnJBXzZ0SnBvQW1oY2kyN3RTWmJiamFURzhIQWYtOVJtMmV2SnI0U2VDeE1fVFhRRV8wdDhFNUdENmp2SHdheXd4ZjlHR0hSV29RUVdHcnFR?oc=5",
+   "source": "The Militant",
+   "published": "2026-12-25 17:09",
+   "query": "workers strike",
+   "lang": "en",
+   "id": "67fcd9495849",
+   "status": "待核实"
+  },
+  {
+   "title": "Canada Supreme Court upholds attack on union, religious rights - The Militant",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUnFpS0lzNEdQdWxMWlRnTzh2SWtXY0pDdHhBUTdfM0VUWWdIamtkTmpHQ2plYWQ3Vzg4Q3NNRWxtUk5rZDRmWERCWlJPUGRzdEZYckNIMEtodUNEN0pOalFCRTVmd3pCaFRNLWUwUmJLeEVVeTlaTW1WYS1nSTRuUmJPTlIzOE5rUzNVdW1waFlBek5ZaUx4bzRJclNyUQ?oc=5",
+   "source": "The Militant",
+   "published": "2026-12-25 17:09",
+   "query": "workers strike",
+   "lang": "en",
+   "id": "2a637c6d9bc2",
+   "status": "待核实"
+  },
+  {
+   "title": "Build, join protests: US hands off Cuba! - The Militant",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80ZVhfaWZBdlZvTkt2T1YyR1JMekhfblZDVm8weG42YmljTUVKMl9jc3BpaWhjTEJ5NnAzR1MyM2dSY2taYzhtdFVxWmRkQUFfR3lLSm5QVkFNZVRIbFlnT1ZwcXVWajh2WTl6VHpSdWVXdWRGdE5hVHFGeHBPQQ?oc=5",
+   "source": "The Militant",
+   "published": "2026-12-25 17:09",
+   "query": "workers strike",
+   "lang": "en",
+   "id": "0c51c17b470a",
+   "status": "待核实"
+  },
+  {
+   "title": "Spain's food delivery strike hits Glovo, Uber Eats and Just Eat at Christmas, threatens New Year - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRGZUTTd3b1FCeWJsRlNuaG1jZmFVSk0wTm1qbGltVU80R0hkNkhXZkIwYVFpbThzeGpIMC11NlNjSFNxR1Rkd1ZkbmwwZjRfVUllZ21UY3E1MG9OQ3R5VEpkX3FBbmNPcXQ4NFpCUFFNWHJtaG1xTHlDUUlyUjBEUUlZWXdwT1d4?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-25 15:46",
+   "query": "workers strike",
+   "lang": "en",
+   "id": "e8e1210a3b30",
    "status": "待核实"
   },
   {
@@ -272,6 +372,26 @@
    "query": "huelga trabajadores",
    "lang": "es",
    "id": "b8f8c9edfca0",
+   "status": "待核实"
+  },
+  {
+   "title": "These Toronto women’s shelter workers have been on strike for six months over wages - Toronto Star",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOblBUNTlhMDcwQUx5LVhacjMzbXZFLUNWbm9vVHlvay1tM1AyMTNHeGpPQUVWTW5fNGczZ0hHQzctNDRqMUpuZS03SlVfSXpfZi1kbzVQc0pPbGpsZFc1ZDBzNEZsOVdLd2lON0xHQXNnLXlOeXgxY2hxYlNETlR0QzEwSkhSOGRvaUk3Q0lTNTFVay1hOUN4Z0lVd1VPdjl0T3dZTm96a1FCX3E2R1BBa1pxOGNGQVBnN1c5RVllUkh0bjlWZ05rQi1ZNzd0TGpqYU1uempiNVhFU0s5T2JNRUZxRTFmM0cxdmFJTV9RS1pmZjdReUE?oc=5",
+   "source": "Toronto Star",
+   "published": "2026-12-25 12:00",
+   "query": "workers strike",
+   "lang": "en",
+   "id": "2641452618f7",
+   "status": "待核实"
+  },
+  {
+   "title": "Vesuvius workers' strike continue in Kocaeli despite police brutality - Bianet",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQVZKNy12UTNLVjhIVVIzend4TEdQN0NrQnVwYk1PdzZqSXdFaFJQbEpqRzdHSERDcVcwZWdKWUd4YTl2SUhwaGYteWY1bWtEWVg0RDdxU2d5M0RRSlFmLU1IWm5hS0xRSmlQdmJCM19qMDc2SjVWeVY0Uk5Kai1jOTFnVU9jaEN5cklubUd4UC1FN0p2cFlEUnc3amgyX0dZdmc?oc=5",
+   "source": "Bianet",
+   "published": "2026-12-25 11:53",
+   "query": "workers strike",
+   "lang": "en",
+   "id": "36d90c8ada98",
    "status": "待核实"
   },
   {
@@ -395,6 +515,16 @@
    "status": "待核实"
   },
   {
+   "title": "Strike ends for Société québécoise des infrastructures lawyers - CityNews Montreal",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMDlya2lfSEtSd2g1V1d4T2diM25ueldxOUJVeFQ4RXdzLWZ6M0kwOTBDX1lxcl9qTGVOMWI4SnZPMGIzRDJYS1hoaHpTdE9mLUlCaHRqX2JfbVVveFduOXdtYlFVSUxieG9pQ29UbEloc1lvaXlPM1AxYVo5ckNxbEhkendTekxBYVF4ckZGUHhDODluczJ5eUE2YjNJQW8?oc=5",
+   "source": "CityNews Montreal",
+   "published": "2026-12-24 20:56",
+   "query": "general strike",
+   "lang": "en",
+   "id": "b94f39b92401",
+   "status": "待核实"
+  },
+  {
    "title": "Desconvocada la huelga del servicio de limpieza en Badalona tras el acuerdo entre trabajadores y FCC - La Vanguardia",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSFBCYl9SdDdCb2tyZTZEbFdodlVaRklRWGtxdDFCVElpYjVlZ2p5QjM2d0VSa2wtdER5cDh0Z21rVHRfazl5YlJUTVQteGkwVFRTWVNmMVFwaURwUEVBQ3k3UjN0aU11SGkwcFRubE5hZDJWYzBKZHowcS1pb1dmRWVaOWhmS09lZkNvdnoxY1ZobzdnV0pfRnFwc1owUUQ0azlTLVpkSlh1WUxrSlpyZnhPQjkxLXpVN1lweU5WZmVzalJla1JqNnJaVFY0WVhVVzRWb09uZEZLendtX1HSAeMBQVVfeXFMTUdGUDJLWUlTYXZ0T0dYVkFOM2M3OU9VWVNUazVWMDg3S2lNQzJfWmQ5UHB0VlNVOVNpMGRRT1lsc2YzNEMxSzBhakhyMzFBT19kczVWOHpWT0pDVWNtLWNxNHI0ZnVXWUUwUHhqWGFCOV9LZGt4aFVFSDR2Ynd0bWdhSkEzS09lV2g0NUJsbEpUbGZkZjR6dktHRUF5d3RkUTdxRmhUNkgxS2poemhoYjR3R0dIek1KWXBFZ0VaT2tuS25QeFp6N0tSS3dDSFZFTzF6QXFvb0pfSlFHc2JROEN2aTA?oc=5",
    "source": "La Vanguardia",
@@ -415,6 +545,26 @@
    "status": "待核实"
   },
   {
+   "title": "Planned strike by tube workers on New Year’s Eve called off - The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMU83dms5UTJKNEVHaWZHNmRrU0RoWU9tTS1NR0tHVldRNTgtUTV0T1dyZ1NJQ0hZM09jUUxpenl4LVJ3eHJ6NjFDaWNuV3pvUWR4ZUt1djVmUFFBdUFQRU9UOUlWbUh5NVpiQlNGWmRQNEFhOFpOaDVhR3FQeTZybkhDemZ1UnpOQzFIOXVMaDJ1M2FMSm1RYU5TQ1VYVUVhMUE?oc=5",
+   "source": "The Guardian",
+   "published": "2026-12-24 19:09",
+   "query": "workers strike",
+   "lang": "en",
+   "id": "c805a06700e1",
+   "status": "待核实"
+  },
+  {
+   "title": "Bay Area nurses return to work after short strikes, ‘lockout’ - The Mercury News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbF9JS0EyMk81OVZXQm80dVZPZVNrNGpLWC1mQ2FPVEhkajMwNGtrbGVsVlZsdXczOXZtLWVmOXJISGhxSUtpWHFwZnFyR2Z5NDNtb0NkanRFUHNvLWp1MzhBcFh6SE9uZDNVNm5KOGxkSkZKaW5TUmR1S3FITktKOTd5cEQ1Y2NRbHJ5MGRKMmFSa0NQMUI4STc3c2QwYTg?oc=5",
+   "source": "The Mercury News",
+   "published": "2026-12-24 18:57",
+   "query": "workers strike",
+   "lang": "en",
+   "id": "3f0fb733bca0",
+   "status": "待核实"
+  },
+  {
    "title": "RP Mobi: greve está mantida para todos os trabalhadores - Sindviários <",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUHpNRTJrcFJzQ01ZMGFMY0dmU21NYk80VkMyb0syUlowdzcxU21mZnVSVXdhSGVITGtFWG53bGFkMTUzN0FaSFYzdXgtc1RLcFlESzFtekNpQWtGbDRmbUpjYjhzR3lYVDhCOENhZlc3ZkQtOTEzdGJHYW5YZ2VKaWFocWY1RDdtQmc?oc=5",
    "source": "Sindviários <",
@@ -422,6 +572,16 @@
    "query": "greve trabalhadores",
    "lang": "pt",
    "id": "99d5e8c096f0",
+   "status": "待核实"
+  },
+  {
+   "title": "Tube strike on New Year's Eve called off - BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SbXU4MU9SaDZSN1pzTTNTelIyVkhJTmZnUGxKRnJvUFM2a2FySy02M3JNeG1icFhPcDJjajFpUWtaZ1cwTXFzbjlLNllvWUFMTHRZRHAyQ0JCdGM?oc=5",
+   "source": "BBC",
+   "published": "2026-12-24 17:53",
+   "query": "workers strike",
+   "lang": "en",
+   "id": "ee06dfac3d6b",
    "status": "待核实"
   },
   {
@@ -452,6 +612,16 @@
    "query": "greve trabalhadores",
    "lang": "pt",
    "id": "0fc699591e69",
+   "status": "待核实"
+  },
+  {
+   "title": "Kaiser and Nurses Dispute Return to Work After AI Strike - Health Data Management",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSnYya0d0eWl5eFhkdzE1MmRHbkptd1Brbk9vMlhKNnBRemVnNTY1U3EwR05GMGIzX09yaEx2NUtqcHY4RTlXeDk0c1FVdEtWclBGaDl2TVhTdThXMFdBMkxjNXRIWmR1U1hPWTBDcHNXZlh4ejZmOUhad1dIWWd4UVNNaE5faTJTa2VQWHF2dXc3czFRdHNESXYyWjgtYi1pcjNPVUV3?oc=5",
+   "source": "Health Data Management",
+   "published": "2026-12-24 14:02",
+   "query": "workers strike",
+   "lang": "en",
+   "id": "244b4ed988b0",
    "status": "待核实"
   },
   {
@@ -502,6 +672,16 @@
    "query": "学生 抗议",
    "lang": "zh",
    "id": "c68f0adb4c60",
+   "status": "待核实"
+  },
+  {
+   "title": "Workers threaten strike against Bimbo Bakeries in East Brunswick - ROI-NJ",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUHI5UEZIM04xdjJ5RGZOaUdDYU9PU0w2bWk4Mi1fWVpDdFhvLUJxT3hfcU95Unh6Y2VsWGxvNWhaUlVkUGIwVi0yQWZ0dWgxVnhIY191QWEwT1Nma0dZSmtEOU9zQ0hSNjhGai12Wi1wRHVFTnJWVUZiLTZ4ZzdMcVN6akdnMUMxSG9sOTEzX245b0Zwa25oS2dOZXdwVnJpTzYteks0cXljU2FWN01QZ24tU19WbTd2RmdtMlpGbnQyVnNu?oc=5",
+   "source": "ROI-NJ",
+   "published": "2026-12-24 11:18",
+   "query": "workers strike",
+   "lang": "en",
+   "id": "1e281c43ba52",
    "status": "待核实"
   },
   {
@@ -585,6 +765,16 @@
    "status": "待核实"
   },
   {
+   "title": "Division commander wounded: Russian general seriously injured in an FPV drone strike - ArmyInform",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObzFjaHFiRXlsTUhpdmtPcTdQaW9QdklqZUVkdHplZmxNeE9UZUVleFp0REtfVkRpajN6NWJramIwSEFDTXc5LWxBNGptX1Btb0lUSlNpODVxSTY1b24tX1hiOUJjRGFUaEpMaEU3aUdpcno4TGRtbnpjWXhGdTY3MzU3eEdFZ2dIN1RYNHdBNHR6SkRnU0RpYzB4XzVzNWI0cWJmS3RIVlRZOEVjZTlCazJIRUpZZkstXzVpeVBpdDJjUQ?oc=5",
+   "source": "ArmyInform",
+   "published": "2026-12-24 09:30",
+   "query": "general strike",
+   "lang": "en",
+   "id": "680d80df5e23",
+   "status": "待核实"
+  },
+  {
    "title": "天津中国电建住宅工程传出集体讨薪事件 央企承包体系下的工资保障为何失灵 - chinafocus.news",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMkpyOHNjaU5aaDViS0JMU1pVOE9aUWJGeURKdU9CSUllaFIzMGNBWE04Nno1eUxSa2xtN3NQSmFGSHphWnZMcTA1RTBzVzAzOWdZZXpLMUlXLTBjcmlvcVFkWFdvZjlSWVJBQ2RFbWd6dkFNUG5aUlItTjd0UW5Eb3dsTTg2WURoTjVIaTg2ZFp5THk2dnhUUkRXZlBmTXNWMmZjUGFVbkhmeTQ0dm9JOXZRZzMwUQ?oc=5",
    "source": "chinafocus.news",
@@ -592,6 +782,16 @@
    "query": "工人 讨薪",
    "lang": "zh",
    "id": "5b1d913c0fd6",
+   "status": "待核实"
+  },
+  {
+   "title": "Israeli strikes continue in Gaza, Palestinians say health workers targeted - The Arab Weekly",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV0hfM21vSVlkcjRCUDZQdGgxcHZhSWZ0ZU9SdFJOVzlYSE5TdXJtd1VoVVo0a2ItVEtneUVLRjZ4dkNDMFJiR25JeC1RQTFZWm1EaUpUZDZ0MnR6OGlFSDZIOTNDN1gwelI3LVV0dVE2dm1iNy11N0ZvdkxDR0hSRmhvbTFJS1d0ODJkLUNFcHoyQWNoRjFfNWFWZG90aURj?oc=5",
+   "source": "The Arab Weekly",
+   "published": "2026-12-24 08:56",
+   "query": "workers strike",
+   "lang": "en",
+   "id": "47f26e194843",
    "status": "待核实"
   },
   {
@@ -655,6 +855,16 @@
    "status": "待核实"
   },
   {
+   "title": "Warning strikes at VW: Germany’s IG Metall union subverts industrial action against layoffs - World Socialist Web Site",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OaUozZFJpQ1NNMmplcW8xTzdaSXJuNHlYRHUyWUtnTWJFNEVUOWljU1dDVEdoMk1uUDI3bnY5bl9EbmM4dVBXZF9OeVBNRUE1ZGllMnlsNDFfbkFhLThaWmlMelJ1blVS?oc=5",
+   "source": "World Socialist Web Site",
+   "published": "2026-12-24 05:06",
+   "query": "workers strike",
+   "lang": "en",
+   "id": "628e55f4cd01",
+   "status": "待核实"
+  },
+  {
    "title": "Luta de Classes. Todo apoio à greve dos Correios em São Paulo! - Esquerda Diário",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaXRQMW94UjdSR2w4WG1QeHJGSmx3MFNQQlVLSEhzY0pyQTU1THlVX2htUWVsS0tveGtHSENYaEMzajdvZ3l3Y1ItaXMtUUdGc2g5UDNFSmpwWTNaR0g1NWVFdUR4b3llQXdBLWVFNVpRNWkwNkFOZDhCdTdRMk1DbVYxWjA?oc=5",
    "source": "Esquerda Diário",
@@ -712,16 +922,6 @@
    "query": "student protest",
    "lang": "en",
    "id": "98ef0136a56a",
-   "status": "待核实"
-  },
-  {
-   "title": "Inside Wednesday night’s student rally: What we saw and heard - The Korea Herald",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5uRXZNNG10MEx3VVFDdWFaQ1FsV1JQWnhJc2kyNzJTQnNmRU9vZXc5SXMzMl9LUkFpcjVTd2ltbFE2a3ByaElHdGhSU093aU1oOXkya2pBTQ?oc=5",
-   "source": "The Korea Herald",
-   "published": "2026-12-24 03:35",
-   "query": "student protest",
-   "lang": "en",
-   "id": "aea4ffcf9ff1",
    "status": "待核实"
   },
   {
@@ -815,6 +1015,16 @@
    "status": "待核实"
   },
   {
+   "title": "France: Student protesters demand better learning conditions - DW.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLXd1TFJBVUJwbllIVEdqVGZXMWJ5VHFUX2ZWYU5tajNuMFJYdnRiUDE2QVlDV2ZTOVZhOXNUdU1xR2FRbHVCWThSek1paXROa2Z4UzRDanI2anB3emlDaGdONG1OdnVrVjVPdGxuN3lMZUZiU0RTeEs5RTJvUU5fLWx1SzZhNDVwejRjenRMYWRNcDJSRjlmNU8tcFVxWkx6OWc?oc=5",
+   "source": "DW.com",
+   "published": "2026-12-23 21:45",
+   "query": "student protest",
+   "lang": "en",
+   "id": "c793e280738d",
+   "status": "待核实"
+  },
+  {
    "title": "José Miguel Gaztelu 'Desmond': “La huelga de Bandas se ha convertido casi en una leyenda“ - Bidebieta Irratia",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNm9DZl9KdmNncDdFTGE5MGdzXzg3NV9HN1ZDR3RJOFZVallHTGg0WDhVUWZERWZjaFhhS2lEWDAxcjFjN2NiekdpYjNST2JDMVhBdmpfUUpOOXlpZFpJZHdGZ0RpSjBlRUxfS3gzUjVIT3dYQnR1MUxRQUg2aWVQOGJrbWxELXFVVE5vcUp5RFFoVV9wRS14NEIzSkVleGtSSHZqZ1BEaHlOWjZyTDJ3VFFfSTZlUDdxdlZQdkNFSURQMnM2OXJuQW81QUxYdmlW?oc=5",
    "source": "Bidebieta Irratia",
@@ -822,6 +1032,16 @@
    "query": "huelga trabajadores",
    "lang": "es",
    "id": "af490974cfc8",
+   "status": "待核实"
+  },
+  {
+   "title": "Harvard’s non-tenure-track faculty and researchers voted 987 to 22 to ratify their first contract with the University on Wednesday, closing out more than two years of negotiations that culminated in a one-week strike this fall. The contract, agreed to tentatively on - Instagram",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfMThmNmhHQmRaTjF6QWo4MzlSOVJGNUl3SHRFYjNpT1Q0OVJQQk9Wb0dEUm5BQzZfTHE1dE0xQ0pnd08yMDlPaWpUNG5BMi1wQlE?oc=5",
+   "source": "Instagram",
+   "published": "2026-12-23 20:42",
+   "query": "workers strike",
+   "lang": "en",
+   "id": "0d8a1136b1e8",
    "status": "待核实"
   },
   {
@@ -855,6 +1075,16 @@
    "status": "待核实"
   },
   {
+   "title": "Brighton & Hove Buses and Metrobus drivers to strike again over pay - BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIM0tPeXNGczN0dlEwakZlMFJBS3FzM3o1UmF4bE80ck9CaGROb2dPU3EwRUZiUUZVajdELXppNWwwVEVnTGZQaG1TYjJ2WXZ6SzR3M183SERSWWc?oc=5",
+   "source": "BBC",
+   "published": "2026-12-23 18:48",
+   "query": "strike wages",
+   "lang": "en",
+   "id": "e110fc9c8e48",
+   "status": "待核实"
+  },
+  {
    "title": "Trabalhadores dos Correios SP entram em greve contra a reestruturação imposta pelo governo Lula - CSP-Conlutas",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTWZGeEZxWHBSa1dvR0lQQ3BhcFlvaklHQTFKaGlVMW1sazRzc00tcC05NGJiNkktNmtnamJxWVp1UjhkV0FUeHU0S1lzS3FaalpEcVoyb3B2WWM1SnN4UHpXaFlXUFVaQmZRb0VnbW94aXZTajlGc3ZBdmEwWlVTdHliZVU2dGxNRGhVRzBlcm9sYzdQbFNYUmhSR1VILTRCTWlQZ2NuVVphWlRjOWFXa3kxV3dJbU04Z1pYVUhvNm44NVZ3NmRTalhB?oc=5",
    "source": "CSP-Conlutas",
@@ -862,6 +1092,16 @@
    "query": "greve trabalhadores",
    "lang": "pt",
    "id": "aa9cd6bd2627",
+   "status": "待核实"
+  },
+  {
+   "title": "108 ambulance workers plan strike on Dec. 29 over salary deductions, long work hours - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcEkwVy1mZFdsN21KNmxrN1U2UVBRcGR5UVZydkg3X29xbDN2NkJhU181UnZuN1F0Rkx1QzNzOVlZT2k1bjNTdHdSTjJmN0ZkajJqR3dkWUFBWjJGeEIyYVVJbUxhT3ZkVWh5T0NvcGwtTnZpY3o1TVpwaF9BUVZ4RTBNNUIwc0YzYTIyaHhLVzVIVHZOSExRYnFFSnExSkhQZzFrYkpILXI2RGJmeUl2Q3FkR1RmdUtkdXFWa0ZROFpfWUJNeDI1ZDJQWU4yMUFQYTYtT1JVM3N5SnM0RG1QNdIB5wFBVV95cUxPcEp6TXFKMGJXdjIzSk5TYVdMeGFJM2dRb282QjM4TWk3WnplVEh0U0I3ejR2VWhadXIxLXBuRjhrdlcxUGhicGtYX05iZmtOckhwNmVKMk5mRUxid1phcXhVRk5ELTI0TjNOV1V2aXJIUmdEcVVCbWlqTTExWDJQS0JTN01CdnJnUUptd05SVnQ3azBkS1B5NzhvMDAxR01SNlZGcTZIQjIyaWIybHdhRGx1bG43LUtyQ282dDhOM3pVSmdBQm5FMnh4TV9RUFZBUzA5SkFDN0tNclJZbXhQUkwyVUJLQkU?oc=5",
+   "source": "The Hindu",
+   "published": "2026-12-23 18:36",
+   "query": "strike wages",
+   "lang": "en",
+   "id": "4a0370504a7f",
    "status": "待核实"
   },
   {
@@ -915,6 +1155,16 @@
    "status": "待核实"
   },
   {
+   "title": "90+ Bimbo Bakeries workers in East Brunswick could strike Dec 26 (updated) - NJBIZ",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWUY2NjVSSDM2blJHcUJCa0xQX2VHMUdWSXFtNXVsUHh4SVdQSUp6Njdob0NOUG5xVjBDeURNaWEyTnNJRVYyaGRkS2VXQkpGTTY4cGtsTzVqdUJsYjR4RGlxREpTNW50YW1HdlpreEIzRlktS19ub1hSdnlJMHNWNDBUYVlIaUt0ZXc?oc=5",
+   "source": "NJBIZ",
+   "published": "2026-12-23 16:52",
+   "query": "workers strike",
+   "lang": "en",
+   "id": "08a666c63064",
+   "status": "待核实"
+  },
+  {
    "title": "Thousands of South Korean students protest ruling party push to oust Supreme Court chief justice - Mainline Media News",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVUZaOE1MVUMwVTZxbFl2c0JKQWJ5ci1hZmhfdkhHSWpCNTNYVkEzWGZXU1hJTmZhUVpjU2Eta09HVjFjeVRUNng4VVJmOEFMcjRMODhPcUlveWY1M0p6TEtIZlBfX3hXZVdnM3BtcEFpdEliUTJ2eWFxcGJLWHg2TDc5cGFXRC05SXlmaC1fSWRPRXdkd3BEVkdiWEQ?oc=5",
    "source": "Mainline Media News",
@@ -935,6 +1185,16 @@
    "status": "待核实"
   },
   {
+   "title": "News & Commentary: December 23, 2026 - OnLabor",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92azh6cnRvT1B6VjNGeDkzUGtGU3h5N2hCbldfVm5ZQUlScFpVTFFab2laNGpybUdhNWVxaFlWMVpDN3hlSTBjRU5XcS12dw?oc=5",
+   "source": "OnLabor",
+   "published": "2026-12-23 16:22",
+   "query": "workers strike",
+   "lang": "en",
+   "id": "5def1115f1c1",
+   "status": "待核实"
+  },
+  {
    "title": "塞尔维亚学生运动提名前央行行长绍什基奇任总理 - RFI",
    "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxPU1dnbUxWQWVYVklGMTE5ZW5hSFEtRGlQRlVKMmdERE5IY3BhaVE5dGlacHJESXF3ak1VUGtodEJfMXZJdG05anp1NFpyeEdTNzBiU1hRMXcxMnhpRWN6aEItQThvLTQ0aUdBbkZUUEpzQmp5ajBPR2pnd2xEUmFOM0hLWDZTMERTVzlQZmtseTJZRU8zb2liMmlrTmxTZC1VTEUxM2RCNk5vcmtwTlJ4M3o2UllnZHJsX3dEbVdxZ2tRTEdMckh0OVFYN2Y3R0pwa3NlWlJmNzByaERfY0ZuRE9wdDdIeGhHWTZBNS0wV3AtX0lfMnNhazkweHRNVzM0UU1ib2R0WmlYUFRuaHEtamd2RlpnSG93NklTc004TXQ1QXBMS085QWVBMU94am12TGEtbEwyc1h0d0x2REZRbTQzUGw4NkYwM0JMck1LYVdqOVFsTE11ZkRBMUNWV3VHS2JwejEyTExMZVdQb09xc2JYVnVqUWdlVXF6NlBMelNtcTdYZWZTc3Z6WFFyd0NFSk1STEhBb3g2em94ekZWcmhtaTZqYUtYZXgwLWlGWW1obmZOV21PWWlkaXVLRklScGlBTWJVRFlmZUN4SGowQTZBYw?oc=5",
    "source": "RFI",
@@ -942,26 +1202,6 @@
    "query": "学生 抗议",
    "lang": "zh",
    "id": "f027aae9a81f",
-   "status": "待核实"
-  },
-  {
-   "title": "La basura se acumula en las calles de Badalona por la huelga del servicio de limpieza - EL PAÍS",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcXZKM0RJeVdTaHZEdE84Qy1Vc3pPYTVkLXFYRjBNaDVrZDhxX2NMYmFPT1VDRFpMMmVMSjlxSlVUenRIVndfVGJpeEhXYkNKbXZxS0lDeHZzbXFobkFDRGExSnRMSVNseTN5SmR6aXI1WEk4UnZKOEswdVNScnFkWEFoSldPb2pld1pibkN5ZnJMMHoybzE2b3d3VnVIcjhKODBPWUJFNGhBUktGdmJaQUlPVEdIYTZOV2E0MEk5OXdqT3QwZzI4N0dfZG5qdmFBTlNR0gHnAUFVX3lxTFA4ZkgwWGR5OTVScWVRRmo1Nzk1cjR1c1VvLUZyX2ctdjNUZ01MZ05nRW1uSFlSaWEyYmJ3ekZpeERQZ1lqWTdKVENEbFhmRkZwNnR5QzIwVWxBbHlsTVhpaG5rWWsyd0czdXExcGFENHNvNTVnUW5wTklsTTdad3lDVkhpUENfTkp4MlBaU3pWQUdFTzdfbC1qNjF6VE5vM1IyOXFCT21oZWtxaFRVWEd1SlYxOElFMXFQOHlOcWdYZ3U0VE14b1dBcnlVQmg0Zzk5bF81T1IyT0xjeVpkWDc5ZHcyTHpsNA?oc=5",
-   "source": "EL PAÍS",
-   "published": "2026-12-23 16:02",
-   "query": "huelga trabajadores",
-   "lang": "es",
-   "id": "4b282bffebe8",
-   "status": "待核实"
-  },
-  {
-   "title": "Miles de estudiantes protestan en Surcorea por intento oficialista de destituir al jefe judicial - Independent en Español",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxORXc5R0N4UUx3RF9oWF9yODNWYTdIeWV3aC1VdGhuWlRmYjZONjRFUXBZcFdtTnM5QlpOZm9XWWE0aEd0RXNTcV9SbHZLai1FeGRPT0Q1R0VqUEN1YUliZUFiajlhR0VnbEc1dm93d3VUMTlGR005Y1liMTNTdVhreURwX0JxU1AzcHR0SFk0QWVUVHZINmk1YU90VVBUOXZZNmVuN3A4QVd1SmszQ2dBbFd0SVVuOHdNbTREaGFNemo1TXhUaV9yTWl4cTQyTF9nQTRBWkZsdXFwN3Z0bEZBcmNiUUtJVkJLZDNVblpiOGQ2alAzN0ZLdQ?oc=5",
-   "source": "Independent en Español",
-   "published": "2026-12-23 15:36",
-   "query": "protesta estudiantes",
-   "lang": "es",
-   "id": "4436c4417690",
    "status": "待核实"
   }
  ]
