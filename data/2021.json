@@ -1,0 +1,152 @@
+{
+ "version": "v2.5",
+ "updated": "2026-12-27",
+ "url": "https://fenglei-archive.github.io/protest-atlas/",
+ "years": [
+  "2021"
+ ],
+ "events": [
+  {
+   "id": 0,
+   "r": "亚洲",
+   "c": "缅甸",
+   "t": "反政变抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "军方发动政变后爆发全国性抗议，要求恢复民选政府。",
+   "date": "2021-02-01",
+   "st": "数十万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "维基百科",
+     "title": "2021 Myanmar protests",
+     "url": "https://en.wikipedia.org/wiki/2021_Myanmar_protests",
+     "date": "2021",
+     "kind": "百科",
+     "match": "背景"
+    },
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2021",
+   "media": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barricades_at_Myaynigone_Yangon_1.jpg?width=900",
+     "caption": "仰光 Myaynigone 的路障（2021年）",
+     "credit": "Maung Sun / Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "r": "美洲",
+   "c": "哥伦比亚",
+   "t": "全国大罢工",
+   "a": "工人",
+   "th": [
+    "养老金与社保",
+    "政治与反腐"
+   ],
+   "d": "反对税制改革的大罢工，引发持续数周抗议。",
+   "date": "2021-04-28",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "维基百科",
+     "title": "2021 Colombian protests",
+     "url": "https://en.wikipedia.org/wiki/2021_Colombian_protests",
+     "date": "2021",
+     "kind": "百科",
+     "match": "背景"
+    },
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2021"
+  },
+  {
+   "id": 2,
+   "r": "美洲",
+   "c": "古巴",
+   "t": "经济危机抗议",
+   "a": "公民",
+   "th": [
+    "生活成本与燃油",
+    "政治与反腐"
+   ],
+   "d": "经济危机与疫情封锁下爆发罕见的大规模抗议。",
+   "date": "2021-07-11",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "维基百科",
+     "title": "2021 Cuban protests",
+     "url": "https://en.wikipedia.org/wiki/2021_Cuban_protests",
+     "date": "2021",
+     "kind": "百科",
+     "match": "背景"
+    },
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2021"
+  },
+  {
+   "id": 3,
+   "r": "非洲",
+   "c": "南非",
+   "t": "2021年骚乱",
+   "a": "公民",
+   "th": [
+    "其他",
+    "生活成本与燃油"
+   ],
+   "d": "前总统祖马入狱引发大规模骚乱与劫掠。",
+   "date": "2021-07-09",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "维基百科",
+     "title": "2021 South African unrest",
+     "url": "https://en.wikipedia.org/wiki/2021_South_African_unrest",
+     "date": "2021",
+     "kind": "百科",
+     "match": "背景"
+    },
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2021"
+  }
+ ]
+}
