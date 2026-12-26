@@ -18,6 +18,29 @@ from urllib.parse import quote
 VERSION = "v2.8"
 UPDATED = "2026-12-27"
 esc = H.escape
+SITE_NAME = "全球工人学生斗争纪事与革命文献库"
+SITE_DESC = "全球工人学生斗争纪事与革命文献库：跨年份记录全球工人与学生斗争、红色歌曲与经典文献；可按区域、年份、主题筛选，每条附来源。"
+def share_meta(title, desc, url_path="", image_path="og.png"):
+    img = image_path if image_path.startswith("http") else SITE_URL + image_path
+    url = SITE_URL + (url_path or "")
+    t = esc(title); d = esc(desc); i = esc(img); u = esc(url)
+    return f'''<meta name="description" content="{d}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{esc(SITE_NAME)}">
+<meta property="og:title" content="{t}">
+<meta property="og:description" content="{d}">
+<meta property="og:url" content="{u}">
+<meta property="og:image" content="{i}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{t}">
+<meta name="twitter:description" content="{d}">
+<meta name="twitter:image" content="{i}">
+<meta itemprop="name" content="{t}">
+<meta itemprop="description" content="{d}">
+<meta itemprop="image" content="{i}">
+<link rel="image_src" href="{i}">'''
 
 # ---------- 来源匹配度 ----------
 BACKGROUND_PUBS = {"ACLED", "Carnegie Endowment", "IPS"}
@@ -406,18 +429,18 @@ EN = {
 def i18n(s):
     return f' data-i18n="{esc(s)}"'
 
+EVENTS_SHARE_META = share_meta(
+    f"斗争纪事 · {SITE_NAME}",
+    f"跨 {year_label} 年 · {total} 条事件记录 · {len(countries)} 个国家/地区，按区域/年份/主题筛选，每条附来源。",
+    "events.html")
+
 html = f"""<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>全球工人学生斗争纪事与革命文献库</title>
-<meta name="description" content="全球工人学生斗争纪事与革命文献库：收录全球工人与学生斗争记录、红色歌曲与马列毛主义文献，可按区域、年份、主题筛选，每条附来源。">
-<meta property="og:title" content="全球工人学生斗争纪事与革命文献库">
-<meta property="og:description" content="全球工人学生斗争纪事与革命文献库：跨年份、可筛选，来源随事件卡片附上。">
-<meta property="og:image" content="{SITE_URL}og.png">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary_large_image">
+{EVENTS_SHARE_META}
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23182428'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='%23F7F3EA'%3E%E5%9B%BE%3C/text%3E%3C/svg%3E">
 <style>
 :root{{--paper:#F7F3EA;--ink:#182428;--muted:#5E6E74;--line:#E2DACA;--card:#FFFFFF;--blue:#2F6DAE;--red:#B3425A}}
@@ -994,13 +1017,15 @@ html = html.replace("</header>", "</header>\n" + nav_html("events.html"), 1)
 _name = "全球工人学生斗争纪事与革命文献库"
 _css = re.search(r"<style>(.*?)</style>", html, re.S).group(1)
 
-def _page(title, active, body):
+def _page(title, active, body, desc=None, path=None, image="og.png"):
+    share = share_meta(title, desc or SITE_DESC, path if path is not None else (active or ""), image)
     return f"""<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{title}</title>
+{share}
 <style>{_css}</style>
 </head>
 <body>
@@ -1173,7 +1198,8 @@ def _detail_page(e):
 
 for _e in events:
     (ROOT / f"e{_e['id']}.html").write_text(
-        _page(f'{_e["t"]} · {_name}', "events.html", _detail_page(_e)), encoding="utf-8")
+        _page(f'{_e["t"]} · {_name}', "events.html", _detail_page(_e),
+              desc=(_e.get("d") or SITE_DESC), path=f"e{_e['id']}.html"), encoding="utf-8")
 
 # 快讯（待核实候选 + 审核状态）
 _cand_path = ROOT / "data" / "candidates" / "latest.json"
