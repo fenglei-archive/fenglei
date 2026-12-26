@@ -1053,12 +1053,25 @@ _songs_body = '''<h2>红色歌曲</h2>
 <p>欢迎投稿：<a href="mailto:ok20090704@outlook.com" style="color:#2F6DAE">ok20090704@outlook.com</a></p>
 </div>'''
 
-_library_body = '''<h2>经典文献</h2>
+_library_books = []
+_library_doc = {}
+_library_path = ROOT / "data" / "library.json"
+if _library_path.exists():
+    try:
+        _library_doc = json.loads(_library_path.read_text(encoding="utf-8"))
+        _library_books = _library_doc.get("books", [])
+    except Exception:
+        _library_books = []
+_lib_rows = "".join(
+    f'<div style="break-inside:avoid;margin:3px 0"><a href="{esc(b.get("file",""), quote=True)}" style="color:#2F6DAE;text-decoration:none">{esc(b.get("title",""))}</a> '
+    f'<span style="color:#8A9499;font-size:11px"> {esc(b.get("author",""))}{(" · " + esc(b.get("year",""))) if b.get("year") else ""}</span></div>'
+    for b in _library_books)
+_library_body = f'''<h2>经典文献</h2>
 <div class="chart" style="font-size:13px;line-height:1.9;color:#4A5A60">
-<p>栏目筹备中：收录马克思列宁主义、毛泽东思想经典著作的全文链接、导读与专题分类。</p>
-<p>首批拟收录：《共产党宣言》《工资、价格和利润》《帝国主义是资本主义的最高阶段》《国家与革命》《实践论》《矛盾论》《新民主主义论》。</p>
-<p>可先访问 <a href="https://marxism.forum/" target="_blank" rel="noopener" style="color:#2F6DAE">马列毛主义研习社</a> 阅读原文。</p>
-</div>'''
+<p>收录马克思列宁主义、毛泽东思想经典著作的全文，共 <b>{len(_library_books)}</b> 部；文本转载自 <a href="https://marxism.forum/" target="_blank" rel="noopener" style="color:#2F6DAE">马列毛主义研习社</a> 的经典文库，点书名可在站内阅读。</p>
+<p style="font-size:12px;color:#8A9499">如原文有更新，以<a href="https://marxism.forum/classics.html" target="_blank" rel="noopener" style="color:#2F6DAE">原站</a>为准；转载仅作资料整理。</p>
+</div>
+<div class="chart" style="font-size:13px;line-height:1.8;column-width:320px;column-gap:20px">{_lib_rows or "<p style='color:#8A9499'>书目正在整理中。</p>"}</div>'''
 
 _about_body = f'''<h2>立场声明</h2>
 <div class="chart" style="font-size:13px;line-height:1.9;color:#4A5A60">
