@@ -1114,13 +1114,13 @@ def _cli(it):
     col = "#2E7D32" if st == "已确认" else ("#8A9499" if st == "已驳回" else "#B3425A")
     return (f'<li><span style="color:{col};font-size:11px">[{esc(st)}]</span> '
             f'<a href="{esc(it.get("link",""), quote=True)}" target="_blank" rel="noopener">{esc(it.get("title",""))}</a> '
-            f'<span style="color:#8A9499">— {esc(it.get("source",""))}{" · 官媒" if it.get("tag")=="官媒" else ""} · {esc(it.get("published",""))} · <code>{esc(it.get("id",""))}</code></span></li>')
+            f'<span style="color:#8A9499">— {esc(it.get("source",""))}{(" · " + it.get("tag")) if it.get("tag") else ""} · {esc(it.get("published",""))} · <code>{esc(it.get("id",""))}</code></span></li>')
 _zh_items = [it for it in _cand.get("items", []) if it.get("lang") == "zh" and _cst(it) != "已驳回"]
 _fo_items = [it for it in _cand.get("items", []) if it.get("lang") != "zh" and _cst(it) != "已驳回"]
 _zh_items.sort(key=lambda x: x.get("published", ""), reverse=True)
 _fo_items.sort(key=lambda x: x.get("published", ""), reverse=True)
-_zh_rows = "".join(_cli(it) for it in _zh_items[:100])
-_fo_rows = "".join(_cli(it) for it in _fo_items[:80])
+_zh_rows = "".join(_cli(it) for it in _zh_items[:150])
+_fo_rows = "".join(_cli(it) for it in _fo_items[:120])
 _conf_items = [v for v in _status.values() if (v or {}).get("status") == "已确认"]
 _conf_rows = "".join(
     f'<li><a href="{esc(v.get("link",""), quote=True)}" target="_blank" rel="noopener">{esc(v.get("title",""))}</a> '
