@@ -1036,7 +1036,7 @@ _about_body = f'''<h2>立场声明</h2>
 <div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
 反馈邮箱：<b>ok20090704@outlook.com</b>；请在邮件中写明条目编号（如 E128）、问题与来源链接。
 </div>
-<div class="tlnote">页首五人画像：OwcaGierka，CC0，Wikimedia Commons。</div>
+<div class="tlnote">页首五人画像：OwcaGierka，CC0，Wikimedia Commons。毛体“风雷”截自毛泽东《满江红·和郭沫若同志》手迹（Thomas Fisher Rare Book Library，CC BY 2.0，Wikimedia Commons）。</div>
 '''
 
 (ROOT / "data").mkdir(exist_ok=True)
