@@ -11,7 +11,7 @@ from card_sources import EVENT_SOURCES
 REGION_COLORS = {"欧洲":"#2F6DAE","亚洲":"#D9822B","美洲":"#B3425A","非洲":"#3F8F5B",
                  "大洋洲":"#7B5EA7","中东":"#A07B45","全球":"#2E4A5A"}
 ACTOR_COLORS = {"工人":"#2E4A5A","公民":"#7B5EA7","学生":"#D9822B"}
-SITE_URL = "https://ok20090704-jpg.github.io/protest-atlas/"
+SITE_URL = "https://fenglei-archive.github.io/protest-atlas/"
 MIRROR_URL = "https://protest-atlas-2026.deed.page/"
 FEEDBACK_EMAIL = "ok20090704@outlook.com"
 from urllib.parse import quote
