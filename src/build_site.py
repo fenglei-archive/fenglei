@@ -14,7 +14,7 @@ ACTOR_COLORS = {"工人":"#2E4A5A","公民":"#7B5EA7","学生":"#D9822B"}
 SITE_URL = "https://protest-atlas-2026.deed.page/"
 FEEDBACK_EMAIL = "ok20090704@outlook.com"
 from urllib.parse import quote
-VERSION = "v2.0"
+VERSION = "v2.1"
 UPDATED = "2026-12-26"
 esc = H.escape
 
@@ -385,7 +385,7 @@ EN = {
  "来源": "Sources", "相关事件": "Related", "反馈 / 纠错": "Feedback",
  "默认排序": "Default order", "日期（新→旧）": "Date (newest first)",
  "规模（大→小）": "Scale (largest first)", "全部月份": "All months",
- "筛选": "Filters", "区域": "Region", "行动者": "Actor", "诉求主题": "Theme", "规模": "Scale", "月份": "Month", "排序": "Sort",
+ "筛选": "Filters", "区域": "Region", "行动者": "Actor", "诉求主题": "Theme", "规模": "Scale", "月份": "Month", "排序": "Sort", "年份": "Year",
  "复制链接": "Copy link", "关闭": "Close",
  "精确选择国家/地区": "Pick a country/region",
  "选择国家/地区…": "Choose a country/region…",
@@ -572,12 +572,12 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
 <h2{i18n("06 / 筛选与全部行动条目")}>06 / 筛选与全部行动条目</h2>
 <div class="sticky" id="filterbar">
   <input class="search" id="search" placeholder="搜索国家、城市、诉求关键词…" data-i18n-placeholder="搜索国家、城市、诉求关键词…">
-  <div class="frow"><span class="flab" style="width:auto">{esc("筛选")}</span>
+  <div class="frow"><span class="flab" data-i18n="区域">{esc("区域")}</span>
     <div class="chips" data-group="region">{region_chips}</div></div>
-  <div class="frow"><div class="chips" data-group="actor">{actor_chips}</div></div>
-  <div class="frow"><div class="chips" data-group="theme">{theme_chips}</div></div>
-  <div class="frow"><div class="chips" data-group="scale">{scale_chips}</div></div>
-  <div class="frow"><div class="chips" data-group="year">{year_chips}</div></div>
+  <div class="frow"><span class="flab" data-i18n="行动者">{esc("行动者")}</span><div class="chips" data-group="actor">{actor_chips}</div></div>
+  <div class="frow"><span class="flab" data-i18n="诉求主题">{esc("诉求主题")}</span><div class="chips" data-group="theme">{theme_chips}</div></div>
+  <div class="frow"><span class="flab" data-i18n="规模">{esc("规模")}</span><div class="chips" data-group="scale">{scale_chips}</div></div>
+  <div class="frow"><span class="flab" data-i18n="年份">{esc("年份")}</span><div class="chips" data-group="year">{year_chips}</div></div>
   <div class="frow">
     <select class="sel" id="monthSel" style="flex:1">{month_opts}</select>
     <select class="sel" id="sortSel" style="flex:1">
@@ -602,11 +602,12 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
 <h2{i18n("08 / 引用 · 修订 · 反馈")}>08 / 引用 · 修订 · 反馈</h2>
 <div class="chart">
   <div class="authors"><b>引用本文</b><br>
-    <code id="citeText">《2026 全球工人与学生抗议图谱》，v2.0，数据截至 2026-12-26，{SITE_URL}</code>
+    <code id="citeText">《2026 全球工人与学生抗议图谱》，{VERSION}，数据截至 2026-12-26，{SITE_URL}</code>
     <button class="btn" id="copyCite" style="margin-left:6px">复制</button><br>
     引用具体条目时，请同时引用卡片底部所列原始报道。
   </div>
   <div class="clog" style="margin-top:12px"><b>修订日志</b><br>
+    <b>v2.1（2026-12-26）</b>：新增年份筛选；构建改为读取 data/*.json（支持多年份合并），时间线改为“年-月”；筛选区各项加标签（区域/行动者/主题/规模/年份）。<br>
     <b>v2.0（2026-12-26）</b>：补全日期与规模字段；新增时间线、世界地图、主题/规模/月份筛选与排序、标签点击筛选、相关事件、分享二维码、CSV/JSON 导出、界面英文；来源匹配度标注；链接体检。<br>
     <b>v1.3（2026-12-26）</b>：中国（含台港澳）只保留百人以上 20 条，总量 148；来源 138 条内嵌卡片。<br>
     <b>v1.2 / v1.1</b>：补充中国及台港澳条目与逐条来源。<br>
