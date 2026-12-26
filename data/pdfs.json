@@ -1,0 +1,75 @@
+{
+ "count": 10,
+ "pdfs": [
+  {
+   "id": "p11",
+   "title": "毛泽东著作选读甲",
+   "author": "毛泽东",
+   "file": "pdfs/p11.pdf",
+   "bytes": 2001372
+  },
+  {
+   "id": "p12",
+   "title": "毛泽东著作选读乙",
+   "author": "毛泽东",
+   "file": "pdfs/p12.pdf",
+   "bytes": 1611926
+  },
+  {
+   "id": "p17",
+   "title": "《毛泽东论文艺》",
+   "author": "毛泽东",
+   "file": "pdfs/p17.pdf",
+   "bytes": 1089577
+  },
+  {
+   "id": "p21",
+   "title": "《毛主席论教育革命》",
+   "author": "毛泽东",
+   "file": "pdfs/p21.pdf",
+   "bytes": 871742
+  },
+  {
+   "id": "p23",
+   "title": "《毛主席论人民战争》",
+   "author": "毛泽东",
+   "file": "pdfs/p23.pdf",
+   "bytes": 714588
+  },
+  {
+   "id": "p24",
+   "title": "《毛泽东同志论政治工作》",
+   "author": "毛泽东",
+   "file": "pdfs/p24.pdf",
+   "bytes": 1147906
+  },
+  {
+   "id": "p31",
+   "title": "《毛主席的五篇哲学著作》",
+   "author": "毛泽东",
+   "file": "pdfs/p31.pdf",
+   "bytes": 1819630
+  },
+  {
+   "id": "p32",
+   "title": "《毛主席论报刊宣传》",
+   "author": "毛泽东",
+   "file": "pdfs/p32.pdf",
+   "bytes": 1201846
+  },
+  {
+   "id": "p33",
+   "title": "《毛泽东箴言》",
+   "author": "毛泽东",
+   "file": "pdfs/p33.pdf",
+   "bytes": 484562
+  },
+  {
+   "id": "p34",
+   "title": "maoyulu",
+   "author": "",
+   "file": "pdfs/p34.pdf",
+   "bytes": 1432931
+  }
+ ]
+}

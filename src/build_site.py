@@ -1066,11 +1066,25 @@ _lib_rows = "".join(
     f'<div style="break-inside:avoid;margin:3px 0"><a href="{esc(b.get("file",""), quote=True)}" style="color:#2F6DAE;text-decoration:none">{esc(b.get("title",""))}</a> '
     f'<span style="color:#8A9499;font-size:11px"> {esc(b.get("author",""))}{(" · " + esc(b.get("year",""))) if b.get("year") else ""}</span></div>'
     for b in _library_books)
+_library_pdfs = []
+_pdfs_path = ROOT / "data" / "pdfs.json"
+if _pdfs_path.exists():
+    try:
+        _library_pdfs = json.loads(_pdfs_path.read_text(encoding="utf-8")).get("pdfs", [])
+    except Exception:
+        _library_pdfs = []
+_pdf_rows = "".join(
+    f'<div style="break-inside:avoid;margin:3px 0"><a href="pdf.html?file={esc(p.get("file",""), quote=True)}" style="color:#2F6DAE;text-decoration:none">{esc(p.get("title",""))}</a> '
+    f'<span style="color:#8A9499;font-size:11px"> {esc(p.get("author",""))}</span></div>'
+    for p in _library_pdfs)
 _library_body = f'''<h2>经典文献</h2>
 <div class="chart" style="font-size:13px;line-height:1.9;color:#4A5A60">
-<p>收录马克思列宁主义、毛泽东思想经典著作的全文，共 <b>{len(_library_books)}</b> 部；文本转载自 <a href="https://marxism.forum/" target="_blank" rel="noopener" style="color:#2F6DAE">马列毛主义研习社</a> 的经典文库，点书名可在站内阅读。</p>
-<p style="font-size:12px;color:#8A9499">如原文有更新，以<a href="https://marxism.forum/classics.html" target="_blank" rel="noopener" style="color:#2F6DAE">原站</a>为准；转载仅作资料整理。</p>
+<p>收录马克思列宁主义、毛泽东思想经典著作，共 <b>{len(_library_books)}</b> 部全文、<b>{len(_library_pdfs)}</b> 份 PDF 原文；点标题可在站内阅读。</p>
+<p style="font-size:12px;color:#8A9499">PDF 用站内阅读器打开；HTML 为整理文本。</p>
 </div>
+<h2>PDF 原文</h2>
+<div class="chart" style="font-size:13px;line-height:1.8;column-width:320px;column-gap:20px">{_pdf_rows or "<p style='color:#8A9499'>PDF 整理中。</p>"}</div>
+<h2>HTML 全文</h2>
 <div class="chart" style="font-size:13px;line-height:1.8;column-width:320px;column-gap:20px">{_lib_rows or "<p style='color:#8A9499'>书目正在整理中。</p>"}</div>'''
 
 _about_body = f'''<h2>立场声明</h2>

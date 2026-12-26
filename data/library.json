@@ -1,16 +1,11 @@
 {
- "source": "https://marxism.forum/classics.html",
- "source_name": "马列毛主义研习社",
- "scraped_at": "2026-12-26 17:50 UTC",
  "count": 59,
  "books": [
   {
    "id": "b1",
    "title": "《共产党宣言》",
    "author": "马克思 / 恩格斯",
-   "group": "marx engels",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E5%85%B1%E4%BA%A7%E5%85%9A%E5%AE%A3%E8%A8%80%E3%80%8B.html",
    "file": "books/b1.html",
    "size": 99400
   },
@@ -18,9 +13,7 @@
    "id": "b2",
    "title": "《神圣家族》",
    "author": "马克思 / 恩格斯",
-   "group": "marx engels",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E7%A5%9E%E5%9C%A3%E5%AE%B6%E6%97%8F%E3%80%8B.html",
    "file": "books/b2.html",
    "size": 270645
   },
@@ -28,9 +21,7 @@
    "id": "b3",
    "title": "《黑格尔法哲学批判》导言",
    "author": "卡尔·马克思",
-   "group": "marx",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E9%BB%91%E6%A0%BC%E5%B0%94%E6%B3%95%E5%93%B2%E5%AD%A6%E6%89%B9%E5%88%A4%E5%AF%BC%E8%A8%80%E3%80%8B.html",
    "file": "books/b3.html",
    "size": 20640
   },
@@ -38,9 +29,7 @@
    "id": "b4",
    "title": "《政治经济学批判》序言",
    "author": "卡尔·马克思",
-   "group": "marx",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E6%94%BF%E6%B2%BB%E7%BB%8F%E6%B5%8E%E5%AD%A6%E6%89%B9%E5%88%A4%E5%BA%8F%E8%A8%80%E3%80%8B.html",
    "file": "books/b4.html",
    "size": 5497
   },
@@ -48,9 +37,7 @@
    "id": "b5",
    "title": "《资本论》第一卷",
    "author": "卡尔·马克思",
-   "group": "marx",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E8%B5%84%E6%9C%AC%E8%AE%BA%E7%AC%AC%E4%B8%80%E5%8D%B7%E3%80%8B.html",
    "file": "books/b5.html",
    "size": 719355
   },
@@ -58,9 +45,7 @@
    "id": "b6",
    "title": "《资本论》第二卷",
    "author": "卡尔·马克思",
-   "group": "marx",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E8%B5%84%E6%9C%AC%E8%AE%BA%E7%AC%AC%E4%BA%8C%E5%8D%B7%E3%80%8B.html",
    "file": "books/b6.html",
    "size": 511017
   },
@@ -68,9 +53,7 @@
    "id": "b7",
    "title": "《资本论》第三卷（上）",
    "author": "卡尔·马克思",
-   "group": "marx",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E8%B5%84%E6%9C%AC%E8%AE%BA%E7%AC%AC%E4%B8%89%E5%8D%B7%E3%80%8B%EF%BC%88%E4%B8%8A%EF%BC%89.html",
    "file": "books/b7.html",
    "size": 323611
   },
@@ -78,9 +61,7 @@
    "id": "b8",
    "title": "《资本论》第三卷（下）",
    "author": "卡尔·马克思",
-   "group": "marx",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E8%B5%84%E6%9C%AC%E8%AE%BA%E7%AC%AC%E4%B8%89%E5%8D%B7%E3%80%8B%EF%BC%88%E4%B8%8B%EF%BC%89.html",
    "file": "books/b8.html",
    "size": 674348
   },
@@ -88,9 +69,7 @@
    "id": "b9",
    "title": "《哥达纲领批判》",
    "author": "卡尔·马克思",
-   "group": "marx",
    "year": "",
-   "url": "https://marxism.forum/Article%20ge%20da%20pipan.html",
    "file": "books/b9.html",
    "size": 30417
   },
@@ -98,9 +77,7 @@
    "id": "b10",
    "title": "《1844年经济学哲学手稿》",
    "author": "卡尔·马克思",
-   "group": "marx",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A1844%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%93%B2%E5%AD%A6%E6%89%8B%E7%A8%BF%E3%80%8B.html",
    "file": "books/b10.html",
    "size": 102593
   },
@@ -108,9 +85,7 @@
    "id": "b11",
    "title": "《青年在选择职业时的考虑》",
    "author": "卡尔·马克思",
-   "group": "marx",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E9%9D%92%E5%B9%B4%E5%9C%A8%E9%80%89%E6%8B%A9%E8%81%8C%E4%B8%9A%E6%97%B6%E7%9A%84%E8%80%83%E8%99%91%E3%80%8B.html",
    "file": "books/b11.html",
    "size": 5779
   },
@@ -118,9 +93,7 @@
    "id": "b12",
    "title": "《哲学的贫困》",
    "author": "卡尔·马克思",
-   "group": "marx",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E5%93%B2%E5%AD%A6%E7%9A%84%E8%B4%AB%E5%9B%B0%E3%80%8B.html",
    "file": "books/b12.html",
    "size": 111981
   },
@@ -128,9 +101,7 @@
    "id": "b13",
    "title": "《工资、价格和利润》",
    "author": "卡尔·马克思",
-   "group": "marx",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E5%B7%A5%E8%B5%84%E3%80%81%E4%BB%B7%E6%A0%BC%E5%92%8C%E5%88%A9%E6%B6%A6%E3%80%8B.html",
    "file": "books/b13.html",
    "size": 53419
   },
@@ -138,9 +109,7 @@
    "id": "b14",
    "title": "《德意志意识形态》",
    "author": "马克思 / 恩格斯",
-   "group": "marx engels",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E5%BE%B7%E6%84%8F%E5%BF%97%E6%84%8F%E8%AF%86%E5%BD%A2%E6%80%81%E3%80%8B.html",
    "file": "books/b14.html",
    "size": 71800
   },
@@ -148,9 +117,7 @@
    "id": "b15",
    "title": "《法兰西内战》",
    "author": "卡尔·马克思",
-   "group": "marx",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E6%B3%95%E5%85%B0%E8%A5%BF%E5%86%85%E6%88%98%E3%80%8B.html",
    "file": "books/b15.html",
    "size": 104916
   },
@@ -158,9 +125,7 @@
    "id": "b16",
    "title": "《雇佣劳动与资本》",
    "author": "卡尔·马克思",
-   "group": "marx",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E9%9B%87%E4%BD%A3%E5%8A%B3%E5%8A%A8%E4%B8%8E%E8%B5%84%E6%9C%AC%E3%80%8B.html",
    "file": "books/b16.html",
    "size": 37262
   },
@@ -168,9 +133,7 @@
    "id": "b17",
    "title": "《路易·波拿巴的雾月十八日》",
    "author": "卡尔·马克思",
-   "group": "marx",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E8%B7%AF%E6%98%93%C2%B7%E6%B3%A2%E6%8B%BF%E5%B7%B4%E7%9A%84%E9%9B%BE%E6%9C%88%E5%8D%81%E5%85%AB%E6%97%A5%E3%80%8B.html",
    "file": "books/b17.html",
    "size": 106478
   },
@@ -178,9 +141,7 @@
    "id": "b18",
    "title": "《评普鲁士最近的书报检查令》",
    "author": "卡尔·马克思",
-   "group": "marx",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E8%AF%84%E6%99%AE%E9%B2%81%E5%A3%AB%E6%9C%80%E8%BF%91%E7%9A%84%E4%B9%A6%E6%8A%A5%E6%A3%80%E6%9F%A5%E4%BB%A4%E3%80%8B.html",
    "file": "books/b18.html",
    "size": 34431
   },
@@ -188,9 +149,7 @@
    "id": "b19",
    "title": "《工厂工人状况》",
    "author": "卡尔·马克思",
-   "group": "marx",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E5%B7%A5%E5%8E%82%E5%B7%A5%E4%BA%BA%E7%8A%B6%E5%86%B5%E3%80%8B.html",
    "file": "books/b19.html",
    "size": 5832
   },
@@ -198,9 +157,7 @@
    "id": "b20",
    "title": "《关于自由贸易的演说》",
    "author": "卡尔·马克思",
-   "group": "marx",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E5%85%B3%E4%BA%8E%E8%87%AA%E7%94%B1%E8%B4%B8%E6%98%93%E7%9A%84%E6%BC%94%E8%AF%B4%E3%80%8B.html",
    "file": "books/b20.html",
    "size": 14548
   },
@@ -208,9 +165,7 @@
    "id": "b21",
    "title": "《关于费尔巴哈的提纲》",
    "author": "卡尔·马克思",
-   "group": "marx",
    "year": "（马克思1845年稿本）",
-   "url": "https://marxism.forum/books/%E3%80%8A%E5%85%B3%E4%BA%8E%E8%B4%B9%E5%B0%94%E5%B7%B4%E5%93%88%E7%9A%84%E6%8F%90%E7%BA%B2%E3%80%8B.html",
    "file": "books/b21.html",
    "size": 8895
   },
@@ -218,9 +173,7 @@
    "id": "b22",
    "title": "《社会主义从空想到科学的发展》",
    "author": "弗里德里希·恩格斯",
-   "group": "engels",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E4%BB%8E%E7%A9%BA%E6%83%B3%E5%88%B0%E7%A7%91%E5%AD%A6%E7%9A%84%E5%8F%91%E5%B1%95%E3%80%8B.html",
    "file": "books/b22.html",
    "size": 111820
   },
@@ -228,9 +181,7 @@
    "id": "b23",
    "title": "《家庭、私有制和国家的起源》",
    "author": "弗里德里希·恩格斯",
-   "group": "engels",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E5%AE%B6%E5%BA%AD%E3%80%81%E7%A7%81%E6%9C%89%E5%88%B6%E5%92%8C%E5%9B%BD%E5%AE%B6%E7%9A%84%E8%B5%B7%E6%BA%90%E3%80%8B.html",
    "file": "books/b23.html",
    "size": 155268
   },
@@ -238,9 +189,7 @@
    "id": "b24",
    "title": "《国民经济学批判大纲》",
    "author": "弗里德里希·恩格斯",
-   "group": "engels",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E5%9B%BD%E6%B0%91%E7%BB%8F%E6%B5%8E%E5%AD%A6%E6%89%B9%E5%88%A4%E5%A4%A7%E7%BA%B2%E3%80%8B.html",
    "file": "books/b24.html",
    "size": 32008
   },
@@ -248,9 +197,7 @@
    "id": "b25",
    "title": "《共产主义原理》",
    "author": "弗里德里希·恩格斯",
-   "group": "engels",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E5%85%B1%E4%BA%A7%E4%B8%BB%E4%B9%89%E5%8E%9F%E7%90%86%E3%80%8B.html",
    "file": "books/b25.html",
    "size": 19231
   },
@@ -258,9 +205,7 @@
    "id": "b26",
    "title": "《反杜林论》",
    "author": "弗里德里希·恩格斯",
-   "group": "engels",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E5%8F%8D%E6%9D%9C%E6%9E%97%E8%AE%BA%E3%80%8B.html",
    "file": "books/b26.html",
    "size": 366022
   },
@@ -268,9 +213,7 @@
    "id": "b27",
    "title": "《威廉·沃尔弗》",
    "author": "弗里德里希·恩格斯",
-   "group": "engels",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E5%A8%81%E5%BB%89%C2%B7%E6%B2%83%E5%B0%94%E5%BC%97%E3%80%8B.html",
    "file": "books/b27.html",
    "size": 45821
   },
@@ -278,9 +221,7 @@
    "id": "b28",
    "title": "《自然辩证法》",
    "author": "弗里德里希·恩格斯",
-   "group": "engels",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E8%87%AA%E7%84%B6%E8%BE%A9%E8%AF%81%E6%B3%95%E3%80%8B.html",
    "file": "books/b28.html",
    "size": 372802
   },
@@ -288,9 +229,7 @@
    "id": "b29",
    "title": "《法德农民问题》",
    "author": "弗里德里希·恩格斯",
-   "group": "engels",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E6%B3%95%E5%BE%B7%E5%86%9C%E6%B0%91%E9%97%AE%E9%A2%98%E3%80%8B.html",
    "file": "books/b29.html",
    "size": 20997
   },
@@ -298,9 +237,7 @@
    "id": "b30",
    "title": "《德国农民战争》",
    "author": "弗里德里希·恩格斯",
-   "group": "engels",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E5%BE%B7%E5%9B%BD%E5%86%9C%E6%B0%91%E6%88%98%E4%BA%89%E3%80%8B.html",
    "file": "books/b30.html",
    "size": 118740
   },
@@ -308,9 +245,7 @@
    "id": "b31",
    "title": "《英国工人阶级状况》",
    "author": "弗里德里希·恩格斯",
-   "group": "engels",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E8%8B%B1%E5%9B%BD%E5%B7%A5%E4%BA%BA%E9%98%B6%E7%BA%A7%E7%8A%B6%E5%86%B5%E3%80%8B.html",
    "file": "books/b31.html",
    "size": 353734
   },
@@ -318,9 +253,7 @@
    "id": "b32",
    "title": "《在马克思墓前的讲话》",
    "author": "弗里德里希·恩格斯",
-   "group": "engels",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E5%9C%A8%E9%A9%AC%E5%85%8B%E6%80%9D%E5%A2%93%E5%89%8D%E7%9A%84%E8%AE%B2%E8%AF%9D%E3%80%8B.html",
    "file": "books/b32.html",
    "size": 6008
   },
@@ -328,9 +261,7 @@
    "id": "b36",
    "title": "《国家与革命》",
    "author": "弗拉基米尔·列宁",
-   "group": "lenin",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E5%9B%BD%E5%AE%B6%E4%B8%8E%E9%9D%A9%E5%91%BD%E3%80%8B.html",
    "file": "books/b36.html",
    "size": 148784
   },
@@ -338,9 +269,7 @@
    "id": "b37",
    "title": "《怎么办？》",
    "author": "弗拉基米尔·列宁",
-   "group": "lenin",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F%E3%80%8B.html",
    "file": "books/b37.html",
    "size": 221876
   },
@@ -348,9 +277,7 @@
    "id": "b38",
    "title": "《哲学笔记》",
    "author": "弗拉基米尔·列宁",
-   "group": "lenin",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E5%93%B2%E5%AD%A6%E7%AC%94%E8%AE%B0%E3%80%8B.html",
    "file": "books/b38.html",
    "size": 549493
   },
@@ -358,9 +285,7 @@
    "id": "b39",
    "title": "《论民族自决权》",
    "author": "弗拉基米尔·列宁",
-   "group": "lenin",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E8%AE%BA%E6%B0%91%E6%97%8F%E8%87%AA%E5%86%B3%E6%9D%83%E3%80%8B.html",
    "file": "books/b39.html",
    "size": 73936
   },
@@ -368,9 +293,7 @@
    "id": "b40",
    "title": "《卡尔·马克思》",
    "author": "弗拉基米尔·列宁",
-   "group": "lenin",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E5%8D%A1%E5%B0%94%C2%B7%E9%A9%AC%E5%85%8B%E6%80%9D%E3%80%8B.html",
    "file": "books/b40.html",
    "size": 62009
   },
@@ -378,9 +301,7 @@
    "id": "b41",
    "title": "《非批判的批判》",
    "author": "弗拉基米尔·列宁",
-   "group": "lenin",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E9%9D%9E%E6%89%B9%E5%88%A4%E7%9A%84%E6%89%B9%E5%88%A4%E3%80%8B.html",
    "file": "books/b41.html",
    "size": 29388
   },
@@ -388,9 +309,7 @@
    "id": "b42",
    "title": "《马克思主义和修正主义》",
    "author": "弗拉基米尔·列宁",
-   "group": "lenin",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E9%A9%AC%E5%85%8B%E6%80%9D%E4%B8%BB%E4%B9%89%E5%92%8C%E4%BF%AE%E6%AD%A3%E4%B8%BB%E4%B9%89%E3%80%8B.html",
    "file": "books/b42.html",
    "size": 15002
   },
@@ -398,9 +317,7 @@
    "id": "b43",
    "title": "《俄国资本主义的发展》",
    "author": "弗拉基米尔·列宁",
-   "group": "lenin",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E4%BF%84%E5%9B%BD%E8%B5%84%E6%9C%AC%E4%B8%BB%E4%B9%89%E7%9A%84%E5%8F%91%E5%B1%95%E3%80%8B.html",
    "file": "books/b43.html",
    "size": 845076
   },
@@ -408,9 +325,7 @@
    "id": "b44",
    "title": "《进一步，退两步》",
    "author": "弗拉基米尔·列宁",
-   "group": "lenin",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E8%BF%9B%E4%B8%80%E6%AD%A5%EF%BC%8C%E9%80%80%E4%B8%A4%E6%AD%A5%E3%80%8B.html",
    "file": "books/b44.html",
    "size": 208369
   },
@@ -418,9 +333,7 @@
    "id": "b45",
    "title": "《四月提纲》",
    "author": "弗拉基米尔·列宁",
-   "group": "lenin",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E8%AE%BA%E6%97%A0%E4%BA%A7%E9%98%B6%E7%BA%A7%E5%9C%A8%E8%BF%99%E6%AC%A1%E9%9D%A9%E5%91%BD%E4%B8%AD%E7%9A%84%E4%BB%BB%E5%8A%A1%E3%80%8B.html",
    "file": "books/b45.html",
    "size": 10086
   },
@@ -428,9 +341,7 @@
    "id": "b46",
    "title": "《无产阶级革命的军事纲领》",
    "author": "弗拉基米尔·列宁",
-   "group": "lenin",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E6%97%A0%E4%BA%A7%E9%98%B6%E7%BA%A7%E9%9D%A9%E5%91%BD%E7%9A%84%E5%86%9B%E4%BA%8B%E7%BA%B2%E9%A2%86%E3%80%8B.html",
    "file": "books/b46.html",
    "size": 17784
   },
@@ -438,9 +349,7 @@
    "id": "b47",
    "title": "《大难临头，出路何在？》",
    "author": "弗拉基米尔·列宁",
-   "group": "lenin",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E5%A4%A7%E9%9A%BE%E4%B8%B4%E5%A4%B4%EF%BC%8C%E5%87%BA%E8%B7%AF%E4%BD%95%E5%9C%A8%EF%BC%9F%E3%80%8B.html",
    "file": "books/b47.html",
    "size": 43181
   },
@@ -448,9 +357,7 @@
    "id": "b48",
    "title": "《第二国际的破产》",
    "author": "弗拉基米尔·列宁",
-   "group": "lenin",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E7%AC%AC%E4%BA%8C%E5%9B%BD%E9%99%85%E7%9A%84%E7%A0%B4%E4%BA%A7%E3%80%8B.html",
    "file": "books/b48.html",
    "size": 57630
   },
@@ -458,9 +365,7 @@
    "id": "b49",
    "title": "《宁肯少些，但要好些》",
    "author": "弗拉基米尔·列宁",
-   "group": "lenin",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E5%AE%81%E8%82%AF%E5%B0%91%E4%BA%9B%EF%BC%8C%E4%BD%86%E8%A6%81%E5%A5%BD%E4%BA%9B%E3%80%8B.html",
    "file": "books/b49.html",
    "size": 12747
   },
@@ -468,9 +373,7 @@
    "id": "b50",
    "title": "《论粮食税》",
    "author": "弗拉基米尔·列宁",
-   "group": "lenin",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E8%AE%BA%E7%B2%AE%E9%A3%9F%E7%A8%8E%E3%80%8B.html",
    "file": "books/b50.html",
    "size": 35580
   },
@@ -478,9 +381,7 @@
    "id": "b51",
    "title": "《唯物主义和经验批判主义》",
    "author": "弗拉基米尔·列宁",
-   "group": "lenin",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E5%94%AF%E7%89%A9%E4%B8%BB%E4%B9%89%E5%92%8C%E7%BB%8F%E9%AA%8C%E6%89%B9%E5%88%A4%E4%B8%BB%E4%B9%89%E3%80%8B.html",
    "file": "books/b51.html",
    "size": 357130
   },
@@ -488,9 +389,7 @@
    "id": "b52",
    "title": "《无产阶级革命和叛徒考茨基》",
    "author": "弗拉基米尔·列宁",
-   "group": "lenin",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E6%97%A0%E4%BA%A7%E9%98%B6%E7%BA%A7%E9%9D%A9%E5%91%BD%E5%92%8C%E5%8F%9B%E5%BE%92%E8%80%83%E8%8C%A8%E5%9F%BA%E3%80%8B.html",
    "file": "books/b52.html",
    "size": 91829
   },
@@ -498,9 +397,7 @@
    "id": "b56",
    "title": "《实践论》",
    "author": "毛泽东",
-   "group": "mao",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E5%AE%9E%E8%B7%B5%E8%AE%BA%E3%80%8B.html",
    "file": "books/b56.html",
    "size": 15635
   },
@@ -508,9 +405,7 @@
    "id": "b57",
    "title": "《关于哲学问题的讲话》",
    "author": "毛泽东",
-   "group": "mao",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E5%85%B3%E4%BA%8E%E5%93%B2%E5%AD%A6%E9%97%AE%E9%A2%98%E7%9A%84%E8%AE%B2%E8%AF%9D%E3%80%8B.html",
    "file": "books/b57.html",
    "size": 11278
   },
@@ -518,9 +413,7 @@
    "id": "b58",
    "title": "《毛泽东选集》",
    "author": "毛泽东",
-   "group": "mao",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E6%AF%9B%E6%B3%BD%E4%B8%9C%E9%80%89%E9%9B%86%E3%80%8B%E7%AC%AC%E4%B8%80%E5%8D%B7.html",
    "file": "books/b58.html",
    "size": 318129
   },
@@ -528,9 +421,7 @@
    "id": "b59",
    "title": "《毛泽东选集》第五卷",
    "author": "毛泽东",
-   "group": "mao",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E6%AF%9B%E6%B3%BD%E4%B8%9C%E9%80%89%E9%9B%86%E3%80%8B%E7%AC%AC%E4%BA%94%E5%8D%B7.html",
    "file": "books/b59.html",
    "size": 363372
   },
@@ -538,9 +429,7 @@
    "id": "b62",
    "title": "《反对本本主义》",
    "author": "毛泽东",
-   "group": "mao",
    "year": "",
-   "url": "https://marxism.forum/books/%E3%80%8A%E5%8F%8D%E5%AF%B9%E6%9C%AC%E6%9C%AC%E4%B8%BB%E4%B9%89%E3%80%8B.html",
    "file": "books/b62.html",
    "size": 10150
   },
@@ -548,9 +437,7 @@
    "id": "b63",
    "title": "《论十大关系》",
    "author": "毛泽东",
-   "group": "mao",
    "year": "（一九五六年四月二十五日）",
-   "url": "https://marxism.forum/books/%E3%80%8A%E8%AE%BA%E5%8D%81%E5%A4%A7%E5%85%B3%E7%B3%BB%E3%80%8B.html",
    "file": "books/b63.html",
    "size": 16725
   },
@@ -558,9 +445,7 @@
    "id": "b65",
    "title": "《矛盾论》",
    "author": "毛泽东",
-   "group": "mao",
    "year": "（一九三七年八月）",
-   "url": "https://marxism.forum/books/%E3%80%8A%E7%9F%9B%E7%9B%BE%E8%AE%BA%E3%80%8B.html",
    "file": "books/b65.html",
    "size": 37476
   },
@@ -568,9 +453,7 @@
    "id": "b66",
    "title": "《辩证法唯物论》",
    "author": "毛泽东",
-   "group": "mao",
    "year": "——（讲授提纲）",
-   "url": "https://marxism.forum/books/%E3%80%8A%E8%BE%A9%E8%AF%81%E6%B3%95%E5%94%AF%E7%89%A9%E8%AE%BA%EF%BC%88%E8%AE%B2%E6%8E%88%E6%8F%90%E7%BA%B2%EF%BC%89%E3%80%8B.html",
    "file": "books/b66.html",
    "size": 77581
   },
@@ -578,9 +461,7 @@
    "id": "b67",
    "title": "《论持久战》",
    "author": "毛泽东",
-   "group": "mao",
    "year": "（一九三八年五月）",
-   "url": "https://marxism.forum/books/%E3%80%8A%E8%AE%BA%E6%8C%81%E4%B9%85%E6%88%98%E3%80%8B.html",
    "file": "books/b67.html",
    "size": 64144
   },
@@ -588,9 +469,7 @@
    "id": "b68",
    "title": "《新民主主义论》",
    "author": "毛泽东",
-   "group": "mao",
    "year": "（一九四○年一月）",
-   "url": "https://marxism.forum/books/%E3%80%8A%E6%96%B0%E6%B0%91%E4%B8%BB%E4%B8%BB%E4%B9%89%E8%AE%BA%E3%80%8B.html",
    "file": "books/b68.html",
    "size": 42234
   }
