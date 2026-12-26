@@ -467,6 +467,9 @@ h2::before{{content:"";width:4px;height:16px;border-radius:2px;background:var(--
 /* filters */
 .sticky{{position:sticky;top:0;z-index:20;background:rgba(247,243,234,.96);backdrop-filter:blur(6px);padding:8px 0 6px;border-bottom:1px solid var(--line);margin-bottom:6px}}
 .search{{width:100%;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:#fff;font-size:14px;outline:none}}
+.searchrow{{display:flex;gap:8px;align-items:center}}
+.searchrow .search{{flex:1;min-width:0}}
+.fbody[hidden]{{display:none}}
 .frow{{display:flex;align-items:flex-start;gap:8px;margin-top:6px}}
 .flab{{flex:none;width:58px;font-size:11.5px;color:#8A9499;padding-top:5px}}
 .chips{{display:flex;flex-wrap:wrap;gap:5px;flex:1}}
@@ -583,7 +586,11 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
 
 <h2{i18n("05 / 筛选与全部事件记录")}>05 / 筛选与全部事件记录</h2>
 <div class="sticky" id="filterbar">
-  <input class="search" id="search" placeholder="搜索国家、城市、诉求关键词…" data-i18n-placeholder="搜索国家、城市、诉求关键词…">
+  <div class="searchrow">
+    <input class="search" id="search" placeholder="搜索国家、城市、诉求关键词…" data-i18n-placeholder="搜索国家、城市、诉求关键词…">
+    <button class="btn" id="filterToggle" aria-expanded="false">筛选 ▾</button>
+  </div>
+  <div class="fbody" id="filterBody" hidden>
   <div class="frow"><span class="flab" data-i18n="区域">{esc("区域")}</span>
     <div class="chips" data-group="region">{region_chips}</div></div>
   <div class="frow"><span class="flab" data-i18n="行动者">{esc("行动者")}</span><div class="chips" data-group="actor">{actor_chips}</div></div>
@@ -596,6 +603,7 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
       <option value="default">默认排序</option><option value="date">日期（新→旧）</option><option value="scale">规模（大→小）</option>
     </select>
     <button class="btn" id="clearBtn">{esc("清除筛选")}</button>
+  </div>
   </div>
 </div>
 <div class="count" id="count">共 {total} 条</div>
@@ -655,6 +663,14 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
   var searchEl = document.getElementById('search');
   var monthSel = document.getElementById('monthSel');
   var sortSel = document.getElementById('sortSel');
+  var filterToggle = document.getElementById('filterToggle');
+  var filterBody = document.getElementById('filterBody');
+  function setFilterOpen(open){{
+    if(open) filterBody.removeAttribute('hidden'); else filterBody.setAttribute('hidden', '');
+    filterToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    filterToggle.textContent = open ? '收起筛选 ▴' : '筛选 ▾';
+  }}
+  filterToggle.addEventListener('click', function(){{ setFilterOpen(filterBody.hasAttribute('hidden')); }});
 
   // 通用 chip 组
   var groups = document.querySelectorAll('.chips[data-group]');
@@ -701,6 +717,7 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
       c.classList.toggle('on', c.getAttribute('data-v') === '全部');
     }});
     Array.prototype.forEach.call(tlcols, function(x){{ x.classList.remove('on'); }});
+    setFilterOpen(false);
     apply();
   }});
 
