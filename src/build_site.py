@@ -11,7 +11,8 @@ from card_sources import EVENT_SOURCES
 REGION_COLORS = {"欧洲":"#2F6DAE","亚洲":"#D9822B","美洲":"#B3425A","非洲":"#3F8F5B",
                  "大洋洲":"#7B5EA7","中东":"#A07B45","全球":"#2E4A5A"}
 ACTOR_COLORS = {"工人":"#2E4A5A","公民":"#7B5EA7","学生":"#D9822B"}
-SITE_URL = "https://protest-atlas-2026.deed.page/"
+SITE_URL = "https://ok20090704-jpg.github.io/protest-atlas/"
+MIRROR_URL = "https://protest-atlas-2026.deed.page/"
 FEEDBACK_EMAIL = "ok20090704@outlook.com"
 from urllib.parse import quote
 VERSION = "v2.1"
@@ -48,6 +49,7 @@ if data_files:
     for i, e in enumerate(events):
         e["id"] = i
     years = sorted({e["y"] for e in events})
+    year_label = "、".join(years)
 else:
     events = []
     for i, e in enumerate(E):
@@ -61,6 +63,7 @@ else:
                        "d": e[5], "date": date, "st": scale_text, "tier": tier, "srcs": srcs,
                        "y": (date or "")[:4] or "2026"})
     years = sorted({e["y"] for e in events})
+    year_label = "、".join(years)
 
 # ---------- 汇总 ----------
 reg_cnt = collections.Counter(e["r"] for e in events)
@@ -357,21 +360,22 @@ data_json = json.dumps(site_data, ensure_ascii=False).replace("</", "<\\/")
 
 # ---------- HTML ----------
 EN = {
- "2026 全球工人与学生抗议图谱": "2026 Atlas of Worker and Student Protests Worldwide",
+ "全球工人与学生抗议图谱": "Atlas of Worker and Student Protests Worldwide",
  "截至 2026-12-26 · 据公开报道整理 · 63 个国家/地区 + 6 组跨国联合行动": "As of 2026-12-26 · Compiled from public reporting · 63 countries/regions + 6 global actions",
- "国家 / 地区": "Countries / regions", "行动条目": "Actions", "工人主导": "Worker-led",
+ "国家 / 地区": "Countries / regions", "事件记录": "Actions", "工人主导": "Worker-led",
  "学生主导": "Student-led", "公民 / 混合": "Citizens / mixed",
  "跨越 6 个大区": "Across 6 macro-regions", "含 6 组跨国行动": "Incl. 6 global actions",
- "01 / 行动条目 · 按区域": "01 / Actions by region", "02 / 行动者构成": "02 / Actors",
- "03 / 主要诉求 · 提及该主题的行动条目数": "03 / Main demands (mentions)",
- "04 / 时间线 · 按月份": "04 / Timeline by month",
- "05 / 地理分布 · 按国家/地区": "05 / Geographic distribution",
- "06 / 筛选与全部行动条目": "06 / Filter & all events",
- "07 / 口径说明": "07 / Method note",
- "08 / 引用 · 修订 · 反馈": "08 / Cite · Changelog · Feedback",
+ "01 / 事件记录 · 按区域与诉求与诉求": "01 / Events by region & demand", "02 / 行动者构成": "02 / Actors",
+ "03 / 主要诉求 · 提及该主题的事件记录数": "03 / Main demands (mentions)",
+ "03 / 时间线 · 按月份": "03 / Timeline by month",
+ "04 / 地理分布 · 按国家/地区": "04 / Geographic distribution",
+ "05 / 筛选与全部事件记录": "05 / Filter & all events",
+ "06 / 口径说明": "06 / Method note",
+ "07 / 引用 · 修订 · 反馈": "07 / Cite · Changelog · Feedback",
  "全部": "All", "欧洲": "Europe", "亚洲": "Asia", "美洲": "Americas", "非洲": "Africa",
  "大洋洲": "Oceania", "中东": "Middle East", "全球": "Global",
  "工人": "Workers", "学生": "Students", "公民": "Citizens",
+ "按区域": "By region", "主要诉求": "Main demands",
  "生活成本与燃油": "Cost of living & fuel", "教育与科研": "Education & research",
  "薪资与劳工权益": "Wages & labour rights", "反战与军费": "Anti-war & military spending",
  "住房": "Housing", "农业与贸易": "Agriculture & trade", "养老金与社保": "Pensions & social security",
@@ -403,10 +407,10 @@ html = f"""<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>2026 全球工人与学生抗议图谱</title>
-<meta name="description" content="2026 年全球工人与学生抗议图谱：148 条行动、63 个国家/地区，可筛选搜索，附 138 条来源。">
-<meta property="og:title" content="2026 全球工人与学生抗议图谱">
-<meta property="og:description" content="148 条行动、63 个国家/地区，可筛选搜索，来源随卡片附上。">
+<title>全球工人与学生抗议图谱</title>
+<meta name="description" content="全球工人与学生抗议图谱：收录全球工人与学生行动，可按区域、年份、主题筛选，每条附来源。">
+<meta property="og:title" content="全球工人与学生抗议图谱">
+<meta property="og:description" content="全球工人与学生抗议图谱：跨年份、可筛选，来源随事件卡片附上。">
 <meta property="og:image" content="{SITE_URL}og.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
@@ -431,6 +435,7 @@ h1{{font-size:25px;margin:0;letter-spacing:.5px}}
 h2{{font-size:15px;margin:24px 0 10px;display:flex;align-items:center;gap:8px}}
 h2::before{{content:"";width:4px;height:16px;border-radius:2px;background:var(--red)}}
 .chart{{background:var(--card);border-radius:14px;padding:12px 14px}}
+.chartt{{font-size:12px;color:#8A9499;margin-bottom:6px;font-weight:600}}
 .brow{{display:flex;align-items:center;gap:8px;padding:4px 0;font-size:12.5px}}
 .brow .lab{{width:86px;flex:none;color:var(--ink)}}
 .brow .track{{flex:1;height:14px;background:#F1ECE0;border-radius:7px;overflow:hidden}}
@@ -512,8 +517,8 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
 <body>
 <div class="wrap">
 <header>
-  <h1{i18n("2026 全球工人与学生抗议图谱")}>2026 全球工人与学生抗议图谱</h1>
-  <div class="sub"><span{i18n("截至 2026-12-26 · 据公开报道整理 · 63 个国家/地区 + 6 组跨国联合行动")}>截至 2026-12-26 · 据公开报道整理 · 63 个国家/地区 + 6 组跨国联合行动</span> · {VERSION} · 更新 {UPDATED}</div>
+  <h1{i18n("全球工人与学生抗议图谱")}>全球工人与学生抗议图谱</h1>
+  <div class="sub">覆盖 {year_label} 年 · 据公开报道整理 · {len(countries)} 个国家/地区 + {reg_cnt["全球"]} 组跨国联合行动 · {VERSION} · 更新 {UPDATED}</div>
   <div class="toolbar">
     <button class="btn" id="shareBtn">{esc("分享 / 二维码")}</button>
     <button class="btn" id="enBtn">EN / 中文</button>
@@ -527,28 +532,28 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
 
 <div class="kpis">
   <div class="kpi"><b>63</b><span{i18n("国家 / 地区")}>国家 / 地区</span><small{i18n("跨越 6 个大区")}>跨越 6 个大区</small></div>
-  <div class="kpi"><b>148</b><span{i18n("行动条目")}>行动条目</span><small{i18n("含 6 组跨国行动")}>含 6 组跨国行动</small></div>
+  <div class="kpi"><b>148</b><span{i18n("事件记录")}>事件记录</span><small{i18n("含 6 组跨国行动")}>含 6 组跨国行动</small></div>
   <div class="kpi"><b>{act_cnt["工人"]}</b><span{i18n("工人主导")}>工人主导</span><small>占比 {round(act_cnt["工人"]/total*100)}%</small></div>
   <div class="kpi"><b>{act_cnt["学生"]}</b><span{i18n("学生主导")}>学生主导</span><small>占比 {round(act_cnt["学生"]/total*100)}%</small></div>
   <div class="kpi"><b>{act_cnt["公民"]}</b><span{i18n("公民 / 混合")}>公民 / 混合</span><small>占比 {round(act_cnt["公民"]/total*100)}%</small></div>
 </div>
 
-<h2{i18n("01 / 行动条目 · 按区域")}>01 / 行动条目 · 按区域</h2>
+<h2{i18n("01 / 事件记录 · 按区域与诉求")}>01 / 事件记录 · 按区域与诉求</h2>
 <div class="two">
-  <div class="chart">{region_chart}</div>
-  <div class="chart">{theme_chart}</div>
+  <div class="chart"><div class="chartt" data-i18n="按区域">按区域</div>{region_chart}</div>
+  <div class="chart"><div class="chartt" data-i18n="主要诉求">主要诉求</div>{theme_chart}</div>
 </div>
 
 <h2{i18n("02 / 行动者构成")}>02 / 行动者构成</h2>
 <div class="chart">{actor_chart}</div>
 
-<h2{i18n("04 / 时间线 · 按月份")}>04 / 时间线 · 按月份</h2>
+<h2{i18n("03 / 时间线 · 按月份")}>03 / 时间线 · 按月份</h2>
 <div class="chart">
   <div class="tlwrap" id="timeline">{timeline_html}</div>
   <div class="tlnote">点击月份可筛选列表；未注明月份 {no_month} 条不计入。日期取自报道，月内具体日期见卡片。</div>
 </div>
 
-<h2{i18n("05 / 地理分布 · 按国家/地区")}>05 / 地理分布 · 按国家/地区</h2>
+<h2{i18n("04 / 地理分布 · 按国家/地区")}>04 / 地理分布 · 按国家/地区</h2>
 <div class="mapwrap">
   <div class="mapbox">
     <div class="mapctl">
@@ -569,7 +574,7 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
   <div class="tlnote" data-i18n="双指缩放、拖动平移；放大后点击更准，或用上方下拉框精确筛选。">双指缩放、拖动平移；放大后点击更准，或用上方下拉框精确筛选。</div>
 </div>
 
-<h2{i18n("06 / 筛选与全部行动条目")}>06 / 筛选与全部行动条目</h2>
+<h2{i18n("05 / 筛选与全部事件记录")}>05 / 筛选与全部事件记录</h2>
 <div class="sticky" id="filterbar">
   <input class="search" id="search" placeholder="搜索国家、城市、诉求关键词…" data-i18n-placeholder="搜索国家、城市、诉求关键词…">
   <div class="frow"><span class="flab" data-i18n="区域">{esc("区域")}</span>
@@ -591,18 +596,18 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
 {cards_html}
 </div>
 
-<h2{i18n("07 / 口径说明")}>07 / 口径说明</h2>
+<h2{i18n("06 / 口径说明")}>06 / 口径说明</h2>
 <div class="chart" style="font-size:12px;line-height:1.8;color:#4A5A60">
   <b>每条报道来源已直接标在对应事件卡片底部</b>（点击发布方可打开原文）；来源分「直接」「相关」「背景」三级。<br>
   中国（含台港澳）仅收录规模 100 人以上、有公开报道可查证的行动，共 20 条（大陆 10 · 台湾 9 · 香港 1）；澳门 2026 年未检索到百人以上记录（<a href="https://hojemacau.com.mo/wp-content/uploads/2026/05/HM-8-5-26.pdf" target="_blank" rel="noopener" style="color:#2F6DAE">Hoje Macau 关于当年五一无示威的报道</a>）。<br>
-  <b>统计口径</b>：以行动条目为单位，一条多国联合行动计 1 条（含 6 组跨国行动）；国家/地区数 63 个（含中国、中国澳门，澳门 0 条）。日期与规模取自所附来源；未注明者为空白。主题、行动者归类为编表判断，未作独立核验。<br>
+  <b>统计口径</b>：以事件记录为单位，一条多国联合行动计 1 条（含 6 组跨国行动）；国家/地区数 63 个（含中国、中国澳门，澳门 0 条）。日期与规模取自所附来源；未注明者为空白。主题、行动者归类为编表判断，未作独立核验。<br>
   <span style="font-size:11px;color:#8A9499">来源链接体检（2026-12-26）：138 条中 73 条在本地网络直接可达，22 条被站点反爬拦截（403），其余因网络限制超时/不可达（非必然失效）；1 条 404 已替换为可用来源。</span>
 </div>
 
-<h2{i18n("08 / 引用 · 修订 · 反馈")}>08 / 引用 · 修订 · 反馈</h2>
+<h2{i18n("07 / 引用 · 修订 · 反馈")}>07 / 引用 · 修订 · 反馈</h2>
 <div class="chart">
   <div class="authors"><b>引用本文</b><br>
-    <code id="citeText">《2026 全球工人与学生抗议图谱》，{VERSION}，数据截至 2026-12-26，{SITE_URL}</code>
+    <code id="citeText">《全球工人与学生抗议图谱》，{VERSION}，数据截至 2026-12-26，{SITE_URL}</code>
     <button class="btn" id="copyCite" style="margin-left:6px">复制</button><br>
     引用具体条目时，请同时引用卡片底部所列原始报道。
   </div>
@@ -616,7 +621,7 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
   <div style="margin-top:10px;font-size:12px;color:#4A5A60"><a href="mailto:ok20090704@outlook.com?subject=%E6%8A%97%E8%AE%AE%E5%9B%BE%E8%B0%B1%E7%BA%A0%E9%94%99%E4%B8%8E%E8%A1%A5%E5%85%85&body=%E6%83%B3%E5%8F%8D%E9%A6%88%E7%9A%84%E6%9D%A1%E7%9B%AE%E7%BC%96%E5%8F%B7%EF%BC%88%E5%A6%82E128%EF%BC%89%EF%BC%9A%0A%E9%97%AE%E9%A2%98%E6%88%96%E8%A1%A5%E5%85%85%EF%BC%9A%0A%E6%9D%A5%E6%BA%90%E9%93%BE%E6%8E%A5%EF%BC%9A%0A" style="color:#2F6DAE">反馈 / 纠错</a>：请在邮件中写明条目编号（如 #E128）、问题与来源链接。反馈邮箱：<b>ok20090704@outlook.com</b>（点击后邮件应用的收件人、主题与模板已预填）。</div>
 </div>
 
-<footer>WORKER &amp; STUDENT PROTEST ATLAS 2026 · {VERSION} · 数据截至 {UPDATED} · 来源 {len(SOURCES)} 条 · {SITE_URL}</footer>
+<footer>WORKER &amp; STUDENT PROTEST ATLAS · {VERSION} · 数据截至 {UPDATED} · 来源 {len(SOURCES)} 条 · {SITE_URL} · 镜像 {MIRROR_URL}</footer>
 </div>
 
 <dialog id="shareDlg">
