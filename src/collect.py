@@ -34,6 +34,38 @@ Q_UNION = [
     ("en", "en-US", "US", "US:en", "site:uniglobalunion.org"),
     ("en", "en-US", "US", "US:en", "site:labourstart.org"),
 ]
+# 国内外官媒（Google News site: 定向）
+Q_OFFICIAL_ZH = [
+    "site:xinhuanet.com 罢工", "site:news.cn 抗议", "site:people.com.cn 罢工",
+    "site:cctv.com 抗议", "site:chinanews.com.cn 游行", "site:gmw.cn 抗议",
+    "site:youth.cn 罢工", "site:workercn.cn 罢工", "site:chinadaily.com.cn strike",
+    "site:globaltimes.cn protest", "site:english.news.cn protest", "site:cgtn.com protest",
+]
+Q_OFFICIAL_FOREIGN = [
+    "site:reuters.com workers strike", "site:apnews.com protest", "site:bbc.com protest",
+    "site:en.yna.co.kr strike", "site:tass.com strike", "site:nhk.or.jp protest",
+    "site:aa.com.tr protest", "site:efe.com protest", "site:dpa.com strike",
+    "site:aljazeera.com protest", "site:france24.com protest", "site:dw.com protest",
+    "site:rfi.fr protest", "site:voanews.com protest",
+]
+# 进步/独立媒体（非官媒，Google News site: 定向）
+Q_PROGRESSIVE_ZH = [
+    "site:thepaper.cn 罢工", "site:thepaper.cn 抗议", "site:caixin.com 罢工",
+    "site:infzm.com 罢工", "site:jiemian.com 罢工", "site:bjnews.com.cn 罢工",
+    "site:lifeweek.com.cn 罢工", "site:guancha.cn 抗议", "site:cdsb.com 抗议",
+    "site:ctdsb.net 罢工", "site:cqcb.com 抗议", "site:thecover.cn 抗议",
+]
+Q_PROGRESSIVE_FOREIGN = [
+    "site:theguardian.com protest", "site:democracynow.org strike", "site:jacobin.com strike",
+    "site:labornotes.org strike", "site:counterpunch.org strike", "site:thenation.com strike",
+    "site:wsws.org strike", "site:workers.org protest", "site:peoplesdispatch.org protest",
+    "site:globalvoices.org protest", "site:theintercept.com protest",
+]
+
+KEYWORD_RE_ZH = re.compile(r"罢工|抗议|游行|示威|集会|罢课|停课|讨薪|欠薪|请愿|维权|抵制|封路|停运")
+KEYWORD_RE_EN = re.compile(r"\b(protest\w*|demonstrat\w*|walkout\w*|strik\w*|union\w*|picket\w*|boycott\w*|rally|rallies)\b", re.I)
+NOISE_RE = re.compile(r"\b(airstrike|air strike|strikes? on|military|missile|drone|shelling|killed|troops|war|attack|santa|stocks?|market)\b", re.I)
+
 # Telegram 公开频道（t.me/s/）
 CHANNELS = [
     ("labourstart", "LabourStart", "en"),
@@ -52,7 +84,7 @@ def dt_of(s):
     except Exception:
         return None
 
-def gnews(query, lang, hl, gl, ceid):
+def gnews(query, lang, hl, gl, ceid, tag=None):
     url = "https://news.google.com/rss/search?q=" + urllib.parse.quote(query) + f"&hl={hl}&gl={gl}&ceid={ceid}"
     raw = None
     for attempt in range(3):
@@ -75,8 +107,15 @@ def gnews(query, lang, hl, gl, ceid):
         src_el = item.find("source")
         source = (src_el.text or "").strip() if src_el is not None else "Google News"
         if not title or not link: continue
-        out.append({"title": re.sub(r"\s+", " ", title), "link": link, "source": source,
-                    "published": pub, "lang": lang, "query": query, "src": "google_news", "_dt": dt_of(pub)})
+        if tag:
+            pat = KEYWORD_RE_ZH if lang == "zh" else KEYWORD_RE_EN
+            if not pat.search(title) or NOISE_RE.search(title):
+                continue
+        rec = {"title": re.sub(r"\s+", " ", title), "link": link, "source": source,
+               "published": pub, "lang": lang, "query": query, "src": "google_news", "_dt": dt_of(pub)}
+        if tag:
+            rec["tag"] = tag
+        out.append(rec)
     return out
 
 def strip_tags(h):
@@ -148,6 +187,18 @@ def main():
     for lang, hl, gl, ceid, q in Q_UNION:
         for it in gnews(q, lang, hl, gl, ceid): add(it)
         time.sleep(1.2)
+    for q in Q_OFFICIAL_ZH:
+        for it in gnews(q, "zh", "zh-CN", "CN", "CN:zh-Hans", tag="官媒"): add(it)
+        time.sleep(1.2)
+    for q in Q_OFFICIAL_FOREIGN:
+        for it in gnews(q, "en", "en-US", "US", "US:en", tag="官媒"): add(it)
+        time.sleep(1.2)
+    for q in Q_PROGRESSIVE_ZH:
+        for it in gnews(q, "zh", "zh-CN", "CN", "CN:zh-Hans", tag="进步媒体"): add(it)
+        time.sleep(1.2)
+    for q in Q_PROGRESSIVE_FOREIGN:
+        for it in gnews(q, "en", "en-US", "US", "US:en", tag="进步媒体"): add(it)
+        time.sleep(1.2)
     for it in laborinfocn(): add(it)
     for ch, name, lang in CHANNELS:
         for it in telegram(ch, name, lang): add(it)
@@ -158,9 +209,11 @@ def main():
     arr.sort(key=lambda x: (0 if x.get("lang") == "zh" else 1))
     zh = sorted([x for x in arr if x.get("lang") == "zh"], key=lambda x: x.get("published", ""), reverse=True)
     fo = sorted([x for x in arr if x.get("lang") != "zh"], key=lambda x: x.get("published", ""), reverse=True)
-    arr = (zh + fo)[:160]
+    zh = zh[:220]
+    fo = fo[:120]
+    arr = zh + fo
     doc = {"fetched_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
-           "source": "Google News RSS · 工劳网 RSS · Telegram 公开频道",
+           "source": "Google News RSS（含官媒/进步媒体定向）· 工劳网 RSS · Telegram 公开频道",
            "note": "自动采集的候选报道，未经人工核实；可能重复、失焦或误报，仅供审核线索。",
            "count": len(arr), "zh": len([x for x in arr if x.get("lang") == "zh"]),
            "items": arr}
