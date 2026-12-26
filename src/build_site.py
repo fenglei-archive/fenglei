@@ -916,6 +916,8 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
 EXTRA_CSS = """
 .banner{text-align:center;margin:0 0 8px}
 .banner img{height:76px;max-width:100%;width:auto}
+.wordmark{text-align:center;margin:2px 0 8px}
+.wordmark img{height:56px;width:auto;max-width:56%}
 .mainnav{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 6px;border-bottom:1px solid var(--line);padding-bottom:8px}
 .mainnav a{font-size:13px;color:#4A5A60;text-decoration:none;padding:4px 10px;border-radius:8px}
 .mainnav a.on{background:#182428;color:#fff}
@@ -934,7 +936,7 @@ def nav_html(active):
     return '<nav class="mainnav">' + "".join(
         f'<a href="{u}" class="{"on" if u==active else ""}">{t}</a>' for u,t in NAVMENU) + '</nav>'
 
-BANNER = '<div class="banner"><img src="assets/marx-engels-lenin-stalin-mao.svg" alt="马克思 恩格斯 列宁 斯大林 毛泽东"></div>'
+BANNER = '<div class="banner"><img src="assets/marx-engels-lenin-stalin-mao.svg" alt="马克思 恩格斯 列宁 斯大林 毛泽东"></div><div class="wordmark"><img src="assets/fenglei-mao.png" alt="风雷（毛泽东手迹）"></div>'
 html = html.replace("<header>", "<header>\n  " + BANNER, 1)
 html = html.replace("</header>", "</header>\n" + nav_html("events.html"), 1)
 
