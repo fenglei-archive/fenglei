@@ -1,0 +1,885 @@
+# -*- coding: utf-8 -*-
+import json, collections, html as H, base64, os
+from pathlib import Path
+BASE = Path(__file__).resolve().parent
+ROOT = BASE.parent
+from data import E, THEMES, REGIONS
+from enrich import ENRICH
+from sources import S as SOURCES
+from card_sources import EVENT_SOURCES
+
+REGION_COLORS = {"欧洲":"#2F6DAE","亚洲":"#D9822B","美洲":"#B3425A","非洲":"#3F8F5B",
+                 "大洋洲":"#7B5EA7","中东":"#A07B45","全球":"#2E4A5A"}
+ACTOR_COLORS = {"工人":"#2E4A5A","公民":"#7B5EA7","学生":"#D9822B"}
+SITE_URL = "https://protest-atlas-2026.deed.page/"
+FEEDBACK_EMAIL = "ok20090704@outlook.com"
+from urllib.parse import quote
+VERSION = "v2.0"
+UPDATED = "2026-12-26"
+esc = H.escape
+
+# ---------- 来源匹配度 ----------
+BACKGROUND_PUBS = {"ACLED", "Carnegie Endowment", "IPS"}
+RELATED_PAIRS = {
+    (2, 6), (17, 97), (22, 97), (24, 18), (21, 17), (53, 46), (92, 75),
+    (100, 82), (110, 88), (43, 38), (72, 63), (98, 128), (101, 129),
+    (103, 130), (60, 51), (75, 65),
+}
+def match_type(ev_idx, s_idx):
+    pub = SOURCES[s_idx][2]
+    if any(p in pub for p in BACKGROUND_PUBS):
+        return "背景"
+    if (ev_idx, s_idx) in RELATED_PAIRS:
+        return "相关"
+    return "直接"
+
+# ---------- 事件数据：优先读 data/2026.json，否则回退到 Python 数据模块 ----------
+DATA_JSON = ROOT / "data" / "2026.json"
+if DATA_JSON.exists():
+    events = json.loads(DATA_JSON.read_text(encoding="utf-8"))["events"]
+else:
+    events = []
+    for i, e in enumerate(E):
+        date, scale_text, tier = ENRICH[i]
+        srcs = []
+        for si in EVENT_SOURCES.get(i, []):
+            r, c, pub, title, url, sd, kind = SOURCES[si]
+            srcs.append({"pub": pub, "title": title, "url": url, "date": sd, "kind": kind,
+                         "match": match_type(i, si)})
+        events.append({"id": i, "r": e[0], "c": e[1], "t": e[2], "a": e[3], "th": e[4],
+                       "d": e[5], "date": date, "st": scale_text, "tier": tier, "srcs": srcs})
+
+# ---------- 汇总 ----------
+reg_cnt = collections.Counter(e["r"] for e in events)
+act_cnt = collections.Counter(e["a"] for e in events)
+th_cnt = collections.Counter()
+for e in events:
+    for t in e["th"]:
+        th_cnt[t] += 1
+theme_order = sorted(th_cnt, key=lambda t: -th_cnt[t])
+countries = set()
+for e in events:
+    if e["r"] != "全球":
+        for n in e["c"].split("、"): countries.add(n)
+countries.add("中国澳门")
+rc = {}
+for r in REGIONS:
+    s = set()
+    for e in events:
+        if e["r"] == r:
+            for n in e["c"].split("、"): s.add(n)
+    rc[r] = len(s)
+rc["亚洲"] += 1
+total = len(events)
+tier_rank = {"百人级":1, "千人级":2, "万人级":3, "":0}
+month_cnt = collections.Counter()
+for e in events:
+    if e["date"] and len(e["date"]) >= 7:
+        month_cnt[e["date"][5:7]] += 1
+no_month = total - sum(month_cnt.values())
+
+# ---------- 静态图表 ----------
+def bar_rows(items, maxv, lab_w=86, fmt=None):
+    out = []
+    for lab, n, col in items:
+        out.append(f'<div class="brow"><span class="lab" style="width:{lab_w}px">{esc(lab)}</span>'
+                   f'<div class="track"><div class="fill" style="width:{n/maxv*100:.1f}%;background:{col}"></div></div>'
+                   f'<span class="val">{fmt(n) if fmt else n}</span></div>')
+    return "\n".join(out)
+
+reg_order = sorted(REGIONS, key=lambda r: -reg_cnt[r])
+region_chart = bar_rows([(r, reg_cnt[r], REGION_COLORS[r]) for r in reg_order], max(reg_cnt.values()),
+                        fmt=lambda n, r=None: n)
+# 区域行附国家数：重新生成
+region_chart = "\n".join(
+    f'<div class="brow"><span class="lab">{esc(r)}</span><div class="track">'
+    f'<div class="fill" style="width:{reg_cnt[r]/max(reg_cnt.values())*100:.1f}%;background:{REGION_COLORS[r]}"></div></div>'
+    f'<span class="val">{reg_cnt[r]} 条 · {rc.get(r,0)} 国</span></div>' for r in reg_order)
+theme_chart = bar_rows([(t, th_cnt[t], "#B3425A" if th_cnt[t] >= 20 else "#2E4A5A") for t in theme_order],
+                       max(th_cnt.values()), lab_w=104)
+actor_chart = bar_rows([("工人", act_cnt["工人"], ACTOR_COLORS["工人"]),
+                        ("学生", act_cnt["学生"], ACTOR_COLORS["学生"]),
+                        ("公民 / 混合", act_cnt["公民"], ACTOR_COLORS["公民"])],
+                       max(act_cnt.values()))
+
+# 时间线
+mmax = max(month_cnt.values()) if month_cnt else 1
+tl = []
+for m in range(1, 13):
+    k = f"{m:02d}"; n = month_cnt.get(k, 0)
+    h = max(4, round(n / mmax * 100)) if n else 0
+    tl.append(f'<button class="tlcol" data-month="{m}" title="{m} 月 · {n} 条">'
+              f'<span class="tlnum">{n or ""}</span>'
+              f'<span class="tlbar" style="height:{h}%"></span><span class="tllab">{m}月</span></button>')
+timeline_html = "".join(tl)
+
+# ---------- 世界地图 ----------
+CN2TOPO = {
+    "中国":"China","中国台湾":"Taiwan","乌拉圭":"Uruguay","以色列":"Israel","伊拉克":"Iraq",
+    "克罗地亚":"Croatia","利比亚":"Libya","加拿大":"Canada","南非":"South Africa","卢森堡":"Luxembourg",
+    "印度":"India","印度尼西亚":"Indonesia","叙利亚":"Syria","古巴":"Cuba","哥伦比亚":"Colombia",
+    "土耳其":"Turkey","埃及":"Egypt","塞内加尔":"Senegal","塞尔维亚":"Serbia","塞浦路斯":"Cyprus",
+    "墨西哥":"Mexico","奥地利":"Austria","委内瑞拉":"Venezuela","孟加拉国":"Bangladesh",
+    "尼日利亚":"Nigeria","巴基斯坦":"Pakistan","巴拿马":"Panama","巴西":"Brazil","希腊":"Greece",
+    "德国":"Germany","意大利":"Italy","捷克":"Czechia","日本":"Japan","智利":"Chile",
+    "比利时":"Belgium","法国":"France","波兰":"Poland","澳大利亚":"Australia","爱尔兰":"Ireland",
+    "玻利维亚":"Bolivia","瑞士":"Switzerland","秘鲁":"Peru","突尼斯":"Tunisia","立陶宛":"Lithuania",
+    "罗马尼亚":"Romania","美国":"United States of America","肯尼亚":"Kenya","英国":"United Kingdom",
+    "荷兰":"Netherlands","菲律宾":"Philippines","葡萄牙":"Portugal","西班牙":"Spain",
+    "阿尔巴尼亚":"Albania","阿根廷":"Argentina","韩国":"South Korea",
+    "斯里兰卡":"Sri Lanka","尼泊尔":"Nepal","危地马拉":"Guatemala","多米尼加共和国":"Dominican Rep.",
+    "海地":"Haiti",
+}
+topo2cn = {}
+for cn, tn in CN2TOPO.items():
+    topo2cn.setdefault(tn, cn)
+# 按地图国家统计（多国合并条目在相关国家各计 1 条）
+map_count = collections.Counter()
+for e in events:
+    if e["r"] == "全球": continue
+    for n in e["c"].split("、"):
+        tn = CN2TOPO.get(n)
+        if tn: map_count[tn] += 1
+
+topo = json.loads((BASE / "countries-110m.json").read_text(encoding="utf-8"))
+tr = topo["transform"]; sx, sy = tr["scale"]; tx, ty = tr["translate"]
+arcs = []
+for arc in topo["arcs"]:
+    x = y = 0; pts = []
+    for dx, dy in arc:
+        x += dx; y += dy
+        pts.append((x * sx + tx, y * sy + ty))
+    arcs.append(pts)
+
+W, HH = 1000, 378
+LAT_T, LAT_B = 80.0, -56.0
+def proj(lon, lat):
+    return ((lon + 180) / 360 * W, (LAT_T - lat) / (LAT_T - LAT_B) * HH)
+
+def _ring_pts(ring_idx):
+    pts = []
+    for k in ring_idx:
+        seg = arcs[k] if k >= 0 else list(reversed(arcs[~k]))
+        if pts: seg = seg[1:]
+        pts.extend(seg)
+    return pts
+
+def _unwrap(pts):
+    if not pts: return pts
+    out = [pts[0]]
+    for lon, lat in pts[1:]:
+        plon = out[-1][0]
+        while lon - plon > 180: lon -= 360
+        while lon - plon < -180: lon += 360
+        out.append((lon, lat))
+    return out
+
+def _clip_x(poly, xmin, xmax):
+    def clip(pts, keep, x0):
+        out = []
+        n = len(pts)
+        if n == 0: return out
+        for i in range(n):
+            cur = pts[i]; prev = pts[i - 1]
+            cin = keep(cur); pin = keep(prev)
+            if cin:
+                if not pin:
+                    x1, y1 = prev; x2, y2 = cur
+                    t = (x0 - x1) / (x2 - x1) if x2 != x1 else 0
+                    out.append((x0, y1 + t * (y2 - y1)))
+                out.append(cur)
+            elif pin:
+                x1, y1 = prev; x2, y2 = cur
+                t = (x0 - x1) / (x2 - x1) if x2 != x1 else 0
+                out.append((x0, y1 + t * (y2 - y1)))
+        return out
+    pts = clip(poly, lambda p: p[0] >= xmin, xmin)
+    pts = clip(pts, lambda p: p[0] <= xmax, xmax)
+    return pts
+
+def ring_path(ring_idx):
+    raw = _ring_pts(ring_idx)
+    if len(raw) < 3: return ""
+    pts = _unwrap(raw)
+    out = []
+    # 在日期变更线处切开，避免横贯地图的闭合边
+    for a, b, shift in ((-180, 180, 0), (180, 540, -360), (-540, -180, 360)):
+        cl = _clip_x(pts, a, b)
+        if len(cl) < 3: continue
+        seg = []
+        for j, (lon, lat) in enumerate(cl):
+            x, y = proj(lon + shift, lat)
+            seg.append(("M" if j == 0 else "L") + f"{x:.1f},{y:.1f}")
+        out.append("".join(seg) + "Z")
+    return "".join(out)
+
+def color_for(n):
+    if n == 0: return "#E7DFCE"
+    if n == 1: return "#F2CE97"
+    if n == 2: return "#E9AA60"
+    if n <= 4: return "#D9822B"
+    return "#B3425A"
+
+paths = []
+for g in topo["objects"]["countries"]["geometries"]:
+    nm = g["properties"].get("name")
+    if nm == "Antarctica": continue
+    polys = [g["arcs"]] if g["type"] == "Polygon" else g["arcs"]
+    d = "".join(ring_path(r) for poly in polys for r in poly)
+    if not d: continue
+    n = map_count.get(nm, 0)
+    fill = color_for(n)
+    cn = topo2cn.get(nm, "")
+    extra = ""
+    if n and cn:
+        extra = f' data-cn="{esc(cn)}" class="mcountry"'
+    title = f"{cn or nm} · {n} 条" if n else nm
+    paths.append(f'<path d="{d}" fill="{fill}" stroke="#F7F3EA" stroke-width="0.6"{extra}><title>{esc(title)}</title></path>')
+
+# 小地区/岛国圆点
+dots = [("中国香港", 114.2, 22.3, 1), ("中国澳门", 113.5, 22.2, 1), ("马尔代夫", 73.5, 3.2, 1)]
+for cn, lon, lat, n in dots:
+    x, y = proj(lon, lat)
+    paths.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.6" fill="#B3425A" stroke="#F7F3EA" stroke-width="1.2" '
+                 f'class="mcountry" data-cn="{esc(cn)}"><title>{esc(cn)} · {n} 条</title></circle>')
+map_svg = (f'<svg viewBox="0 0 {W} {HH}" xmlns="http://www.w3.org/2000/svg" role="img" '
+           f'aria-label="2026 年抗议行动地理分布">' + "".join(paths) + "</svg>")
+
+cc = collections.Counter()
+for e in events:
+    if e["r"] == "全球": continue
+    for n in e["c"].split("、"): cc[n] += 1
+country_options = '<option value="">选择国家/地区…</option>' + "".join(
+    f'<option value="{esc(k)}">{esc(k)}（{v}）</option>' for k, v in sorted(cc.items(), key=lambda x: (-x[1], x[0])))
+
+# ---------- 相关事件 ----------
+def related_for(i):
+    e = events[i]
+    cand = []
+    for j, o in enumerate(events):
+        if j == i: continue
+        same = 1 if o["c"] == e["c"] else 0
+        overlap = len(set(e["th"]) & set(o["th"]))
+        same_region = 1 if o["r"] == e["r"] else 0
+        if o["c"] == e["c"] or overlap >= 1:
+            cand.append((same * 3 + overlap * 2 + same_region, j))
+    cand.sort(key=lambda x: -x[0])
+    return [j for _, j in cand[:3]]
+
+# ---------- 卡片 ----------
+def src_links(e):
+    if not e["srcs"]: return ""
+    out = []
+    for s in e["srcs"]:
+        badge = f'<span class="mb m{s["match"]}">{s["match"]}</span>' if s["match"] != "直接" else ""
+        out.append(f'<a href="{esc(s["url"], quote=True)}" target="_blank" rel="noopener">{esc(s["pub"])}·{esc(s["date"])}</a>{badge}')
+    return '<div class="srcs"><span class="srclab">来源</span>' + "".join(out) + "</div>"
+
+def meta_line(e):
+    parts = []
+    if e["date"]:
+        parts.append("日期 " + e["date"])
+    if e["st"]:
+        parts.append("规模 " + e["st"])
+    if not parts:
+        return ""
+    return '<div class="meta">' + " · ".join(esc(p) for p in parts) + "</div>"
+
+cards_html = []
+for i, e in enumerate(events):
+    q = (e["c"] + " " + e["t"] + " " + e["d"] + " " + " ".join(e["th"]) + " " + e["a"] + " " +
+         " ".join(s["pub"] for s in e["srcs"]) + " " + (e["st"] or "") + " " + (e["date"] or "")).lower()
+    tags = "".join(f'<span class="tag" data-th="{esc(t)}">{esc(t)}</span>' for t in e["th"])
+    detail = ""
+    if e["d"]:
+        cls = "detail clamp" if len(e["d"]) > 70 else "detail"
+        more = '<button class="more">展开</button>' if len(e["d"]) > 70 else ""
+        detail = f'<div class="{cls}"><span class="dtext">{esc(e["d"])}</span>{more}</div>'
+    rel = related_for(i)
+    rel_html = ""
+    if rel:
+        links = "".join(f'<a href="#e{j}" data-target="e{j}">{esc(events[j]["t"])}</a>' for j in rel)
+        rel_html = f'<div class="rel"><span class="rellab">相关事件</span>{links}</div>'
+    s_subj = quote(f"2026抗议图谱纠错 · #E{i} {e['t']}")
+    s_body = quote(f"条目编号：E{i}\n标题：{e['t']}\n国家/地区：{e['c']}\n\n问题或补充：\n\n来源链接：\n\n（请保留此模板）")
+    fb_html = f'<div class="cfb"><a href="mailto:{FEEDBACK_EMAIL}?subject={s_subj}&body={s_body}">纠错 / 补充来源</a></div>'
+    cards_html.append(
+        f'<div class="card" id="e{i}" data-r="{esc(e["r"])}" data-a="{esc(e["a"])}" '
+        f'data-th="{esc("|".join(e["th"]))}" data-s="{esc(e["tier"])}" '
+        f'data-m="{esc(e["date"][5:7] if e["date"] and len(e["date"])>=7 else "")}" '
+        f'data-q="{esc(q)}" data-date="{esc(e["date"] or "")}" data-rank="{tier_rank[e["tier"]]}" '
+        f'style="border-left-color:{REGION_COLORS[e["r"]]}">'
+        f'<div class="top"><span class="badge" style="background:{REGION_COLORS[e["r"]]}">{esc(e["r"])}</span>'
+        f'<span class="actor">{esc(e["a"])}主导</span></div>'
+        f'<div class="country">{esc(e["c"])}</div><h3>{esc(e["t"])}</h3>{meta_line(e)}{detail}'
+        f'<div class="tags">{tags}</div>{src_links(e)}{rel_html}{fb_html}</div>')
+cards_html = "\n".join(cards_html)
+
+# ---------- 芯片 ----------
+def chips(group, items, active_first=True):
+    out = []
+    for k, v in enumerate(items):
+        cls = "chip on" if (k == 0 and active_first) else "chip"
+        out.append(f'<button class="{cls}" data-group="{group}" data-v="{esc(v)}" data-i18n="{esc(v)}">{esc(v)}</button>')
+    return "".join(out)
+
+region_chips = chips("region", ["全部"] + REGIONS + ["全球"])
+actor_chips = chips("actor", ["全部", "工人", "学生", "公民"])
+theme_chips = chips("theme", ["全部"] + theme_order)
+scale_chips = chips("scale", ["全部", "万人级", "千人级", "百人级", "未注明"])
+month_opts = '<option value="">全部月份</option>' + "".join(
+    f'<option value="{m}">{m}月</option>' for m in range(1, 13))
+
+# ---------- 分享资源 ----------
+qr_b64 = base64.b64encode((BASE / "qr.png").read_bytes()).decode()
+
+# ---------- 站点数据 ----------
+site_data = {"version": VERSION, "updated": UPDATED, "url": SITE_URL, "events": events}
+data_json = json.dumps(site_data, ensure_ascii=False).replace("</", "<\\/")
+
+# ---------- HTML ----------
+EN = {
+ "2026 全球工人与学生抗议图谱": "2026 Atlas of Worker and Student Protests Worldwide",
+ "截至 2026-12-26 · 据公开报道整理 · 63 个国家/地区 + 6 组跨国联合行动": "As of 2026-12-26 · Compiled from public reporting · 63 countries/regions + 6 global actions",
+ "国家 / 地区": "Countries / regions", "行动条目": "Actions", "工人主导": "Worker-led",
+ "学生主导": "Student-led", "公民 / 混合": "Citizens / mixed",
+ "跨越 6 个大区": "Across 6 macro-regions", "含 6 组跨国行动": "Incl. 6 global actions",
+ "01 / 行动条目 · 按区域": "01 / Actions by region", "02 / 行动者构成": "02 / Actors",
+ "03 / 主要诉求 · 提及该主题的行动条目数": "03 / Main demands (mentions)",
+ "04 / 时间线 · 按月份": "04 / Timeline by month",
+ "05 / 地理分布 · 按国家/地区": "05 / Geographic distribution",
+ "06 / 筛选与全部行动条目": "06 / Filter & all events",
+ "07 / 口径说明": "07 / Method note",
+ "08 / 引用 · 修订 · 反馈": "08 / Cite · Changelog · Feedback",
+ "全部": "All", "欧洲": "Europe", "亚洲": "Asia", "美洲": "Americas", "非洲": "Africa",
+ "大洋洲": "Oceania", "中东": "Middle East", "全球": "Global",
+ "工人": "Workers", "学生": "Students", "公民": "Citizens",
+ "生活成本与燃油": "Cost of living & fuel", "教育与科研": "Education & research",
+ "薪资与劳工权益": "Wages & labour rights", "反战与军费": "Anti-war & military spending",
+ "住房": "Housing", "农业与贸易": "Agriculture & trade", "养老金与社保": "Pensions & social security",
+ "公用事业": "Utilities", "政治与反腐": "Politics & corruption",
+ "食品药品安全": "Food & drug safety", "其他": "Other",
+ "万人级": "10,000+", "千人级": "1,000–9,999", "百人级": "100–999", "未注明": "Not stated",
+ "搜索国家、城市、诉求关键词…": "Search country, city, demand keyword…",
+ "分享 / 二维码": "Share / QR", "下载信息图": "Download infographic",
+ "导出 CSV": "Export CSV", "导出 JSON": "Export JSON", "中文": "中文",
+ "清除筛选": "Clear filters", "展开": "More", "收起": "Less",
+ "来源": "Sources", "相关事件": "Related", "反馈 / 纠错": "Feedback",
+ "默认排序": "Default order", "日期（新→旧）": "Date (newest first)",
+ "规模（大→小）": "Scale (largest first)", "全部月份": "All months",
+ "筛选": "Filters", "区域": "Region", "行动者": "Actor", "诉求主题": "Theme", "规模": "Scale", "月份": "Month", "排序": "Sort",
+ "复制链接": "Copy link", "关闭": "Close",
+ "精确选择国家/地区": "Pick a country/region",
+ "选择国家/地区…": "Choose a country/region…",
+ "双指缩放、拖动平移；放大后点击更准，或用上方下拉框精确筛选。": "Pinch to zoom, drag to pan; zoom in for precise taps, or use the dropdown above.",
+ "放大": "Zoom in", "缩小": "Zoom out", "重置": "Reset",
+ "颜色越深＝该国家/地区条目越多": "Darker = more entries",
+ "小国/地区以圆点表示；多国合并条目在相关国家各计 1 条。": "Small territories are shown as dots; multi-country entries count once in each country.",
+}
+
+def i18n(s):
+    return f' data-i18n="{esc(s)}"'
+
+html = f"""<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2026 全球工人与学生抗议图谱</title>
+<meta name="description" content="2026 年全球工人与学生抗议图谱：148 条行动、63 个国家/地区，可筛选搜索，附 138 条来源。">
+<meta property="og:title" content="2026 全球工人与学生抗议图谱">
+<meta property="og:description" content="148 条行动、63 个国家/地区，可筛选搜索，来源随卡片附上。">
+<meta property="og:image" content="{SITE_URL}og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23182428'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='%23F7F3EA'%3E%E5%9B%BE%3C/text%3E%3C/svg%3E">
+<style>
+:root{{--paper:#F7F3EA;--ink:#182428;--muted:#5E6E74;--line:#E2DACA;--card:#FFFFFF;--blue:#2F6DAE;--red:#B3425A}}
+*{{box-sizing:border-box;-webkit-tap-highlight-color:transparent}}
+html,body{{margin:0;padding:0}}
+body{{background:var(--paper);color:var(--ink);font-family:"Noto Sans CJK SC","Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.55;padding-bottom:60px}}
+.wrap{{max-width:1040px;margin:0 auto;padding:0 14px}}
+header{{padding:24px 0 8px}}
+h1{{font-size:25px;margin:0;letter-spacing:.5px}}
+.sub{{color:var(--muted);font-size:12.5px;margin-top:6px}}
+.toolbar{{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}}
+.btn,.toolbar a,.toolbar button{{font:inherit;font-size:12.5px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 12px;color:var(--ink);cursor:pointer;text-decoration:none}}
+.btn:hover{{border-color:#B9AE97}}
+.kpis{{display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:8px;margin:14px 0 16px}}
+.kpi{{background:var(--card);border-radius:12px;padding:10px 12px}}
+.kpi b{{display:block;font-size:22px;line-height:1.2}}
+.kpi span{{font-size:11px;color:var(--muted)}}
+.kpi small{{display:block;font-size:10px;color:#96A0A4;margin-top:2px}}
+h2{{font-size:15px;margin:24px 0 10px;display:flex;align-items:center;gap:8px}}
+h2::before{{content:"";width:4px;height:16px;border-radius:2px;background:var(--red)}}
+.chart{{background:var(--card);border-radius:14px;padding:12px 14px}}
+.brow{{display:flex;align-items:center;gap:8px;padding:4px 0;font-size:12.5px}}
+.brow .lab{{width:86px;flex:none;color:var(--ink)}}
+.brow .track{{flex:1;height:14px;background:#F1ECE0;border-radius:7px;overflow:hidden}}
+.brow .fill{{height:100%;border-radius:7px}}
+.brow .val{{width:66px;text-align:right;color:var(--muted);font-size:11.5px;flex:none}}
+.two{{display:grid;grid-template-columns:1fr;gap:14px}}
+@media(min-width:760px){{.two{{grid-template-columns:1.25fr .75fr}}}}
+/* timeline */
+.tlwrap{{position:relative;height:150px;display:flex;gap:6px;align-items:flex-end;padding:18px 4px 0}}
+.tlcol{{flex:1;border:0;background:transparent;padding:0;cursor:pointer;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;min-width:0}}
+.tlcol .tlbar{{display:block;width:100%;max-width:36px;background:#D9822B;border-radius:5px 5px 0 0;min-height:0}}
+.tlcol .tlnum{{font-size:10px;color:var(--muted);margin-bottom:2px}}
+.tlcol .tllab{{font-size:10.5px;color:var(--muted);margin-top:4px}}
+.tlcol.on .tlbar{{background:#B3425A}}
+.tlcol.on .tllab{{color:#182428;font-weight:700}}
+.tlnote{{font-size:11px;color:#8A9499;margin-top:8px}}
+/* map */
+.mapwrap{{background:var(--card);border-radius:14px;padding:10px}}
+.mapwrap svg{{width:100%;height:auto;display:block;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}}
+.mapbox{{position:relative}}
+.mapctl{{position:absolute;right:8px;top:8px;display:flex;flex-direction:column;gap:6px;z-index:3}}
+.mbtn{{width:34px;height:34px;border-radius:9px;border:1px solid var(--line);background:#fff;font-size:16px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.12)}}
+.mappick{{display:flex;align-items:center;gap:8px;font-size:12px;color:#5E6E74;margin-top:10px;flex-wrap:wrap}}
+.mappick select{{flex:1;min-width:150px}}
+.mcountry{{cursor:pointer}}
+.mcountry:hover{{opacity:.75}}
+.maplegend{{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:11px;color:var(--muted);padding:6px 4px 0}}
+.lg i{{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-2px}}
+/* filters */
+.sticky{{position:sticky;top:0;z-index:20;background:rgba(247,243,234,.96);backdrop-filter:blur(6px);padding:8px 0 6px;border-bottom:1px solid var(--line);margin-bottom:6px}}
+.search{{width:100%;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:#fff;font-size:14px;outline:none}}
+.frow{{display:flex;align-items:flex-start;gap:8px;margin-top:6px}}
+.flab{{flex:none;width:58px;font-size:11.5px;color:#8A9499;padding-top:5px}}
+.chips{{display:flex;flex-wrap:wrap;gap:5px;flex:1}}
+.chip{{font-size:11.5px;padding:3px 9px;border-radius:20px;background:#EDE7DA;color:#4A5A60;cursor:pointer;border:none;white-space:nowrap}}
+.chip.on{{background:var(--ink);color:#fff}}
+.sel{{font:inherit;font-size:12px;padding:4px 8px;border-radius:9px;border:1px solid var(--line);background:#fff;color:var(--ink)}}
+.count{{font-size:12px;color:var(--muted);margin:8px 2px}}
+.grid{{display:grid;grid-template-columns:1fr;gap:10px}}
+@media(min-width:760px){{.grid{{grid-template-columns:1fr 1fr}}}}
+.card{{background:var(--card);border-radius:14px;padding:12px 14px;border-left:4px solid var(--muted);scroll-margin-top:150px}}
+.card.hide{{display:none}}
+.card.flash{{box-shadow:0 0 0 3px #D9822B}}
+.card .top{{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:11.5px}}
+.badge{{color:#fff;padding:1px 8px;border-radius:10px;font-size:10.5px}}
+.actor{{margin-left:auto;color:var(--muted);font-size:11px}}
+.card h3{{font-size:14.5px;margin:6px 0 4px}}
+.card .country{{font-size:12px;color:var(--muted);margin-bottom:2px}}
+.meta{{font-size:11px;color:#8A9499;margin:0 0 2px}}
+.card .detail{{font-size:12px;color:#546268;margin-top:4px}}
+.detail.clamp .dtext{{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}}
+.more{{margin-left:4px;font-size:11px;color:#8A9499;background:none;border:0;cursor:pointer;padding:0;text-decoration:underline;text-underline-offset:2px}}
+.tags{{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}}
+.tag{{font-size:10.5px;padding:1px 7px;border-radius:8px;background:#F3EDE0;color:#6B5836;border:1px solid #EADFC8;cursor:pointer}}
+.srcs{{margin-top:9px;padding-top:8px;border-top:1px dashed #EDE7DA;font-size:11px;line-height:1.7;color:#8A9499;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}}
+.srclab,.rellab{{color:#96A0A4;flex:none;margin-right:2px}}
+.srcs a{{color:var(--blue);text-decoration:none;border-bottom:1px dotted #9DB9D8}}
+.mb{{font-size:9px;padding:0 4px;border-radius:4px;margin-left:3px;vertical-align:1px}}
+.m相关{{background:#F1E7D2;color:#7A5B22}}
+.m背景{{background:#E5EEF5;color:#2F5F8E}}
+.rel{{margin-top:7px;font-size:11px;color:#8A9499;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}}
+.rel a{{color:#2F6DAE;text-decoration:none;border-bottom:1px dotted #9DB9D8}}
+.cfb{{margin-top:6px;font-size:11px}}
+.cfb a{{color:#96A0A4;text-decoration:none;border-bottom:1px dotted #C3CBCF}}
+.authors{{font-size:12px;color:#4A5A60;line-height:1.9}}
+.authors code{{background:#F3EDE0;padding:2px 6px;border-radius:6px;font-size:11.5px;word-break:break-all}}
+.clog{{font-size:12px;color:#4A5A60;line-height:1.9}}
+.clog b{{color:#182428}}
+dialog#shareDlg{{border:none;border-radius:16px;padding:18px;max-width:min(92vw,320px);text-align:center;box-shadow:0 10px 40px rgba(0,0,0,.25)}}
+dialog#shareDlg img{{width:200px;height:200px}}
+dialog#shareDlg p{{font-size:12px;word-break:break-all;color:#4A5A60}}
+#topBtn{{position:fixed;left:14px;bottom:16px;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:18px;display:none;cursor:pointer;z-index:30;box-shadow:0 2px 8px rgba(0,0,0,.15)}}
+#topBtn.show{{display:block}}
+.enbanner{{display:none;background:#EDE7DA;border-radius:10px;padding:8px 12px;font-size:12px;color:#4A5A60;margin:10px 0}}
+body.en .enbanner{{display:block}}
+footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1{i18n("2026 全球工人与学生抗议图谱")}>2026 全球工人与学生抗议图谱</h1>
+  <div class="sub"><span{i18n("截至 2026-12-26 · 据公开报道整理 · 63 个国家/地区 + 6 组跨国联合行动")}>截至 2026-12-26 · 据公开报道整理 · 63 个国家/地区 + 6 组跨国联合行动</span> · {VERSION} · 更新 {UPDATED}</div>
+  <div class="toolbar">
+    <button class="btn" id="shareBtn">{esc("分享 / 二维码")}</button>
+    <button class="btn" id="enBtn">EN / 中文</button>
+    <a href="atlas.png" target="_blank">{esc("下载信息图")}</a>
+    <button class="btn" id="csvBtn">{esc("导出 CSV")}</button>
+    <button class="btn" id="jsonBtn">{esc("导出 JSON")}</button>
+    <a href="mailto:ok20090704@outlook.com?subject=%E6%8A%97%E8%AE%AE%E5%9B%BE%E8%B0%B1%E7%BA%A0%E9%94%99%E4%B8%8E%E8%A1%A5%E5%85%85&body=%E6%83%B3%E5%8F%8D%E9%A6%88%E7%9A%84%E6%9D%A1%E7%9B%AE%E7%BC%96%E5%8F%B7%EF%BC%88%E5%A6%82E128%EF%BC%89%EF%BC%9A%0A%E9%97%AE%E9%A2%98%E6%88%96%E8%A1%A5%E5%85%85%EF%BC%9A%0A%E6%9D%A5%E6%BA%90%E9%93%BE%E6%8E%A5%EF%BC%9A%0A" id="fbBtn">{esc("反馈 / 纠错")}</a>
+  </div>
+</header>
+<div class="enbanner">Interface in English · Event texts and source titles remain in the original Chinese.</div>
+
+<div class="kpis">
+  <div class="kpi"><b>63</b><span{i18n("国家 / 地区")}>国家 / 地区</span><small{i18n("跨越 6 个大区")}>跨越 6 个大区</small></div>
+  <div class="kpi"><b>148</b><span{i18n("行动条目")}>行动条目</span><small{i18n("含 6 组跨国行动")}>含 6 组跨国行动</small></div>
+  <div class="kpi"><b>{act_cnt["工人"]}</b><span{i18n("工人主导")}>工人主导</span><small>占比 {round(act_cnt["工人"]/total*100)}%</small></div>
+  <div class="kpi"><b>{act_cnt["学生"]}</b><span{i18n("学生主导")}>学生主导</span><small>占比 {round(act_cnt["学生"]/total*100)}%</small></div>
+  <div class="kpi"><b>{act_cnt["公民"]}</b><span{i18n("公民 / 混合")}>公民 / 混合</span><small>占比 {round(act_cnt["公民"]/total*100)}%</small></div>
+</div>
+
+<h2{i18n("01 / 行动条目 · 按区域")}>01 / 行动条目 · 按区域</h2>
+<div class="two">
+  <div class="chart">{region_chart}</div>
+  <div class="chart">{theme_chart}</div>
+</div>
+
+<h2{i18n("02 / 行动者构成")}>02 / 行动者构成</h2>
+<div class="chart">{actor_chart}</div>
+
+<h2{i18n("04 / 时间线 · 按月份")}>04 / 时间线 · 按月份</h2>
+<div class="chart">
+  <div class="tlwrap" id="timeline">{timeline_html}</div>
+  <div class="tlnote">点击月份可筛选列表；未注明月份 {no_month} 条不计入。日期取自报道，月内具体日期见卡片。</div>
+</div>
+
+<h2{i18n("05 / 地理分布 · 按国家/地区")}>05 / 地理分布 · 按国家/地区</h2>
+<div class="mapwrap">
+  <div class="mapbox">
+    <div class="mapctl">
+      <button type="button" class="mbtn" id="zoomIn" title="放大">＋</button>
+      <button type="button" class="mbtn" id="zoomOut" title="缩小">－</button>
+      <button type="button" class="mbtn" id="zoomReset" title="重置">⟲</button>
+    </div>
+    {map_svg}
+  </div>
+  <div class="maplegend"><span>颜色越深＝该国家/地区条目越多</span>
+    <span class="lg"><i style="background:#F2CE97"></i>1</span>
+    <span class="lg"><i style="background:#E9AA60"></i>2</span>
+    <span class="lg"><i style="background:#D9822B"></i>3–4</span>
+    <span class="lg"><i style="background:#B3425A"></i>5+</span>
+    <span>小国/地区以圆点表示；多国合并条目在相关国家各计 1 条。</span></div>
+  <div class="mappick"><label for="countrySel" data-i18n="精确选择国家/地区">精确选择国家/地区</label>
+    <select class="sel" id="countrySel">{country_options}</select></div>
+  <div class="tlnote" data-i18n="双指缩放、拖动平移；放大后点击更准，或用上方下拉框精确筛选。">双指缩放、拖动平移；放大后点击更准，或用上方下拉框精确筛选。</div>
+</div>
+
+<h2{i18n("06 / 筛选与全部行动条目")}>06 / 筛选与全部行动条目</h2>
+<div class="sticky" id="filterbar">
+  <input class="search" id="search" placeholder="搜索国家、城市、诉求关键词…" data-i18n-placeholder="搜索国家、城市、诉求关键词…">
+  <div class="frow"><span class="flab" style="width:auto">{esc("筛选")}</span>
+    <div class="chips" data-group="region">{region_chips}</div></div>
+  <div class="frow"><div class="chips" data-group="actor">{actor_chips}</div></div>
+  <div class="frow"><div class="chips" data-group="theme">{theme_chips}</div></div>
+  <div class="frow"><div class="chips" data-group="scale">{scale_chips}</div></div>
+  <div class="frow">
+    <select class="sel" id="monthSel" style="flex:1">{month_opts}</select>
+    <select class="sel" id="sortSel" style="flex:1">
+      <option value="default">默认排序</option><option value="date">日期（新→旧）</option><option value="scale">规模（大→小）</option>
+    </select>
+    <button class="btn" id="clearBtn">{esc("清除筛选")}</button>
+  </div>
+</div>
+<div class="count" id="count">共 {total} 条</div>
+<div class="grid" id="grid">
+{cards_html}
+</div>
+
+<h2{i18n("07 / 口径说明")}>07 / 口径说明</h2>
+<div class="chart" style="font-size:12px;line-height:1.8;color:#4A5A60">
+  <b>每条报道来源已直接标在对应事件卡片底部</b>（点击发布方可打开原文）；来源分「直接」「相关」「背景」三级。<br>
+  中国（含台港澳）仅收录规模 100 人以上、有公开报道可查证的行动，共 20 条（大陆 10 · 台湾 9 · 香港 1）；澳门 2026 年未检索到百人以上记录（<a href="https://hojemacau.com.mo/wp-content/uploads/2026/05/HM-8-5-26.pdf" target="_blank" rel="noopener" style="color:#2F6DAE">Hoje Macau 关于当年五一无示威的报道</a>）。<br>
+  <b>统计口径</b>：以行动条目为单位，一条多国联合行动计 1 条（含 6 组跨国行动）；国家/地区数 63 个（含中国、中国澳门，澳门 0 条）。日期与规模取自所附来源；未注明者为空白。主题、行动者归类为编表判断，未作独立核验。<br>
+  <span style="font-size:11px;color:#8A9499">来源链接体检（2026-12-26）：138 条中 73 条在本地网络直接可达，22 条被站点反爬拦截（403），其余因网络限制超时/不可达（非必然失效）；1 条 404 已替换为可用来源。</span>
+</div>
+
+<h2{i18n("08 / 引用 · 修订 · 反馈")}>08 / 引用 · 修订 · 反馈</h2>
+<div class="chart">
+  <div class="authors"><b>引用本文</b><br>
+    <code id="citeText">《2026 全球工人与学生抗议图谱》，v2.0，数据截至 2026-12-26，{SITE_URL}</code>
+    <button class="btn" id="copyCite" style="margin-left:6px">复制</button><br>
+    引用具体条目时，请同时引用卡片底部所列原始报道。
+  </div>
+  <div class="clog" style="margin-top:12px"><b>修订日志</b><br>
+    <b>v2.0（2026-12-26）</b>：补全日期与规模字段；新增时间线、世界地图、主题/规模/月份筛选与排序、标签点击筛选、相关事件、分享二维码、CSV/JSON 导出、界面英文；来源匹配度标注；链接体检。<br>
+    <b>v1.3（2026-12-26）</b>：中国（含台港澳）只保留百人以上 20 条，总量 148；来源 138 条内嵌卡片。<br>
+    <b>v1.2 / v1.1</b>：补充中国及台港澳条目与逐条来源。<br>
+    <b>v1.0</b>：原始 128 条全球工人与学生行动清单。
+  </div>
+  <div style="margin-top:10px;font-size:12px;color:#4A5A60"><a href="mailto:ok20090704@outlook.com?subject=%E6%8A%97%E8%AE%AE%E5%9B%BE%E8%B0%B1%E7%BA%A0%E9%94%99%E4%B8%8E%E8%A1%A5%E5%85%85&body=%E6%83%B3%E5%8F%8D%E9%A6%88%E7%9A%84%E6%9D%A1%E7%9B%AE%E7%BC%96%E5%8F%B7%EF%BC%88%E5%A6%82E128%EF%BC%89%EF%BC%9A%0A%E9%97%AE%E9%A2%98%E6%88%96%E8%A1%A5%E5%85%85%EF%BC%9A%0A%E6%9D%A5%E6%BA%90%E9%93%BE%E6%8E%A5%EF%BC%9A%0A" style="color:#2F6DAE">反馈 / 纠错</a>：请在邮件中写明条目编号（如 #E128）、问题与来源链接。反馈邮箱：<b>ok20090704@outlook.com</b>（点击后邮件应用的收件人、主题与模板已预填）。</div>
+</div>
+
+<footer>WORKER &amp; STUDENT PROTEST ATLAS 2026 · {VERSION} · 数据截至 {UPDATED} · 来源 {len(SOURCES)} 条 · {SITE_URL}</footer>
+</div>
+
+<dialog id="shareDlg">
+  <div style="font-weight:700;margin-bottom:8px">分享这个图谱</div>
+  <img src="data:image/png;base64,{qr_b64}" alt="QR code">
+  <p id="shareUrl">{SITE_URL}</p>
+  <button class="btn" id="copyUrl">复制链接</button>
+  <button class="btn" id="closeDlg">关闭</button>
+</dialog>
+
+<button id="topBtn" title="回到顶部">↑</button>
+
+<script id="site-data" type="application/json">{data_json}</script>
+<script>
+(function(){{
+  var DATA = JSON.parse(document.getElementById('site-data').textContent);
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#grid .card'));
+  var grid = document.getElementById('grid');
+  var state = {{region:'全部', actor:'全部', theme:'全部', scale:'全部', month:'', q:''}};
+  var sortMode = 'default';
+  var countEl = document.getElementById('count');
+  var searchEl = document.getElementById('search');
+  var monthSel = document.getElementById('monthSel');
+  var sortSel = document.getElementById('sortSel');
+
+  // 通用 chip 组
+  var groups = document.querySelectorAll('.chips[data-group]');
+  Array.prototype.forEach.call(groups, function(g){{
+    var key = g.getAttribute('data-group');
+    g.addEventListener('click', function(ev){{
+      var b = ev.target.closest('.chip'); if(!b) return;
+      state[key] = b.getAttribute('data-v');
+      Array.prototype.forEach.call(g.querySelectorAll('.chip'), function(c){{ c.classList.toggle('on', c === b); }});
+      apply();
+    }});
+  }});
+
+  // 时间线
+  var tlcols = document.querySelectorAll('#timeline .tlcol');
+  Array.prototype.forEach.call(tlcols, function(c){{
+    c.addEventListener('click', function(){{
+      var m = c.getAttribute('data-month');
+      state.month = (monthSel.value === m) ? '' : m;
+      monthSel.value = state.month;
+      Array.prototype.forEach.call(tlcols, function(x){{ x.classList.toggle('on', x === c && state.month); }});
+      apply();
+      sview(document.getElementById('filterbar'), {{behavior:'smooth'}});
+    }});
+  }});
+  monthSel.addEventListener('change', function(){{
+    state.month = monthSel.value;
+    Array.prototype.forEach.call(tlcols, function(x){{ x.classList.toggle('on', x.getAttribute('data-month') === state.month && state.month); }});
+    apply();
+  }});
+  sortSel.addEventListener('change', function(){{ sortMode = sortSel.value; apply(); }});
+  searchEl.addEventListener('input', function(){{ state.q = (searchEl.value||'').trim().toLowerCase(); apply(); }});
+
+  document.getElementById('clearBtn').addEventListener('click', function(){{
+    state = {{region:'全部', actor:'全部', theme:'全部', scale:'全部', month:'', q:''}};
+    searchEl.value=''; monthSel.value=''; sortSel.value='default'; sortMode='default';
+    if(countrySel) countrySel.value='';
+    Array.prototype.forEach.call(document.querySelectorAll('.chip'), function(c){{
+      c.classList.toggle('on', c.getAttribute('data-v') === '全部');
+    }});
+    Array.prototype.forEach.call(tlcols, function(x){{ x.classList.remove('on'); }});
+    apply();
+  }});
+
+  // 标签点击筛选
+  grid.addEventListener('click', function(ev){{
+    var tag = ev.target.closest('.tag');
+    if(tag){{
+      var t = tag.getAttribute('data-th');
+      state.theme = t;
+      var tc = document.querySelector('.chips[data-group="theme"] .chip[data-v="'+CSS.escape(t)+'"]');
+      if(tc){{
+        Array.prototype.forEach.call(tc.parentNode.querySelectorAll('.chip'), function(c){{ c.classList.toggle('on', c===tc); }});
+      }}
+      apply();
+      sview(document.getElementById('filterbar'), {{behavior:'smooth'}});
+      return;
+    }}
+    var rel = ev.target.closest('.rel a');
+    if(rel){{
+      ev.preventDefault();
+      var target = document.getElementById(rel.getAttribute('data-target'));
+      if(target){{
+        sview(target, {{behavior:'smooth', block:'center'}});
+        target.classList.add('flash');
+        setTimeout(function(){{ target.classList.remove('flash'); }}, 1600);
+        var det = target.querySelector('.detail.clamp'); if(det){{ det.classList.remove('clamp'); }}
+      }}
+      return;
+    }}
+    var more = ev.target.closest('.more');
+    if(more){{
+      var d = more.closest('.detail');
+      d.classList.toggle('clamp');
+      more.textContent = d.classList.contains('clamp') ? '展开' : '收起';
+    }}
+  }});
+
+  // 地图：缩放 / 平移 / 点击筛选
+  var svgEl = document.querySelector('.mapbox svg');
+  if(svgEl){{
+    var M0 = {{x:0, y:0, w:1000, h:378}};
+    var vb = {{x:0, y:0, w:1000, h:378}};
+    var ptrs = new Map();
+    var dragMoved = false;
+    function setVB(){{ svgEl.setAttribute('viewBox', vb.x.toFixed(2)+' '+vb.y.toFixed(2)+' '+vb.w.toFixed(2)+' '+vb.h.toFixed(2)); }}
+    function clampVB(){{
+      vb.w = Math.min(1000, Math.max(120, vb.w));
+      vb.h = vb.w * (M0.h / M0.w);
+      vb.x = Math.min(M0.w - vb.w, Math.max(0, vb.x));
+      vb.y = Math.min(M0.h - vb.h, Math.max(0, vb.y));
+    }}
+    function zoomAt(f, cx, cy){{
+      var nw = vb.w / f;
+      if(nw < 120 || nw > 1000) return;
+      var rx = (cx - vb.x) / vb.w, ry = (cy - vb.y) / vb.h;
+      vb.w = nw; vb.h = nw * (M0.h / M0.w);
+      vb.x = cx - rx * vb.w; vb.y = cy - ry * vb.h;
+      clampVB(); setVB();
+    }}
+    function toSvg(clientX, clientY){{
+      var r = svgEl.getBoundingClientRect();
+      return {{ x: vb.x + (clientX - r.left) / r.width * vb.w, y: vb.y + (clientY - r.top) / r.height * vb.h }};
+    }}
+    svgEl.addEventListener('pointerdown', function(ev){{
+      try{{ svgEl.setPointerCapture(ev.pointerId); }}catch(e){{}}
+      ptrs.set(ev.pointerId, {{x:ev.clientX, y:ev.clientY}});
+      dragMoved = false;
+    }});
+    svgEl.addEventListener('pointermove', function(ev){{
+      if(!ptrs.has(ev.pointerId)) return;
+      var prev = ptrs.get(ev.pointerId);
+      if(ptrs.size === 1){{
+        var r = svgEl.getBoundingClientRect();
+        var dx = (ev.clientX - prev.x) / r.width * vb.w;
+        var dy = (ev.clientY - prev.y) / r.height * vb.h;
+        if(Math.abs(ev.clientX - prev.x) + Math.abs(ev.clientY - prev.y) > 3) dragMoved = true;
+        if(dragMoved){{ vb.x -= dx; vb.y -= dy; clampVB(); setVB(); }}
+      }} else if(ptrs.size === 2){{
+        var ids = Array.from(ptrs.keys());
+        var a = ptrs.get(ids[0]), b = ptrs.get(ids[1]);
+        var d0 = Math.hypot(a.x - b.x, a.y - b.y);
+        var d1 = Math.hypot(ev.clientX - (ev.pointerId===ids[0]?b.x:a.x), ev.clientY - (ev.pointerId===ids[0]?b.y:a.y));
+        if(d0 > 10 && d1 > 10){{
+          var mid = toSvg((ev.clientX + (ev.pointerId===ids[0]?b.x:a.x))/2, (ev.clientY + (ev.pointerId===ids[0]?b.y:a.y))/2);
+          zoomAt(d1/d0, mid.x, mid.y);
+          dragMoved = true;
+        }}
+      }}
+      ptrs.set(ev.pointerId, {{x:ev.clientX, y:ev.clientY}});
+    }});
+    function endPtr(ev){{ ptrs.delete(ev.pointerId); }}
+    svgEl.addEventListener('pointerup', endPtr);
+    svgEl.addEventListener('pointercancel', endPtr);
+    svgEl.addEventListener('wheel', function(ev){{
+      ev.preventDefault();
+      var p = toSvg(ev.clientX, ev.clientY);
+      zoomAt(ev.deltaY < 0 ? 1.25 : 0.8, p.x, p.y);
+    }}, {{passive:false}});
+    svgEl.addEventListener('dblclick', function(ev){{
+      var p = toSvg(ev.clientX, ev.clientY); zoomAt(1.7, p.x, p.y);
+    }});
+    document.getElementById('zoomIn').addEventListener('click', function(){{
+      zoomAt(1.5, vb.x + vb.w/2, vb.y + vb.h/2); }});
+    document.getElementById('zoomOut').addEventListener('click', function(){{
+      zoomAt(0.67, vb.x + vb.w/2, vb.y + vb.h/2); }});
+    document.getElementById('zoomReset').addEventListener('click', function(){{
+      vb = {{x:0, y:0, w:1000, h:378}}; setVB(); }});
+  }}
+  // 点击国家 / 下拉精确选择
+  function pickCountry(cn){{
+    if(!cn) return;
+    searchEl.value = cn; state.q = cn.toLowerCase(); apply();
+    sview(document.getElementById('filterbar'), {{behavior:'smooth'}});
+  }}
+  document.querySelectorAll('.mcountry').forEach(function(el){{
+    el.style.cursor='pointer';
+    el.addEventListener('click', function(){{
+      if(dragMoved) return;
+      pickCountry(el.getAttribute('data-cn'));
+    }});
+  }});
+  var countrySel = document.getElementById('countrySel');
+  countrySel.addEventListener('change', function(){{
+    if(countrySel.value){{ pickCountry(countrySel.value); }} else {{ searchEl.value = ''; state.q = ''; apply(); }}
+  }});
+
+  function sview(el, opt){{ if(el && el.scrollIntoView) el.scrollIntoView(opt); }}
+  function apply(){{
+    var shown = 0;
+    cards.forEach(function(c){{
+      var ok = (state.region==='全部' || c.getAttribute('data-r')===state.region)
+        && (state.actor==='全部' || c.getAttribute('data-a')===state.actor)
+        && (state.theme==='全部' || c.getAttribute('data-th').split('|').indexOf(state.theme)>=0)
+        && (state.scale==='全部' || (state.scale==='未注明' ? !c.getAttribute('data-s') : c.getAttribute('data-s')===state.scale))
+        && (!state.month || c.getAttribute('data-m')===state.month)
+        && (!state.q || c.getAttribute('data-q').indexOf(state.q)>=0);
+      c.classList.toggle('hide', !ok);
+      if(ok) shown++;
+    }});
+    // 排序
+    var arr = cards.slice();
+    if(sortMode === 'date'){{
+      arr.sort(function(a,b){{ return (b.getAttribute('data-date')||'').localeCompare(a.getAttribute('data-date')||''); }});
+    }} else if(sortMode === 'scale'){{
+      arr.sort(function(a,b){{ return (+b.getAttribute('data-rank')) - (+a.getAttribute('data-rank')); }});
+    }} else {{
+      arr.sort(function(a,b){{ return (+a.id.slice(1)) - (+b.id.slice(1)); }});
+    }}
+    arr.forEach(function(c){{ grid.appendChild(c); }});
+    countEl.textContent = '共 ' + shown + ' 条' + (state.region!=='全部'?' · 区域：'+state.region:'')
+      + (state.actor!=='全部'?' · 行动者：'+state.actor:'') + (state.theme!=='全部'?' · 主题：'+state.theme:'');
+  }}
+
+  // 分享
+  var dlg = document.getElementById('shareDlg');
+  document.getElementById('shareBtn').addEventListener('click', function(){{ if(dlg.showModal) dlg.showModal(); }});
+  document.getElementById('closeDlg').addEventListener('click', function(){{ dlg.close(); }});
+  document.getElementById('copyUrl').addEventListener('click', function(){{
+    var u = document.getElementById('shareUrl').textContent;
+    if(navigator.clipboard) navigator.clipboard.writeText(u).then(function(){{ document.getElementById('copyUrl').textContent='已复制'; }});
+  }});
+  document.getElementById('copyCite').addEventListener('click', function(){{
+    var t = document.getElementById('citeText').textContent;
+    if(navigator.clipboard) navigator.clipboard.writeText(t).then(function(){{ document.getElementById('copyCite').textContent='已复制'; }});
+  }});
+
+  // 导出
+  function download(name, text, type){{
+    var blob = new Blob([text], {{type: type + ';charset=utf-8'}});
+    var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name;
+    document.body.appendChild(a); a.click(); a.remove();
+  }}
+  document.getElementById('csvBtn').addEventListener('click', function(){{
+    var head = ['id','region','country','title','actors','themes','detail','date','scale','sources'];
+    var rows = DATA.events.map(function(e){{
+      var cells = [e.id, e.r, e.c, e.t, e.a, e.th.join('/'), e.d, e.date||'', e.st||'', (e.srcs||[]).map(function(s){{return s.pub+' '+s.url;}}).join(' ; ')];
+      return cells.map(function(v){{ var s = String(v==null?'':v).replace(/"/g,'""'); return '"'+s+'"'; }}).join(',');
+    }});
+    download('2026全球工人与学生抗议图谱.csv', '\\ufeff'+head.join(',')+'\\n'+rows.join('\\n'), 'text/csv');
+  }});
+  document.getElementById('jsonBtn').addEventListener('click', function(){{
+    download('2026全球工人与学生抗议图谱.json', JSON.stringify(DATA, null, 2), 'application/json');
+  }});
+
+  // 英文界面
+  var EN = {json.dumps(EN, ensure_ascii=False)};
+  var enOn = false;
+  var orig = new WeakMap();
+  function setLang(on){{
+    enOn = on;
+    document.body.classList.toggle('en', on);
+    document.documentElement.lang = on ? 'en' : 'zh-CN';
+    document.querySelectorAll('[data-i18n]').forEach(function(el){{
+      if(!orig.has(el)) orig.set(el, el.textContent);
+      var k = el.getAttribute('data-i18n');
+      el.textContent = on ? (EN[k] || orig.get(el)) : orig.get(el);
+    }});
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(function(el){{
+      var k = el.getAttribute('data-i18n-placeholder');
+      el.placeholder = on ? (EN[k] || k) : k;
+    }});
+    document.getElementById('enBtn').textContent = on ? '中文' : 'EN / 中文';
+  }}
+  document.getElementById('enBtn').addEventListener('click', function(){{ setLang(!enOn); }});
+
+  // 回到顶部
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){{ topBtn.classList.toggle('show', window.scrollY > 600); }});
+  topBtn.addEventListener('click', function(){{ window.scrollTo({{top:0, behavior:'smooth'}}); }});
+
+  apply();
+}})();
+</script>
+</body>
+</html>
+"""
+
+(ROOT / "data").mkdir(exist_ok=True)
+(ROOT / "index.html").write_text(html, encoding="utf-8")
+(ROOT / "data" / "2026.json").write_text(json.dumps(site_data, ensure_ascii=False, indent=1), encoding="utf-8")
+print("site written", len(html), "events", len(events), "mappaths", len(paths))
