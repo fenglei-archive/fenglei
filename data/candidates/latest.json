@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26 15:33 UTC",
+ "fetched_at": "2026-12-26 15:35 UTC",
  "source": "Google News RSS · 工劳网 RSS · Telegram 公开频道",
  "note": "自动采集的候选报道，未经人工核实；可能重复、失焦或误报，仅供审核线索。",
  "count": 160,
@@ -1034,6 +1034,17 @@
    "status": "待核实"
   },
   {
+   "title": "France: Student protesters demand better learning conditions - DW.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLXd1TFJBVUJwbllIVEdqVGZXMWJ5VHFUX2ZWYU5tajNuMFJYdnRiUDE2QVlDV2ZTOVZhOXNUdU1xR2FRbHVCWThSek1paXROa2Z4UzRDanI2anB3emlDaGdONG1OdnVrVjVPdGxuN3lMZUZiU0RTeEs5RTJvUU5fLWx1SzZhNDVwejRjenRMYWRNcDJSRjlmNU8tcFVxWkx6OWc?oc=5",
+   "source": "DW.com",
+   "published": "Wed, 23 Dec 2026 21:45:46 GMT",
+   "lang": "en",
+   "query": "student protest",
+   "src": "google_news",
+   "id": "c793e280738d",
+   "status": "待核实"
+  },
+  {
    "title": "José Miguel Gaztelu 'Desmond': “La huelga de Bandas se ha convertido casi en una leyenda“ - Bidebieta Irratia",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNm9DZl9KdmNncDdFTGE5MGdzXzg3NV9HN1ZDR3RJOFZVallHTGg0WDhVUWZERWZjaFhhS2lEWDAxcjFjN2NiekdpYjNST2JDMVhBdmpfUUpOOXlpZFpJZHdGZ0RpSjBlRUxfS3gzUjVIT3dYQnR1MUxRQUg2aWVQOGJrbWxELXFVVE5vcUp5RFFoVV9wRS14NEIzSkVleGtSSHZqZ1BEaHlOWjZyTDJ3VFFfSTZlUDdxdlZQdkNFSURQMnM2OXJuQW81QUxYdmlW?oc=5",
    "source": "Bidebieta Irratia",
@@ -1592,17 +1603,6 @@
    "query": "student protest",
    "src": "google_news",
    "id": "98ef0136a56a",
-   "status": "待核实"
-  },
-  {
-   "title": "Inside Wednesday night’s student rally: What we saw and heard - The Korea Herald",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5uRXZNNG10MEx3VVFDdWFaQ1FsV1JQWnhJc2kyNzJTQnNmRU9vZXc5SXMzMl9LUkFpcjVTd2ltbFE2a3ByaElHdGhSU093aU1oOXkya2pBTQ?oc=5",
-   "source": "The Korea Herald",
-   "published": "Thu, 24 Dec 2026 03:35:49 GMT",
-   "lang": "en",
-   "query": "student protest",
-   "src": "google_news",
-   "id": "aea4ffcf9ff1",
    "status": "待核实"
   },
   {
