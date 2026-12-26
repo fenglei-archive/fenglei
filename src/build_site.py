@@ -936,7 +936,7 @@ def nav_html(active):
     return '<nav class="mainnav">' + "".join(
         f'<a href="{u}" class="{"on" if u==active else ""}">{t}</a>' for u,t in NAVMENU) + '</nav>'
 
-BANNER = '<div class="banner"><img src="assets/marx-engels-lenin-stalin-mao.svg" alt="马克思 恩格斯 列宁 斯大林 毛泽东"></div><div class="wordmark"><img src="assets/fenglei-mao.png" alt="风雷（毛泽东手迹）"></div>'
+BANNER = '<div class="banner"><img src="assets/marx-engels-lenin-stalin-mao.svg" alt="马克思 恩格斯 列宁 斯大林 毛泽东"></div><div class="wordmark"><img src="assets/fenglei-mao.png" alt="风雷（毛体）"></div>'
 html = html.replace("<header>", "<header>\n  " + BANNER, 1)
 html = html.replace("</header>", "</header>\n" + nav_html("events.html"), 1)
 
@@ -1036,7 +1036,7 @@ _about_body = f'''<h2>立场声明</h2>
 <div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
 反馈邮箱：<b>ok20090704@outlook.com</b>；请在邮件中写明条目编号（如 E128）、问题与来源链接。
 </div>
-<div class="tlnote">页首五人画像：OwcaGierka，CC0，Wikimedia Commons。毛体“风雷”截自毛泽东《满江红·和郭沫若同志》手迹（Thomas Fisher Rare Book Library，CC BY 2.0，Wikimedia Commons）。</div>
+<div class="tlnote">页首五人画像：OwcaGierka，CC0，Wikimedia Commons。毛体“风雷”使用草檀斋毛泽东字体渲染。</div>
 '''
 
 (ROOT / "data").mkdir(exist_ok=True)
