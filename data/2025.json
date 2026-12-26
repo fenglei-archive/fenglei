@@ -1,0 +1,161 @@
+{
+ "version": "v2.5",
+ "updated": "2026-12-27",
+ "url": "https://fenglei-archive.github.io/protest-atlas/",
+ "years": [
+  "2025"
+ ],
+ "events": [
+  {
+   "id": 0,
+   "r": "亚洲",
+   "c": "尼泊尔",
+   "t": "Z世代抗议",
+   "a": "学生",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "青年抗议社交媒体禁令与腐败，演变为全国性示威。",
+   "date": "2025-09-08",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2025"
+  },
+  {
+   "id": 1,
+   "r": "亚洲",
+   "c": "印度尼西亚",
+   "t": "全国抗议",
+   "a": "学生",
+   "th": [
+    "生活成本与燃油",
+    "政治与反腐"
+   ],
+   "d": "抗议议员高额津贴与生活成本上涨。",
+   "date": "2025-08-25",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2025"
+  },
+  {
+   "id": 2,
+   "r": "中东",
+   "c": "土耳其",
+   "t": "伊斯坦布尔市长被捕抗议",
+   "a": "学生",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "伊斯坦布尔市长被捕引发全国抗议。",
+   "date": "2025-03-19",
+   "st": "数十万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2025"
+  },
+  {
+   "id": 3,
+   "r": "美洲",
+   "c": "美国",
+   "t": "No Kings 抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "反对特朗普政府的全国性抗议。",
+   "date": "2025-06-14",
+   "st": "数百万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2025"
+  },
+  {
+   "id": 4,
+   "r": "欧洲",
+   "c": "法国",
+   "t": "“封锁一切”抗议",
+   "a": "公民",
+   "th": [
+    "生活成本与燃油"
+   ],
+   "d": "抗议紧缩政策的全国性“封锁一切”运动。",
+   "date": "2025-09-10",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2025"
+  },
+  {
+   "id": 5,
+   "r": "亚洲",
+   "c": "菲律宾",
+   "t": "反腐抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "抗议防洪工程腐败丑闻。",
+   "date": "2025-09-21",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2025"
+  }
+ ]
+}
