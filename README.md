@@ -1,25 +1,42 @@
 # 2026 全球工人与学生抗议图谱
 
-静态网站：https://ok20090704-jpg.github.io/protest-atlas/
+静态网站：https://ok20090704-jpg.github.io/protest-atlas/  
+镜像：https://protest-atlas-2026.deed.page/
 
-- 148 条行动、63 个国家/地区、138 条来源（来源随事件卡片附上）
-- 支持按区域、行动者、主题、规模、月份筛选与关键词搜索
-- 含时间线、世界地图（可缩放/平移/下拉选择）、相关事件、CSV/JSON 导出
-- 镜像：https://protest-atlas-2026.deed.page/
+## 结构
 
-## 文件
-- `index.html`：网站（单文件，数据内嵌）
-- `data/2026.json`：结构化数据（148 条事件，含日期、规模、来源）
-- `og.png`、`atlas.png`：社交预览图与信息图
+```
+index.html                生成好的网站（单文件）
+og.png / atlas.png        社交预览图与信息图
+data/2026.json            结构化数据（148 条事件）
+src/build_site.py         构建脚本：读 data/2026.json → 生成 index.html
+src/data.py enrich.py     数据模块（旧版数据源，构建时若 data/2026.json 不存在则回退使用）
+src/countries-110m.json   世界地图基础数据
+src/qr.png                分享二维码
+.github/workflows/build.yml   自动构建工作流
+```
 
-## 更新
-替换 `index.html` 与 `data/2026.json` 后提交到 `main` 分支，GitHub Pages 会自动发布。
+## 自动构建
 
-## 数据来源与口径
-事件依据公开报道整理，未作独立核验；主题与行动者归类为编表判断。
-反馈邮箱：ok20090704@outlook.com
+- 修改 `data/2026.json`（或 `src/` 下文件）并提交到 `main` 分支
+- GitHub Actions 会自动运行 `python src/build_site.py`
+- 生成新的 `index.html` 并自动提交回仓库，GitHub Pages 随即重新发布
+- 也可以在 Actions 页面手动点 **rebuild-site → Run workflow**
+
+本地构建：
+
+```bash
+python3 src/build_site.py
+```
+
+## 数据说明
+
+- 事件依据公开报道整理，未作独立核验；主题与行动者归类为编表判断
+- 每条事件附来源链接与「直接 / 相关 / 背景」匹配度
+- 反馈邮箱：ok20090704@outlook.com
 
 ## 许可
+
 - 页面/代码：MIT
 - 数据：CC BY-SA 4.0
 - 被引用报道的版权归原发布者
