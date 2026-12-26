@@ -1,4 +1,4 @@
-# 风雷 · 全球工人学生斗争与革命文献库
+# 全球工人学生斗争纪事与革命文献库
 
 静态网站：https://ok20090704-jpg.github.io/protest-atlas/  
 镜像：https://protest-atlas-2026.deed.page/
