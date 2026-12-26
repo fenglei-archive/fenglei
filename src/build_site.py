@@ -1127,9 +1127,9 @@ _conf_rows = "".join(
     f'<span style="color:#8A9499">— {esc(v.get("source",""))}</span></li>' for v in _conf_items[:60])
 _flash_body = f'''<h2>快讯 · 待核实</h2>
 <div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
-<p><b>自动采集的候选报道，未经人工核实</b>：可能重复、失焦或误报。中文候选优先展示，外语候选折叠在下方（未翻译）。</p>
+<p><b>自动采集的候选报道，由编者审核后整理</b>：可能重复、失焦或误报。中文候选优先展示，外语候选折叠在下方（未翻译）。</p>
 <p>采集时间：{esc(_cand.get("fetched_at",""))} · 来源：{esc(_cand.get("source",""))} · 共 {_cand.get("count",0)} 条（中文 {len(_zh_items)} / 外语 {len(_fo_items)}）</p>
-<p>审核方式：在 <a href="https://github.com/fenglei-archive/protest-atlas/issues" target="_blank" rel="noopener" style="color:#2F6DAE">GitHub Issue</a> 中评论 <code>确认 &lt;id&gt;</code> 或 <code>驳回 &lt;id&gt;</code>（一行一个）。确认后由人工整理进「斗争纪事」。</p>
+
 </div>
 <h2>中文候选</h2>
 <div class="chart">{("<ol class='plainlist'>" + _zh_rows + "</ol>") if _zh_rows else "<p style='font-size:12.5px;color:#8A9499'>暂无中文候选。</p>"}</div>

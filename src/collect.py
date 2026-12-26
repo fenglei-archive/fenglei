@@ -221,34 +221,5 @@ def main():
     OUT.write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
     print("candidates:", len(arr), "zh:", doc["zh"])
 
-    tok = os.environ.get("GITHUB_TOKEN"); repo = os.environ.get("GITHUB_REPOSITORY")
-    if tok and repo and arr:
-        date = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-        hdr = {"Authorization": "Bearer " + tok, "Accept": "application/vnd.github+json",
-               "User-Agent": "dsh-go-collector", "X-GitHub-Api-Version": "2022-11-28"}
-        title = f"【快讯候选】{date} · {len(arr)} 条待核实"
-        try:
-            r = urllib.request.urlopen(urllib.request.Request(
-                f"https://api.github.com/repos/{repo}/issues?state=open&per_page=50", headers=hdr), timeout=30)
-            existing = json.loads(r.read().decode())
-            if any(title == (i.get("title") or "") for i in existing):
-                print("issue exists"); return
-        except Exception as e:
-            print("issue list err", repr(e)[:80])
-        lines = [f"自动采集时间：{doc['fetched_at']}（中文 {doc['zh']} 条 / 外语 {doc['count']-doc['zh']} 条）", "",
-                 "审核方式：在本 Issue 评论 `确认 <id>` 或 `驳回 <id>`（一行一个，可多条）。", "",
-                 "> 以下为自动采集线索，**未经核实**，可能重复/误报。", ""]
-        for n, it in enumerate(arr[:60], 1):
-            lines.append(f"{n}. [{it['title']}]({it['link']}) — {it['source']} · {it['published']} · `{it['lang']}` · `{it['id']}`")
-        if len(arr) > 60:
-            lines.append(f"\n……其余 {len(arr)-60} 条见 `data/candidates/latest.json`")
-        payload = json.dumps({"title": title, "body": "\n".join(lines)}).encode()
-        try:
-            r = urllib.request.urlopen(urllib.request.Request(
-                f"https://api.github.com/repos/{repo}/issues", data=payload, headers=hdr, method="POST"), timeout=30)
-            print("issue created:", r.status)
-        except Exception as e:
-            print("issue create err", repr(e)[:120])
-
 if __name__ == "__main__":
     main()
