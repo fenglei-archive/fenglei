@@ -149,6 +149,382 @@
     }
    ],
    "y": "2022"
+  },
+  {
+   "id": 5,
+   "r": "欧洲",
+   "c": "法国",
+   "t": "生活成本抗议",
+   "a": "公民",
+   "th": [
+    "生活成本与燃油"
+   ],
+   "d": "抗议通胀与能源价格上涨。",
+   "date": "2022-10-18",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2022"
+  },
+  {
+   "id": 6,
+   "r": "欧洲",
+   "c": "英国",
+   "t": "生活成本抗议",
+   "a": "公民",
+   "th": [
+    "生活成本与燃油"
+   ],
+   "d": "“不够了”运动抗议物价与能源涨价。",
+   "date": "2022-11-05",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2022"
+  },
+  {
+   "id": 7,
+   "r": "欧洲",
+   "c": "德国",
+   "t": "生活成本抗议",
+   "a": "公民",
+   "th": [
+    "生活成本与燃油"
+   ],
+   "d": "抗议通胀与能源危机。",
+   "date": "2022-09-17",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2022"
+  },
+  {
+   "id": 8,
+   "r": "欧洲",
+   "c": "荷兰",
+   "t": "农民抗议",
+   "a": "工人",
+   "th": [
+    "农业与贸易"
+   ],
+   "d": "抗议氮排放政策，农民封锁道路。",
+   "date": "2022-07-15",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2022"
+  },
+  {
+   "id": 9,
+   "r": "美洲",
+   "c": "美国",
+   "t": "反堕胎权抗议",
+   "a": "公民",
+   "th": [
+    "其他"
+   ],
+   "d": "最高法院拟推翻罗诉韦德案引发全国抗议。",
+   "date": "2022-05-03",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2022"
+  },
+  {
+   "id": 10,
+   "r": "美洲",
+   "c": "美国",
+   "t": "铁路工人罢工威胁",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "铁路工人就病假与薪资问题酝酿罢工。",
+   "date": "2022-09-15",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2022"
+  },
+  {
+   "id": 11,
+   "r": "美洲",
+   "c": "巴西",
+   "t": "大选后抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "博索纳罗支持者抗议选举结果，封锁公路。",
+   "date": "2022-10-31",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2022"
+  },
+  {
+   "id": 12,
+   "r": "美洲",
+   "c": "秘鲁",
+   "t": "反政府抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "总统卡斯蒂略被弹劾后爆发抗议。",
+   "date": "2022-12-10",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2022"
+  },
+  {
+   "id": 13,
+   "r": "美洲",
+   "c": "厄瓜多尔",
+   "t": "全国罢工",
+   "a": "工人",
+   "th": [
+    "生活成本与燃油"
+   ],
+   "d": "原住民组织与工会发起全国大罢工。",
+   "date": "2022-06-13",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2022"
+  },
+  {
+   "id": 14,
+   "r": "亚洲",
+   "c": "印度",
+   "t": "Agnipath 抗议",
+   "a": "学生",
+   "th": [
+    "薪资与劳工权益",
+    "政治与反腐"
+   ],
+   "d": "反对军队短期征兵计划，多地爆发抗议。",
+   "date": "2022-06-16",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2022"
+  },
+  {
+   "id": 15,
+   "r": "亚洲",
+   "c": "日本",
+   "t": "安倍国葬抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "反对为安倍晋三举行国葬。",
+   "date": "2022-09-27",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2022"
+  },
+  {
+   "id": 16,
+   "r": "美洲",
+   "c": "阿根廷",
+   "t": "生活成本抗议",
+   "a": "公民",
+   "th": [
+    "生活成本与燃油"
+   ],
+   "d": "抗议通胀与贫困。",
+   "date": "2022-09-30",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2022"
+  },
+  {
+   "id": 17,
+   "r": "亚洲",
+   "c": "泰国",
+   "t": "反政府抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "要求巴育下台、改革君主制。",
+   "date": "2022-08-23",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2022"
+  },
+  {
+   "id": 18,
+   "r": "非洲",
+   "c": "南非",
+   "t": "生活成本抗议",
+   "a": "公民",
+   "th": [
+    "生活成本与燃油"
+   ],
+   "d": "抗议物价上涨与失业。",
+   "date": "2022-06-20",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2022"
+  },
+  {
+   "id": 19,
+   "r": "亚洲",
+   "c": "印度尼西亚",
+   "t": "反新刑法抗议",
+   "a": "学生",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "反对新刑法典中的争议条款。",
+   "date": "2022-12-05",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2022"
   }
  ]
 }

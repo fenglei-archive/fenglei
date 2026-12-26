@@ -140,6 +140,409 @@
     }
    ],
    "y": "2021"
+  },
+  {
+   "id": 4,
+   "r": "美洲",
+   "c": "美国",
+   "t": "反亚裔仇恨抗议",
+   "a": "公民",
+   "th": [
+    "其他"
+   ],
+   "d": "亚特兰大枪击案后全美反亚裔歧视抗议。",
+   "date": "2021-03-27",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2021"
+  },
+  {
+   "id": 5,
+   "r": "欧洲",
+   "c": "法国",
+   "t": "反疫苗通行证抗议",
+   "a": "公民",
+   "th": [
+    "其他"
+   ],
+   "d": "反对疫苗通行证的大规模示威。",
+   "date": "2021-07-31",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2021"
+  },
+  {
+   "id": 6,
+   "r": "欧洲",
+   "c": "意大利",
+   "t": "反疫苗通行证抗议",
+   "a": "公民",
+   "th": [
+    "其他"
+   ],
+   "d": "反对强制疫苗通行证制度。",
+   "date": "2021-10-09",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2021"
+  },
+  {
+   "id": 7,
+   "r": "大洋洲",
+   "c": "澳大利亚",
+   "t": "反封锁抗议",
+   "a": "公民",
+   "th": [
+    "其他"
+   ],
+   "d": "反对疫情封锁政策的游行。",
+   "date": "2021-08-21",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2021"
+  },
+  {
+   "id": 8,
+   "r": "欧洲",
+   "c": "荷兰",
+   "t": "反封锁抗议",
+   "a": "公民",
+   "th": [
+    "其他"
+   ],
+   "d": "反对疫情封锁与宵禁。",
+   "date": "2021-01-23",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2021"
+  },
+  {
+   "id": 9,
+   "r": "欧洲",
+   "c": "波兰",
+   "t": "妇女权利抗议",
+   "a": "公民",
+   "th": [
+    "其他",
+    "政治与反腐"
+   ],
+   "d": "堕胎权裁决后的持续抗议。",
+   "date": "2021-01-28",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2021"
+  },
+  {
+   "id": 10,
+   "r": "中东",
+   "c": "以色列",
+   "t": "反内塔尼亚胡抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "要求总理内塔尼亚胡下台。",
+   "date": "2021-02-06",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2021"
+  },
+  {
+   "id": 11,
+   "r": "中东",
+   "c": "巴勒斯坦",
+   "t": "2021年5月抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "巴以冲突升级期间的大规模抗议。",
+   "date": "2021-05-10",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2021"
+  },
+  {
+   "id": 12,
+   "r": "中东",
+   "c": "伊拉克",
+   "t": "反政府抗议",
+   "a": "公民",
+   "th": [
+    "生活成本与燃油",
+    "政治与反腐"
+   ],
+   "d": "抗议腐败与生计困难。",
+   "date": "2021-05-01",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2021"
+  },
+  {
+   "id": 13,
+   "r": "中东",
+   "c": "伊朗",
+   "t": "胡齐斯坦水危机抗议",
+   "a": "公民",
+   "th": [
+    "生活成本与燃油",
+    "公用事业"
+   ],
+   "d": "抗议缺水与水资源危机。",
+   "date": "2021-07-15",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2021"
+  },
+  {
+   "id": 14,
+   "r": "非洲",
+   "c": "突尼斯",
+   "t": "反政府抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "抗议疫情与经济危机。",
+   "date": "2021-07-25",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2021"
+  },
+  {
+   "id": 15,
+   "r": "非洲",
+   "c": "苏丹",
+   "t": "反军方政变抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "反对军方发动政变。",
+   "date": "2021-10-25",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2021"
+  },
+  {
+   "id": 16,
+   "r": "美洲",
+   "c": "厄瓜多尔",
+   "t": "全国抗议",
+   "a": "公民",
+   "th": [
+    "生活成本与燃油"
+   ],
+   "d": "反对政府经济政策的大罢工。",
+   "date": "2021-06-15",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2021"
+  },
+  {
+   "id": 17,
+   "r": "美洲",
+   "c": "海地",
+   "t": "反政府抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "抗议治安恶化与政府治理。",
+   "date": "2021-01-10",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2021"
+  },
+  {
+   "id": 18,
+   "r": "美洲",
+   "c": "巴西",
+   "t": "反博索纳罗抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "抗议疫情与政府腐败。",
+   "date": "2021-07-03",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2021"
+  },
+  {
+   "id": 19,
+   "r": "美洲",
+   "c": "智利",
+   "t": "生活成本抗议",
+   "a": "公民",
+   "th": [
+    "生活成本与燃油"
+   ],
+   "d": "抗议物价与生活成本上涨。",
+   "date": "2021-10-18",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2021"
   }
  ]
 }

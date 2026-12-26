@@ -123,6 +123,434 @@
     }
    ],
    "y": "2024"
+  },
+  {
+   "id": 4,
+   "r": "美洲",
+   "c": "阿根廷",
+   "t": "反对米莱总罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益",
+    "养老金与社保"
+   ],
+   "d": "反对新总统米莱的紧缩与劳工改革。",
+   "date": "2024-01-24",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2024"
+  },
+  {
+   "id": 5,
+   "r": "欧洲",
+   "c": "德国",
+   "t": "农民抗议",
+   "a": "工人",
+   "th": [
+    "农业与贸易"
+   ],
+   "d": "农民抗议取消农业柴油补贴。",
+   "date": "2024-01-08",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2024"
+  },
+  {
+   "id": 6,
+   "r": "欧洲",
+   "c": "德国",
+   "t": "反极右翼抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "反对德国选择党（AfD）的大规模抗议。",
+   "date": "2024-01-20",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2024"
+  },
+  {
+   "id": 7,
+   "r": "欧洲",
+   "c": "西班牙",
+   "t": "农民抗议",
+   "a": "工人",
+   "th": [
+    "农业与贸易"
+   ],
+   "d": "农民抗议欧盟农业政策与廉价进口。",
+   "date": "2024-02-06",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2024"
+  },
+  {
+   "id": 8,
+   "r": "欧洲",
+   "c": "波兰",
+   "t": "农民抗议",
+   "a": "工人",
+   "th": [
+    "农业与贸易"
+   ],
+   "d": "农民抗议欧盟绿色协议与廉价进口。",
+   "date": "2024-02-09",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2024"
+  },
+  {
+   "id": 9,
+   "r": "亚洲",
+   "c": "印度",
+   "t": "农民拖拉机抗议",
+   "a": "工人",
+   "th": [
+    "农业与贸易"
+   ],
+   "d": "农民向新德里进军要求提高农产品价格。",
+   "date": "2024-02-13",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2024"
+  },
+  {
+   "id": 10,
+   "r": "亚洲",
+   "c": "印度",
+   "t": "医生抗议",
+   "a": "工人",
+   "th": [
+    "其他",
+    "薪资与劳工权益"
+   ],
+   "d": "加尔各答实习女医生遇害引发全国医护抗议。",
+   "date": "2024-08-17",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2024"
+  },
+  {
+   "id": 11,
+   "r": "非洲",
+   "c": "尼日利亚",
+   "t": "反政府抗议",
+   "a": "公民",
+   "th": [
+    "生活成本与燃油"
+   ],
+   "d": "#EndBadGovernance 抗议经济困境。",
+   "date": "2024-08-01",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2024"
+  },
+  {
+   "id": 12,
+   "r": "中东",
+   "c": "以色列",
+   "t": "反政府抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "要求政府下台、提前选举。",
+   "date": "2024-03-31",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2024"
+  },
+  {
+   "id": 13,
+   "r": "美洲",
+   "c": "墨西哥",
+   "t": "司法改革抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "反对政府司法改革方案。",
+   "date": "2024-08-26",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2024"
+  },
+  {
+   "id": 14,
+   "r": "美洲",
+   "c": "美国",
+   "t": "大选后抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "反对特朗普当选的抗议。",
+   "date": "2024-11-09",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2024"
+  },
+  {
+   "id": 15,
+   "r": "亚洲",
+   "c": "韩国",
+   "t": "尹锡悦弹劾抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "反对总统尹锡悦的紧急戒严与弹劾案。",
+   "date": "2024-12-07",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2024"
+  },
+  {
+   "id": 16,
+   "r": "欧洲",
+   "c": "英国",
+   "t": "农民抗议遗产税",
+   "a": "工人",
+   "th": [
+    "农业与贸易"
+   ],
+   "d": "农民抗议农业资产遗产税改革。",
+   "date": "2024-11-19",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2024"
+  },
+  {
+   "id": 17,
+   "r": "欧洲",
+   "c": "法国",
+   "t": "农民抗议",
+   "a": "工人",
+   "th": [
+    "农业与贸易"
+   ],
+   "d": "农民抗议成本上升与政府政策。",
+   "date": "2024-01-29",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2024"
+  },
+  {
+   "id": 18,
+   "r": "美洲",
+   "c": "哥伦比亚",
+   "t": "反政府抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "抗议政府改革与腐败。",
+   "date": "2024-04-21",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2024"
+  },
+  {
+   "id": 19,
+   "r": "美洲",
+   "c": "古巴",
+   "t": "生活成本抗议",
+   "a": "公民",
+   "th": [
+    "生活成本与燃油",
+    "公用事业"
+   ],
+   "d": "抗议停电与食物短缺。",
+   "date": "2024-03-17",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2024"
+  },
+  {
+   "id": 20,
+   "r": "美洲",
+   "c": "委内瑞拉",
+   "t": "大选后抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "总统选举结果争议引发全国抗议。",
+   "date": "2024-07-29",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2024"
   }
  ]
 }

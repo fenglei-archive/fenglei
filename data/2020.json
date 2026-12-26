@@ -172,6 +172,359 @@
     }
    ],
    "y": "2020"
+  },
+  {
+   "id": 5,
+   "r": "欧洲",
+   "c": "波兰",
+   "t": "反堕胎权抗议",
+   "a": "公民",
+   "th": [
+    "其他",
+    "政治与反腐"
+   ],
+   "d": "宪法法庭收紧堕胎法，引发全国性抗议。",
+   "date": "2020-10-22",
+   "st": "数十万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2020"
+  },
+  {
+   "id": 6,
+   "r": "欧洲",
+   "c": "保加利亚",
+   "t": "反腐抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "抗议腐败与寡头政治，要求政府下台。",
+   "date": "2020-07-09",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2020"
+  },
+  {
+   "id": 7,
+   "r": "中东",
+   "c": "以色列",
+   "t": "反内塔尼亚胡抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "抗议总理内塔尼亚胡涉贪腐。",
+   "date": "2020-07-11",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2020"
+  },
+  {
+   "id": 8,
+   "r": "中东",
+   "c": "黎巴嫩",
+   "t": "贝鲁特爆炸后反政府抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "贝鲁特港爆炸后爆发大规模反政府抗议。",
+   "date": "2020-08-08",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2020"
+  },
+  {
+   "id": 9,
+   "r": "欧洲",
+   "c": "塞尔维亚",
+   "t": "反封锁抗议",
+   "a": "公民",
+   "th": [
+    "其他"
+   ],
+   "d": "反对疫情封锁措施的抗议。",
+   "date": "2020-07-07",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2020"
+  },
+  {
+   "id": 10,
+   "r": "欧洲",
+   "c": "俄罗斯",
+   "t": "哈巴罗夫斯克抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "反对逮捕州长富尔加尔的持续抗议。",
+   "date": "2020-07-11",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2020"
+  },
+  {
+   "id": 11,
+   "r": "亚洲",
+   "c": "韩国",
+   "t": "医疗界罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益",
+    "教育与科研"
+   ],
+   "d": "医生反对政府医疗改革方案，集体停诊罢工。",
+   "date": "2020-08-21",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2020"
+  },
+  {
+   "id": 12,
+   "r": "美洲",
+   "c": "巴西",
+   "t": "反博索纳罗抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "抗议总统博索纳罗的疫情应对。",
+   "date": "2020-06-07",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2020"
+  },
+  {
+   "id": 13,
+   "r": "美洲",
+   "c": "墨西哥",
+   "t": "反杀害女性游行",
+   "a": "公民",
+   "th": [
+    "其他"
+   ],
+   "d": "国际妇女节反性别暴力大游行。",
+   "date": "2020-03-08",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2020"
+  },
+  {
+   "id": 14,
+   "r": "美洲",
+   "c": "哥伦比亚",
+   "t": "全国罢工",
+   "a": "公民",
+   "th": [
+    "生活成本与燃油",
+    "政治与反腐"
+   ],
+   "d": "反对政府经济政策的大规模全国罢工。",
+   "date": "2020-11-21",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2020"
+  },
+  {
+   "id": 15,
+   "r": "美洲",
+   "c": "秘鲁",
+   "t": "反临时政府抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "反对国会弹劾总统后的临时政府。",
+   "date": "2020-11-09",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2020"
+  },
+  {
+   "id": 16,
+   "r": "欧洲",
+   "c": "英国",
+   "t": "BLM 抗议",
+   "a": "公民",
+   "th": [
+    "其他"
+   ],
+   "d": "声援美国弗洛伊德抗议的反种族主义集会。",
+   "date": "2020-06-06",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2020"
+  },
+  {
+   "id": 17,
+   "r": "大洋洲",
+   "c": "澳大利亚",
+   "t": "反原住民死亡抗议",
+   "a": "公民",
+   "th": [
+    "其他"
+   ],
+   "d": "声援 BLM 并抗议原住民在押死亡。",
+   "date": "2020-06-06",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2020"
+  },
+  {
+   "id": 18,
+   "r": "欧洲",
+   "c": "法国",
+   "t": "反整体安全法抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "反对《整体安全法》限制拍摄警察。",
+   "date": "2020-11-28",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2020"
   }
  ]
 }

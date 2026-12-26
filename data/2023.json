@@ -162,6 +162,282 @@
     }
    ],
    "y": "2023"
+  },
+  {
+   "id": 5,
+   "r": "欧洲",
+   "c": "英国",
+   "t": "NHS 医护罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "护士等医护人员罢工要求加薪。",
+   "date": "2023-01-06",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2023"
+  },
+  {
+   "id": 6,
+   "r": "欧洲",
+   "c": "英国",
+   "t": "教师罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益",
+    "教育与科研"
+   ],
+   "d": "英国教师就薪资与经费问题罢工。",
+   "date": "2023-02-01",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2023"
+  },
+  {
+   "id": 7,
+   "r": "欧洲",
+   "c": "德国",
+   "t": "交通大罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "铁路与公共交通工会联合罢工。",
+   "date": "2023-03-27",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2023"
+  },
+  {
+   "id": 8,
+   "r": "欧洲",
+   "c": "法国",
+   "t": "抗议警察暴力骚乱",
+   "a": "公民",
+   "th": [
+    "其他"
+   ],
+   "d": "纳赫尔被警察射杀引发全国骚乱。",
+   "date": "2023-06-27",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2023"
+  },
+  {
+   "id": 9,
+   "r": "亚洲",
+   "c": "韩国",
+   "t": "教师抗议",
+   "a": "工人",
+   "th": [
+    "教育与科研"
+   ],
+   "d": "教师集会抗议家长投诉与恶意举报。",
+   "date": "2023-09-04",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2023"
+  },
+  {
+   "id": 10,
+   "r": "美洲",
+   "c": "加拿大",
+   "t": "联邦公务员罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "PSAC 联邦公务员大罢工。",
+   "date": "2023-04-19",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2023"
+  },
+  {
+   "id": 11,
+   "r": "美洲",
+   "c": "美国",
+   "t": "汽车工人罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "UAW 发起针对三大车企的大罢工。",
+   "date": "2023-09-15",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2023"
+  },
+  {
+   "id": 12,
+   "r": "亚洲",
+   "c": "巴基斯坦",
+   "t": "反政府抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "前总理伊姆兰·汗被捕后爆发抗议。",
+   "date": "2023-05-09",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2023"
+  },
+  {
+   "id": 13,
+   "r": "亚洲",
+   "c": "泰国",
+   "t": "选举抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "选举后抗议选举委员会与军方干预。",
+   "date": "2023-07-13",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2023"
+  },
+  {
+   "id": 14,
+   "r": "亚洲",
+   "c": "孟加拉国",
+   "t": "服装工人抗议",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "服装工人要求提高最低工资。",
+   "date": "2023-10-28",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2023"
+  },
+  {
+   "id": 15,
+   "r": "美洲",
+   "c": "美国",
+   "t": "反枪支抗议",
+   "a": "公民",
+   "th": [
+    "其他"
+   ],
+   "d": "纳什维尔校园枪击案后民众抗议枪支暴力。",
+   "date": "2023-03-27",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2023"
   }
  ]
 }

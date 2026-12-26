@@ -156,6 +156,307 @@
     }
    ],
    "y": "2025"
+  },
+  {
+   "id": 6,
+   "r": "美洲",
+   "c": "美国",
+   "t": "“Hands Off”抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "反对特朗普政府与马斯克的大规模抗议。",
+   "date": "2025-04-05",
+   "st": "数十万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2025"
+  },
+  {
+   "id": 7,
+   "r": "美洲",
+   "c": "美国",
+   "t": "洛杉矶移民抗议",
+   "a": "公民",
+   "th": [
+    "其他"
+   ],
+   "d": "反对联邦移民执法行动的抗议。",
+   "date": "2025-06-06",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2025"
+  },
+  {
+   "id": 8,
+   "r": "中东",
+   "c": "以色列",
+   "t": "反政府抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "反对政府与司法改革的抗议。",
+   "date": "2025-03-22",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2025"
+  },
+  {
+   "id": 9,
+   "r": "欧洲",
+   "c": "塞尔维亚",
+   "t": "学生抗议",
+   "a": "学生",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "诺维萨德火车站事故后爆发的学生抗议。",
+   "date": "2025-03-15",
+   "st": "数十万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2025"
+  },
+  {
+   "id": 10,
+   "r": "欧洲",
+   "c": "格鲁吉亚",
+   "t": "反政府抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "抗议执政党与俄罗斯走近。",
+   "date": "2025-03-08",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2025"
+  },
+  {
+   "id": 11,
+   "r": "欧洲",
+   "c": "匈牙利",
+   "t": "反政府抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "反对欧尔班政府。",
+   "date": "2025-03-15",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2025"
+  },
+  {
+   "id": 12,
+   "r": "非洲",
+   "c": "摩洛哥",
+   "t": "Z世代抗议",
+   "a": "学生",
+   "th": [
+    "生活成本与燃油",
+    "教育与科研"
+   ],
+   "d": "青年抗议医疗与教育经费不足。",
+   "date": "2025-09-27",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2025"
+  },
+  {
+   "id": 13,
+   "r": "美洲",
+   "c": "秘鲁",
+   "t": "反政府抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "反对总统与国会的抗议。",
+   "date": "2025-10-10",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2025"
+  },
+  {
+   "id": 14,
+   "r": "大洋洲",
+   "c": "新西兰",
+   "t": "毛利权利抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "反对政府削减毛利权益的抗议。",
+   "date": "2025-09-05",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2025"
+  },
+  {
+   "id": 15,
+   "r": "欧洲",
+   "c": "德国",
+   "t": "反极右翼抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "反对德国选择党（AfD）的抗议。",
+   "date": "2025-02-15",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2025"
+  },
+  {
+   "id": 16,
+   "r": "美洲",
+   "c": "阿根廷",
+   "t": "退休者与工会抗议",
+   "a": "公民",
+   "th": [
+    "养老金与社保"
+   ],
+   "d": "退休者与工会每周抗议养老金削减。",
+   "date": "2025-03-12",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2025"
+  },
+  {
+   "id": 17,
+   "r": "美洲",
+   "c": "美国",
+   "t": "No Kings 抗议（10月）",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "第二轮“No Kings”全国性抗议。",
+   "date": "2025-10-18",
+   "st": "数百万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2025"
   }
  ]
 }
