@@ -15,7 +15,7 @@ SITE_URL = "https://ok20090704-jpg.github.io/protest-atlas/"
 MIRROR_URL = "https://protest-atlas-2026.deed.page/"
 FEEDBACK_EMAIL = "ok20090704@outlook.com"
 from urllib.parse import quote
-VERSION = "v2.1"
+VERSION = "v2.2"
 UPDATED = "2026-12-26"
 esc = H.escape
 
@@ -530,6 +530,11 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
 </header>
 <div class="enbanner">Interface in English · Event texts and source titles remain in the original Chinese.</div>
 
+<div class="chart" style="margin:6px 0 14px;font-size:12.5px;line-height:1.8">
+  <b>立场声明</b><br>
+  本网站以马克思列宁主义为立场，用阶级分析的视角记录全球工人、学生与民众的斗争，关注雇佣劳动与资本的对立、教育与社会权利、反战与民族解放。事实条目只写可核验的公开报道并逐条附来源；立场性判断与评论另设栏目，不与事实混写。
+</div>
+
 <div class="kpis">
   <div class="kpi"><b>63</b><span{i18n("国家 / 地区")}>国家 / 地区</span><small{i18n("跨越 6 个大区")}>跨越 6 个大区</small></div>
   <div class="kpi"><b>148</b><span{i18n("事件记录")}>事件记录</span><small{i18n("含 6 组跨国行动")}>含 6 组跨国行动</small></div>
@@ -612,6 +617,7 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
     引用具体条目时，请同时引用卡片底部所列原始报道。
   </div>
   <div class="clog" style="margin-top:12px"><b>修订日志</b><br>
+    <b>v2.2（2026-12-26）</b>：站名去掉“2026”限定；副标题覆盖年份；章节编号修复为 01–07 并补图题；术语“行动条目”改为“事件记录”；主域名切到 GitHub Pages、deed.page 作镜像；新增立场声明。<br>
     <b>v2.1（2026-12-26）</b>：新增年份筛选；构建改为读取 data/*.json（支持多年份合并），时间线改为“年-月”；筛选区各项加标签（区域/行动者/主题/规模/年份）。<br>
     <b>v2.0（2026-12-26）</b>：补全日期与规模字段；新增时间线、世界地图、主题/规模/月份筛选与排序、标签点击筛选、相关事件、分享二维码、CSV/JSON 导出、界面英文；来源匹配度标注；链接体检。<br>
     <b>v1.3（2026-12-26）</b>：中国（含台港澳）只保留百人以上 20 条，总量 148；来源 138 条内嵌卡片。<br>
