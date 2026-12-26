@@ -1,0 +1,135 @@
+{
+ "version": "v2.5",
+ "updated": "2026-12-27",
+ "url": "https://fenglei-archive.github.io/protest-atlas/",
+ "years": [
+  "2024"
+ ],
+ "events": [
+  {
+   "id": 0,
+   "r": "亚洲",
+   "c": "孟加拉国",
+   "t": "配额改革运动",
+   "a": "学生",
+   "th": [
+    "政治与反腐",
+    "教育与科研"
+   ],
+   "d": "学生抗议公务员招聘配额制度，运动演变为全国性抗议。",
+   "date": "2024-06-05",
+   "st": "数十万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "维基百科",
+     "title": "2024 Bangladesh quota reform movement",
+     "url": "https://en.wikipedia.org/wiki/2024_Bangladesh_quota_reform_movement",
+     "date": "2024",
+     "kind": "百科",
+     "match": "背景"
+    },
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2024",
+   "media": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/3.Bangladesh_quota_reform_movement_2024.jpg?width=900",
+     "caption": "孟加拉国配额改革运动（2024年7月）",
+     "credit": "Rayhan9d / Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "r": "非洲",
+   "c": "肯尼亚",
+   "t": "反对财税法抗议",
+   "a": "公民",
+   "th": [
+    "生活成本与燃油"
+   ],
+   "d": "反对财政法案的抗议，警方与抗议者冲突。",
+   "date": "2024-06-18",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2024"
+  },
+  {
+   "id": 2,
+   "r": "美洲",
+   "c": "美国",
+   "t": "大学校园加沙抗议",
+   "a": "学生",
+   "th": [
+    "反战与军费"
+   ],
+   "d": "美国多所大学学生搭帐篷抗议加沙战争。",
+   "date": "2024-04-17",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "维基百科",
+     "title": "2024 pro-Palestinian protests on university campuses",
+     "url": "https://en.wikipedia.org/wiki/2024_pro-Palestinian_protests_on_university_campuses",
+     "date": "2024",
+     "kind": "百科",
+     "match": "背景"
+    },
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2024"
+  },
+  {
+   "id": 3,
+   "r": "亚洲",
+   "c": "韩国",
+   "t": "医生罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益",
+    "教育与科研"
+   ],
+   "d": "实习与住院医生抗议医学生扩招，持续离职罢工。",
+   "date": "2024-02-20",
+   "st": "数万人",
+   "tier": "万人级",
+   "srcs": [
+    {
+     "pub": "Carnegie Endowment",
+     "title": "Global Protest Tracker",
+     "url": "https://carnegieendowment.org/features/global-protest-tracker",
+     "date": "2026-09-09",
+     "kind": "智库",
+     "match": "背景"
+    }
+   ],
+   "y": "2024"
+  }
+ ]
+}
