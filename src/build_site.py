@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-import json, collections, html as H, base64, os
+import json, collections, html as H, base64, os, re
 from pathlib import Path
 BASE = Path(__file__).resolve().parent
 ROOT = BASE.parent
@@ -912,8 +912,136 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
 </html>
 """
 
+# ================= 多页面站点：公共头图 + 导航 + 其余页面 =================
+EXTRA_CSS = """
+.banner{text-align:center;margin:0 0 8px}
+.banner img{height:76px;max-width:100%;width:auto}
+.mainnav{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 6px;border-bottom:1px solid var(--line);padding-bottom:8px}
+.mainnav a{font-size:13px;color:#4A5A60;text-decoration:none;padding:4px 10px;border-radius:8px}
+.mainnav a.on{background:#182428;color:#fff}
+.entry-grid{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:760px){.entry-grid{grid-template-columns:1fr 1fr}}
+.entry{display:block;background:#fff;border-radius:14px;padding:14px;text-decoration:none;color:inherit;border-left:4px solid #B3425A}
+.entry b{font-size:15px;color:#182428}
+.entry span{display:block;font-size:12px;color:#5E6E74;margin-top:4px}
+.plainlist{font-size:13px;line-height:1.9;color:#4A5A60;padding-left:18px}
+.plainlist a{color:#2F6DAE}
+"""
+html = html.replace("</style>", EXTRA_CSS + "\n</style>", 1)
+
+NAVMENU = [("index.html","首页"),("events.html","斗争纪事"),("songs.html","红色歌曲"),("library.html","经典文献"),("about.html","关于")]
+def nav_html(active):
+    return '<nav class="mainnav">' + "".join(
+        f'<a href="{u}" class="{"on" if u==active else ""}">{t}</a>' for u,t in NAVMENU) + '</nav>'
+
+BANNER = '<div class="banner"><img src="assets/marx-engels-lenin-stalin-mao.svg" alt="马克思 恩格斯 列宁 斯大林 毛泽东"></div>'
+html = html.replace("<header>", "<header>\n  " + BANNER, 1)
+html = html.replace("</header>", "</header>\n" + nav_html("events.html"), 1)
+
+_name = "全球工人学生斗争纪事与革命文献库"
+_css = re.search(r"<style>(.*?)</style>", html, re.S).group(1)
+
+def _page(title, active, body):
+    return f"""<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{title}</title>
+<style>{_css}</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  {BANNER}
+  <h1>{_name}</h1>
+  <div class="sub">覆盖 {year_label} 年 · 据公开报道整理 · {len(countries)} 个国家/地区 + {reg_cnt["全球"]} 组跨国联合行动 · {VERSION} · 更新 {UPDATED}</div>
+</header>
+{nav_html(active)}
+{body}
+<footer>WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · {VERSION} · 数据截至 {UPDATED} · {SITE_URL}</footer>
+</div>
+<button id="topBtn" title="回到顶部">↑</button>
+<script>(function(){{var b=document.getElementById('topBtn');window.addEventListener('scroll',function(){{b.classList.toggle('show',window.scrollY>600);}});b.addEventListener('click',function(){{window.scrollTo({{top:0,behavior:'smooth'}});}});}})();</script>
+</body>
+</html>"""
+
+_latest = sorted([e for e in events if e.get("date")], key=lambda e: e["date"], reverse=True)[:6]
+_latest_html = "".join(
+    f'<li><a href="events.html#e{e["id"]}">{esc(e["t"])}</a> <span style="color:#8A9499">· {esc(e["date"] or "")} · {esc(e["c"])}</span></li>'
+    for e in _latest)
+
+_index_body = f'''<div class="chart" style="margin:6px 0 14px;font-size:12.5px;line-height:1.8">
+  <b>立场声明</b><br>
+  本网站以马克思列宁主义为立场，用阶级分析的视角记录全球工人、学生与民众的斗争，关注雇佣劳动与资本的对立、教育与社会权利、反战与民族解放。事实条目只写可核验的公开报道并逐条附来源；立场性判断与评论另设栏目，不与事实混写。
+</div>
+<div class="kpis">
+  <div class="kpi"><b>{len(events)}</b><span>事件记录</span><small>覆盖 {year_label} 年</small></div>
+  <div class="kpi"><b>{len(countries)}</b><span>国家 / 地区</span><small>跨越 6 个大区</small></div>
+  <div class="kpi"><b>{len(SOURCES)}</b><span>来源</span><small>直接 / 相关 / 背景</small></div>
+  <div class="kpi"><b>{len(years)}</b><span>收录年份</span><small>{year_label}</small></div>
+</div>
+<h2>栏目</h2>
+<div class="entry-grid">
+  <a class="entry" href="events.html"><b>斗争纪事</b><span>事件记录 · 世界地图 · 时间线 · 按区域/年份/主题筛选</span></a>
+  <a class="entry" href="songs.html"><b>红色歌曲</b><span>各国工人运动与革命歌曲（筹备中）</span></a>
+  <a class="entry" href="library.html"><b>经典文献</b><span>马列毛主义经典著作与理论导读（筹备中）</span></a>
+  <a class="entry" href="about.html"><b>关于本站</b><span>立场声明 · 口径说明 · 引用格式 · 修订日志 · 反馈</span></a>
+</div>
+<h2>最新记录</h2>
+<div class="chart"><ol class="plainlist">{_latest_html}</ol></div>
+'''
+
+_songs_body = '''<h2>红色歌曲</h2>
+<div class="chart" style="font-size:13px;line-height:1.9;color:#4A5A60">
+<p>栏目筹备中：按国家整理工人运动与革命歌曲，计划包含歌词、创作背景、音频/视频链接。</p>
+<p>首期拟收录：《国际歌》《团结就是力量》《华沙曲》《我们走在大路上》等（以核对后的版本为准）。</p>
+<p>欢迎投稿：<a href="mailto:ok20090704@outlook.com" style="color:#2F6DAE">ok20090704@outlook.com</a></p>
+</div>'''
+
+_library_body = '''<h2>经典文献</h2>
+<div class="chart" style="font-size:13px;line-height:1.9;color:#4A5A60">
+<p>栏目筹备中：收录马克思列宁主义、毛泽东思想经典著作的全文链接、导读与专题分类。</p>
+<p>首批拟收录：《共产党宣言》《工资、价格和利润》《帝国主义是资本主义的最高阶段》《国家与革命》《实践论》《矛盾论》《新民主主义论》。</p>
+<p>可先访问 <a href="https://www.marxists.org/chinese/" target="_blank" rel="noopener" style="color:#2F6DAE">中文马克思主义文库</a> 阅读原文。</p>
+</div>'''
+
+_about_body = f'''<h2>立场声明</h2>
+<div class="chart" style="font-size:13px;line-height:1.9;color:#4A5A60">
+本网站以马克思列宁主义为立场，用阶级分析的视角记录全球工人、学生与民众的斗争，关注雇佣劳动与资本的对立、教育与社会权利、反战与民族解放。事实条目只写可核验的公开报道并逐条附来源；立场性判断与评论另设栏目，不与事实混写。
+</div>
+<h2>口径说明</h2>
+<div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
+以事件记录为单位，一条多国联合行动计 1 条（含 {reg_cnt["全球"]} 组跨国行动）；国家/地区数 {len(countries)} 个（含中国、中国台湾、中国香港、中国澳门，澳门 0 条）。
+日期与规模取自所附来源，未注明者为空白；主题、行动者归类为编表判断，未作独立核验。中国（含台港澳）仅收录规模 100 人以上、有公开报道可查证的行动。
+</div>
+<h2>引用</h2>
+<div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
+<code>《{_name}》，{VERSION}，数据截至 {UPDATED}，{SITE_URL}</code><br>
+引用具体条目时，请同时引用事件卡片底部所列原始报道。
+</div>
+<h2>修订日志</h2>
+<div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
+<b>v2.4</b>：网站定名“{_name}”。<br>
+<b>v2.3</b>：更名为“风雷 · 全球工人学生斗争与革命文献库”。<br>
+<b>v2.2</b>：站名去掉年份限定；章节编号修复；术语“行动条目”改为“事件记录”；主域名切到 GitHub Pages；新增立场声明。<br>
+<b>v2.1</b>：年份筛选；多年份数据合并（data/*.json）；时间线改为“年-月”。<br>
+<b>v2.0</b>：日期与规模字段；地图、时间线、主题/规模/月份筛选；相关事件、分享二维码、CSV/JSON 导出、英文界面。<br>
+<b>v1.x</b>：中国及台港澳条目、逐条来源。
+</div>
+<h2>反馈</h2>
+<div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
+反馈邮箱：<b>ok20090704@outlook.com</b>；请在邮件中写明条目编号（如 E128）、问题与来源链接。
+</div>
+<div class="tlnote">页首五人画像：OwcaGierka，CC0，Wikimedia Commons。</div>
+'''
+
 (ROOT / "data").mkdir(exist_ok=True)
-(ROOT / "index.html").write_text(html, encoding="utf-8")
+(ROOT / "events.html").write_text(html, encoding="utf-8")
+(ROOT / "index.html").write_text(_page(_name + " · 首页", "index.html", _index_body), encoding="utf-8")
+(ROOT / "songs.html").write_text(_page("红色歌曲 · " + _name, "songs.html", _songs_body), encoding="utf-8")
+(ROOT / "library.html").write_text(_page("经典文献 · " + _name, "library.html", _library_body), encoding="utf-8")
+(ROOT / "about.html").write_text(_page("关于 · " + _name, "about.html", _about_body), encoding="utf-8")
 if len(data_files) == 1 and data_files[0].name == "2026.json":
     data_files[0].write_text(json.dumps(site_data, ensure_ascii=False, indent=1), encoding="utf-8")
-print("site written", len(html), "events", len(events), "mappaths", len(paths))
+print("site written", len(html), "events", len(events), "pages: index/events/songs/library/about")

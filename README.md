@@ -6,7 +6,12 @@
 ## 结构
 
 ```
-index.html                生成好的网站（单文件）
+index.html                首页（栏目入口 + 最新记录）
+events.html               斗争纪事（筛选、地图、时间线、事件卡片）
+songs.html                红色歌曲（筹备中）
+library.html              经典文献（筹备中）
+about.html                立场声明 / 口径 / 引用 / 修订
+assets/                   页首画像等静态资源
 og.png / atlas.png        社交预览图与信息图
 data/2026.json            结构化数据（148 条事件）
 src/build_site.py         构建脚本：读 data/2026.json → 生成 index.html
