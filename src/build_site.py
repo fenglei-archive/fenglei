@@ -1100,7 +1100,12 @@ _n_books = _data_count("library.json", "books")
 _n_pdfs = _data_count("pdfs.json", "pdfs")
 _n_pnews = _data_count("parties.json", "news")
 _n_parties = _data_count("parties.json", "parties")
-_index_body = f'''<div class="chart" style="margin:6px 0 14px;font-size:12.5px;line-height:1.8">
+_release_banner = ('<div style="margin:8px 0 12px;padding:12px 10px;text-align:center;border-radius:12px;'
+                   'background:#FFF3E0;border:1px solid #E8C48A;color:#B3261E;font-weight:800;font-size:15px;line-height:1.6">'
+                   '🎉 庆祝 v4.0 正式发行 · 全球工人学生斗争纪事与革命文献库 🎉<br>'
+                   '<span style="font-size:12px;font-weight:500;color:#8A6A3A">275 条事件 · 43 首歌曲 · 59 部文献 · 10 份 PDF · 7 个语种《国际歌》</span>'
+                   '</div>')
+_index_body = f'''{_release_banner}<div class="chart" style="margin:6px 0 14px;font-size:12.5px;line-height:1.8">
   <b>立场声明</b><br>
   本网站以马克思列宁主义为立场，用阶级分析的视角记录全球工人、学生与民众的斗争，关注雇佣劳动与资本的对立、教育与社会权利、反战与民族解放。事实条目只写可核验的公开报道并逐条附来源；立场性判断与评论另设栏目，不与事实混写。
 </div>
