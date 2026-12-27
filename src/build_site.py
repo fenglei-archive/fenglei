@@ -1135,10 +1135,24 @@ for _p in _pplist:
     _link = f' <a href="{esc(_site, quote=True)}" target="_blank" rel="noopener" style="color:#2F6DAE;font-size:11px">官网</a>' if _site else ""
     _pp_html += (f'<div style="break-inside:avoid;margin:3px 0"><b style="font-size:13px">{esc(_p.get("name",""))}</b> '
                  f'<span style="color:#8A9499;font-size:11px">{esc(_p.get("abbr",""))} · {esc(_p.get("country",""))}</span>{_link}</div>')
+_pc_items = []
+_pc_path = ROOT / "data" / "parties_candidates.json"
+if _pc_path.exists():
+    try:
+        _pc_items = sorted(json.loads(_pc_path.read_text(encoding="utf-8")).get("items", []),
+                           key=lambda x: x.get("published", ""), reverse=True)[:40]
+    except Exception:
+        _pc_items = []
+_pc_html = "".join(
+    f'<div style="margin:4px 0;font-size:12px;line-height:1.6"><a href="{esc(c.get("link",""), quote=True)}" target="_blank" rel="noopener" style="color:#2F6DAE;text-decoration:none">{esc(c.get("title",""))}</a> '
+    f'<span style="color:#8A9499">— {esc(c.get("source",""))} · {esc(c.get("published",""))}</span></div>'
+    for c in _pc_items)
 _parties_body = f'''<h2>国际共运</h2>
 <div class="chart" style="font-size:13px;line-height:1.9;color:#4A5A60">
 <p>{esc(_parties_doc.get("intro",""))}</p>
 </div>
+<h2>待核实动态（自动采集）</h2>
+<div class="chart" style="font-size:12px;line-height:1.7;color:#4A5A60">{_pc_html or "<p style='color:#8A9499'>暂无候选，等待采集。</p>"}</div>
 <h2>最新动态</h2>
 {_pnews_html or "<div class='chart'>暂无内容。</div>"}
 <h2>各国共产党与工人党（部分）</h2>
