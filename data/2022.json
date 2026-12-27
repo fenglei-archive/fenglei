@@ -117,7 +117,7 @@
      "pub": "news.bjd.com.cn",
      "title": "2022年1月发生全国骚乱,哈萨克斯坦:组织者含国家部门高层官员 北京日报网",
      "url": "https://news.bjd.com.cn/2023/01/05/10289681.shtml",
-     "date": "2022-01-02",
+     "date": "",
      "kind": "媒体",
      "match": "相关"
     }
@@ -150,7 +150,7 @@
      "pub": "thecover.cn",
      "title": "聚焦英国 罢工潮 封面新闻   关于日前,英国正在经历一轮被认为是该国历史上最大规模的罢工浪潮。",
      "url": "https://www.thecover.cn/getSubjectById/10125",
-     "date": "2022-06-21",
+     "date": "",
      "kind": "媒体",
      "match": "相关"
     }
@@ -183,7 +183,7 @@
      "pub": "finance.ifeng.com",
      "title": "韩国卡车司机罢工:一月工资只够油费 凤凰网",
      "url": "https://finance.ifeng.com/c/8GoXgZk3KP2",
-     "date": "2022-11-24",
+     "date": "",
      "kind": "媒体",
      "match": "相关"
     }
@@ -211,14 +211,6 @@
      "date": "2026-09-09",
      "kind": "智库",
      "match": "背景"
-    },
-    {
-     "pub": "finance.eastmoney.com",
-     "title": "法国多地爆发生活成本抗议活动,73000人走上街头,扰乱圣诞购物季;7万...东方财富网7天前",
-     "url": "https://finance.eastmoney.com/a/202612203959800726.html",
-     "date": "2022-10-18",
-     "kind": "媒体",
-     "match": "相关"
     }
    ],
    "y": "2022"
@@ -249,7 +241,7 @@
      "pub": "澎湃新闻",
      "title": "英国伦敦爆发数千人抗议活动:生活成本过高,要求立即大选 全球速报 澎湃新闻 The Paper",
      "url": "https://m.thepaper.cn/newsDetail_forward_20625605",
-     "date": "2022-11-05",
+     "date": "",
      "kind": "媒体",
      "match": "相关"
     }
@@ -282,7 +274,7 @@
      "pub": "cqnews.net",
      "title": "德国30多座城市爆发抗议游行,数万民众走上各大城市街头,要求改善教育、降低生活成本等,抗议者与警方发生冲突,蒙面人员打砸商铺。还有人向救援人员投掷...   1",
      "url": "https://www.cqnews.net/web/content_1566417309168586753.html",
-     "date": "2022-09-17",
+     "date": "",
      "kind": "媒体",
      "match": "相关"
     }
@@ -315,7 +307,7 @@
      "pub": "观察者网",
      "title": "荷兰农民开拖拉机示威,警察 瞄准射击",
      "url": "https://m.guancha.cn/internation/2022_07_06_648107.shtml",
-     "date": "2022-07-15",
+     "date": "",
      "kind": "媒体",
      "match": "相关"
     }
@@ -348,7 +340,7 @@
      "pub": "环球网",
      "title": "美国多地民众持续抗议美堕胎权裁决   当地时间2022年7月3日,美国多地民众持续抗议美堕胎权裁决。当地时间6月24日,美国联邦最高法院发布裁决,正式推翻 罗诉",
      "url": "https://3w.huanqiu.com/a/667415/48gOS3N8lqr",
-     "date": "2022-05-03",
+     "date": "",
      "kind": "媒体",
      "match": "相关"
     }
@@ -381,7 +373,7 @@
      "pub": "news.china.com.cn",
      "title": "美媒:全美铁路工人大罢工威胁再起或对美国经济造成重大削弱 新闻中心 中国网",
      "url": "http://news.china.com.cn/2022-11/23/content_78532872.htm",
-     "date": "2022-09-15",
+     "date": "",
      "kind": "媒体",
      "match": "相关"
     }
@@ -409,14 +401,6 @@
      "date": "2026-09-09",
      "kind": "智库",
      "match": "背景"
-    },
-    {
-     "pub": "news.china.com",
-     "title": "巴西总统表示欢迎奥密克戎 声称预示着疫情的结束 新闻频道 中华网",
-     "url": "https://news.china.com/socialgd/10000169/20220113/40912919.html",
-     "date": "2022-10-31",
-     "kind": "媒体",
-     "match": "相关"
     }
    ],
    "y": "2022"
@@ -447,7 +431,7 @@
      "pub": "澎湃新闻",
      "title": "秘鲁反政府抗议中一名警察被烧死,因冲突丧生人数升至47人 全球速报 澎湃新闻 The Paper",
      "url": "https://www.thepaper.cn/newsDetail_forward_21513386",
-     "date": "2022-12-10",
+     "date": "",
      "kind": "媒体",
      "match": "相关"
     },
@@ -488,7 +472,7 @@
      "pub": "网易",
      "title": "厄瓜多尔陷入全境罢工,渔业界日损失高达5,400万美元|乌克兰|金枪鱼 网易订阅",
      "url": "https://www.163.com/dy/article/HB6RVBV00514EAHV.html",
-     "date": "2022-06-13",
+     "date": "",
      "kind": "媒体",
      "match": "相关"
     }
@@ -522,7 +506,7 @@
      "pub": "央视网",
      "title": "不满征兵改革,印度持续三日的暴力抗议已致一死多伤 新闻频道 央视网",
      "url": "https://news.cctv.com/2022/06/18/ARTICofJ3E9GsbhSL9pzCQMe220618.shtml",
-     "date": "2022-06-16",
+     "date": "",
      "kind": "媒体",
      "match": "相关"
     }
@@ -555,7 +539,7 @@
      "pub": "新浪新闻",
      "title": "日首相官邸附近一男子自焚,抗议安倍国葬|日本| 新浪新闻",
      "url": "https://news.sina.com.cn/w/2022-09-21/doc-imqqsmrn9983456.shtml",
-     "date": "2022-09-27",
+     "date": "",
      "kind": "媒体",
      "match": "相关"
     }
@@ -583,14 +567,6 @@
      "date": "2026-09-09",
      "kind": "智库",
      "match": "背景"
-    },
-    {
-     "pub": "腾讯新闻",
-     "title": "阿根廷发生大规模抗议活动,民众要求提高养老金并解决生活成本高昂问题",
-     "url": "https://news.qq.com/rain/a/20250313V04C3800",
-     "date": "2022-09-30",
-     "kind": "媒体",
-     "match": "相关"
     }
    ],
    "y": "2022"
@@ -621,7 +597,7 @@
      "pub": "上观新闻",
      "title": "深度 泰国又上演抗议一幕是怎么回事? 上观新闻",
      "url": "https://www.shobserver.com/news/detail?id=292718",
-     "date": "2022-08-23",
+     "date": "",
      "kind": "媒体",
      "match": "相关"
     }
@@ -654,7 +630,7 @@
      "pub": "澎湃新闻",
      "title": "南非通胀率创13年新高,数千名工人游行抗议高昂的生活成本 全球速报 澎湃新闻 The Paper",
      "url": "https://www.thepaper.cn/newsDetail_forward_19611344",
-     "date": "2022-06-20",
+     "date": "",
      "kind": "媒体",
      "match": "相关"
     }
@@ -687,7 +663,7 @@
      "pub": "新浪新闻",
      "title": "印尼刑法抗议活动暴力升级!雅加达近百示威者受伤",
      "url": "https://k.sina.cn/article_3974550866_ece6d55200100hzr6.html",
-     "date": "2022-12-05",
+     "date": "",
      "kind": "媒体",
      "match": "相关"
     }

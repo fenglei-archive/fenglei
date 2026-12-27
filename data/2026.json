@@ -1143,16 +1143,7 @@
    "date": "2026",
    "st": null,
    "tier": "",
-   "srcs": [
-    {
-     "pub": "The Economic Times",
-     "title": "三星印度工会与资方达成工资协议",
-     "url": "https://economictimes.indiatimes.com/topic/sit-in-protest-samsung/news",
-     "date": "2026-11-29",
-     "kind": "媒体",
-     "match": "相关"
-    }
-   ],
+   "srcs": [],
    "y": "2026"
   },
   {
@@ -1285,14 +1276,6 @@
      "date": "2026-06-03",
      "kind": "研究机构",
      "match": "背景"
-    },
-    {
-     "pub": "腾讯新闻",
-     "title": "孟加拉国能源价格飙升 数千民众举行大规模抗议:人群挤满街道高喊口号   孟加拉国能源价格飙升 数千民众举行大规模抗议:人群挤满街道高喊口号",
-     "url": "https://news.qq.com/rain/a/20220825V069AS00",
-     "date": "2026",
-     "kind": "媒体",
-     "match": "相关"
     }
    ],
    "y": "2026"
@@ -1511,14 +1494,6 @@
      "date": "2026-06-03",
      "kind": "研究机构",
      "match": "背景"
-    },
-    {
-     "pub": "荆楚网",
-     "title": "尼泊尔油价上涨引发大规模抗议活动,警方用棍棒驱散学生,还投掷催泪弹 荆楚网 湖北日报网",
-     "url": "http://news.cnhubei.com/content/2022-06/21/content_14851147.html",
-     "date": "2026",
-     "kind": "媒体",
-     "match": "相关"
     }
    ],
    "y": "2026"
@@ -2379,14 +2354,6 @@
      "date": "2026-11-26",
      "kind": "媒体",
      "match": "背景"
-    },
-    {
-     "pub": "观察者网",
-     "title": "抗议生活成本上涨,意大利示威者与警方发生冲突   观察者网 12月12日,在意大利首都罗马市中心,部分民众举行示威活动,抗议生活成本上涨,反对政府增加军费。期间",
-     "url": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_13_912241.shtml",
-     "date": "2026",
-     "kind": "媒体",
-     "match": "相关"
     }
    ],
    "y": "2026"
@@ -2556,16 +2523,7 @@
    "date": "2026-12",
    "st": null,
    "tier": "",
-   "srcs": [
-    {
-     "pub": "Sundiata Post",
-     "title": "工会要求最低工资接近 50 万奈拉，警告罢工",
-     "url": "https://sundiatapost.com/tag/nlc/page/64/",
-     "date": "2026-12-06",
-     "kind": "媒体",
-     "match": "直接"
-    }
-   ],
+   "srcs": [],
    "y": "2026"
   },
   {
@@ -2581,16 +2539,7 @@
    "date": "2026",
    "st": null,
    "tier": "",
-   "srcs": [
-    {
-     "pub": "Sundiata Post",
-     "title": "工会要求最低工资接近 50 万奈拉，警告罢工",
-     "url": "https://sundiatapost.com/tag/nlc/page/64/",
-     "date": "2026-12-06",
-     "kind": "媒体",
-     "match": "相关"
-    }
-   ],
+   "srcs": [],
    "y": "2026"
   },
   {
@@ -3274,7 +3223,7 @@
      "pub": "nbd.com.cn",
      "title": "全球多地举行示威活动 抗议美以军事打击伊朗   全球多地举行示威活动 抗议美以军事打击伊朗 2026-03-01 12:07:51 每经AI快讯,当地时间2月2",
      "url": "https://www.nbd.com.cn/articles/2026-03-01/4273817.html",
-     "date": "2026",
+     "date": "",
      "kind": "媒体",
      "match": "相关"
     }

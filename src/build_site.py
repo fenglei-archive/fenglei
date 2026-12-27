@@ -323,7 +323,8 @@ def src_links(e):
     out = []
     for s in e["srcs"]:
         badge = f'<span class="mb m{s["match"]}">{s["match"]}</span>' if s["match"] != "直接" else ""
-        out.append(f'<a href="{esc(s["url"], quote=True)}" target="_blank" rel="noopener">{esc(s["pub"])}·{esc(s["date"])}</a>{badge}')
+        _dt = ('·' + esc(s["date"])) if s.get("date") else ""
+        out.append(f'<a href="{esc(s["url"], quote=True)}" target="_blank" rel="noopener">{esc(s["pub"])}{_dt}</a>{badge}')
     _bgnote = ' <span style="color:#8A9499;font-size:11px">（仅背景来源）</span>' if all(x.get("match") == "背景" for x in e["srcs"]) else ""
     return '<div class="srcs"><span class="srclab">来源</span>' + "".join(out) + _bgnote + "</div>"
 
