@@ -1110,12 +1110,39 @@ _index_body = f'''<div class="chart" style="margin:6px 0 14px;font-size:12.5px;l
 <div class="chart"><ol class="plainlist">{_latest_html}</ol></div>
 '''
 
-_songs_body = '''<h2>红色歌曲</h2>
-<div class="chart" style="font-size:13px;line-height:1.9;color:#4A5A60">
-<p>栏目筹备中：按国家整理工人运动与革命歌曲，计划包含歌词、创作背景、音频/视频链接。</p>
-<p>首期拟收录：《国际歌》《团结就是力量》《华沙曲》《我们走在大路上》等（以核对后的版本为准）。</p>
-<p>欢迎投稿：<a href="mailto:ok20090704@outlook.com" style="color:#2F6DAE">ok20090704@outlook.com</a></p>
-</div>'''
+_songs = []
+_songs_doc = {}
+_songs_path = ROOT / "data" / "songs.json"
+if _songs_path.exists():
+    try:
+        _songs_doc = json.loads(_songs_path.read_text(encoding="utf-8"))
+        _songs = _songs_doc.get("songs", [])
+    except Exception:
+        _songs = []
+
+def _song_block(_s):
+    _ly = esc(_s.get("lyrics", "")).replace("\n", "<br>")
+    _srcs = "".join(
+        f'<a href="{esc(x.get("url",""), quote=True)}" target="_blank" rel="noopener" style="color:#2F6DAE">{esc(x.get("pub",""))}</a> '
+        for x in _s.get("sources", []))
+    _audio = (f'<audio controls preload="none" src="{esc(_s.get("audio",""), quote=True)}" style="width:100%;margin:6px 0"></audio>'
+              if _s.get("audio") else "")
+    _video = (f'<div style="font-size:12px"><a href="{esc(_s.get("video",""), quote=True)}" target="_blank" rel="noopener" style="color:#2F6DAE">观看/收听链接</a></div>'
+              if _s.get("video") else "")
+    _ex = "（节选）" if _s.get("excerpt") else ""
+    return (f'<h2>{esc(_s.get("title",""))}</h2>'
+            f'<div class="chart" style="font-size:13px;line-height:1.9;color:#4A5A60">'
+            f'<div style="font-size:11.5px;color:#8A9499">{esc(_s.get("country",""))} · {esc(_s.get("year",""))} · '
+            f'词：{esc(_s.get("lyricist",""))} · 曲：{esc(_s.get("composer",""))}</div>{_audio}{_video}'
+            f'<div style="font-size:12px;color:#8A9499;margin-top:6px">歌词{_ex}</div>'
+            f'<div style="font-size:13px;line-height:1.9">{_ly}</div>'
+            f'<p style="font-size:12px;margin-top:8px"><b>背景：</b>{esc(_s.get("background",""))}</p>'
+            f'<div style="font-size:11px;color:#8A9499">来源：{_srcs}</div></div>')
+
+_songs_body = (f'<div class="chart" style="font-size:13px;line-height:1.9;color:#4A5A60">'
+               f'<p>收录各国工人运动与革命歌曲，当前共 <b>{len(_songs)}</b> 首（以中国老红歌为主）。点标题可展开/折叠，用顶部“本页检索”可按歌名或歌词查找。</p>'
+               f'<p style="font-size:12px;color:#8A9499">歌词版本可能因流传而有差异；欢迎纠错补充：<a href="mailto:ok20090704@outlook.com" style="color:#2F6DAE">ok20090704@outlook.com</a></p>'
+               f'</div>' + "".join(_song_block(_s) for _s in _songs))
 
 _library_books = []
 _library_doc = {}
@@ -1253,7 +1280,7 @@ _about_body = f'''<h2>立场声明</h2>
 (ROOT / "data").mkdir(exist_ok=True)
 (ROOT / "events.html").write_text(html, encoding="utf-8")
 (ROOT / "index.html").write_text(_page(_name + " · 首页", "index.html", _index_body, sub=f"记录 {year_label} 年全球工人、学生与民众的斗争 · {total} 条事件 · {len(countries)} 个国家/地区 · {VERSION}"), encoding="utf-8")
-(ROOT / "songs.html").write_text(_page("红色歌曲 · " + _name, "songs.html", _songs_body, sub="各国工人运动与革命歌曲（筹备中）"), encoding="utf-8")
+(ROOT / "songs.html").write_text(_page("红色歌曲 · " + _name, "songs.html", _songs_body, sub=f"各国工人运动与革命歌曲 · {len(_songs)} 首"), encoding="utf-8")
 (ROOT / "library.html").write_text(_page("经典文献 · " + _name, "library.html", _library_body, sub=f"{len(_library_books)} 部著作全文 · {len(_library_pdfs)} 份 PDF 原文 · 站内阅读"), encoding="utf-8")
 (ROOT / "about.html").write_text(_page("关于 · " + _name, "about.html", _about_body, sub="关于本站 · 立场 · 口径 · 修订日志"), encoding="utf-8")
 (ROOT / "parties.html").write_text(_page("国际共运 · " + _name, "parties.html", _parties_body, sub=f"国外共产党与工人党动态 · {len(_pnews)} 条动态 · {len(_pplist)} 个政党名录"), encoding="utf-8")
