@@ -1143,10 +1143,22 @@ if _pc_path.exists():
                            key=lambda x: x.get("published", ""), reverse=True)[:40]
     except Exception:
         _pc_items = []
-_pc_html = "".join(
-    f'<div style="margin:4px 0;font-size:12px;line-height:1.6"><a href="{esc(c.get("link",""), quote=True)}" target="_blank" rel="noopener" style="color:#2F6DAE;text-decoration:none">{esc(c.get("title",""))}</a> '
-    f'<span style="color:#8A9499">— {esc(c.get("source",""))} · {esc(c.get("published",""))}</span></div>'
-    for c in _pc_items)
+_pc_status = {}
+_pcs_path = ROOT / "data" / "parties_status.json"
+if _pcs_path.exists():
+    try:
+        _pc_status = json.loads(_pcs_path.read_text(encoding="utf-8"))
+    except Exception:
+        _pc_status = {}
+_pc_html = ""
+for _c in _pc_items:
+    _st = _pc_status.get(_c.get("id", ""), "待核实")
+    if _st == "已驳回":
+        continue
+    _col = "#2E7D32" if _st == "已确认" else "#B3425A"
+    _pc_html += (f'<div style="margin:4px 0;font-size:12px;line-height:1.6"><span style="color:{_col};font-size:11px">[{esc(_st)}]</span> '
+                 f'<a href="{esc(_c.get("link",""), quote=True)}" target="_blank" rel="noopener" style="color:#2F6DAE;text-decoration:none">{esc(_c.get("title",""))}</a> '
+                 f'<span style="color:#8A9499">— {esc(_c.get("source",""))} · {esc(_c.get("published",""))}</span></div>')
 _parties_body = f'''<h2>国际共运</h2>
 <div class="chart" style="font-size:13px;line-height:1.9;color:#4A5A60">
 <p>{esc(_parties_doc.get("intro",""))}</p>
