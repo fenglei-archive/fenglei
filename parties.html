@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>国际共运 · 全球工人学生斗争纪事与革命文献库</title>
+<meta name="description" content="全球工人学生斗争纪事与革命文献库：跨年份记录全球工人与学生斗争、红色歌曲与经典文献；可按区域、年份、主题筛选，每条附来源。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="全球工人学生斗争纪事与革命文献库">
+<meta property="og:title" content="国际共运 · 全球工人学生斗争纪事与革命文献库">
+<meta property="og:description" content="全球工人学生斗争纪事与革命文献库：跨年份记录全球工人与学生斗争、红色歌曲与经典文献；可按区域、年份、主题筛选，每条附来源。">
+<meta property="og:url" content="https://fenglei-archive.github.io/protest-atlas/parties.html">
+<meta property="og:image" content="https://fenglei-archive.github.io/protest-atlas/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="国际共运 · 全球工人学生斗争纪事与革命文献库">
+<meta name="twitter:description" content="全球工人学生斗争纪事与革命文献库：跨年份记录全球工人与学生斗争、红色歌曲与经典文献；可按区域、年份、主题筛选，每条附来源。">
+<meta name="twitter:image" content="https://fenglei-archive.github.io/protest-atlas/og.png">
+<meta itemprop="name" content="国际共运 · 全球工人学生斗争纪事与革命文献库">
+<meta itemprop="description" content="全球工人学生斗争纪事与革命文献库：跨年份记录全球工人与学生斗争、红色歌曲与经典文献；可按区域、年份、主题筛选，每条附来源。">
+<meta itemprop="image" content="https://fenglei-archive.github.io/protest-atlas/og.png">
+<link rel="image_src" href="https://fenglei-archive.github.io/protest-atlas/og.png">
+<style>
+:root{--paper:#F7F3EA;--ink:#182428;--muted:#5E6E74;--line:#E2DACA;--card:#FFFFFF;--blue:#2F6DAE;--red:#B3425A}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:"Noto Sans CJK SC","Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.55;padding-bottom:60px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 14px}
+header{padding:24px 0 8px}
+h1{font-size:25px;margin:0;letter-spacing:.5px}
+.sub{color:var(--muted);font-size:12.5px;margin-top:6px}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.btn,.toolbar a,.toolbar button{font:inherit;font-size:12.5px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 12px;color:var(--ink);cursor:pointer;text-decoration:none}
+.btn:hover{border-color:#B9AE97}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:8px;margin:14px 0 16px}
+.kpi{background:var(--card);border-radius:12px;padding:10px 12px}
+.kpi b{display:block;font-size:22px;line-height:1.2}
+.kpi span{font-size:11px;color:var(--muted)}
+.kpi small{display:block;font-size:10px;color:#96A0A4;margin-top:2px}
+h2{font-size:15px;margin:24px 0 10px;display:flex;align-items:center;gap:8px}
+h2::before{content:"";width:4px;height:16px;border-radius:2px;background:var(--red)}
+.chart{background:var(--card);border-radius:14px;padding:12px 14px}
+.chartt{font-size:12px;color:#8A9499;margin-bottom:6px;font-weight:600}
+.brow{display:flex;align-items:center;gap:8px;padding:4px 0;font-size:12.5px}
+.brow .lab{width:86px;flex:none;color:var(--ink)}
+.brow .track{flex:1;height:14px;background:#F1ECE0;border-radius:7px;overflow:hidden}
+.brow .fill{height:100%;border-radius:7px}
+.brow .val{width:66px;text-align:right;color:var(--muted);font-size:11.5px;flex:none}
+.two{display:grid;grid-template-columns:1fr;gap:14px}
+@media(min-width:760px){.two{grid-template-columns:1.25fr .75fr}}
+/* timeline */
+.tlwrap{position:relative;height:150px;display:flex;gap:6px;align-items:flex-end;padding:18px 4px 0}
+.tlcol{flex:1;border:0;background:transparent;padding:0;cursor:pointer;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;min-width:0}
+.tlcol .tlbar{display:block;width:100%;max-width:36px;background:#D9822B;border-radius:5px 5px 0 0;min-height:0}
+.tlcol .tlnum{font-size:10px;color:var(--muted);margin-bottom:2px}
+.tlcol .tllab{font-size:10.5px;color:var(--muted);margin-top:4px}
+.tlcol.on .tlbar{background:#B3425A}
+.tlcol.on .tllab{color:#182428;font-weight:700}
+.tlnote{font-size:11px;color:#8A9499;margin-top:8px}
+/* map */
+.mapwrap{background:var(--card);border-radius:14px;padding:10px}
+.mapwrap svg{width:100%;height:auto;display:block;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.mapbox{position:relative}
+.mapctl{position:absolute;right:8px;top:8px;display:flex;flex-direction:column;gap:6px;z-index:3}
+.mbtn{width:34px;height:34px;border-radius:9px;border:1px solid var(--line);background:#fff;font-size:16px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.mappick{display:flex;align-items:center;gap:8px;font-size:12px;color:#5E6E74;margin-top:10px;flex-wrap:wrap}
+.mappick select{flex:1;min-width:150px}
+.mcountry{cursor:pointer}
+.mcountry:hover{opacity:.75}
+.maplegend{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:11px;color:var(--muted);padding:6px 4px 0}
+.lg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-2px}
+/* filters */
+.sticky{position:sticky;top:0;z-index:20;background:rgba(247,243,234,.96);backdrop-filter:blur(6px);padding:8px 0 6px;border-bottom:1px solid var(--line);margin-bottom:6px}
+.search{width:100%;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:#fff;font-size:14px;outline:none}
+.searchrow{display:flex;gap:8px;align-items:center}
+.searchrow .search{flex:1;min-width:0}
+.fbody[hidden]{display:none}
+.frow{display:flex;align-items:flex-start;gap:8px;margin-top:6px}
+.flab{flex:none;width:58px;font-size:11.5px;color:#8A9499;padding-top:5px}
+.chips{display:flex;flex-wrap:wrap;gap:5px;flex:1}
+.chip{font-size:11.5px;padding:3px 9px;border-radius:20px;background:#EDE7DA;color:#4A5A60;cursor:pointer;border:none;white-space:nowrap}
+.chip.on{background:var(--ink);color:#fff}
+.sel{font:inherit;font-size:12px;padding:4px 8px;border-radius:9px;border:1px solid var(--line);background:#fff;color:var(--ink)}
+.count{font-size:12px;color:var(--muted);margin:8px 2px}
+.grid{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:760px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border-radius:14px;padding:12px 14px;border-left:4px solid var(--muted);scroll-margin-top:150px}
+.card.hide{display:none}
+.card.flash{box-shadow:0 0 0 3px #D9822B}
+.card .top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:11.5px}
+.badge{color:#fff;padding:1px 8px;border-radius:10px;font-size:10.5px}
+.actor{margin-left:auto;color:var(--muted);font-size:11px}
+.card h3{font-size:14.5px;margin:6px 0 4px}
+.card h3 a{color:inherit;text-decoration:none}
+.card h3 a:hover{text-decoration:underline}
+.card .country{font-size:12px;color:var(--muted);margin-bottom:2px}
+.meta{font-size:11px;color:#8A9499;margin:0 0 2px}
+.card .detail{font-size:12px;color:#546268;margin-top:4px}
+.detail.clamp .dtext{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.more{margin-left:4px;font-size:11px;color:#8A9499;background:none;border:0;cursor:pointer;padding:0;text-decoration:underline;text-underline-offset:2px}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.tag{font-size:10.5px;padding:1px 7px;border-radius:8px;background:#F3EDE0;color:#6B5836;border:1px solid #EADFC8;cursor:pointer}
+.srcs{margin-top:9px;padding-top:8px;border-top:1px dashed #EDE7DA;font-size:11px;line-height:1.7;color:#8A9499;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.srclab,.rellab{color:#96A0A4;flex:none;margin-right:2px}
+.srcs a{color:var(--blue);text-decoration:none;border-bottom:1px dotted #9DB9D8}
+.mb{font-size:9px;padding:0 4px;border-radius:4px;margin-left:3px;vertical-align:1px}
+.m相关{background:#F1E7D2;color:#7A5B22}
+.m背景{background:#E5EEF5;color:#2F5F8E}
+.rel{margin-top:7px;font-size:11px;color:#8A9499;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.rel a{color:#2F6DAE;text-decoration:none;border-bottom:1px dotted #9DB9D8}
+.cfb{margin-top:6px;font-size:11px}
+.cfb a{color:#96A0A4;text-decoration:none;border-bottom:1px dotted #C3CBCF}
+.authors{font-size:12px;color:#4A5A60;line-height:1.9}
+.authors code{background:#F3EDE0;padding:2px 6px;border-radius:6px;font-size:11.5px;word-break:break-all}
+.clog{font-size:12px;color:#4A5A60;line-height:1.9}
+.clog b{color:#182428}
+dialog#shareDlg{border:none;border-radius:16px;padding:18px;max-width:min(92vw,320px);text-align:center;box-shadow:0 10px 40px rgba(0,0,0,.25)}
+dialog#shareDlg img{width:200px;height:200px}
+dialog#shareDlg p{font-size:12px;word-break:break-all;color:#4A5A60}
+#topBtn{position:fixed;left:14px;bottom:16px;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:18px;display:none;cursor:pointer;z-index:30;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+#topBtn.show{display:block}
+.enbanner{display:none;background:#EDE7DA;border-radius:10px;padding:8px 12px;font-size:12px;color:#4A5A60;margin:10px 0}
+body.en .enbanner{display:block}
+footer{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}
+
+.banner{text-align:center;margin:0 0 8px}
+.banner img{height:76px;max-width:100%;width:auto}
+.wordmark{text-align:center;margin:2px 0 8px}
+.wordmark img{height:56px;width:auto;max-width:56%}
+.mainnav{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 6px;border-bottom:1px solid var(--line);padding-bottom:8px}
+.mainnav a{font-size:13px;color:#4A5A60;text-decoration:none;padding:4px 10px;border-radius:8px}
+.mainnav a.on{background:#182428;color:#fff}
+.entry-grid{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:760px){.entry-grid{grid-template-columns:1fr 1fr}}
+.entry{display:block;background:#fff;border-radius:14px;padding:14px;text-decoration:none;color:inherit;border-left:4px solid #B3425A}
+.entry b{font-size:15px;color:#182428}
+.entry span{display:block;font-size:12px;color:#5E6E74;margin-top:4px}
+.plainlist{font-size:13px;line-height:1.9;color:#4A5A60;padding-left:18px}
+.plainlist a{color:#2F6DAE}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="banner"><img src="assets/marx-engels-lenin-stalin-mao.svg" alt="马克思 恩格斯 列宁 斯大林 毛泽东"></div><div class="wordmark"><img src="assets/fenglei-mao.png?v=2" alt="风雷（毛体）"></div>
+  <h1>全球工人学生斗争纪事与革命文献库</h1>
+  <div class="sub">覆盖 2020、2021、2022、2023、2024、2025、2026 年 · 据公开报道整理 · 78 个国家/地区 + 6 组跨国联合行动 · v2.8 · 更新 2026-12-27</div>
+</header>
+<nav class="mainnav"><a href="index.html" class="">首页</a><a href="events.html" class="">斗争纪事</a><a href="flash.html" class="">快讯</a><a href="parties.html" class="on">国际共运</a><a href="songs.html" class="">红色歌曲</a><a href="library.html" class="">经典文献</a><a href="about.html" class="">关于</a></nav>
+<h2>国际共运</h2>
+<div class="chart" style="font-size:13px;line-height:1.9;color:#4A5A60">
+<p>本栏目介绍国外共产党和工人党的最新动态，展示当代国际共运的丰富内涵。内容来自各党官网与公开报道，持续更新。</p>
+</div>
+<h2>最新动态</h2>
+<div class="chart" style="font-size:13px;line-height:1.8;color:#4A5A60;margin-bottom:6px"><div style="font-size:11.5px;color:#8A9499">2026-12-24 · 日本共产党 · 日本</div><a href="https://www.jcp.or.jp/akahata/aik26/2026-12-24/2026122402_02_0.php" target="_blank" rel="noopener" style="color:#2F6DAE;font-weight:700;text-decoration:none">日本共产党批评政治资金“申合せ”</a><div style="margin-top:3px">书记局长小池晃批评国会各党仅由部分会派就政治资金规则达成一致，要求全面禁止企业·团体献金，并反对众议院比例定数削减法案。</div><div style="font-size:11px;color:#8A9499">来源：しんぶん赤旗</div></div><div class="chart" style="font-size:13px;line-height:1.8;color:#4A5A60;margin-bottom:6px"><div style="font-size:11.5px;color:#8A9499">2026-12-09 · 印度共产党（马克思主义） · 印度</div><a href="https://cpim.org/polit-bureau-communique-27/" target="_blank" rel="noopener" style="color:#2F6DAE;font-weight:700;text-decoration:none">政治局会议（新德里）：反对选区划分法案</a><div style="margin-top:3px">12月8-9日政治局会议，就宪法第132修正案与选区划分法案等发表声明，强调左翼保持团结反对BJP。</div><div style="font-size:11px;color:#8A9499">来源：CPI(M) 官网</div></div><div class="chart" style="font-size:13px;line-height:1.8;color:#4A5A60;margin-bottom:6px"><div style="font-size:11.5px;color:#8A9499">2026-12-07 · 希腊共产党（KKE） · 希腊</div><a href="https://inter.kke.gr/en/m-article/Joint-Statement-of-Communist-Workers-Parties" target="_blank" rel="noopener" style="color:#2F6DAE;font-weight:700;text-decoration:none">国际主义活动：27个共产党和工人党参加并发表联合声明</a><div style="margin-top:3px">活动主题为“帝国战争背景下资本主义的野蛮与共产主义者争取社会主义的当代斗争”；联合声明声援法、西、希、德等国工人与青年斗争，以及22国113港口的码头工人国际罢工。</div><div style="font-size:11px;color:#8A9499">来源：KKE 英文网站</div></div><div class="chart" style="font-size:13px;line-height:1.8;color:#4A5A60;margin-bottom:6px"><div style="font-size:11.5px;color:#8A9499">2026-11-18 · 美国共产党（CPUSA） · 美国</div><a href="https://cpusa.org/article/an-organizing-moment-like-never-before/" target="_blank" rel="noopener" style="color:#2F6DAE;font-weight:700;text-decoration:none">全国委员会会议：2026年中期选举后的组织工作</a><div style="margin-top:3px">政治行动委员会报告提出在中期选举后继续从基层推进组织工作、保护并巩固选举成果。</div><div style="font-size:11px;color:#8A9499">来源：CPUSA 官网</div></div><div class="chart" style="font-size:13px;line-height:1.8;color:#4A5A60;margin-bottom:6px"><div style="font-size:11.5px;color:#8A9499">2026-08-07 · 古巴共产党（PCC） · 古巴</div><a href="https://misiones.cubaminrex.cu/en/articulo/akel-party-statement-occasion-24th-international-meeting-communist-and-workers-parties-held" target="_blank" rel="noopener" style="color:#2F6DAE;font-weight:700;text-decoration:none">第24届共产党和工人党国际会议在哈瓦那举行</a><div style="margin-top:3px">48个政党的100多名代表参加，主题聚焦菲德尔·卡斯特罗诞辰百年、声援古巴社会主义、加强联合行动和为和平反对帝国主义侵略而团结力量。</div><div style="font-size:11px;color:#8A9499">来源：古巴外交部 / AKEL</div></div><div class="chart" style="font-size:13px;line-height:1.8;color:#4A5A60;margin-bottom:6px"><div style="font-size:11.5px;color:#8A9499">2026-02-09 · 日本共产党 · 日本</div><a href="https://www.jcp.or.jp/english/17296/" target="_blank" rel="noopener" style="color:#2F6DAE;font-weight:700;text-decoration:none">就众议院选举结果发表声明</a><div style="margin-top:3px">2月8日众议院选举后，日本共产党发表声明，承认席位减少的结果。</div><div style="font-size:11px;color:#8A9499">来源：JCP 英文网站</div></div><div class="chart" style="font-size:13px;line-height:1.8;color:#4A5A60;margin-bottom:6px"><div style="font-size:11.5px;color:#8A9499">2026-02-02 · 希腊共产党（KKE） · 希腊</div><a href="https://inter.kke.gr/en/news/index.html?reloaded&amp;page=12&amp;sort=date_desc" target="_blank" rel="noopener" style="color:#2F6DAE;font-weight:700;text-decoration:none">第22次代表大会闭幕</a><div style="margin-top:3px">大会选出95人中央委员会和9人中央审计委员会，库楚姆巴斯再次当选中央委员会总书记。</div><div style="font-size:11px;color:#8A9499">来源：KKE 英文网站</div></div>
+<h2>各国共产党与工人党（部分）</h2>
+<div class="chart" style="font-size:13px;line-height:1.8;column-width:320px;column-gap:20px"><div style="break-inside:avoid;margin:3px 0"><b style="font-size:13px">希腊共产党</b> <span style="color:#8A9499;font-size:11px">KKE · 希腊</span> <a href="https://www.kke.gr/" target="_blank" rel="noopener" style="color:#2F6DAE;font-size:11px">官网</a></div><div style="break-inside:avoid;margin:3px 0"><b style="font-size:13px">葡萄牙共产党</b> <span style="color:#8A9499;font-size:11px">PCP · 葡萄牙</span> <a href="https://www.pcp.pt/" target="_blank" rel="noopener" style="color:#2F6DAE;font-size:11px">官网</a></div><div style="break-inside:avoid;margin:3px 0"><b style="font-size:13px">法国共产党</b> <span style="color:#8A9499;font-size:11px">PCF · 法国</span> <a href="https://www.pcf.fr/" target="_blank" rel="noopener" style="color:#2F6DAE;font-size:11px">官网</a></div><div style="break-inside:avoid;margin:3px 0"><b style="font-size:13px">西班牙共产党</b> <span style="color:#8A9499;font-size:11px">PCE · 西班牙</span> <a href="https://www.pce.es/" target="_blank" rel="noopener" style="color:#2F6DAE;font-size:11px">官网</a></div><div style="break-inside:avoid;margin:3px 0"><b style="font-size:13px">德国共产党</b> <span style="color:#8A9499;font-size:11px">DKP · 德国</span> <a href="https://www.dkp.de/" target="_blank" rel="noopener" style="color:#2F6DAE;font-size:11px">官网</a></div><div style="break-inside:avoid;margin:3px 0"><b style="font-size:13px">德国左翼党</b> <span style="color:#8A9499;font-size:11px">Die Linke · 德国</span> <a href="https://www.die-linke.de/" target="_blank" rel="noopener" style="color:#2F6DAE;font-size:11px">官网</a></div><div style="break-inside:avoid;margin:3px 0"><b style="font-size:13px">英国共产党</b> <span style="color:#8A9499;font-size:11px">CPB · 英国</span> <a href="https://www.communistparty.org.uk/" target="_blank" rel="noopener" style="color:#2F6DAE;font-size:11px">官网</a></div><div style="break-inside:avoid;margin:3px 0"><b style="font-size:13px">美国共产党</b> <span style="color:#8A9499;font-size:11px">CPUSA · 美国</span> <a href="https://www.cpusa.org/" target="_blank" rel="noopener" style="color:#2F6DAE;font-size:11px">官网</a></div><div style="break-inside:avoid;margin:3px 0"><b style="font-size:13px">加拿大共产党</b> <span style="color:#8A9499;font-size:11px">CPC · 加拿大</span> <a href="https://www.communistpartycanada.ca/" target="_blank" rel="noopener" style="color:#2F6DAE;font-size:11px">官网</a></div><div style="break-inside:avoid;margin:3px 0"><b style="font-size:13px">日本共产党</b> <span style="color:#8A9499;font-size:11px">JCP · 日本</span> <a href="https://www.jcp.or.jp/" target="_blank" rel="noopener" style="color:#2F6DAE;font-size:11px">官网</a></div><div style="break-inside:avoid;margin:3px 0"><b style="font-size:13px">印度共产党（马克思主义）</b> <span style="color:#8A9499;font-size:11px">CPI(M) · 印度</span> <a href="https://cpim.org/" target="_blank" rel="noopener" style="color:#2F6DAE;font-size:11px">官网</a></div><div style="break-inside:avoid;margin:3px 0"><b style="font-size:13px">古巴共产党</b> <span style="color:#8A9499;font-size:11px">PCC · 古巴</span> <a href="https://www.pcc.cu/" target="_blank" rel="noopener" style="color:#2F6DAE;font-size:11px">官网</a></div><div style="break-inside:avoid;margin:3px 0"><b style="font-size:13px">越南共产党</b> <span style="color:#8A9499;font-size:11px">CPV · 越南</span> <a href="https://dangcongsan.vn/" target="_blank" rel="noopener" style="color:#2F6DAE;font-size:11px">官网</a></div><div style="break-inside:avoid;margin:3px 0"><b style="font-size:13px">俄罗斯联邦共产党</b> <span style="color:#8A9499;font-size:11px">CPRF · 俄罗斯</span> <a href="https://kprf.ru/" target="_blank" rel="noopener" style="color:#2F6DAE;font-size:11px">官网</a></div><div style="break-inside:avoid;margin:3px 0"><b style="font-size:13px">南非共产党</b> <span style="color:#8A9499;font-size:11px">SACP · 南非</span> <a href="https://www.sacp.org.za/" target="_blank" rel="noopener" style="color:#2F6DAE;font-size:11px">官网</a></div><div style="break-inside:avoid;margin:3px 0"><b style="font-size:13px">塞浦路斯劳动人民进步党</b> <span style="color:#8A9499;font-size:11px">AKEL · 塞浦路斯</span> <a href="https://www.akel.org.cy/" target="_blank" rel="noopener" style="color:#2F6DAE;font-size:11px">官网</a></div><div style="break-inside:avoid;margin:3px 0"><b style="font-size:13px">奥地利共产党</b> <span style="color:#8A9499;font-size:11px">KPÖ · 奥地利</span> <a href="https://www.kpoe.at/" target="_blank" rel="noopener" style="color:#2F6DAE;font-size:11px">官网</a></div><div style="break-inside:avoid;margin:3px 0"><b style="font-size:13px">巴西共产党</b> <span style="color:#8A9499;font-size:11px">PCdoB · 巴西</span> <a href="https://www.pcdob.org.br/" target="_blank" rel="noopener" style="color:#2F6DAE;font-size:11px">官网</a></div><div style="break-inside:avoid;margin:3px 0"><b style="font-size:13px">智利共产党</b> <span style="color:#8A9499;font-size:11px">PCCh · 智利</span> <a href="https://www.pcchile.cl/" target="_blank" rel="noopener" style="color:#2F6DAE;font-size:11px">官网</a></div><div style="break-inside:avoid;margin:3px 0"><b style="font-size:13px">土耳其共产党</b> <span style="color:#8A9499;font-size:11px">TKP · 土耳其</span> <a href="https://www.tkp.org.tr/" target="_blank" rel="noopener" style="color:#2F6DAE;font-size:11px">官网</a></div><div style="break-inside:avoid;margin:3px 0"><b style="font-size:13px">澳大利亚共产党</b> <span style="color:#8A9499;font-size:11px">CPA · 澳大利亚</span> <a href="https://cpa.org.au/" target="_blank" rel="noopener" style="color:#2F6DAE;font-size:11px">官网</a></div><div style="break-inside:avoid;margin:3px 0"><b style="font-size:13px">捷克和摩拉维亚共产党</b> <span style="color:#8A9499;font-size:11px">KSČM · 捷克</span> <a href="https://www.kscm.cz/" target="_blank" rel="noopener" style="color:#2F6DAE;font-size:11px">官网</a></div><div style="break-inside:avoid;margin:3px 0"><b style="font-size:13px">意大利共产党</b> <span style="color:#8A9499;font-size:11px">PCI · 意大利</span> <a href="https://www.ilpartitocomunista.it/" target="_blank" rel="noopener" style="color:#2F6DAE;font-size:11px">官网</a></div></div>
+<footer>WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · v2.8 · 数据截至 2026-12-27 · https://fenglei-archive.github.io/protest-atlas/</footer>
+</div>
+<button id="topBtn" title="回到顶部">↑</button>
+<script>(function(){var b=document.getElementById('topBtn');window.addEventListener('scroll',function(){b.classList.toggle('show',window.scrollY>600);});b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();</script>
+</body>
+</html>
