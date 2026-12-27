@@ -1,7 +1,12 @@
 {
- "version": "v4.5",
+ "version": "v4.6",
  "updated": "2026-12-27",
  "entries": [
+  {
+   "v": "v4.6",
+   "d": "2026-12-27",
+   "t": "新增 Cloudflare Worker Cron 采集触发脚本（infra/worker-cron/：worker.js、wrangler.toml、README），待部署后替代依赖 App 在线的外部定时触发；同时修复 sitemap/RSS 等多处收尾。"
+  },
   {
    "v": "v4.5",
    "d": "2026-12-27",
