@@ -1,7 +1,12 @@
 {
- "version": "v4.19",
+ "version": "v4.20",
  "updated": "2026-12-27",
  "entries": [
+  {
+   "v": "v4.20",
+   "d": "2026-12-27",
+   "t": "分享图改为与页面同域的主站地址（og:image / twitter:image / itemprop / image_src / 隐藏封面图统一使用 https://fenglei-archive.github.io/protest-atlas/og.png），便于 QQ 等抓取卡片封面。"
+  },
   {
    "v": "v4.19",
    "d": "2026-12-27",

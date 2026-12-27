@@ -13,7 +13,7 @@ REGION_COLORS = {"欧洲":"var(--blue)","亚洲":"var(--orange)","美洲":"var(-
 ACTOR_COLORS = {"工人":"var(--slate)","公民":"var(--purple)","学生":"var(--orange)"}
 SITE_URL = "https://fenglei-archive.github.io/protest-atlas/"
 MIRROR_URL = "https://protest-atlas-2026.deed.page/"
-SHARE_IMG = "https://protest-atlas-2026.deed.page/og.png"
+SHARE_IMG = SITE_URL + "og.png"
 FEEDBACK_EMAIL = "ok20090704@outlook.com"
 from urllib.parse import quote
 _CHLOG_PATH = BASE.parent / "data" / "changelog.json"
