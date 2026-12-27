@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-27 18:33 UTC",
+ "fetched_at": "2026-12-27 19:03 UTC",
  "source": "Google News RSS（含官媒/进步媒体定向）· 工劳网 RSS · Telegram 公开频道",
  "note": "自动采集的候选报道，未经人工核实；可能重复、失焦或误报，仅供审核线索。",
- "count": 205,
- "zh": 85,
+ "count": 204,
+ "zh": 84,
  "items": [
   {
    "title": "尽管大学生举行反对游行，赵大熙弹劾审判程序仍已启动 - 재경일보",
@@ -80,18 +80,6 @@
    "query": "学生 抗议",
    "src": "google_news",
    "id": "715f54f67f30",
-   "status": "待核实"
-  },
-  {
-   "title": "黎巴嫩真主党支持者封路示威致贝鲁特机场暂时停航 - 光明网",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NNHIwTGNILVNmR3lfQmFuWXFlc3l4dXNEV2hLMGo1ME1CTDJUdFNqOU9IVzlHclpVVW1oTkh1SXNmdFFuc3QyNlFmLUQ4LTRGUzFDOVp0U0ZOQkVXUkF3?oc=5",
-   "source": "光明网",
-   "published": "Sun, 27 Dec 2026 08:37:00 GMT",
-   "lang": "zh",
-   "query": "site:gmw.cn 抗议",
-   "src": "google_news",
-   "tag": "官媒",
-   "id": "ba623f4f4cd9",
    "status": "待核实"
   },
   {
@@ -174,6 +162,17 @@
    "status": "待核实"
   },
   {
+   "title": "国际｜以色列爆发大规模示威，警民激烈冲突 - 新京报",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBS3lGV3ZoRXkyOUJuSl9sYl9Od0hFOHcybklINlVLWG1QeGdjd2tMTU1GcWlhajFPWmFfbHUtWlI2R1hhYnFVOVNhZkdndGc1cjNxdnlfSVVhTkZVNWpqMVBHMFU?oc=5",
+   "source": "新京报",
+   "published": "Sun, 27 Dec 2026 02:00:00 GMT",
+   "lang": "zh",
+   "query": "抗议 示威",
+   "src": "google_news",
+   "id": "441f29cc2226",
+   "status": "待核实"
+  },
+  {
    "title": "以色列街头再次爆发激烈冲突，数千名示威者封锁主干道并在路面纵火，至少13名警察受伤，内塔尼亚胡称抗议将持续至新政府倒台 - 凤凰网",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE96dDFhRUphcjZMVlZWU2xKTWNJVlFuUEpsd2ROUDZIaDZNdmVmRWpjSGlKR0VpNU9SSWViMGJGSGg4UkZ5RHIwNnRDa1Y?oc=5",
    "source": "凤凰网",
@@ -250,17 +249,6 @@
    "src": "google_news",
    "tag": "进步媒体",
    "id": "967ebb0bb7ed",
-   "status": "待核实"
-  },
-  {
-   "title": "以色列再次爆发大规模反政府抗议，示威者朝骑警投掷金属护栏、铁棍，至少13名警察受伤 - 搜狐网",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zUVVVZWlvOHhwZmVodFdCQlRHbDhiVHo4UHhiaURVd05CNDJRRnZGZUFFVHIyUW9GdWlZNjlBWVV4eUZ6bXZYZ2hDSWdTVmVSMGdZUC1n?oc=5",
-   "source": "搜狐网",
-   "published": "Sun, 27 Dec 2026 00:49:42 GMT",
-   "lang": "zh",
-   "query": "抗议 示威",
-   "src": "google_news",
-   "id": "853c0c3c5c0c",
    "status": "待核实"
   },
   {
@@ -1113,26 +1101,15 @@
    "status": "待核实"
   },
   {
-   "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters - Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWTV3U05JY3VMRVF6R3BZUDJzeGpfdTdCM0RsMFY1Njh5UXZTSmpiYUpVd2VkNmlRSkRzVmc4cnJsUGhfWV9kWk81c09EeW9EeTB0OUp5VnkxQllVS2FDa1lpMGpPZGYzN2JoRHBFRFlKa3FtVzhPZDEzZlRlWC03b1YxeWRZOHhrLVR0QkpyNTN4Nnh4QXI2QWVUVkNTQkVZRWVUZ19IWkVuRk5jWE5hRU40c9IBuAFBVV95cUxNYlZ4RkZ6UHNqWVd3QVhLbTBIdnR5ajlUN296WGJBdnI4S2NEYVRJbDF0b1V0cnNTOTlQdXBQTXRHTU54ZlJ5czFlNnplRkROMl80a3FPNHZlNmJJbmtpSG9kSmpVTURhVnJJb0R2Q1E0VHI4ZmRhSklkSlFIQzFsUktqSXRGQmFLZnlBWHkxWnVUX3RtN2hiMmppMEFnaHZ4ZVU2c3dfaU9ieWxIQkFvUnZFV1pWdWF5?oc=5",
-   "source": "Al Jazeera",
-   "published": "Thu, 24 Dec 2026 18:41:31 GMT",
+   "title": "Ukraine strikes Russia with domestic ballistic missiles for first time - DW.com",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSXdnanIwMjdKenFmLVllTU96R2gxeHE3X0Z6dk1OY09qcHVtcjlkTkRGSVBRTldIQ0U0aENib3A3OXVSYlN3UzZJSmpVS1FPYzEwZU9LODFEVXFFQUx1R2JlZ2ZneTJyOU9pUkUwbE1LTHI4aVJ3enZ5SUFzM255V1VJTG1YaFR50gGIAUFVX3lxTFBtVjl0VGVoSWpzT3Y3a05wdXZUQkFqUUpyeFJwaFlieWJnVUt4c3MyZFJyLVBFdmZpbzJNMjk5ZFFZbVEwdHc4U29iYTBZRFI0NVgyWTZmVDBTY1dxZE5LUnM0aWRkQmdQWEI0bHhBck9qV0s2NTB0clN3Vm9iQmhHTFN6bTZ0MGo?oc=5",
+   "source": "DW.com",
+   "published": "Sun, 27 Dec 2026 17:43:30 GMT",
    "lang": "en",
-   "query": "site:aljazeera.com protest",
+   "query": "site:dw.com protest",
    "src": "google_news",
    "tag": "官媒",
-   "id": "15269e5cec51",
-   "status": "待核实"
-  },
-  {
-   "title": "RP Mobi: greve está mantida para todos os trabalhadores - Sindviários <",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUHpNRTJrcFJzQ01ZMGFMY0dmU21NYk80VkMyb0syUlowdzcxU21mZnVSVXdhSGVITGtFWG53bGFkMTUzN0FaSFYzdXgtc1RLcFlESzFtekNpQWtGbDRmbUpjYjhzR3lYVDhCOENhZlc3ZkQtOTEzdGJHYW5YZ2VKaWFocWY1RDdtQmc?oc=5",
-   "source": "Sindviários <",
-   "published": "Thu, 24 Dec 2026 18:33:45 GMT",
-   "lang": "pt",
-   "query": "greve trabalhadores",
-   "src": "google_news",
-   "id": "99d5e8c096f0",
+   "id": "9a222ff01e89",
    "status": "待核实"
   },
   {
@@ -1375,6 +1352,18 @@
    "status": "待核实"
   },
   {
+   "title": "Israel strikes east Lebanon after evacuation warning following death of Hezbollah commander - DW.com",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFhNMksxTEQtTlF2MWNxQ2NWN2pSNkJpeDN3bzVNc19Na0I3ZnBhQkNmbGtDQ1FCb1JBZ0hrQlQ0NzdCQnBZeDVPeHo5d3h4eEcxc0xVWFJPM2FBQldnZGM2c0tmNG5ON0oyT2hEMlFLb05HZWFLOEF0SFhKTURDTjI1ZDFYc3JjSmpoTVVNNVdpbjFRLW1aNNIBmAFBVV95cUxPd25WT3hyam5udW5yNzYxUGE3dFgzUDlfTksyb0I5UjJnZ1JxV2EzMG9kSHR4RG0yUnNwNF93dkszcDI2TjkxbDFORmhTeWxldXdjeXpyUEk5ZHc3NjdBa0F6SDdhVmtDY2xZZWhzT2JlN3RLbnhrb2tLSzcyWEI1TkhCU0FKWmFqNnE4V3ZWR0VTemk2NE44eQ?oc=5",
+   "source": "DW.com",
+   "published": "Sun, 27 Dec 2026 11:51:44 GMT",
+   "lang": "en",
+   "query": "site:dw.com protest",
+   "src": "google_news",
+   "tag": "官媒",
+   "id": "5243e88c1d35",
+   "status": "待核实"
+  },
+  {
    "title": "Iran’s security forces confront students protesting freezing classrooms - Iran International",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82U3NObjNuVTk5Y0JRb2lLMVdKRXV3SFVZX0ZreElKUUxfYXNVMEtYZXpPLWxKTmI5MTBaanQtaWU2S2FoQlRWLVpHSERmWk9RSnc?oc=5",
    "source": "Iran International",
@@ -1405,18 +1394,6 @@
    "query": "greve trabalhadores",
    "src": "google_news",
    "id": "60ceca6e649b",
-   "status": "待核实"
-  },
-  {
-   "title": "Israel strikes east Lebanon after evacuation warning following death of Hezbollah commander - DW.com",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFhNMksxTEQtTlF2MWNxQ2NWN2pSNkJpeDN3bzVNc19Na0I3ZnBhQkNmbGtDQ1FCb1JBZ0hrQlQ0NzdCQnBZeDVPeHo5d3h4eEcxc0xVWFJPM2FBQldnZGM2c0tmNG5ON0oyT2hEMlFLb05HZWFLOEF0SFhKTURDTjI1ZDFYc3JjSmpoTVVNNVdpbjFRLW1aNNIBmAFBVV95cUxPd25WT3hyam5udW5yNzYxUGE3dFgzUDlfTksyb0I5UjJnZ1JxV2EzMG9kSHR4RG0yUnNwNF93dkszcDI2TjkxbDFORmhTeWxldXdjeXpyUEk5ZHc3NjdBa0F6SDdhVmtDY2xZZWhzT2JlN3RLbnhrb2tLSzcyWEI1TkhCU0FKWmFqNnE4V3ZWR0VTemk2NE44eQ?oc=5",
-   "source": "DW.com",
-   "published": "Sun, 27 Dec 2026 10:57:28 GMT",
-   "lang": "en",
-   "query": "site:dw.com protest",
-   "src": "google_news",
-   "tag": "官媒",
-   "id": "5243e88c1d35",
    "status": "待核实"
   },
   {
@@ -2345,6 +2322,17 @@
    "query": "workers strike",
    "src": "google_news",
    "id": "36d90c8ada98",
+   "status": "待核实"
+  },
+  {
+   "title": "Los trabajadores del sector de reparto a domicilo están llamados a la huelga este viernes - Extremadura 7Dias",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQb2hLbDZwYS0wU014UDFFV3BGdS02LUZWYmNtRVJxTFdwWHRBX2NoWWRMZTlxN3hTU0tZVlB2ZXBmQy1laklMa1A4SEZDcVQxWnpESlNXbjdvb25RS3BXSE9ESWpZUk5Ic1kzWlAyMmRTLUlkb1d0N2hNdHZmR09BaXZuNUY0TVlwUDFWdVJLNUphb0I5aXhnRzRiRmRxNi1ZeFpMY3Y0Q0RMTWVTN1F6emQ2OUllZzVienUxWjY2d0pBUTMxTkxNSy1B?oc=5",
+   "source": "Extremadura 7Dias",
+   "published": "Fri, 25 Dec 2026 11:28:02 GMT",
+   "lang": "es",
+   "query": "huelga trabajadores",
+   "src": "google_news",
+   "id": "4d79726de8da",
    "status": "待核实"
   },
   {
