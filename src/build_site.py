@@ -80,7 +80,7 @@ if data_files:
                 e["y"] = (e.get("date") or "")[:4] or p.stem
             events.append(e)
     for i, e in enumerate(events):
-        e["id"] = i
+        e["id"] = e.get("sid", i)
     years = sorted({e["y"] for e in events})
     year_label = "、".join(years)
 else:
@@ -356,7 +356,7 @@ for i in _card_order:
     rel = related_for(i)
     rel_html = ""
     if rel:
-        links = "".join(f'<a href="#e{j}" data-target="e{j}">{esc(events[j]["t"])}</a>' for j in rel)
+        links = "".join(f'<a href="#e{events[j]["id"]}" data-target="e{events[j]["id"]}">{esc(events[j]["t"])}</a>' for j in rel)
         rel_html = f'<div class="rel"><span class="rellab">相关事件</span>{links}</div>'
     s_subj = quote(f"2026抗议图谱纠错 · #E{i} {e['t']}")
     s_body = quote(f"条目编号：E{i}\n标题：{e['t']}\n国家/地区：{e['c']}\n\n问题或补充：\n\n来源链接：\n\n（请保留此模板）")
@@ -1270,10 +1270,33 @@ _songs_js = """<script>
 })();
 </script>"""
 
+_poems = []
+_poems_path = ROOT / "data" / "poems.json"
+if _poems_path.exists():
+    try:
+        _poems = json.loads(_poems_path.read_text(encoding="utf-8")).get("poems", [])
+    except Exception:
+        _poems = []
+
+def _poem_block(p):
+    _txt = esc(p.get("text", "")).replace("\n", "<br>")
+    return (f'<h2>{esc(p.get("title", ""))}</h2>'
+            f'<div class="chart" style="font-size:13px;line-height:1.9;color:var(--ink2)">'
+            f'<div style="font-size:11.5px;color:var(--ink3)">{esc(p.get("author", ""))}{(" · " + esc(p.get("year", ""))) if p.get("year") else ""}</div>'
+            f'<div style="margin:8px 0;font-family:Georgia,\'Noto Serif SC\',serif;line-height:2.1">{_txt}</div>'
+            f'<p style="font-size:12px;margin-top:6px"><b>背景：</b>{esc(p.get("background", ""))}</p></div>')
+
+_poems_body = ('<div class="chart" style="font-size:13px;line-height:1.9;color:var(--ink2)">'
+               f'<p><b>革命诗歌</b>：革命文化的新板块，当前收录 {len(_poems)} 首。</p>'
+               '<p style="font-size:12px;color:var(--ink3)">以后还会陆续增加戏剧、小说、版画、电影、口号等内容。</p>'
+               '</div>'
+               + "".join(_poem_block(p) for p in _poems))
+
+
 _songs_body = (
     '<div class="chart" style="font-size:13px;line-height:1.9;color:var(--ink2)">'
     + f'<p><b>革命文化</b>：目前收录各国工人运动与革命歌曲，共 <b>{len(_songs)}</b> 首 —— 中国歌曲 <b>{len(_cn_songs)}</b> 首、国际歌曲 <b>{len(_int_songs)}</b> 首。</p>'
-    + '<p style="font-size:12px;color:var(--ink3)">以后还会陆续增加更多革命文艺内容板块（如革命诗歌、戏剧、小说、版画、电影、口号等），敬请期待。</p>'
+    + '<p style="font-size:12px;color:var(--ink3)">以后还会陆续增加更多革命文艺内容板块（如革命诗歌、戏剧、小说、版画、电影、口号等），敬请期待。已上线：<a href="poems.html" style="color:var(--blue)">革命诗歌 →</a></p>'
     + '<p style="font-size:12px;color:var(--ink3)">歌词版本可能因流传而有差异；欢迎纠错补充：<a href="mailto:ok20090704@outlook.com" style="color:var(--blue)">ok20090704@outlook.com</a></p>'
     + '</div>'
     + '<div class="chart" style="font-size:13px;line-height:1.9;color:var(--ink2);margin-top:8px">'
@@ -1472,6 +1495,7 @@ _about_body = f'''<h2>立场声明</h2>
 (ROOT / "events.html").write_text(html, encoding="utf-8")
 (ROOT / "index.html").write_text(_page(_name + " · 首页", "index.html", _index_body, sub=f"记录 {year_label} 年全球工人、学生与民众的斗争 · {total} 条事件 · {len(countries)} 个国家/地区 · {VERSION}"), encoding="utf-8")
 (ROOT / "songs.html").write_text(_page("革命文化 · " + _name, "songs.html", _songs_body, sub=f"中国与国际革命歌曲 · {len(_songs)} 首", toolbar=False), encoding="utf-8")
+(ROOT / "poems.html").write_text(_page("革命诗歌 · 革命文化 · " + _name, "songs.html", _poems_body, sub=f"革命文化 · 革命诗歌 · {len(_poems)} 首"), encoding="utf-8")
 (ROOT / "library.html").write_text(_page("经典文献 · " + _name, "library.html", _library_body, sub=f"{len(_library_books)} 部著作全文 · {len(_library_pdfs)} 份 PDF 原文 · 站内阅读"), encoding="utf-8")
 (ROOT / "about.html").write_text(_page("关于 · " + _name, "about.html", _about_body, sub="关于本站 · 立场 · 口径 · 修订日志"), encoding="utf-8")
 (ROOT / "support.html").write_text(_page("支持本站 · " + _name, "", _support_body, sub="自愿打赏 · 非商业性支持网站运营", toolbar=False), encoding="utf-8")
@@ -1500,7 +1524,7 @@ def _detail_page(e):
                         f'{esc(cap)}{" · " + esc(credit) if credit else ""}</figcaption></figure>')
         media_html = '<h2>图片</h2><div class="chart">' + "".join(figs) + "</div>"
     rel = related_for(e["id"])
-    rel_html = "".join(f'<li><a href="e{j}.html">{esc(events[j]["t"])}</a> <span style="color:var(--ink3)">· {esc(events[j]["c"])}</span></li>' for j in rel)
+    rel_html = "".join(f'<li><a href="e{events[j]["id"]}.html">{esc(events[j]["t"])}</a> <span style="color:var(--ink3)">· {esc(events[j]["c"])}</span></li>' for j in rel)
     tags = " ".join(f'<span class="tag">{esc(t)}</span>' for t in e.get("th", []))
     meta = []
     if e.get("date"): meta.append("日期：" + e["date"])
@@ -1594,7 +1618,7 @@ def _rfc(d):
     except Exception:
         return ""
 
-_sm = [SITE_URL + p for p in ["index.html", "events.html", "flash.html", "parties.html", "parties-news.html", "parties-candidates.html", "parties-list.html", "songs.html", "library.html", "about.html", "support.html", "pdf.html"]]
+_sm = [SITE_URL + p for p in ["index.html", "events.html", "flash.html", "parties.html", "parties-news.html", "parties-candidates.html", "parties-list.html", "songs.html", "poems.html", "library.html", "about.html", "support.html", "pdf.html"]]
 _sm += [SITE_URL + f"e{e['id']}.html" for e in events]
 for _b in _library_books:
     _f = _b.get("file", "")
