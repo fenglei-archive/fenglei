@@ -1087,6 +1087,17 @@ _latest_html = "".join(
     f'<li><a href="events.html#e{e["id"]}">{esc(e["t"])}</a> <span style="color:#8A9499">· {esc(e["date"] or "")} · {esc(e["c"])}</span></li>'
     for e in _latest)
 
+def _data_count(path, key):
+    try:
+        _d = json.loads((ROOT / "data" / path).read_text(encoding="utf-8"))
+        return len(_d.get(key, []))
+    except Exception:
+        return 0
+_n_songs = _data_count("songs.json", "songs")
+_n_books = _data_count("library.json", "books")
+_n_pdfs = _data_count("pdfs.json", "pdfs")
+_n_pnews = _data_count("parties.json", "news")
+_n_parties = _data_count("parties.json", "parties")
 _index_body = f'''<div class="chart" style="margin:6px 0 14px;font-size:12.5px;line-height:1.8">
   <b>立场声明</b><br>
   本网站以马克思列宁主义为立场，用阶级分析的视角记录全球工人、学生与民众的斗争，关注雇佣劳动与资本的对立、教育与社会权利、反战与民族解放。事实条目只写可核验的公开报道并逐条附来源；立场性判断与评论另设栏目，不与事实混写。
@@ -1099,11 +1110,11 @@ _index_body = f'''<div class="chart" style="margin:6px 0 14px;font-size:12.5px;l
 </div>
 <h2>栏目</h2>
 <div class="entry-grid">
-  <a class="entry" href="events.html"><b>斗争纪事</b><span>事件记录 · 世界地图 · 时间线 · 按区域/年份/主题筛选</span></a>
-  <a class="entry" href="flash.html"><b>快讯 · 待核实</b><span>自动采集的候选报道（每日更新，未核实）</span></a>
-  <a class="entry" href="parties.html"><b>国际共运</b><span>国外共产党与工人党最新动态</span></a>
-  <a class="entry" href="songs.html"><b>红色歌曲</b><span>各国工人运动与革命歌曲（筹备中）</span></a>
-  <a class="entry" href="library.html"><b>经典文献</b><span>马列毛主义经典著作与理论导读（筹备中）</span></a>
+  <a class="entry" href="events.html"><b>斗争纪事</b><span>{total} 条事件记录 · 世界地图 · 时间线 · 按区域/年份/主题筛选</span></a>
+  <a class="entry" href="flash.html"><b>快讯 · 待核实</b><span>自动采集的候选快讯 · 每 6 小时更新 · 经审核后整理</span></a>
+  <a class="entry" href="parties.html"><b>国际共运</b><span>国外共产党与工人党动态 · {_n_pnews} 条动态 · {_n_parties} 个政党名录</span></a>
+  <a class="entry" href="songs.html"><b>红色歌曲</b><span>{_n_songs} 首歌曲：中国老红歌、多语言《国际歌》与国际红歌，站内播放</span></a>
+  <a class="entry" href="library.html"><b>经典文献</b><span>{_n_books} 部著作全文 · {_n_pdfs} 份 PDF 原文 · 站内阅读器</span></a>
   <a class="entry" href="about.html"><b>关于本站</b><span>立场声明 · 口径说明 · 引用格式 · 修订日志 · 反馈</span></a>
 </div>
 <h2>最新记录</h2>
