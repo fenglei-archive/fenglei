@@ -3833,6 +3833,547 @@
     }
    ],
    "y": "2026"
+  },
+  {
+   "r": "亚洲",
+   "c": "韩国",
+   "t": "韩国央行工会抗议总部搬迁",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "韩国央行员工抗议总部迁往世宗，工会启动总罢工法律评估，有员工当众剃光头抗议。",
+   "date": "2026-12-24",
+   "st": "",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "ThePaper.cn",
+     "title": "韩国央行员工当众剃光头，抗议总部迁出首尔 - ThePaper.cn",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DWDlnbnJrMHRwSS1nM2Y0all0QlcwdDhZLVE3aFVIWTh6UTVxRnBRNUN5UkJvUzk5M1lYT3FuVVV5aERIR0paeW9RQUVyZmtLOXdzOTlRVVl2WWtSc1lYSg?oc=5",
+     "date": "2026-12-24",
+     "kind": "媒体",
+     "match": "直接"
+    },
+    {
+     "pub": "디지털투데이",
+     "title": "韩国银行工会启动总罢工法律评估 反对总部迁往世宗并要求国会启动国政调查 - 디지털투데이",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbmpDSG9uNFlPRmh3ODB1WW8wZ0V6bzRSc3lFVkFNRFNYcmMzQmVPSnJOX3FuWThRRGNNYUFYVlVTcnJ4TVk4VDl2ZVZ4NDRxaGlERnVrTV9oX0paeE9xRWtiV1NzSkZiOEtRX29JczRGTjBDWE9abzlmVGkzNUdVRmhKR3N5VUMzS0pRTmpkSFZnczBJZXRMbWVhT0tIU2RFVzNYQmdJbUZkWVh1Sk1jS25JdEVHbVhXZmh4UExjZWFKVjNBbmU2cWU1VjdIOGxVX2F3b2JBb0pHVmRQcFUxRw?oc=5",
+     "date": "2026-12-24",
+     "kind": "媒体",
+     "match": "直接"
+    }
+   ],
+   "y": "2026",
+   "id": 148
+  },
+  {
+   "r": "大洋洲",
+   "c": "新西兰",
+   "t": "The Warehouse 奥克兰配送中心罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "奥克兰 The Warehouse 配送中心员工在平安夜罢工，约百人离岗。",
+   "date": "2026-12-24",
+   "st": "约100人",
+   "tier": "百人级",
+   "srcs": [
+    {
+     "pub": "SKYKIWI",
+     "title": "The Warehouse奥克兰配送中心员工平安夜罢工 约百人离岗_天维新闻频道 - Skykiwi.com - SKYKIWI",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MZHlCbTFEWndiVW8wNEVlU1NsTWNwT0JPUzRXMWRMZDVHeW9qY3RxX3V6dDJzRW92WUd5dWp4UjAwQUd4NHVnakoxVkhPMHpSaGxUQW5SX2gtaVZwc1ZDQUJEU3Q?oc=5",
+     "date": "2026-12-24",
+     "kind": "媒体",
+     "match": "直接"
+    }
+   ],
+   "y": "2026",
+   "id": 149
+  },
+  {
+   "r": "大洋洲",
+   "c": "澳大利亚",
+   "t": "澳航飞行员罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "澳航飞行员在圣诞前夕罢工，导致46个航班被取消。",
+   "date": "2026-12-24",
+   "st": "46个航班取消",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "大紀元",
+     "title": "澳航飛行員罷工 聖誕前夕46航班被取消 - 大紀元",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53aG40Wm9veFgzeTNrY012S2lEZjE2bk5ieUwtdjZ4SElfSmdOTGo5QnRCa0xXZlZ6S2xzdl96ODhqVFAzYXhKRlJtUG0wLWI5OW1IUURRMlpMYVRtcUVVUDJn0gFnQVVfeXFMTnVTMVFic25EYXVnalBEbFkweFY3bG5zNWRESVd1MVpWMUZ3MHFJaHYtVndrcGNTZFhNVFdIa2FTT2VVYWt5bERHdkRpZldhUzhRSDN2aTUyaURycFJvSkpVcXNNYlFsSQ?oc=5",
+     "date": "2026-12-24",
+     "kind": "媒体",
+     "match": "直接"
+    }
+   ],
+   "y": "2026",
+   "id": 150
+  },
+  {
+   "r": "亚洲",
+   "c": "日本",
+   "t": "民众集会抗议扩军备武",
+   "a": "公民",
+   "th": [
+    "反战与军费"
+   ],
+   "d": "日本民众集会抗议2027财年防卫预算再创新高、扩军备武。",
+   "date": "2026-12-26",
+   "st": "",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "光明网",
+     "title": "日本2027财年防卫预算再创新高 民众集会抗议扩军备武 - 光明网",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yQVIyWkdpekFiVUNWalY1ZGJ5TkgteTBMSDMyZWtqb2pHRG1BNjRYeHpZUVJudnZodk0wZi11T2tnS1hoSGZXbkRocDVuZmZYOHpfa1VJUU9hT2Nmc3N4d2Zn?oc=5",
+     "date": "2026-12-26",
+     "kind": "媒体",
+     "match": "直接"
+    }
+   ],
+   "y": "2026",
+   "id": 151
+  },
+  {
+   "r": "中东",
+   "c": "以色列",
+   "t": "特拉维夫反政府抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "以色列新政府上台后，特拉维夫爆发数千人反政府抗议，内塔尼亚胡支持者也举行集会。",
+   "date": "2026-12-26",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "France 24",
+     "title": "Thousands rally in Tel Aviv against Israel's new govt - France 24",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2NNSVAyNmcxMnRYOHFudC1tN3R6TjBBQmpsLUJoNmRkNGZFWEdfSkkxN2dxNlRvWk1VVHI3dnpHbDdUR01BNHh0aVQtMG40US1yNjJpdlhHV1hvSHBFd2JQTTNnQmxhV0JpREdRU0NXX09HQ2JEb3dTQ0IyckpQQi1EM19zRGNkZnlfYVAxNlJycUZfX0Qya1BlS3NwcTFMRXc?oc=5",
+     "date": "2026-12-26",
+     "kind": "媒体",
+     "match": "直接"
+    },
+    {
+     "pub": "AP News",
+     "title": "Israel’s new leader warns against incitement as latest anti-government protest begins - AP News",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5",
+     "date": "2026-12-26",
+     "kind": "媒体",
+     "match": "直接"
+    },
+    {
+     "pub": "Anadolu Ajansı",
+     "title": "Netanyahu supporters protest against Eisenkot government in Tel Aviv - Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSWt2SDBiQVl5cDV6N2c0dVVyM3MzN0pfUTBiQ2U3NllWQ1FzQmUwajBBWVNBeHpfaXV1N1M1MHQ5ME9YLU5KU2NNR2lhOXpidnBmSlFZQ2xQSEVwZ2tZbk9mYW4xZ1NWTDJlVlJ2R01XNGxxRTZBUFZMd0hhWkJieEhsa2h6M0V2VnRGVFBhNXdIRy0yLWpSWW9fTlRheThaSGZMQUVfQkcwRkZ4cTIyX2FtNA?oc=5",
+     "date": "2026-12-26",
+     "kind": "媒体",
+     "match": "直接"
+    },
+    {
+     "pub": "Anadolu Ajansı",
+     "title": "Right-wing Israeli protesters stage rallies against Eisenkot government - Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb0hnQUdxSXI4Rm5oNWNWbm1MTjZMZUVobFFISlhycmZienlPSlFSckpYTTNtdHktQlhxSUZaY3ZWVGdnZnVxZFVQOWxaMTkxQTdVUU9sUmV5MnRac2lGVlZ5Ml9pU25MOWRqLUJGVHB3THBSbjE5Z1VtclFSTzhYNGdkdEFVZ2dNR3V3VUhvQUtXNzMwZDE3UVgwR1F6UnJFMnlpdmk2b0pCemJkajFNZVBR?oc=5",
+     "date": "2026-12-24",
+     "kind": "媒体",
+     "match": "直接"
+    },
+    {
+     "pub": "Anadolu Ajansı",
+     "title": "Israeli premier warns against violence, racism ahead of Netanyahu-backed protests - Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM0UxUGFlUjBOMThPTWpCS3k5MXZXdDFTNE9WOVlLMjh6MmpIS0tSTGRNZG9mdktXQThpQTBRUDlwQWRscGJQc2xKNm1YcU9SVkp1Nlh1SjIzTUZCeF85WE1Uakx6RUtvbDUxZEZuLWUwRUxraVRwS0YzS3E0QlRrbVJDUGd5OWV0SXd2WDc2Mmt0WGdWTDZYQkhXRy1RcHJvQVJKa2hCMUc4YVlSZWRyRk84aC1MV293M3ZPLUJxV2FmZmZTREE?oc=5",
+     "date": "2026-12-25",
+     "kind": "媒体",
+     "match": "直接"
+    }
+   ],
+   "y": "2026",
+   "id": 152
+  },
+  {
+   "r": "中东",
+   "c": "黎巴嫩",
+   "t": "真主党支持者抗议并封锁机场道路",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "真主党支持者持续抗议并封锁贝鲁特机场道路，导致航班取消或延误。",
+   "date": "2026-12-26",
+   "st": "",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "Al Jazeera",
+     "title": "Hezbollah supporters block Beirut airport road as protests resume - Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLWJ6eXo4bjVST1dBUWlqVVNvLXVkWXk3ZWdpa0l5dmVNOU5FSm9MSllsTU9xRnVBN2xDd3hmNno5MTdlRDFRejNrVW9vOXQyMURqaVNnU0N5NWRsUEVDajhJRVlJcVFCX29rbGlBSEJzR2pvUzQ5aF9IQ05iRWVmc1pLaVAtU2ZocXlhekQ1SmFuak5Ycm5yTXdIYXBmUXRiSnlYUnNTNGRkdzdSd2JJTjhaa0F0LXhB0gG-AUFVX3lxTE5FNnVZdERIRVZYakRvc1ItdVJ6YTIzVVl1Zk1kTGx5bFNrY25hTUFaVWd0TUF6ZVlzLWJ1OXpYa0hqdjBvRkdiZUNMdHFjWGRROUxLRlk0NGVHOGhWSXRaSmFCZ0Zjc1dTUjl6b0MydEc0MzdCRzAyNk53NXpDa3NsQklKZXlXNDVBX29zWmJjS2ZyRktXaVZwNUFVSVRYcGtJNlA4UVRxX2dJNUpMMDIzNFVpckFMWTcyQkZDVkE?oc=5",
+     "date": "2026-12-26",
+     "kind": "媒体",
+     "match": "直接"
+    },
+    {
+     "pub": "BBC",
+     "title": "Hezbollah protests hit airport again after Christmas pause in Beirut - BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4ZGxoWUpUTWpNUHU2RFVudDlDS2steElRN01CVHFkWE05dmptWnBpWG8tT1JuOXZZYjlXOU81cmYtQ3FPRU9yZ1NMNFVDaGFhbkhRMVFIX2o4LVE?oc=5",
+     "date": "2026-12-26",
+     "kind": "媒体",
+     "match": "直接"
+    },
+    {
+     "pub": "Anadolu Ajansı",
+     "title": "Lebanese army begins reopening roads amid ongoing Hezbollah protests - Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUVNLVV9fZ2RlNEswNk5CZFBKQ0V0a1hRNEp0dkEzOU9WZDRGVWxKTEZxaWVnSkh6OHNjdU9udkY0X1N3QkN4UFJNTURxcjlUMVIxb29PQmNSSllLVThVY2N6eWxxcDVKMVFzOEt0V2wxWXNpQVFsTzhhMnpaSTFxOW9RWUpPWG9uZk1VUWxXclV0XzhnQmJ1STFiWEx3ZXdWOXZIVW42UHpHcVJLMzc2SA?oc=5",
+     "date": "2026-12-23",
+     "kind": "媒体",
+     "match": "直接"
+    },
+    {
+     "pub": "Anadolu Ajansı",
+     "title": "Lebanon suspends flights at Beirut airport for 6 hours over protests - Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkNDU1dOZGJReVJMckhNcEZyLTlKdnU1eUdyRmRrWnhnTDlETkZGQVNiX1hQZ3BpQ0t1bG9uN1d3Z3IwNklOb2g0MV91dW93Vk5faDM2RXFfa3N0Tmx4MmJGMURPYThUdnhfdllEclFvZFlRYWNMRHhFU0szcm9VMlNFX19POXRSRnNyajNlSktsSVR4a1hjQTgyNzhQbDVhOHZTWGl6N3Nua1JhMkhyNjlaZw?oc=5",
+     "date": "2026-12-26",
+     "kind": "媒体",
+     "match": "直接"
+    },
+    {
+     "pub": "RFI",
+     "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh anti-govt protests - RFI",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPN2wwRDN5RGYzdWdOb0ZtU2FuZWVJWnJlSGw0VFYtalpXc3M1LUU3SEtiamluMF9uOEpQQml6NVFWb0JGdFUxUm1rMlducXZBcFczYVMzekc1d1dQRUFnZTN6aUtGUDZ5RnhEa0hrT1cxMGVpaFkzRjVOTGdJdDMyZEpNNm1zbE5yWHA3cnBsWjdONktJcUltcmZVbFN6M2Y4VGFHcDNHcDNsWkwxN2NUNjNLQkVwMEJxRGFsNndtdjZKM3BNYnBvVVlfazdLSnRXN2c?oc=5",
+     "date": "2026-12-26",
+     "kind": "媒体",
+     "match": "直接"
+    },
+    {
+     "pub": "France 24",
+     "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests - France 24",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQlM5Yks1dkVkUUxGOXpLdU1ac3JFSnNjZEp2dldsdnZ6ejhqSzdKMmllWnNSdXoyRjQwM1I3RXBEOFJuRkxvYXBYODVnY3o1Mmo3eDFWc3J5cGpVZDhFLXpUS3B2OS1wckFWSHdfN3I1bGYtdElsQzU4TGpaTWtLdW5uNTJIdkZCcHpkSEYzUHFrUXE2WXpXQzBOdjlFSFNFTFVrUDk2amJYekVuZTBJamNpbFJseTdmbnBlNzl3czRIU0U?oc=5",
+     "date": "2026-12-26",
+     "kind": "媒体",
+     "match": "直接"
+    }
+   ],
+   "y": "2026",
+   "id": 153
+  },
+  {
+   "r": "亚洲",
+   "c": "孟加拉国",
+   "t": "反对哈西娜回国抗议",
+   "a": "公民",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "孟加拉国爆发数千人抗议，反对被推翻的总理哈西娜从流亡中回国。",
+   "date": "2026-12-26",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "Al Jazeera",
+     "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests - Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYy1YM0Q1WWtBMTAtQUx0OXlVbmE2X2piSjU5QXkzaW03VW5qVklEeS1CUU80dUpkVFh1cFhvOURxRG5GclR3MXg0a09jT09LTmRzR0sxZ08zRFlyLU4yYkFOUGU3N2ZRd1B6dy1xRTIyTDVRMkI4V1F1UmI1Mm1qc2Y5YTFHc3A0WjJ3ejRWb2xDYWZkb2RUbTZ3a21PSDhHUFBZZGo4VVo1UE5MTHJwUDJNRdIBuAFBVV95cUxPbE9oRHVTaUdaVTN0NGRVaHpaWlMtY2RBRzhrUVVQQmdsRFdFdFRKWG0tRm82VWZCalBWQTYzanAwclZYNUdMUzl2Z3pfVnY5d3Fwa0ZDSUdMNGZmOXV0MnBGQzA2LVNWa2FUckxxN2lpTWpxVzJhTU84N203M0UycEdaU3BESUZ4LWliVmZ6ZFdWSnpaVGNSdEpVMFhkS0hRWHJaUEZJeWlxS2JNR0dxUV8zZDBCOXVf?oc=5",
+     "date": "2026-12-26",
+     "kind": "媒体",
+     "match": "直接"
+    },
+    {
+     "pub": "RFI",
+     "title": "Thousands protest in Bangladesh as ousted PM Hasina set to return from exile - RFI",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMTdEdlB0TWMxOC1uRjZSNW40cVM1WjBqVi1GR3dxbGZkMGE2a1NRdkE4dU9oLW0yY3N3elNvVE81eUp3OGpkUUlNenBJTnhKZU9tV2ZkS2tDYmllWTNXSlpIemRRclk1RnZGNzJLNjlZYklxV2VZWGQ3ZGVoX1hsNHBDQmVDcXZGUlZleGp6Zk1JSFR4b1ZVa3d6eDZsbThpd29aTW9RRTlRbUtuNXhKUG5WU0cwT3V2VllkaDAyVENZMDg?oc=5",
+     "date": "2026-12-26",
+     "kind": "媒体",
+     "match": "直接"
+    },
+    {
+     "pub": "France 24",
+     "title": "Thousands protest in Bangladesh as ousted PM Hasina set to return from exile - France 24",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRW9DdEk3VXhtX2Zkc3hjV1ctQU55NmktTUNac21NZ29BNzNiWEdLMUV4UkVOZ1I5cFhFSkpvSnlBelJmd0xUSVpJMEhWOEVjRU5XM0RlX0xaVmsxNnA5dEh5MWF0ZjlDUWYyVnJYZmxCSzh5N0R3bmsyaTZsYmhoRVdERi1iaUtSRmxQNUs3QTJOYURsX1lrTHluazZGdm1JVlhFMENiU1hoQTFCMlJad08yQ0FlMWlwc3FLS2lWZ0JtazRN?oc=5",
+     "date": "2026-12-26",
+     "kind": "媒体",
+     "match": "直接"
+    }
+   ],
+   "y": "2026",
+   "id": 154
+  },
+  {
+   "r": "欧洲",
+   "c": "西班牙",
+   "t": "外卖骑手首次全国大罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "西班牙 Glovo、Uber Eats、Just Eat 等平台外卖骑手在圣诞期间举行首次全国大罢工。",
+   "date": "2026-12-25",
+   "st": "",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "Qué.es",
+     "title": "Huelga riders: CCOO y CGT la dan por exitosa y convocan otro paro para el 1 de enero - Qué.es",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56VmphN3g5UTNCbjdtMkhYREVybTd1Z0l1Y2FJTUs2YmRzUkZqT1BiNG1HS0NlNm9rNWV5VHktVGRELWpfZFBNcXpDY2RwR016ems4QUF5Qk5OSEJXY1dLakJjQm9fX1Bsekp1dW13?oc=5",
+     "date": "2026-12-26",
+     "kind": "媒体",
+     "match": "直接"
+    },
+    {
+     "pub": "El Món",
+     "title": "Seguimiento «amplio» de la huelga de Navidad de los repartidores de Globo y Uber Eats - El Món",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcVJDQ0J2RlBtUWZMYTRyaWpVaGExR0lNcjh4cV9DNW9UQmI2ajhIZHMyTnJVWFN6QjNPbEQ2OURfRjg5NnpCbzk0WlJabG5BSGVlQjhuWHRIcUZuNG44SmRwVEtHUGVrMlRBa1RpQlpnRjhRZ21td3kxRXNCOVNFVFZMQzAyRUlVV2k2amU1dF9MNVRPdkJmdU9laFp0dnY0OUg3bUFDLTd4aW51XzY3TGkzNkxCWGhua2pjM2l5M0JXOVYyN3Bad3IzTjRxTFphY2p4eg?oc=5",
+     "date": "2026-12-26",
+     "kind": "媒体",
+     "match": "直接"
+    },
+    {
+     "pub": "El Triangle",
+     "title": "CCOO convoca una huelga de repartidores de Glovo y Just Eat en Navidad y Fin de Año para exigir mejoras laborales - El Triangle",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZmZjemtTbUw2RG5KaEpfWnBZSE5GZG1WaTY4MEFjcmVuQ3NhTEtUMURhOGR0bG1jS1FIbDdEclAwTDZLcDlMc2pWMFZFa2JZeWFCYWdfTVZqdVkxLXQycS1QR2ZTdmxmWFpkaF9CX2N2eVhvNW1YaFduZVktXzdrU2F0M3I5djZjU1hiMW9ldUFJLWZGRkdNMy1hbUg1OWVRN3hFbk16TDlRT256Y1BVaGRUVUNsRkVOWlhZelVpVEI2Z2tvYkQwdGpFSzI2LUVCZWI4X2pZek10UnlBVVlWTXp6RHNQSEp3ZXc?oc=5",
+     "date": "2026-12-26",
+     "kind": "媒体",
+     "match": "直接"
+    },
+    {
+     "pub": "El Salto",
+     "title": "CCOO y CGT califican de éxito la primera huelga general de riders en España - El Salto",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObzZ5aE1yTHFROElQMFE1Zm0wWWVDNTlrM3RuQ291ZGE3M3lFY1NQeE9kQ09YSTVrS1ptVnB4WF9idENVTWhZNUJCTHdzV3BnX3BVZll5VWZRd0VoTFQ3WldlWDEtVm0zMU82Ti16WDdDem9mMmttMkxxVGxqOUFFRGNzamt3NjBFWkE2VE9VYmpWMEZ5ekZKNlNhQ0hVREJPdEVsTGRMdw?oc=5",
+     "date": "2026-12-26",
+     "kind": "媒体",
+     "match": "直接"
+    },
+    {
+     "pub": "Diario Red",
+     "title": "La primera huelga nacional de riders en Navidad desnuda los límites de la Ley Rider - Diario Red",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNDRvR0ZFLXhjeC1tQXdwMVY1UVZJelZJc2ZydWJCV1kzUjhQUGxYUThaN1EzUEJGTmZ0WUdWeEx0M3gwRUdzOFBTYlJJTEdhQ2N1eEhqYzJEQnB0NGtVaEtFUnc5VEx1Y0dCMmhzb1NLVzh6YXhjREhDcF9VVlktYUJkTFV4U3NvRVplbEgycXFjM2dIOEpvT1lUR0UxTTE0Q1N4c3dRaWV0YW41dkN1Q1BuVkg2clh5a3BydXEwWno3d9IBxwFBVV95cUxOaUc3MWhEV0RHSTVBRlRjMFJJWnNrVnRueHJJTmxhOGlJeEY0ZmJtT3FITHNwSEF0Y29iMnhxSDFMTDhSbUc1WGVMT3VjYlo1djN6Zy1uMGI1Zldna3I1emlWSUNpcy1FNHFKUEVycV9sR0gwZjUwbUZCQ2JkQkp1ZU1MMWRGOVdnejBtQzVsaWpUNDV5YzR0RXMtTXdha1BpbGh4dmVjZUNJMkhVek1ITXRzaHJPdF9Zajh6VzJ2aVVlSzFMb0E0?oc=5",
+     "date": "2026-12-26",
+     "kind": "媒体",
+     "match": "直接"
+    },
+    {
+     "pub": "International Business Times",
+     "title": "Spain’s Delivery Couriers Called to First Nationwide Strike - International Business Times",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VQ0FJZ1RSNThUMjE0R2JXN0lldDY1VjFaY0dGM09FVzhFYzM0VmFOSXMxNG5aMXZCd0c3UzRyT0lzX2lRSVRUcVFOX2JDa1JEVnBPaFN0QTAtbmFyS3BRWjNCYUFVU2Q3UHNmaWZMUQ?oc=5",
+     "date": "2026-12-25",
+     "kind": "媒体",
+     "match": "直接"
+    },
+    {
+     "pub": "Yahoo! Finance Canada",
+     "title": "Spain's food delivery strike hits Glovo, Uber Eats and Just Eat at Christmas, threatens New Year - Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRGZUTTd3b1FCeWJsRlNuaG1jZmFVSk0wTm1qbGltVU80R0hkNkhXZkIwYVFpbThzeGpIMC11NlNjSFNxR1Rkd1ZkbmwwZjRfVUllZ21UY3E1MG9OQ3R5VEpkX3FBbmNPcXQ4NFpCUFFNWHJtaG1xTHlDUUlyUjBEUUlZWXdwT1d4?oc=5",
+     "date": "2026-12-25",
+     "kind": "媒体",
+     "match": "直接"
+    },
+    {
+     "pub": "Infobae",
+     "title": "La huelga de repartidores de Glovo, Uber Eats y Just Eat alerta a sus clientes ante posibles “afectaciones significativas” durante esta Navidad - Infobae",
+     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPOE9rWV85aVluVXFvb2NLaW5vaktfaW9qZnViSXF3a3hJc1lkZUE4eC1hbVliVEtOR3Uza0hZZENEUXdXU3JpTHREYk1QSDMtRHFrZTIwOHl1LVBjZXExOGhfZzZSQ2NKdjdJOGE3dDJieHZQMkczbWFkZzI5UmFnMkowYmN6MWZBQmxaLXVxbU83ODRLcjBWVUxDMmJWNGRCd2RxRE9MVlY3VjJhcHluakVwb0g2QnRxWlFkODFwRWxOSDFIYnd0YnZkcHpVRF9SUUxMQ014NlVmSnd6MWg2NFRfVkdhZ0xvcng5OTkxbkNBTkJ1UktpanFEOTc5eEJVQWdxaFgyUk14N0tQRUF4VtIBqwJBVV95cUxOUUxiQU9NR08tNUlvdndoajRzZ1o4SkFvcGRWMDlqYjM1WUxHdmpzTDQyak9oT1BhQnJXNXZDX3BuODVUdXMxck1aT000empzVHdOUmJ6d3lYQmo4dDdFeVRDc1hia05nRTJCOUJBTE5TelB3bm1JMF9YVURBM1h4Rk5yN0VuYkpUTndWZTBZYUp2bDNvVjN1UU5odHBfcnRQNjROeWQyajJ4LUNXRXphY2VoNGFGQjhZWXdOWVpkS3pmV01nUzNHdm5hdXBNTjhTVVJyWFNIUzh6dlVTVENEdFBBcHlJSkY4NEVHU290bnBOZmFHUVZ2cExWbTVYQ0JzdGc4VTMxWS1LSjljdXhVcmJmVUU0OF9RaGtSdEhHN3l0VUlPUmxPakhrOA?oc=5",
+     "date": "2026-12-25",
+     "kind": "媒体",
+     "match": "直接"
+    }
+   ],
+   "y": "2026",
+   "id": 155
+  },
+  {
+   "r": "欧洲",
+   "c": "德国",
+   "t": "大众工会警告性罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "大众劳资谈判破裂，IG Metall 发起警告性罢工，工会称最快元旦采取进一步行动。",
+   "date": "2026-12-24",
+   "st": "",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "World Socialist Web Site",
+     "title": "Warning strikes at VW: Germany’s IG Metall union subverts industrial action against layoffs - World Socialist Web Site",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OaUozZFJpQ1NNMmplcW8xTzdaSXJuNHlYRHUyWUtnTWJFNEVUOWljU1dDVEdoMk1uUDI3bnY5bl9EbmM4dVBXZF9OeVBNRUE1ZGllMnlsNDFfbkFhLThaWmlMelJ1blVS?oc=5",
+     "date": "2026-12-24",
+     "kind": "媒体",
+     "match": "直接"
+    },
+    {
+     "pub": "汽车之家",
+     "title": "大众劳资谈判破裂，德国工会最快元旦罢工 - 汽车之家",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1dDNoSy1LdVBlMF9pT2FSejM5YUF0blRSTXM0REpjcG5oTkJMcWFMOFk2TDViWUVPZElMMy0zNWxOMGpiTEJiRXppbllrNGM2cGlSc2dLVThINW8?oc=5",
+     "date": "2026-12-26",
+     "kind": "媒体",
+     "match": "直接"
+    }
+   ],
+   "y": "2026",
+   "id": 156
+  },
+  {
+   "r": "欧洲",
+   "c": "葡萄牙",
+   "t": "里斯本等地垃圾清运工人罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "里斯本、布拉加等地垃圾清运工人罢工，街头垃圾堆积。",
+   "date": "2026-12-26",
+   "st": "",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "Diário de Notícias",
+     "title": "Não é só Lisboa. Bragança também enfrenta greve e lixo acumula nas ruas - Diário de Notícias",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQTVxQkhLZFVuYV9rNkdHeG5oTDlzVmQwekJ4MDlaYWZiRlNmNzFpZVpRbmpzZFEycXBncDlLMHJ6WjJzVnhpS3ZoOUpiMk0xQndGQkNpbG01eUxqWmQ5MUV4QTUwYl96SW1LNnBLYVF4NnJKdW8yQ2ZLMDRITXpLLWZxa01iNHFGTEs1WWFWejBJYXZlY29n?oc=5",
+     "date": "2026-12-26",
+     "kind": "媒体",
+     "match": "直接"
+    },
+    {
+     "pub": "24 Notícias",
+     "title": "Greve dos trabalhadores da recolha de lixo deixa contentores cheios em cinco concelhos de Bragança - 24 Notícias",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbHR2VGFDVmpGSlhQV1k3N1pfSWVlWHVLeXJtODl2ZVJTamxoQnVwUVZCbzBnV0ZXdXZ1WV9LQWctU2F1OTE0UHFyQ2pIRkRzMUh3YWVNeGVHSXZVdE5BS3hCUU80YmUxTzdFM2JoNFp2bUxqbm53c1plemozUDZHekhfandsNWJBMmQxejQyc0V6QjB6bFQ5SVBWU2c3ZTM1dnR5R2p0SERyQ2xibkRsYmtnN0dBM1JkbGFsa3V3QS01N04tT3F4RklJaHRwVno4YWM1M284V09YTVVk?oc=5",
+     "date": "2026-12-26",
+     "kind": "媒体",
+     "match": "直接"
+    }
+   ],
+   "y": "2026",
+   "id": 157
+  },
+  {
+   "r": "欧洲",
+   "c": "葡萄牙",
+   "t": "零售业工人圣诞夜24小时罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "葡萄牙零售业工人于平安夜举行为期24小时的罢工。",
+   "date": "2026-12-24",
+   "st": "",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "Observador",
+     "title": "Greve dos trabalhadores do comércio com \"adesão significativa\" - Observador",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX3BhcGxkMVJTUjJJeFlXeHJQVkl1c0lQeXdNY2duUGxUem1TRmxKTnQzdVBfTUhGOGZkZmNTS052N2QyQkV4d0phWmRhOTQwUmZ1Uk5aOTV2bVFkLUVYZVJpY1JfeXlXNjRLaDdEenpTTWRlZ3dPdnNUSk1BcTV2TkhsSy02OEplempmMTdSS255VWdKZ0VDb29n?oc=5",
+     "date": "2026-12-24",
+     "kind": "媒体",
+     "match": "直接"
+    },
+    {
+     "pub": "The Portugal News",
+     "title": "Los trabajadores del comercio minorista convocan una huelga de 24 horas en Nochebuena en Portugal - The Portugal News",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNN2VuQi0wZ25pVUJ4bDlVMDc1M1VOdmVmc1c4RzZ0SVphRUxZczF4S3g5UW5ubWQ1dm11enRUZGZQTVlUYXB2RDAxSEpINXd1Q2ZLRllSU2FHaEo5UVdvcmJBdGlkRjREWXZIZTRBcGJuMFRKMG5lbTRiaWMxWld6TXVEdG5tSkUzMVVId1NCRGtCOTJqR0lORi0yWUw0RFRRdGdBM2lMOFV2MmJwWWNOZkU5Uy1heFFOS0RRd3B3UUp0UklXRE5VdHRuUmdmV1dURWpGakNPdElON0dwRTdBZEJCY3FNaGlDLWtZTmF5Z0xZdw?oc=5",
+     "date": "2026-12-24",
+     "kind": "媒体",
+     "match": "直接"
+    }
+   ],
+   "y": "2026",
+   "id": 158
+  },
+  {
+   "r": "欧洲",
+   "c": "西班牙",
+   "t": "巴达洛纳清洁工罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "西班牙巴达洛纳清洁工罢工，工会警告若不解决将于1月8日起无限期罢工。",
+   "date": "2026-12-24",
+   "st": "",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "La Vanguardia",
+     "title": "Desconvocada la huelga del servicio de limpieza en Badalona tras el acuerdo entre trabajadores y FCC - La Vanguardia",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSFBCYl9SdDdCb2tyZTZEbFdodlVaRklRWGtxdDFCVElpYjVlZ2p5QjM2d0VSa2wtdER5cDh0Z21rVHRfazl5YlJUTVQteGkwVFRTWVNmMVFwaURwUEVBQ3k3UjN0aU11SGkwcFRubE5hZDJWYzBKZHowcS1pb1dmRWVaOWhmS09lZkNvdnoxY1ZobzdnV0pfRnFwc1owUUQ0azlTLVpkSlh1WUxrSlpyZnhPQjkxLXpVN1lweU5WZmVzalJla1JqNnJaVFY0WVhVVzRWb09uZEZLendtX1HSAeMBQVVfeXFMTUdGUDJLWUlTYXZ0T0dYVkFOM2M3OU9VWVNUazVWMDg3S2lNQzJfWmQ5UHB0VlNVOVNpMGRRT1lsc2YzNEMxSzBhakhyMzFBT19kczVWOHpWT0pDVWNtLWNxNHI0ZnVXWUUwUHhqWGFCOV9LZGt4aFVFSDR2Ynd0bWdhSkEzS09lV2g0NUJsbEpUbGZkZjR6dktHRUF5d3RkUTdxRmhUNkgxS2poemhoYjR3R0dIek1KWXBFZ0VaT2tuS25QeFp6N0tSS3dDSFZFTzF6QXFvb0pfSlFHc2JROEN2aTA?oc=5",
+     "date": "2026-12-24",
+     "kind": "媒体",
+     "match": "直接"
+    },
+    {
+     "pub": "EL PAÍS",
+     "title": "Desconvocada la huelga del servicio de recogida de basura de Badalona - EL PAÍS",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZ0RkTlUwNE54MjJpLWI1bU0wZjNQVjNOV18wLVV0bmFUYVdpWlZXXzliR0xsNG80a0tVazZsMUFQZWZ0eDFoTXg0UlZpb0lyRE8zQUxXS1N1RWNBdVlDaU85RThRS29TS3kxbm5jaUpOOFZNXzFHSnNnVDdDMWh3VjZadERwZ2xlNVpBSUtndENGeGNndm1GQnVDWnc0eDVYX2p6R0ZqNzc0UnpVQWlKZGRpdmRDbFRJRWQzQ0p4NTMwSHJsNWlER2RNVHZjOWFNY2FlUNIB6AFBVV95cUxOaGVrc2ZvRnJGYU9QNm16UzJha3MyUU5IcllZLWktQlJjR25ZeHFrZ0k4UnlJR0dHeWc4OUhTZ2RwdS0yM2M3Unk5UTlPMlV5SXdneHZOb3l1cF95UUpocllqeVl4b2RtNEtVc0UzSGtRRHI4amh2bm9UU0RZdUhBcFhQUldmOVV6ZnBIRlBzQmlGU0lDdFNYZVVVNWVCQWtwZ1MyN0luMGhXTUhuYzhwbEZkXzc1YU9QYUw4R2lDdWlCSjdwRE4wOHNNY1lNc1pNS1VzbDlKMk54VGVvRWVsWkxfU21yY0tQ?oc=5",
+     "date": "2026-12-24",
+     "kind": "媒体",
+     "match": "直接"
+    },
+    {
+     "pub": "La Vanguardia",
+     "title": "La huelga de basura de Badalona amenaza con convertirse en indefinida el 8 de enero - La Vanguardia",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYUtlVzh5NzJGekNaQ2JERlJrRW42T1o1RmVUQVZHZ2t3M0VTbU9zTGE1RmVWRlUxNDNoOU9Qb2hwZHBVdG5GU1VtSm1DamMwSDUtWDVLQ29aZlpUTzMyTW1HNVdLM2ZuNmNVaVl4Qlh1MTN2Mm1WR0x5Z1RZcEMzRGJPd25mUlk3cl9zR0pGZTBNdWhQaHBXVWRPenc2dVBmaTczU0E0OV9NWWw0VDBZRnVDQTd4TkNnQUtnZjVvRXlGQmNGZEU5bEc4MXd3NEpB0gHWAUFVX3lxTE9DdEJVTjAwczMyOXllYzAyeE92cjNZNkRJZDZrbW9MQllKaU8tNEN0VDdYS2Vkc1h0ZG0tYndUa0ZQRHY0RUhwSDBmT1VNMFlzcWxBWTZRUlZBLVFzTzBSRkE0VVhBa0ktNkhad2hwSnJUbW9vdVpuakd2QXpVMTI1Z2lhbmEtdWJ0VFFjM1NxbThtR3lEdWdKcFpjNnFBREdrZE1BS1FHZXY1RHlFMFY1YXUzR19DMnp5QmFBQTd3SHl0U3FELV9lNWhtcW9NVW9uTVVMVlE?oc=5",
+     "date": "2026-12-24",
+     "kind": "媒体",
+     "match": "直接"
+    },
+    {
+     "pub": "Izquierda diario.es",
+     "title": "Albiol declara la guerra a la huelga de limpieza de Badalona y ensaya la ofensiva del próximo gobierno PP-Vox contra los sindicatos - Izquierda diario.es",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV0JpQ3p0cWFzdlJXaHh3V2VfMGZINUd1WGZoXzR0ZU80bTF0R01pNFQxV0djM09BdENyX1EzWlhtR0hZODg1Um03VE9zMWJ0c0VxRDZhQmFCbVREY2pWSDRPeUJubjNWV0RhVFFHOXFHOXJWN0x5Vi1rQWYzSGF5T1FKV09sVEpsek45M2JHQ19WRVpCaUMwRFE0c3RmY0Y4UXRJcW4ydU5LdHFHM3NVZUVZUGFNSjY0LVBrOXNHSdIBxwFBVV95cUxOSkZqQm5kX1V3ZHAtaHc5X1J3OEZOTzU0SGRxOF93OTExWllraUZWR1dYTTc5RDRERENxeUotNEZKc3pscEpnLXFBZjZ2SDVkZU1HSnZZTldUMEhTVXF2UldZbnR4eWsxc1Y3MHFQaGNUbHJRR2RRVG5yTVh3WWxiYWMwZ3FPTTB3YWZKVXFhOXZ6dTNaYWVLQVZOTjJFVFhfT0Z5ZUVrbHlKeWJLY3RBRkp3X0xvQzB4OXhwZkFsTnRqRTB4Tm9n?oc=5",
+     "date": "2026-12-24",
+     "kind": "媒体",
+     "match": "直接"
+    }
+   ],
+   "y": "2026",
+   "id": 159
+  },
+  {
+   "r": "亚洲",
+   "c": "印度",
+   "t": "多城环卫工人罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "印度德拉敦、中央邦等地环卫工人罢工抗议，要求改善待遇。",
+   "date": "2026-12-26",
+   "st": "",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "ThePrint",
+     "title": "Dehradun stinks as sanitation workers strike, Cong seeks govt intervention - ThePrint",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdGdscHlQVVJlTXo5bDlMYm9Sd1JBTlhZRkhORGIwc21rYzNUXzdQV1k0UDdzNDNXR3FMUktiNVJBUGY2UHNQYVhmek9tM3draENjRE5aTE9PRW4zQ3NKSXlIclRYdmR4YkNiOHYwWVFHNkE5eW5pUnhvdlMzVzhuNjc4VGdNbk9pRlhZZDhKM2pDaks1UXMycjR2R2lfek5UbmF1bkJEYlFQdE5H0gGyAUFVX3lxTFBIUTQxbVNTd0pPMnpadmdwUFR6VFYtNFUxT1ItRGl5YzEzTTg5andfa0lGUUE5VXJWS2NpVllPa3lmb2FSZVprYU5DSE1qU3k0MDBOY19KVU5aLUdTT3FWSHlEMkRkLWE1azhEVkIwSHpFRy1Nb1ZBQllDUENzdTZYbVVlc3I4V1VEa1VPYUNuQ0dUY1VhYzIzN0FqcFZGVkdsRjJKajN0OVMxSGJkZjhhWEE?oc=5",
+     "date": "2026-12-26",
+     "kind": "媒体",
+     "match": "直接"
+    },
+    {
+     "pub": "The Times of India",
+     "title": "MP sanitation strike fails to disrupt civic services; 27 workers sacked, 22 suspended across urban bodies - The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQcW16UFFUaXdyOUZDQmtTY2JtWV9weEdqUWNfNGV3Umtxc08wbVJPSjJGVjdoMTRUVDg3R3VjcG5GOFU4cGhNWFdaWUFFUTRSX2E3RHJqeEd5R05TdXhKV2VlYXZHQzIza1B6RUM3Vk9hNktrZE9fQ05rS1AyMVNtZlRxMjBibjhzNTR6a2lUQy1lXy1vUXhXZWpmSXZ4c0FRcUVKSUlaaTNCTG9keXl0RmNBMi1JY0F3bC13RWlSODVSalktNmNlRWhoR055T1E3VU9rbnd3VE1yNnNHakRIV2kxVVRMa05sMld4Yko2dHp2RUxBc0V5TlpMNUZlSWdwSVIzZ3hoRXHSAY4CQVVfeXFMTmhvRTNHeHJlRHFaU3RyZ2JMY3FMM2tOUm0ycFRZRU9KZUx6N2RQQk1QbzJIUUJqZlJPalZnZUlDeG1QR3lJemJKWU80aTltMGdtVVV2aWs4eDFlWm1hZERIa245WlQxU1NlNDFUbmlKZVc0TFJPWFdmRmJzbm9wMVVFcldEaHBwcm12aExWejJUb1hkcGx2YmFYeXhXMDdoR05UNWZfOExIVDdFRjNHdFRGNGFoNkkydTNyVlRONjB5VVVkQTlMQkdzMFFoWG44bjl3Q19BUThWOUJlaVhxNDRXSWotRURaRV9Ja3g1MDhlMmVUZUlyUWNZQm5TblpWSmtXTjk1dm4yMnB3NUtR?oc=5",
+     "date": "2026-12-26",
+     "kind": "媒体",
+     "match": "直接"
+    },
+    {
+     "pub": "The Times of India",
+     "title": "BMC acts tough as sanitation workers’ strike fails to take off - The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONnkza1JsWVRLYTJBY1hEMVFrc1FEVjdITURpLUM5NzRnZ20xcGZiNm1qbDIzSmRwSnM1MExnMlZWNXZhSU9STTVfUFh0MnlEUlB5OG0wNDFzSDB5MUlxMi1JNThjMnhjcWxtN0xTQmt2TF9wQzhiQjI0NkphaUc4WlpTbGFpYnZNUUZuOV9XU1JkTGRYQVpucGpfb2pfdmpfTVN1OC1oT2V5WWdpOUJzb3NGbDhEQ1NGemllV1p6MUt0NXQtWVQzY2UtdzJScUVs0gHWAUFVX3lxTE9aenUybElnSFZrZUNxaDd3aVB6UVhURnR0X1FoMEFuQnk2SlpTMGFFTHhCdlo5Y0FkYVpxZUxURlVUMHc1QXhyNktPdHMyTk5HXzJSbEp4YkJuNHk5R0phTVMzMmJEUjE5UHh5VnRDZjRHSzZ4MnVqN3cwNzAtZEtxMGVLWmI3R0stcldaOWxoSklZeHdKaXVmcmxDOGd3eGpybThWTkJwOUI4bXUtODZyUUcyRFZCcVdYa19FaC1DdmVYU1ZrcFI1Rk1JYVEwWWsyVXFLVHc?oc=5",
+     "date": "2026-12-26",
+     "kind": "媒体",
+     "match": "直接"
+    }
+   ],
+   "y": "2026",
+   "id": 160
   }
  ]
 }
