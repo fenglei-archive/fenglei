@@ -36,6 +36,14 @@
      "date": "2026-09-09",
      "kind": "智库",
      "match": "背景"
+    },
+    {
+     "pub": "BBC News 中文",
+     "title": "伊朗女子死亡事件引发反政府抗议浪潮",
+     "url": "https://www.bbc.com/zhongwen/simp/world-62997740",
+     "date": "2022-09-22",
+     "kind": "媒体",
+     "match": "直接"
     }
    ],
    "y": "2022"
@@ -70,6 +78,14 @@
      "date": "2026-09-09",
      "kind": "智库",
      "match": "背景"
+    },
+    {
+     "pub": "BBC News 中文",
+     "title": "斯里兰卡街头抗议升级 总统逃离 总理住宅起火",
+     "url": "https://www.bbc.com/zhongwen/trad/world-62109370",
+     "date": "2022-07-09",
+     "kind": "媒体",
+     "match": "直接"
     }
    ],
    "y": "2022"

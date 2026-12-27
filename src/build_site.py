@@ -324,7 +324,8 @@ def src_links(e):
     for s in e["srcs"]:
         badge = f'<span class="mb m{s["match"]}">{s["match"]}</span>' if s["match"] != "直接" else ""
         out.append(f'<a href="{esc(s["url"], quote=True)}" target="_blank" rel="noopener">{esc(s["pub"])}·{esc(s["date"])}</a>{badge}')
-    return '<div class="srcs"><span class="srclab">来源</span>' + "".join(out) + "</div>"
+    _bgnote = ' <span style="color:#8A9499;font-size:11px">（仅背景来源）</span>' if all(x.get("match") == "背景" for x in e["srcs"]) else ""
+    return '<div class="srcs"><span class="srclab">来源</span>' + "".join(out) + _bgnote + "</div>"
 
 def meta_line(e):
     parts = []
@@ -1333,7 +1334,7 @@ def _detail_page(e):
 </div>
 {media_html}
 <h2>来源</h2>
-<div class="chart"><ul style="font-size:12px;line-height:1.9;color:#4A5A60">{srcs or "<li>暂无来源</li>"}</ul></div>
+<div class="chart"><ul style="font-size:12px;line-height:1.9;color:#4A5A60">{srcs or "<li>暂无来源</li>"}</ul>{('<p style="font-size:12px;color:#8A9499;margin-top:6px">本条目前仅有背景来源（百科/追踪数据库），尚未补充直接报道。</p>' if (e.get("srcs") and all(x.get("match") == "背景" for x in e["srcs"])) else "")}</div>
 <h2>相关事件</h2>
 <div class="chart"><ul class="plainlist">{rel_html or "<li>暂无</li>"}</ul></div>'''
 
