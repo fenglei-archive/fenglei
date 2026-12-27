@@ -1,7 +1,8 @@
 # 风雷——全球工人学生斗争纪事与革命文献库
 
 静态网站：https://fenglei-archive.github.io/protest-atlas/  
-镜像：https://protest-atlas-2026.deed.page/
+镜像：https://protest-atlas-2026.deed.page/  
+更新日志：CHANGELOG.md（GitHub Releases 同步）
 
 > **许可证**：本仓库的代码与原创整理内容采用 MIT License（见 LICENSE）。  
 > **第三方内容**：站内收录/转载的文献（HTML/PDF）、歌曲音频、图片、党际新闻等，其版权归原作者或权利人所有，**不在 MIT 许可证范围内**；本站仅作资料整理与研究引用，如权利人认为不妥可联系删除（ok20090704@outlook.com）。
