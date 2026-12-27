@@ -1155,13 +1155,17 @@ _index_body = f'''{_release_banner}
   <a class="entry" href="library.html"><b>经典文献</b><span>{_n_books} 部全文 · {_n_pdfs} 份 PDF</span></a>
   <a class="entry" href="about.html"><b>关于本站</b><span>立场 · 口径 · 引用 · 修订日志 · 反馈</span></a>
 </div>
+<div class="chart" style="margin:12px 0 0;border:1px solid var(--banner-line);background:var(--banner-bg);text-align:center">
+  <div style="font-size:14px;font-weight:800;color:var(--banner-ink)">喜欢风雷？支持本站</div>
+  <div style="font-size:12px;color:var(--banner-sub);margin:4px 0 8px">本站免费开放、非商业运营；如觉得有用，欢迎自愿打赏支持。</div>
+  <a href="support.html" style="display:inline-block;background:var(--red);color:var(--on-accent);padding:6px 18px;border-radius:999px;font-size:12.5px;font-weight:700;text-decoration:none">支持本站 →</a>
+</div>
 <div class="chart" style="margin:14px 0 0;font-size:12.5px;line-height:1.8">
   <b>立场声明</b><br>
   本网站以马克思列宁主义为立场，用阶级分析的视角记录全球工人、学生与民众的斗争，关注雇佣劳动与资本的对立、教育与社会权利、反战与民族解放。事实条目只写可核验的公开报道并逐条附来源；立场性判断与评论另设栏目，不与事实混写。
 </div>
 <h2>最新记录</h2>
 <div class="chart"><ol class="plainlist">{_latest_html}</ol></div>
-<p style="font-size:12px;color:var(--ink3);margin-top:10px">觉得本站有用？<a href="support.html" style="color:var(--blue)">支持本站 →</a></p>
 '''
 
 _songs = []
