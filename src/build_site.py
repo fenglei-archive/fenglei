@@ -1035,11 +1035,10 @@ EXTRA_CSS = """
 .mainnav a.on{background:var(--ink);color:var(--on-accent);font-weight:700}
 .mainnav a:hover{background:var(--chip-hover)}
 .mainnav a.on{background:var(--ink);color:var(--on-accent)}
-.entry-grid{display:grid;grid-template-columns:1fr;gap:10px}
-@media(min-width:760px){.entry-grid{grid-template-columns:1fr 1fr}}
-.entry{display:block;background:var(--card);border-radius:14px;padding:14px;text-decoration:none;color:inherit;border-left:4px solid var(--red)}
-.entry b{font-size:15px;color:var(--ink)}
-.entry span{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+.entry-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.entry{display:block;background:var(--card);border-radius:14px;padding:10px 11px;text-decoration:none;color:inherit;border-left:4px solid var(--red)}
+.entry b{font-size:14px;color:var(--ink)}
+.entry span{display:block;font-size:11px;line-height:1.5;color:var(--muted);margin-top:3px}
 .plainlist{font-size:13px;line-height:1.9;color:var(--ink2);padding-left:18px}
 .plainlist a{color:var(--blue)}
 """
@@ -1133,20 +1132,15 @@ _index_body = f'''{_release_banner}<div class="chart" style="margin:6px 0 14px;f
   <b>立场声明</b><br>
   本网站以马克思列宁主义为立场，用阶级分析的视角记录全球工人、学生与民众的斗争，关注雇佣劳动与资本的对立、教育与社会权利、反战与民族解放。事实条目只写可核验的公开报道并逐条附来源；立场性判断与评论另设栏目，不与事实混写。
 </div>
-<div class="kpis">
-  <div class="kpi"><b>{len(events)}</b><span>事件记录</span><small>覆盖 {year_label} 年</small></div>
-  <div class="kpi"><b>{len(countries)}</b><span>国家 / 地区</span><small>跨越 {n_regions} 个大区</small></div>
-  <div class="kpi"><b>{len(SOURCES)}</b><span>来源</span><small>直接 / 相关 / 背景</small></div>
-  <div class="kpi"><b>{len(years)}</b><span>收录年份</span><small>{year_label}</small></div>
-</div>
-<h2>栏目</h2>
+<h2>栏目导航</h2>
+<p style="font-size:12.5px;color:var(--muted);margin:-4px 2px 8px">六个板块，点击卡片进入。</p>
 <div class="entry-grid">
-  <a class="entry" href="events.html"><b>斗争纪事</b><span>{total} 条事件记录 · 世界地图 · 时间线 · 按区域/年份/主题筛选</span></a>
-  <a class="entry" href="flash.html"><b>快讯 · 待核实</b><span>自动采集的候选快讯 · 每 6 小时更新 · 经审核后整理</span></a>
-  <a class="entry" href="parties.html"><b>国际共运</b><span>国外共产党与工人党动态 · {_n_pnews} 条动态 · {_n_parties} 个政党名录</span></a>
-  <a class="entry" href="songs.html"><b>革命文化</b><span>革命歌曲 {_n_songs} 首：中国歌曲与国际歌曲；以后还会增加更多革命文艺板块</span></a>
-  <a class="entry" href="library.html"><b>经典文献</b><span>{_n_books} 部著作全文 · {_n_pdfs} 份 PDF 原文 · 站内阅读器</span></a>
-  <a class="entry" href="about.html"><b>关于本站</b><span>立场声明 · 口径说明 · 引用格式 · 修订日志 · 反馈</span></a>
+  <a class="entry" href="events.html"><b>斗争纪事</b><span>{total} 条事件记录，按地区、年份、主题筛选</span></a>
+  <a class="entry" href="flash.html"><b>快讯 · 待核实</b><span>自动采集的候选报道，每 6 小时更新</span></a>
+  <a class="entry" href="parties.html"><b>国际共运</b><span>国外共产党与工人党动态 · {_n_pnews} 条 · {_n_parties} 个政党</span></a>
+  <a class="entry" href="songs.html"><b>革命文化</b><span>革命歌曲 {_n_songs} 首，更多革命文艺内容陆续加入</span></a>
+  <a class="entry" href="library.html"><b>经典文献</b><span>{_n_books} 部全文 · {_n_pdfs} 份 PDF</span></a>
+  <a class="entry" href="about.html"><b>关于本站</b><span>立场 · 口径 · 引用 · 修订日志 · 反馈</span></a>
 </div>
 <h2>最新记录</h2>
 <div class="chart"><ol class="plainlist">{_latest_html}</ol></div>
