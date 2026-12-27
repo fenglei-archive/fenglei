@@ -581,10 +581,6 @@ footer{{font-size:11px;color:var(--ink4);margin-top:24px;line-height:1.7}}
 </header>
 <div class="enbanner">Interface in English · Event texts and source titles remain in the original Chinese.</div>
 
-<div class="chart" style="margin:6px 0 14px;font-size:12.5px;line-height:1.8">
-  <b>立场声明</b><br>
-  本网站以马克思列宁主义为立场，用阶级分析的视角记录全球工人、学生与民众的斗争，关注雇佣劳动与资本的对立、教育与社会权利、反战与民族解放。事实条目只写可核验的公开报道并逐条附来源；立场性判断与评论另设栏目，不与事实混写。
-</div>
 
 <div class="kpis">
   <div class="kpi"><b id="kpiCountries">{len(countries)}</b><span{i18n("国家 / 地区")}>国家 / 地区</span><small id="kpiRegions">跨越 {n_regions} 个大区</small></div>
@@ -1128,10 +1124,7 @@ _release_banner = ('<div style="margin:8px 0 12px;padding:12px 10px;text-align:c
                    '🎉 庆祝 v4.0 正式发行 · 全球工人学生斗争纪事与革命文献库 🎉<br>'
                    f'<span style="font-size:12px;font-weight:500;color:var(--banner-sub)">{total} 条事件 · {_n_songs} 首歌曲 · {_n_books} 部文献 · {_n_pdfs} 份 PDF · 7 个语种《国际歌》</span>'
                    '</div>')
-_index_body = f'''{_release_banner}<div class="chart" style="margin:6px 0 14px;font-size:12.5px;line-height:1.8">
-  <b>立场声明</b><br>
-  本网站以马克思列宁主义为立场，用阶级分析的视角记录全球工人、学生与民众的斗争，关注雇佣劳动与资本的对立、教育与社会权利、反战与民族解放。事实条目只写可核验的公开报道并逐条附来源；立场性判断与评论另设栏目，不与事实混写。
-</div>
+_index_body = f'''{_release_banner}
 <h2>栏目导航</h2>
 <p style="font-size:12.5px;color:var(--muted);margin:-4px 2px 8px">六个板块，点击卡片进入。</p>
 <div class="entry-grid">
@@ -1141,6 +1134,10 @@ _index_body = f'''{_release_banner}<div class="chart" style="margin:6px 0 14px;f
   <a class="entry" href="songs.html"><b>革命文化</b><span>革命歌曲 {_n_songs} 首，更多革命文艺内容陆续加入</span></a>
   <a class="entry" href="library.html"><b>经典文献</b><span>{_n_books} 部全文 · {_n_pdfs} 份 PDF</span></a>
   <a class="entry" href="about.html"><b>关于本站</b><span>立场 · 口径 · 引用 · 修订日志 · 反馈</span></a>
+</div>
+<div class="chart" style="margin:14px 0 0;font-size:12.5px;line-height:1.8">
+  <b>立场声明</b><br>
+  本网站以马克思列宁主义为立场，用阶级分析的视角记录全球工人、学生与民众的斗争，关注雇佣劳动与资本的对立、教育与社会权利、反战与民族解放。事实条目只写可核验的公开报道并逐条附来源；立场性判断与评论另设栏目，不与事实混写。
 </div>
 <h2>最新记录</h2>
 <div class="chart"><ol class="plainlist">{_latest_html}</ol></div>
