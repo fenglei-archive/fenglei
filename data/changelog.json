@@ -1,7 +1,12 @@
 {
- "version": "v4.12",
+ "version": "v4.13",
  "updated": "2026-12-27",
  "entries": [
+  {
+   "v": "v4.13",
+   "d": "2026-12-27",
+   "t": "国际共运栏目重构：主页面改为总览，原「最新动态」「待核实动态（自动采集）」「各国共产党与工人党（部分）」拆分为三个可点击进入的子页面（parties-news.html / parties-candidates.html / parties-list.html），子页面带返回链接；sitemap 同步加入。"
+  },
   {
    "v": "v4.12",
    "d": "2026-12-27",

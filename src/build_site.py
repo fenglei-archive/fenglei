@@ -1360,6 +1360,7 @@ if _pcs_path.exists():
         _pc_status = json.loads(_pcs_path.read_text(encoding="utf-8"))
     except Exception:
         _pc_status = {}
+_pc_n = sum(1 for _c in _pc_items if _pc_status.get(_c.get("id", ""), "待核实") != "已驳回")
 _pc_html = ""
 for _c in _pc_items:
     _st = _pc_status.get(_c.get("id", ""), "待核实")
@@ -1369,14 +1370,27 @@ for _c in _pc_items:
     _pc_html += (f'<div style="margin:4px 0;font-size:12px;line-height:1.6"><span style="color:{_col};font-size:11px">[{esc(_st)}]</span> '
                  f'<a href="{esc(_c.get("link",""), quote=True)}" target="_blank" rel="noopener" style="color:var(--blue);text-decoration:none">{esc(_c.get("title",""))}</a> '
                  f'<span style="color:var(--ink3)">— {esc(_c.get("source",""))} · {esc(_c.get("published",""))}</span></div>')
-_parties_body = f'''<h2>国际共运</h2>
+_parties_overview_body = f'''<h2>国际共运</h2>
 <div class="chart" style="font-size:13px;line-height:1.9;color:var(--ink2)">
 <p>{esc(_parties_doc.get("intro",""))}</p>
+<p style="font-size:12px;color:var(--ink3)">内容来自各党官网与公开报道，持续更新。本栏目分为三个子栏目：</p>
 </div>
-<h2>待核实动态（自动采集）</h2>
-<div class="chart" style="font-size:12px;line-height:1.7;color:var(--ink2)">{_pc_html or "<p style='color:var(--ink3)'>暂无候选，等待采集。</p>"}</div>
+<h2>子栏目</h2>
+<div class="entry-grid">
+  <a class="entry" href="parties-news.html"><b>最新动态</b><span>{len(_pnews)} 条已整理动态</span></a>
+  <a class="entry" href="parties-candidates.html"><b>待核实动态（自动采集）</b><span>{_pc_n} 条候选，待核实</span></a>
+  <a class="entry" href="parties-list.html"><b>各国共产党与工人党（部分）</b><span>{len(_pplist)} 个政党名录</span></a>
+</div>'''
+
+_parties_news_body = f'''<p><a href="parties.html">← 返回国际共运</a></p>
 <h2>最新动态</h2>
-{_pnews_html or "<div class='chart'>暂无内容。</div>"}
+{_pnews_html or "<div class='chart'>暂无内容。</div>"}'''
+
+_parties_cand_body = f'''<p><a href="parties.html">← 返回国际共运</a></p>
+<h2>待核实动态（自动采集）</h2>
+<div class="chart" style="font-size:12px;line-height:1.7;color:var(--ink2)">{_pc_html or "<p style='color:var(--ink3)'>暂无候选，等待采集。</p>"}</div>'''
+
+_parties_list_body = f'''<p><a href="parties.html">← 返回国际共运</a></p>
 <h2>各国共产党与工人党（部分）</h2>
 <div class="chart" style="font-size:13px;line-height:1.8;column-width:320px;column-gap:20px">{_pp_html or "<p style='color:var(--ink3)'>整理中。</p>"}</div>'''
 
@@ -1429,7 +1443,10 @@ _about_body = f'''<h2>立场声明</h2>
 (ROOT / "songs.html").write_text(_page("革命文化 · " + _name, "songs.html", _songs_body, sub=f"中国与国际革命歌曲 · {len(_songs)} 首", toolbar=False), encoding="utf-8")
 (ROOT / "library.html").write_text(_page("经典文献 · " + _name, "library.html", _library_body, sub=f"{len(_library_books)} 部著作全文 · {len(_library_pdfs)} 份 PDF 原文 · 站内阅读"), encoding="utf-8")
 (ROOT / "about.html").write_text(_page("关于 · " + _name, "about.html", _about_body, sub="关于本站 · 立场 · 口径 · 修订日志"), encoding="utf-8")
-(ROOT / "parties.html").write_text(_page("国际共运 · " + _name, "parties.html", _parties_body, sub=f"国外共产党与工人党动态 · {len(_pnews)} 条动态 · {len(_pplist)} 个政党名录"), encoding="utf-8")
+(ROOT / "parties.html").write_text(_page("国际共运 · " + _name, "parties.html", _parties_overview_body, sub=f"国外共产党与工人党动态 · {len(_pnews)} 条动态 · {len(_pplist)} 个政党名录"), encoding="utf-8")
+(ROOT / "parties-news.html").write_text(_page("最新动态 · 国际共运 · " + _name, "parties.html", _parties_news_body, sub=f"国际共运 · 最新动态 · {len(_pnews)} 条"), encoding="utf-8")
+(ROOT / "parties-candidates.html").write_text(_page("待核实动态 · 国际共运 · " + _name, "parties.html", _parties_cand_body, sub=f"国际共运 · 待核实动态（自动采集） · {_pc_n} 条"), encoding="utf-8")
+(ROOT / "parties-list.html").write_text(_page("各国共产党与工人党 · 国际共运 · " + _name, "parties.html", _parties_list_body, sub=f"国际共运 · 各国共产党与工人党（部分） · {len(_pplist)} 个"), encoding="utf-8")
 
 # ================= 事件详情页 =================
 def _detail_page(e):
@@ -1545,7 +1562,7 @@ def _rfc(d):
     except Exception:
         return ""
 
-_sm = [SITE_URL + p for p in ["index.html", "events.html", "flash.html", "parties.html", "songs.html", "library.html", "about.html", "pdf.html"]]
+_sm = [SITE_URL + p for p in ["index.html", "events.html", "flash.html", "parties.html", "parties-news.html", "parties-candidates.html", "parties-list.html", "songs.html", "library.html", "about.html", "pdf.html"]]
 _sm += [SITE_URL + f"e{e['id']}.html" for e in events]
 for _b in _library_books:
     _f = _b.get("file", "")
