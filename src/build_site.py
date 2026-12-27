@@ -1130,10 +1130,11 @@ def _song_block(_s):
     _video = (f'<div style="font-size:12px"><a href="{esc(_s.get("video",""), quote=True)}" target="_blank" rel="noopener" style="color:#2F6DAE">观看/收听链接</a></div>'
               if _s.get("video") else "")
     _ex = "（节选）" if _s.get("excerpt") else ""
+    _singer = f' · 演唱/演奏：{esc(_s.get("singer",""))}' if _s.get("singer") else ""
     return (f'<h2>{esc(_s.get("title",""))}</h2>'
             f'<div class="chart" style="font-size:13px;line-height:1.9;color:#4A5A60">'
             f'<div style="font-size:11.5px;color:#8A9499">{esc(_s.get("country",""))} · {esc(_s.get("year",""))} · '
-            f'词：{esc(_s.get("lyricist",""))} · 曲：{esc(_s.get("composer",""))}</div>{_audio}{_video}'
+            f'词：{esc(_s.get("lyricist",""))} · 曲：{esc(_s.get("composer",""))}{_singer}</div>{_audio}{_video}'
             f'<div style="font-size:12px;color:#8A9499;margin-top:6px">歌词{_ex}</div>'
             f'<div style="font-size:13px;line-height:1.9">{_ly}</div>'
             f'<p style="font-size:12px;margin-top:8px"><b>背景：</b>{esc(_s.get("background",""))}</p>'
