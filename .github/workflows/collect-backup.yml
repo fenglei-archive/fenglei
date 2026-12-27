@@ -2,7 +2,7 @@ name: collect-candidates-backup
 
 on:
   schedule:
-    - cron: '23 */6 * * *'
+    - cron: '30 1,7,13,19 * * *'
   workflow_dispatch:
 
 permissions:
