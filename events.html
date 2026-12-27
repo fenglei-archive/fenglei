@@ -140,6 +140,16 @@ footer{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}
 .plainlist{font-size:13px;line-height:1.9;color:#4A5A60;padding-left:18px}
 .plainlist a{color:#2F6DAE}
 
+.foldbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}
+.foldbar input{flex:1;min-width:120px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;font-size:13px;background:#fff;outline:none}
+.foldbar .btn{padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:#fff;font-size:12px;color:#4A5A60;cursor:pointer}
+.foldcount{font-size:11px;color:#8A9499}
+details.fold-section{background:#fff;border:1px solid var(--line);border-radius:12px;margin:8px 0;padding:0 12px}
+details.fold-section>summary{cursor:pointer;list-style:none;font-size:15px;font-weight:700;padding:10px 0}
+details.fold-section>summary::-webkit-details-marker{display:none}
+details.fold-section>summary::before{content:"▸ ";color:#B3425A}
+details.fold-section[open]>summary::before{content:"▾ "}
+
 </style>
 </head>
 <body>
@@ -157,7 +167,12 @@ footer{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}
     <a href="mailto:ok20090704@outlook.com?subject=%E6%8A%97%E8%AE%AE%E5%9B%BE%E8%B0%B1%E7%BA%A0%E9%94%99%E4%B8%8E%E8%A1%A5%E5%85%85&body=%E6%83%B3%E5%8F%8D%E9%A6%88%E7%9A%84%E6%9D%A1%E7%9B%AE%E7%BC%96%E5%8F%B7%EF%BC%88%E5%A6%82E128%EF%BC%89%EF%BC%9A%0A%E9%97%AE%E9%A2%98%E6%88%96%E8%A1%A5%E5%85%85%EF%BC%9A%0A%E6%9D%A5%E6%BA%90%E9%93%BE%E6%8E%A5%EF%BC%9A%0A" id="fbBtn">反馈 / 纠错</a>
   </div>
 </header>
-<nav class="mainnav"><a href="index.html" class="">首页</a><a href="events.html" class="on">斗争纪事</a><a href="flash.html" class="">快讯</a><a href="parties.html" class="">国际共运</a><a href="songs.html" class="">红色歌曲</a><a href="library.html" class="">经典文献</a><a href="about.html" class="">关于</a></nav>
+<nav class="mainnav"><a href="index.html" class="">首页</a><a href="events.html" class="on">斗争纪事</a><a href="flash.html" class="">快讯</a><a href="parties.html" class="">国际共运</a><a href="songs.html" class="">红色歌曲</a><a href="library.html" class="">经典文献</a><a href="about.html" class="">关于</a></nav><div class="foldbar" id="foldbar">
+  <input id="pageSearch" type="search" placeholder="本页检索关键词…">
+  <button class="btn" id="unfoldAll" type="button">展开全部</button>
+  <button class="btn" id="foldAll" type="button">折叠全部</button>
+  <span id="foldCount" class="foldcount"></span>
+</div>
 <div class="enbanner">Interface in English · Event texts and source titles remain in the original Chinese.</div>
 
 <div class="chart" style="margin:6px 0 14px;font-size:12.5px;line-height:1.8">
@@ -869,6 +884,56 @@ footer{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}
         }).catch(function(){});
     }
   } catch (e) {}
+})();
+</script>
+<script>
+(function(){
+  function init(){
+    var root = document.querySelector('.wrap') || document.body;
+    var hs = Array.prototype.slice.call(root.querySelectorAll('h2')).filter(function(h){
+      return !h.closest('header,nav,footer,details.fold-section');
+    });
+    if(!hs.length) return;
+    var sections = [];
+    hs.forEach(function(h){
+      var d = document.createElement('details');
+      d.className = 'fold-section';
+      var sm = document.createElement('summary');
+      sm.innerHTML = h.innerHTML;
+      var k = h.getAttribute('data-i18n'); if(k) sm.setAttribute('data-i18n', k);
+      d.appendChild(sm);
+      h.parentNode.insertBefore(d, h);
+      h.parentNode.removeChild(h);
+      var n = d.nextSibling, keep = false;
+      while(n && !(n.nodeType===1 && (n.tagName==='H2' || n.tagName==='FOOTER'))){
+        if(n.nodeType===1 && (n.id==='grid' || n.id==='filterbar' || (n.querySelector && n.querySelector('#grid')))) keep = true;
+        var nx = n.nextSibling; d.appendChild(n); n = nx;
+      }
+      d.open = keep;
+      d.dataset.defaultOpen = keep ? '1' : '0';
+      sections.push(d);
+    });
+    var bar = document.getElementById('foldbar');
+    if(!bar) return;
+    var inp = document.getElementById('pageSearch');
+    var cnt = document.getElementById('foldCount');
+    function apply(){
+      var q = ((inp && inp.value) || '').trim().toLowerCase();
+      var shown = 0;
+      sections.forEach(function(d){
+        if(!q){ d.style.display=''; d.open = d.dataset.defaultOpen==='1'; shown++; return; }
+        var hit = d.textContent.toLowerCase().indexOf(q) >= 0;
+        d.style.display = hit ? '' : 'none';
+        if(hit){ d.open = true; shown++; }
+      });
+      if(cnt) cnt.textContent = q ? ('匹配 ' + shown + ' 个栏目') : '';
+    }
+    var b1 = document.getElementById('unfoldAll'), b2 = document.getElementById('foldAll');
+    if(b1) b1.onclick = function(){ sections.forEach(function(d){ d.style.display=''; d.open = true; }); };
+    if(b2) b2.onclick = function(){ sections.forEach(function(d){ d.style.display=''; d.open = false; }); };
+    if(inp) inp.addEventListener('input', apply);
+  }
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
 </script>
 </body>

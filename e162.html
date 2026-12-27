@@ -139,6 +139,16 @@ footer{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}
 .plainlist{font-size:13px;line-height:1.9;color:#4A5A60;padding-left:18px}
 .plainlist a{color:#2F6DAE}
 
+.foldbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}
+.foldbar input{flex:1;min-width:120px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;font-size:13px;background:#fff;outline:none}
+.foldbar .btn{padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:#fff;font-size:12px;color:#4A5A60;cursor:pointer}
+.foldcount{font-size:11px;color:#8A9499}
+details.fold-section{background:#fff;border:1px solid var(--line);border-radius:12px;margin:8px 0;padding:0 12px}
+details.fold-section>summary{cursor:pointer;list-style:none;font-size:15px;font-weight:700;padding:10px 0}
+details.fold-section>summary::-webkit-details-marker{display:none}
+details.fold-section>summary::before{content:"▸ ";color:#B3425A}
+details.fold-section[open]>summary::before{content:"▾ "}
+
 </style>
 </head>
 <body>
@@ -149,6 +159,12 @@ footer{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}
   <div class="sub">覆盖 2020、2021、2022、2023、2024、2025、2026 年 · 据公开报道整理 · 78 个国家/地区 + 6 组跨国联合行动 · v2.8 · 更新 2026-12-27</div>
 </header>
 <nav class="mainnav"><a href="index.html" class="">首页</a><a href="events.html" class="on">斗争纪事</a><a href="flash.html" class="">快讯</a><a href="parties.html" class="">国际共运</a><a href="songs.html" class="">红色歌曲</a><a href="library.html" class="">经典文献</a><a href="about.html" class="">关于</a></nav>
+<div class="foldbar" id="foldbar">
+  <input id="pageSearch" type="search" placeholder="本页检索关键词…">
+  <button class="btn" id="unfoldAll" type="button">展开全部</button>
+  <button class="btn" id="foldAll" type="button">折叠全部</button>
+  <span id="foldCount" class="foldcount"></span>
+</div>
 <div class="chart" style="font-size:13px;line-height:1.9;color:#4A5A60">
 <p><a href="events.html#e162">← 返回斗争纪事</a></p>
 <h2 style="margin:4px 0 6px">反燃料/能源危机抗议</h2>
@@ -165,5 +181,55 @@ footer{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}
 </div>
 <button id="topBtn" title="回到顶部">↑</button>
 <script>(function(){var b=document.getElementById('topBtn');window.addEventListener('scroll',function(){b.classList.toggle('show',window.scrollY>600);});b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();</script>
+<script>
+(function(){
+  function init(){
+    var root = document.querySelector('.wrap') || document.body;
+    var hs = Array.prototype.slice.call(root.querySelectorAll('h2')).filter(function(h){
+      return !h.closest('header,nav,footer,details.fold-section');
+    });
+    if(!hs.length) return;
+    var sections = [];
+    hs.forEach(function(h){
+      var d = document.createElement('details');
+      d.className = 'fold-section';
+      var sm = document.createElement('summary');
+      sm.innerHTML = h.innerHTML;
+      var k = h.getAttribute('data-i18n'); if(k) sm.setAttribute('data-i18n', k);
+      d.appendChild(sm);
+      h.parentNode.insertBefore(d, h);
+      h.parentNode.removeChild(h);
+      var n = d.nextSibling, keep = false;
+      while(n && !(n.nodeType===1 && (n.tagName==='H2' || n.tagName==='FOOTER'))){
+        if(n.nodeType===1 && (n.id==='grid' || n.id==='filterbar' || (n.querySelector && n.querySelector('#grid')))) keep = true;
+        var nx = n.nextSibling; d.appendChild(n); n = nx;
+      }
+      d.open = keep;
+      d.dataset.defaultOpen = keep ? '1' : '0';
+      sections.push(d);
+    });
+    var bar = document.getElementById('foldbar');
+    if(!bar) return;
+    var inp = document.getElementById('pageSearch');
+    var cnt = document.getElementById('foldCount');
+    function apply(){
+      var q = ((inp && inp.value) || '').trim().toLowerCase();
+      var shown = 0;
+      sections.forEach(function(d){
+        if(!q){ d.style.display=''; d.open = d.dataset.defaultOpen==='1'; shown++; return; }
+        var hit = d.textContent.toLowerCase().indexOf(q) >= 0;
+        d.style.display = hit ? '' : 'none';
+        if(hit){ d.open = true; shown++; }
+      });
+      if(cnt) cnt.textContent = q ? ('匹配 ' + shown + ' 个栏目') : '';
+    }
+    var b1 = document.getElementById('unfoldAll'), b2 = document.getElementById('foldAll');
+    if(b1) b1.onclick = function(){ sections.forEach(function(d){ d.style.display=''; d.open = true; }); };
+    if(b2) b2.onclick = function(){ sections.forEach(function(d){ d.style.display=''; d.open = false; }); };
+    if(inp) inp.addEventListener('input', apply);
+  }
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+</script>
 </body>
 </html>
