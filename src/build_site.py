@@ -24,6 +24,8 @@ except Exception:
     _CHLOG = {}
 VERSION = _CHLOG.get("version") or "v3.0"
 UPDATED = _CHLOG.get("updated") or "2026-12-27"
+SRC_CHECKED = UPDATED
+SRC_LEGEND = "直接＝事件直接相关报道；相关＝间接/补充报道；背景＝百科或追踪数据库"
 esc = H.escape
 SITE_NAME = "全球工人学生斗争纪事与革命文献库"
 SITE_DESC = "全球工人学生斗争纪事与革命文献库：跨年份记录全球工人与学生斗争、红色歌曲与经典文献；可按区域、年份、主题筛选，每条附来源。"
@@ -454,6 +456,7 @@ html = f"""<!DOCTYPE html>
 <meta http-equiv="Expires" content="0">
 <title>全球工人学生斗争纪事与革命文献库</title>
 {THEME_INIT}
+<link rel="alternate" type="application/rss+xml" title="斗争纪事 RSS" href="{SITE_URL}feed.xml">
 {EVENTS_SHARE_META}
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23182428'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='%23F7F3EA'%3E%E5%9B%BE%3C/text%3E%3C/svg%3E">
 <style>
@@ -650,6 +653,7 @@ footer{{font-size:11px;color:var(--ink4);margin-top:24px;line-height:1.7}}
   </div>
 </div>
 <div class="count" id="count">共 {total} 条</div>
+<div style="font-size:11px;color:var(--ink3);margin:-4px 2px 8px">来源标记：{SRC_LEGEND} · 来源核验：{SRC_CHECKED}</div>
 <div class="grid" id="grid">
 {cards_html}
 </div>
@@ -659,13 +663,13 @@ footer{{font-size:11px;color:var(--ink4);margin-top:24px;line-height:1.7}}
   <b>每条报道来源已直接标在对应事件卡片底部</b>（点击发布方可打开原文）；来源分「直接」「相关」「背景」三级。<br>
   中国（含台港澳）仅收录规模 100 人以上、有公开报道可查证的行动，共 20 条（大陆 10 · 台湾 9 · 香港 1）；澳门 2026 年未检索到百人以上记录（<a href="https://hojemacau.com.mo/wp-content/uploads/2026/05/HM-8-5-26.pdf" target="_blank" rel="noopener" style="color:var(--blue)">Hoje Macau 关于当年五一无示威的报道</a>）。<br>
   <b>统计口径</b>：以事件记录为单位，一条多国联合行动计 1 条（含 {reg_cnt["全球"]} 组跨国行动）；国家/地区数 {len(countries)} 个（含中国、中国澳门，澳门 0 条）。日期与规模取自所附来源；未注明者为空白。主题、行动者归类为编表判断，未作独立核验。<br>
-  <span style="font-size:11px;color:var(--ink3)">来源链接体检于 2026-12-26 对当时条目抽查：138 条中 73 条本地网络直接可达，22 条被站点反爬拦截（403），其余因网络限制超时/不可达（非必然失效）；1 条 404 已替换。此前新增历史条目的来源尚未逐条体检。当前来源共 {n_src} 条。</span>
+  <span style="font-size:11px;color:var(--ink3)">来源链接体检于 2026-12-27 抽查 24 条来源：11 条本地网络直接可达，6 条被站点反爬拦截（403），7 条因网络限制超时/不可达（非必然失效）。当前来源共 {n_src} 条。</span>
 </div>
 
 <h2{i18n("07 / 引用 · 修订 · 反馈")}>07 / 引用 · 修订 · 反馈</h2>
 <div class="chart">
   <div class="authors"><b>引用本文</b><br>
-    <code id="citeText">《全球工人学生斗争纪事与革命文献库》，{VERSION}，数据截至 2026-12-26，{SITE_URL}</code>
+    <code id="citeText">《全球工人学生斗争纪事与革命文献库》，{VERSION}，数据截至 {UPDATED}，{SITE_URL}</code>
     <button class="btn" id="copyCite" style="margin-left:6px">复制</button><br>
     引用具体条目时，请同时引用卡片底部所列原始报道。
   </div>
@@ -681,7 +685,7 @@ footer{{font-size:11px;color:var(--ink4);margin-top:24px;line-height:1.7}}
   <div style="margin-top:10px;font-size:12px;color:var(--ink2)"><a href="mailto:ok20090704@outlook.com?subject=%E6%8A%97%E8%AE%AE%E5%9B%BE%E8%B0%B1%E7%BA%A0%E9%94%99%E4%B8%8E%E8%A1%A5%E5%85%85&body=%E6%83%B3%E5%8F%8D%E9%A6%88%E7%9A%84%E6%9D%A1%E7%9B%AE%E7%BC%96%E5%8F%B7%EF%BC%88%E5%A6%82E128%EF%BC%89%EF%BC%9A%0A%E9%97%AE%E9%A2%98%E6%88%96%E8%A1%A5%E5%85%85%EF%BC%9A%0A%E6%9D%A5%E6%BA%90%E9%93%BE%E6%8E%A5%EF%BC%9A%0A" style="color:var(--blue)">反馈 / 纠错</a>：请在邮件中写明条目编号（如 #E128）、问题与来源链接。反馈邮箱：<b>ok20090704@outlook.com</b>（点击后邮件应用的收件人、主题与模板已预填）。</div>
 </div>
 
-<footer>WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · {VERSION} · 数据截至 {UPDATED} · 来源 {len(SOURCES)} 条 · {SITE_URL} · 镜像 {MIRROR_URL}</footer>
+<footer>WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · {VERSION} · 数据截至 {UPDATED} · 来源 {len(SOURCES)} 条 · <a href="feed.xml">RSS</a> · {SITE_URL} · 镜像 {MIRROR_URL}</footer>
 </div>
 
 <dialog id="shareDlg">
@@ -1078,6 +1082,7 @@ def _page(title, active, body, desc=None, path=None, image="og.png", sub=None):
 <meta http-equiv="Expires" content="0">
 <title>{title}</title>
 {THEME_INIT}
+<link rel="alternate" type="application/rss+xml" title="斗争纪事 RSS" href="{SITE_URL}feed.xml">
 {share}
 <style>{_css}</style>
 </head>
@@ -1092,7 +1097,7 @@ def _page(title, active, body, desc=None, path=None, image="og.png", sub=None):
 {nav_html(active)}
 {FOLD_TOOLBAR}
 {body}
-<footer>WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · {VERSION} · 数据截至 {UPDATED} · {SITE_URL}</footer>
+<footer>WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · {VERSION} · 数据截至 {UPDATED} · <a href="feed.xml">RSS</a> · {SITE_URL}</footer>
 </div>
 <button id="topBtn" title="回到顶部">↑</button>
 <button id="themeBtn" title="切换深色/浅色模式" aria-label="切换深色/浅色模式">🌙</button>
@@ -1284,7 +1289,7 @@ _about_body = f'''<h2>立场声明</h2>
 <div class="chart" style="font-size:12.5px;line-height:1.9;color:var(--ink2)">
 数据范围：2020–2026 年，共 {total} 条事件记录（数据存于 data/2020.json 至 data/2026.json）。以事件记录为单位，一条多国联合行动计 1 条（含 {reg_cnt["全球"]} 组跨国行动）；国家/地区数 {len(countries)} 个（含中国、中国台湾、中国香港、中国澳门，澳门 0 条）。<br>
 日期与规模取自所附来源，未注明者为空白；主题、行动者归类为编表判断，未作独立核验。中国（含台港澳）仅收录规模 100 人以上、有公开报道可查证的行动。<br>
-来源分「直接 / 相关 / 背景」三级，逐条附在事件卡片底部。2020–2025 历史条目目前主要依据维基百科、Carnegie Global Protest Tracker 等背景来源，直接报道链接将陆续补充。
+来源分「直接 / 相关 / 背景」三级，逐条附在事件卡片底部。2020–2025 历史条目已补充部分直接/相关报道链接；目前仅 1 条（新西兰毛利权利抗议）仍只有背景来源。
 </div>
 <h2>快讯与审核</h2>
 <div class="chart" style="font-size:12.5px;line-height:1.9;color:var(--ink2)">
@@ -1358,7 +1363,7 @@ def _detail_page(e):
 </div>
 {media_html}
 <h2>来源</h2>
-<div class="chart"><ul style="font-size:12px;line-height:1.9;color:var(--ink2)">{srcs or "<li>暂无来源</li>"}</ul>{('<p style="font-size:12px;color:var(--ink3);margin-top:6px">本条目前仅有背景来源（百科/追踪数据库），尚未补充直接报道。</p>' if (e.get("srcs") and all(x.get("match") == "背景" for x in e["srcs"])) else "")}</div>
+<div class="chart"><ul style="font-size:12px;line-height:1.9;color:var(--ink2)">{srcs or "<li>暂无来源</li>"}</ul>{('<p style="font-size:12px;color:var(--ink3);margin-top:6px">本条目前仅有背景来源（百科/追踪数据库），尚未补充直接报道。</p>' if (e.get("srcs") and all(x.get("match") == "背景" for x in e["srcs"])) else "")}<p style="font-size:11.5px;color:var(--ink3);margin-top:4px">来源标记：{SRC_LEGEND} · 来源核验：{SRC_CHECKED}</p></div>
 <h2>相关事件</h2>
 <div class="chart"><ul class="plainlist">{rel_html or "<li>暂无</li>"}</ul></div>'''
 
@@ -1422,4 +1427,51 @@ _stats = {"total": total, "countries": len(countries), "worker": act_cnt["工人
           "student": act_cnt["学生"], "citizen": act_cnt["公民"],
           "region_count": n_regions, "operations": reg_cnt.get("全球", 0), "updated": UPDATED}
 (ROOT / "data" / "stats.json").write_text(json.dumps(_stats, ensure_ascii=False, indent=1), encoding="utf-8")
+
+# ---------- sitemap / robots / RSS / 404 ----------
+import xml.sax.saxutils as _sx
+import datetime as _dt, email.utils as _eu, re as _re
+
+def _x(t):
+    return _sx.escape(str(t), {'"': '&quot;'})
+
+def _rfc(d):
+    try:
+        dt = _dt.datetime.strptime(d, "%Y-%m-%d")
+        return _eu.format_datetime(dt.replace(tzinfo=_dt.timezone.utc))
+    except Exception:
+        return ""
+
+_sm = [SITE_URL + p for p in ["index.html", "events.html", "flash.html", "parties.html", "songs.html", "library.html", "about.html", "pdf.html"]]
+_sm += [SITE_URL + f"e{e['id']}.html" for e in events]
+for _b in _library_books:
+    _f = _b.get("file", "")
+    if _f.endswith(".html"):
+        _sm.append(SITE_URL + _f)
+_seen = set(); _sm2 = []
+for _u in _sm:
+    if _u not in _seen:
+        _seen.add(_u); _sm2.append(_u)
+_xu = "\n".join('  <url><loc>' + _x(u) + '</loc><lastmod>' + UPDATED + '</lastmod></url>' for u in _sm2)
+(ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + _xu + '\n</urlset>\n', encoding="utf-8")
+(ROOT / "robots.txt").write_text("User-agent: *\nAllow: /\nSitemap: " + SITE_URL + "sitemap.xml\n", encoding="utf-8")
+
+_rss = []
+for _e in sorted([x for x in events if x.get("date")], key=lambda x: x["date"], reverse=True)[:60]:
+    _link = SITE_URL + f"e{_e['id']}.html"
+    _desc = (str(_e.get("c", "")) + " · " + str(_e.get("date", "")) + "。" + str(_e.get("d", "")))
+    _rss.append("    <item>\n      <title>" + _x(_e["t"]) + "</title>\n      <link>" + _x(_link) + "</link>\n      <guid isPermaLink=\"true\">" + _x(_link) + "</guid>\n      <pubDate>" + _rfc(_e.get("date", "")) + "</pubDate>\n      <description>" + _x(_desc) + "</description>\n    </item>")
+_rfeed = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0">\n  <channel>\n    <title>' + _x(SITE_NAME) + '</title>\n    <link>' + _x(SITE_URL) + '</link>\n    <description>' + _x(SITE_DESC) + '</description>\n    <language>zh-CN</language>\n    <lastBuildDate>' + _rfc(UPDATED) + '</lastBuildDate>\n' + "\n".join(_rss) + '\n  </channel>\n</rss>\n')
+(ROOT / "feed.xml").write_text(_rfeed, encoding="utf-8")
+
+_b404 = '<div class="chart" style="font-size:13px;line-height:1.9;color:var(--ink2)"><h2>404 · 页面不存在</h2><p>你要找的页面不存在，可能已移动或删除。</p><p><a href="index.html">返回首页</a> · <a href="events.html">斗争纪事</a> · <a href="songs.html">红色歌曲</a> · <a href="library.html">经典文献</a></p></div>'
+_h404 = _page("404 · " + _name, "", _b404, sub="页面不存在")
+def _abs(m):
+    val = m.group(2)
+    if val.startswith(("#", "http", "mailto:", "data:", "//")):
+        return m.group(0)
+    return m.group(1) + '="' + SITE_URL + val + '"'
+_h404 = _re.sub(r'(href|src)="([^"]*)"', _abs, _h404)
+(ROOT / "404.html").write_text(_h404, encoding="utf-8")
+
 print("site written", len(html), "events", len(events), "pages: index/events/songs/library/about")
