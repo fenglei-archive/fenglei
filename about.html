@@ -156,7 +156,7 @@ details.fold-section[open]>summary::before{content:"▾ "}
 <header>
   <div class="banner"><img src="assets/marx-engels-lenin-stalin-mao.svg" alt="马克思 恩格斯 列宁 斯大林 毛泽东"></div><div class="wordmark"><img src="assets/fenglei-mao.png?v=2" alt="风雷（毛体）"></div>
   <h1>全球工人学生斗争纪事与革命文献库</h1>
-  <div class="sub">覆盖 2020、2021、2022、2023、2024、2025、2026 年 · 据公开报道整理 · 78 个国家/地区 + 6 组跨国联合行动 · v2.8 · 更新 2026-12-27</div>
+  <div class="sub">覆盖 2020、2021、2022、2023、2024、2025、2026 年 · 据公开报道整理 · 78 个国家/地区 + 6 组跨国联合行动 · v3.0 · 更新 2026-12-27</div>
 </header>
 <nav class="mainnav"><a href="index.html" class="">首页</a><a href="events.html" class="">斗争纪事</a><a href="flash.html" class="">快讯</a><a href="parties.html" class="">国际共运</a><a href="songs.html" class="">红色歌曲</a><a href="library.html" class="">经典文献</a><a href="about.html" class="on">关于</a></nav>
 <div class="foldbar" id="foldbar">
@@ -178,15 +178,24 @@ details.fold-section[open]>summary::before{content:"▾ "}
 <h2>快讯与审核</h2>
 <div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
 「快讯」页展示自动采集的候选报道，来源包括 Google News RSS（中文关键词为主，并对新华社、人民网、央视网等官媒与澎湃、财新等进步媒体做站点定向）、工劳网 RSS、Telegram 公开频道（LabourStart、Huelga）以及各国工会站点检索。<br>
-候选每日自动采集，未经核实，可能重复、失焦或误报；审核由编者负责，确认的会整理进「斗争纪事」事件库，并标为「已确认」；明显无关或重复的标「已驳回」。
+候选每 6 小时自动采集，未经核实，可能重复、失焦或误报；审核由编者负责，确认的会整理进「斗争纪事」事件库，并标为「已确认」；明显无关或重复的标「已驳回」。国际共运的候选动态也纳入同一审核流程。
+</div>
+<h2>国际共运</h2>
+<div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
+「国际共运」栏目展示国外共产党和工人党的最新动态，目前收录 7 条经核实的动态和 23 个政党名录（附官网链接）；候选动态由自动采集进入「待核实动态」，经审核后写入正式列表。
+</div>
+<h2>经典文献与 PDF</h2>
+<div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
+「经典文献」栏目收录 59 部著作全文（HTML）与 10 份 PDF 原文，并提供站内 PDF 阅读器（连续滚动、滑动翻页、缩放、下载）。
 </div>
 <h2>引用</h2>
 <div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
-<code>《全球工人学生斗争纪事与革命文献库》，v2.8，数据截至 2026-12-27，https://fenglei-archive.github.io/protest-atlas/</code><br>
+<code>《全球工人学生斗争纪事与革命文献库》，v3.0，数据截至 2026-12-27，https://fenglei-archive.github.io/protest-atlas/</code><br>
 引用具体条目时，请同时引用事件卡片底部所列原始报道。
 </div>
 <h2>修订日志</h2>
 <div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
+<b>v3.0</b>（2026-12-27）：新增「国际共运」栏目（国外共产党与工人党动态、23 个政党名录）；新增站内 PDF 阅读器并收录 10 份 PDF 原文、59 部 HTML 全文；全站栏目支持折叠与本页检索；新增分享预览卡片（Open Graph / Twitter）并换用红底黄字「风雷」分享封面；KPI 改为动态统计；采集改为每 6 小时并接入外部/备份定时与去重；审核扩展至国际共运候选。<br>
 <b>v2.8</b>（2026-12-27）：回填 2020–2025 历史事件（114 条），全站 262 条；新增事件详情页与 media 图片字段；快讯页与多来源采集上线；时间线改为按年份；筛选区可折叠；KPI 改为动态统计并接入 stats.json。<br>
 <b>v2.5</b>：多页面布局 + 顶部导航；页首加入马恩列斯毛五人画像（CC0）。<br>
 <b>v2.4</b>：网站定名“全球工人学生斗争纪事与革命文献库”。<br>
@@ -194,7 +203,8 @@ details.fold-section[open]>summary::before{content:"▾ "}
 <b>v2.2</b>：站名去掉年份限定；章节编号修复；术语“行动条目”改为“事件记录”；主域名切到 GitHub Pages；新增立场声明。<br>
 <b>v2.1</b>：年份筛选；多年份数据合并（data/*.json）；时间线改为“年-月”。<br>
 <b>v2.0</b>：日期与规模字段；地图、时间线、主题/规模/月份筛选；相关事件、分享二维码、CSV/JSON 导出、英文界面。<br>
-<b>v1.x</b>：中国及台港澳条目、逐条来源。
+<b>v1.x</b>：中国及台港澳条目、逐条来源。<br>
+
 </div>
 <h2>反馈</h2>
 <div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
@@ -202,7 +212,7 @@ details.fold-section[open]>summary::before{content:"▾ "}
 </div>
 <div class="tlnote">页首五人画像：OwcaGierka，CC0，Wikimedia Commons。毛体“风雷”使用草檀斋毛泽东字体渲染。</div>
 
-<footer>WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · v2.8 · 数据截至 2026-12-27 · https://fenglei-archive.github.io/protest-atlas/</footer>
+<footer>WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · v3.0 · 数据截至 2026-12-27 · https://fenglei-archive.github.io/protest-atlas/</footer>
 </div>
 <button id="topBtn" title="回到顶部">↑</button>
 <script>(function(){var b=document.getElementById('topBtn');window.addEventListener('scroll',function(){b.classList.toggle('show',window.scrollY>600);});b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();</script>
