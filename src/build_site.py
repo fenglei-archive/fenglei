@@ -1141,7 +1141,7 @@ _n_pnews = _data_count("parties.json", "news")
 _n_parties = _data_count("parties.json", "parties")
 _release_banner = ('<div style="margin:8px 0 12px;padding:12px 10px;text-align:center;border-radius:12px;'
                    'background:var(--banner-bg);border:1px solid var(--banner-line);color:var(--banner-ink);font-weight:800;font-size:15px;line-height:1.6">'
-                   '🎉 庆祝 v4.0 正式发行 · 风雷（全球工人学生斗争纪事与革命文献库）🎉<br>'
+                   '🎉 庆祝 v5.0 正式发行 · 风雷（全球工人学生斗争纪事与革命文献库）🎉<br>'
                    f'<span style="font-size:12px;font-weight:500;color:var(--banner-sub)">{total} 条事件 · {_n_songs} 首歌曲 · {_n_books} 部文献 · {_n_pdfs} 份 PDF · 7 个语种《国际歌》</span>'
                    '</div>')
 _index_body = f'''{_release_banner}
