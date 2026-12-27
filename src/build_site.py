@@ -556,7 +556,7 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
 <div class="wrap">
 <header>
   <h1{i18n("全球工人学生斗争纪事与革命文献库")}>全球工人学生斗争纪事与革命文献库</h1>
-  <div class="sub">覆盖 {year_label} 年 · 据公开报道整理 · {len(countries)} 个国家/地区 + {reg_cnt["全球"]} 组跨国联合行动 · {VERSION} · 更新 {UPDATED}</div>
+  <div class="sub">斗争纪事 · {total} 条事件记录 · {year_label} 年 · {len(countries)} 个国家/地区 · {reg_cnt["全球"]} 组跨国联合行动 · {VERSION} · 更新 {UPDATED}</div>
   <div class="toolbar">
     <button class="btn" id="shareBtn">{esc("分享 / 二维码")}</button>
     <button class="btn" id="enBtn">EN / 中文</button>
@@ -1012,8 +1012,11 @@ EXTRA_CSS = """
 .banner img{height:76px;max-width:100%;width:auto}
 .wordmark{text-align:center;margin:2px 0 8px}
 .wordmark img{height:56px;width:auto;max-width:56%}
-.mainnav{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 6px;border-bottom:1px solid var(--line);padding-bottom:8px}
-.mainnav a{font-size:13px;color:#4A5A60;text-decoration:none;padding:4px 10px;border-radius:8px}
+.mainnav{display:flex;flex-wrap:nowrap;gap:4px;margin:8px 0 6px;border-bottom:1px solid var(--line);padding:2px 0 8px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.mainnav::-webkit-scrollbar{display:none}
+.mainnav a{flex:0 0 auto;white-space:nowrap;font-size:13.5px;color:#5E6E74;text-decoration:none;padding:7px 12px;border-radius:999px;line-height:1.2}
+.mainnav a.on{background:#182428;color:#FFF;font-weight:700}
+.mainnav a:hover{background:#F0E8D8}
 .mainnav a.on{background:#182428;color:#fff}
 .entry-grid{display:grid;grid-template-columns:1fr;gap:10px}
 @media(min-width:760px){.entry-grid{grid-template-columns:1fr 1fr}}
@@ -1040,8 +1043,9 @@ html = html.replace("</body>", FOLD_JS + "\n</body>", 1)
 _name = "全球工人学生斗争纪事与革命文献库"
 _css = re.search(r"<style>(.*?)</style>", html, re.S).group(1)
 
-def _page(title, active, body, desc=None, path=None, image="og.png"):
+def _page(title, active, body, desc=None, path=None, image="og.png", sub=None):
     share = share_meta(title, desc or SITE_DESC, path if path is not None else (active or ""), image)
+    _sub = sub or f"记录 {year_label} 年全球工人、学生与民众的斗争 · {total} 条事件 · {len(countries)} 个国家/地区 · {VERSION}"
     return f"""<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -1056,7 +1060,7 @@ def _page(title, active, body, desc=None, path=None, image="og.png"):
 <header>
   {BANNER}
   <h1>{_name}</h1>
-  <div class="sub">覆盖 {year_label} 年 · 据公开报道整理 · {len(countries)} 个国家/地区 + {reg_cnt["全球"]} 组跨国联合行动 · {VERSION} · 更新 {UPDATED}</div>
+  <div class="sub">{_sub}</div>
 </header>
 {nav_html(active)}
 {FOLD_TOOLBAR}
@@ -1239,11 +1243,11 @@ _about_body = f'''<h2>立场声明</h2>
 
 (ROOT / "data").mkdir(exist_ok=True)
 (ROOT / "events.html").write_text(html, encoding="utf-8")
-(ROOT / "index.html").write_text(_page(_name + " · 首页", "index.html", _index_body), encoding="utf-8")
-(ROOT / "songs.html").write_text(_page("红色歌曲 · " + _name, "songs.html", _songs_body), encoding="utf-8")
-(ROOT / "library.html").write_text(_page("经典文献 · " + _name, "library.html", _library_body), encoding="utf-8")
-(ROOT / "about.html").write_text(_page("关于 · " + _name, "about.html", _about_body), encoding="utf-8")
-(ROOT / "parties.html").write_text(_page("国际共运 · " + _name, "parties.html", _parties_body), encoding="utf-8")
+(ROOT / "index.html").write_text(_page(_name + " · 首页", "index.html", _index_body, sub=f"记录 {year_label} 年全球工人、学生与民众的斗争 · {total} 条事件 · {len(countries)} 个国家/地区 · {VERSION}"), encoding="utf-8")
+(ROOT / "songs.html").write_text(_page("红色歌曲 · " + _name, "songs.html", _songs_body, sub="各国工人运动与革命歌曲（筹备中）"), encoding="utf-8")
+(ROOT / "library.html").write_text(_page("经典文献 · " + _name, "library.html", _library_body, sub=f"{len(_library_books)} 部著作全文 · {len(_library_pdfs)} 份 PDF 原文 · 站内阅读"), encoding="utf-8")
+(ROOT / "about.html").write_text(_page("关于 · " + _name, "about.html", _about_body, sub="关于本站 · 立场 · 口径 · 修订日志"), encoding="utf-8")
+(ROOT / "parties.html").write_text(_page("国际共运 · " + _name, "parties.html", _parties_body, sub=f"国外共产党与工人党动态 · {len(_pnews)} 条动态 · {len(_pplist)} 个政党名录"), encoding="utf-8")
 
 # ================= 事件详情页 =================
 def _detail_page(e):
@@ -1287,7 +1291,8 @@ def _detail_page(e):
 for _e in events:
     (ROOT / f"e{_e['id']}.html").write_text(
         _page(f'{_e["t"]} · {_name}', "events.html", _detail_page(_e),
-              desc=(_e.get("d") or SITE_DESC), path=f"e{_e['id']}.html"), encoding="utf-8")
+              desc=(_e.get("d") or SITE_DESC), path=f"e{_e['id']}.html",
+              sub=f'{_e.get("date") or ""} · {_e.get("c","")} · 事件详情'), encoding="utf-8")
 
 # 快讯（待核实候选 + 审核状态）
 _cand_path = ROOT / "data" / "candidates" / "latest.json"
@@ -1335,7 +1340,7 @@ _flash_body = f'''<h2>快讯 · 待核实</h2>
 </details>
 <h2>已确认（待整理进事件库）</h2>
 <div class="chart">{("<ol class='plainlist'>" + _conf_rows + "</ol>") if _conf_rows else "<p style='font-size:12.5px;color:#8A9499'>暂无已确认条目。</p>"}</div>'''
-(ROOT / "flash.html").write_text(_page("快讯 · " + _name, "flash.html", _flash_body), encoding="utf-8")
+(ROOT / "flash.html").write_text(_page("快讯 · " + _name, "flash.html", _flash_body, sub="自动采集的候选快讯 · 中文优先 · 经编者审核后整理"), encoding="utf-8")
 
 if len(data_files) == 1 and data_files[0].name == "2026.json":
     data_files[0].write_text(json.dumps(site_data, ensure_ascii=False, indent=1), encoding="utf-8")
