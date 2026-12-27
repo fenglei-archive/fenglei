@@ -59,3 +59,13 @@ python3 src/build_site.py
 3. 运行 `python3 src/build_site.py` 重建并发布
 
 版本号、更新日期与修订日志现在都从 `data/changelog.json` 读取。
+
+
+## 发布约定
+
+- 每次版本号更新（包括小版本）都要在 GitHub Releases 创建对应版本：
+  - 正式发行版：`prerelease=false`
+  - 小版本 / 测试版：`prerelease=true`
+- 同步更新 `CHANGELOG.md`（由 `data/changelog.json` 生成）
+- 版本日志：`python3 src/release_note.py vX.Y YYYY-MM-DD "更新说明"`
+- 构建并推送到 `main` 后确认 GitHub Pages 上线
