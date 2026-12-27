@@ -1125,7 +1125,7 @@ def _song_block(_s):
     _srcs = "".join(
         f'<a href="{esc(x.get("url",""), quote=True)}" target="_blank" rel="noopener" style="color:#2F6DAE">{esc(x.get("pub",""))}</a> '
         for x in _s.get("sources", []))
-    _audio = (f'<audio controls preload="none" src="{esc(_s.get("audio",""), quote=True)}" style="width:100%;margin:6px 0"></audio>'
+    _audio = (f'<audio controls preload="none" src="{esc(_s.get("audio",""), quote=True)}?v={VERSION}" style="width:100%;margin:6px 0"></audio>'
               if _s.get("audio") else "")
     _video = (f'<div style="font-size:12px"><a href="{esc(_s.get("video",""), quote=True)}" target="_blank" rel="noopener" style="color:#2F6DAE">观看/收听链接</a></div>'
               if _s.get("video") else "")
