@@ -874,6 +874,102 @@
      "url": "https://music.163.com/#/song?id=574703630"
     }
    ]
+  },
+  {
+   "id": "s39",
+   "title": "Bella Ciao（啊朋友再见）",
+   "originalTitle": "",
+   "country": "意大利",
+   "lang": "意大利语",
+   "year": "1940年代",
+   "lyricist": "—",
+   "composer": "—",
+   "singer": "Manu Pilas",
+   "theme": "反帝反战",
+   "lyrics": "作曲 : Manu Pilas\nUna mattina mi son alzato\nO bella ciao, bella ciao, bella ciao, ciao, ciao\nUna mattina mi son alzato\nE ho trovato l'invasor\nO partigiano, portami via\nO bella ciao, bella ciao, bella ciao, ciao, ciao\nO partigiano, portami via\nChé mi sento di morir\nE se io muoio da partigiano\nO bella ciao, bella ciao, bella ciao, ciao, ciao\nE se io muoio da partigiano\nTu mi devi seppellir\nE seppellire lassù in montagna\nO bella ciao, bella ciao, bella ciao, ciao, ciao\nE seppellire lassù in montagna\nSotto l'ombra di un bel fior\nE le genti che passeranno\nO bella ciao, bella ciao, bella ciao ciao ciao\nE le genti che passeranno\nMi diranno che bel fior\nQuesto è il fiore del partigiano\nO bella ciao, bella ciao, bella ciao ciao ciao\nQuesto è il fiore del partigiano\nMorto per la libertà\nQuesto è il fiore del partigiano\nMorto per la libertà",
+   "excerpt": false,
+   "background": "意大利反法西斯游击队歌曲《Bella Ciao》，原为二战时期意大利抵抗运动歌曲。",
+   "audio": "assets/audio/s39.mp3",
+   "video": "",
+   "sources": [
+    {
+     "pub": "网易云音乐",
+     "title": "Bella Ciao（啊朋友再见）",
+     "url": "https://music.163.com/#/song?id=1294268775"
+    }
+   ]
+  },
+  {
+   "id": "s40",
+   "title": "嘿，翔隼",
+   "originalTitle": "Гей, соколи",
+   "country": "乌克兰",
+   "lang": "汉语",
+   "year": "—",
+   "lyricist": "—",
+   "composer": "—",
+   "singer": "奶酪AmerUzily",
+   "theme": "反帝反战",
+   "lyrics": "黑海滔滔波浪翻滚\n哥萨克战士骑马上阵\n他深情的向她别吻\n对乌克兰更加情深\n嘿，嘿，嘿，翔隼噫！\n飞跃过那森林、山谷和田地\n叮当，叮当，铃铛在作响\n百灵鸟在草原歌唱\n嘿，嘿，嘿，翔隼噫！\n飞跃过那森林、山谷和田地\n叮当，叮当，铃铛在作响\n那草原，鲜花芬芳\n世界上有许多女孩\n可我更将乌克兰心爱\n没有人能将她替代\n我愿与乌克兰同在\n嘿，嘿，嘿，翔隼噫！\n飞跃过那森林、山谷和田地\n叮当，叮当，铃铛在作响\n百灵鸟在草原歌唱\n嘿，嘿，嘿，翔隼噫！\n飞跃过那森林、山谷和田地\n叮当，叮当，铃铛在作响\n那草原，鲜花芬芳\n对不起亲爱的姑娘\n抱歉乌克兰这个地方\n我的情歌再难唱响\n请不要为了我哀伤\n嘿，嘿，嘿，翔隼噫！\n飞跃过那森林、山谷和田地\n叮当，叮当，铃铛在作响\n百灵鸟在草原歌唱\n嘿，嘿，嘿，翔隼噫！\n飞跃过那森林、山谷和田地\n叮当，叮当，铃铛在作响\n那草原，鲜花芬芳\n请给我，给我一瓶酒\n我仅仅有一个请求\n愿由我心上人亲手\n把我埋葬在乌克兰哟\n嘿，嘿，嘿，翔隼噫！\n飞跃过那森林、山谷和田地\n叮当，叮当，铃铛在作响\n百灵鸟在草原歌唱\n嘿，嘿，嘿，翔隼噫！\n飞跃过那森林、山谷和田地\n叮当，叮当，铃铛在作响\n那草原，鲜花芬芳",
+   "excerpt": false,
+   "background": "乌克兰民歌《Гей, соколи》（嘿，翔隼）的中文演唱版。",
+   "audio": "assets/audio/s40.mp3",
+   "video": "",
+   "sources": [
+    {
+     "pub": "网易云音乐",
+     "title": "嘿，翔隼",
+     "url": "https://music.163.com/#/song?id=2060523593"
+    }
+   ]
+  },
+  {
+   "id": "s41",
+   "title": "草原啊草原（Полюшко-поле）",
+   "originalTitle": "Полюшко-поле",
+   "country": "苏联",
+   "lang": "俄语",
+   "year": "1934",
+   "lyricist": "维克托·古谢夫",
+   "composer": "列夫·克尼佩尔",
+   "singer": "亚历山德罗夫红旗歌舞团",
+   "theme": "反帝反战",
+   "lyrics": "Полюшко-поле,\nПолюшко, широко поле!\nЕдут по полю герои,\nЭх, да Красной Армии герои!\nДевушки, гляньте,\nГляньте на дорогу нашу\nВьется дальняя дорога,\nЭх, да развеселая дорога\nДевушки, гляньте,\nМы врага принять готовы,\nНаши кони быстроноги!\nЭх, да наши танки быстроходны\nПусть же в колхозе\nДружная кипит работа,\nМы - дозорные сегодня,\nЭх, да мы сегодня часовые\nДевушки,гляньте,\nДевушки,утрите слезы\nПусть сильнее грянет песня\nЭх,да наша песня боевая!\nПолюшко-поле,\nПолюшко,широко поле!\nЕдут по полю герои,\nЭх, да Красной Армии герои.",
+   "excerpt": false,
+   "background": "苏联歌曲《Полюшко-поле》，1934 年创作，中文常译作《草原啊草原》。",
+   "audio": "assets/audio/s41.mp3",
+   "video": "",
+   "sources": [
+    {
+     "pub": "网易云音乐",
+     "title": "草原啊草原（Полюшко-поле）",
+     "url": "https://music.163.com/#/song?id=1948703745"
+    }
+   ]
+  },
+  {
+   "id": "s42",
+   "title": "红军最强大",
+   "originalTitle": "Красная Армия всех сильней",
+   "country": "苏联",
+   "lang": "俄语",
+   "year": "1920",
+   "lyricist": "—",
+   "composer": "萨穆伊尔·波克拉斯",
+   "singer": "亚历山德罗夫红旗歌舞团",
+   "theme": "反帝反战",
+   "lyrics": "作词 : Павел Григорьевич Горинштейн\n作曲 : Самуил Яковлевич Покрасс\nБелая армия,чёрный барон，\nСнова готовят нам царский трон,\nНо от тайги до британских морей，\nКрасная Армия всех сильней.\nТак пусть же Красная，\nСжимает властно，\nСвой штык мозолистой рукой，\nИ все должны мы，\nНеудержимо，\nИдти в последний смертный бой!\nТак пусть же Красная，\nСжимает властно，\nСвой штык мозолистой рукой，\nИ все должны мы，\nНеудержимо，\nИдти в последний смертный бой!\nКрасная Армия，марш марш вперёд!\nРеввоенсовет нас в бой зовёт.\nВедь от тайги до британских морей，\nКрасная Армия всех сильней.\nТак пусть же Красная，\nСжимает властно，\nСвой штык мозолистой рукой，\nИ все должны мы，\nНеудержимо，\nИдти в последний смертный бой!\nТак пусть же Красная，\nСжимает властно，\nСвой штык мозолистой рукой，\nИ все должны мы，\nНеудержимо，\nИдти в последний смертный бой!\nБелая армия, чёрный барон，\nСнова готовят нам царский трон，\nНо от тайги до британских морей，\nКрасная Армия всех сильней.\nТак пусть же Красная，\nСжимает властно，\nСвой штык мозолистой рукой，\nИ все должны мы，\nНеудержимо，\nИдти в последний смертный бой!\nТак пусть же Красная，\nСжимает властно，\nСвой штык мозолистой рукой，\nИ все должны мы，\nНеудержимо，\nИдти в последний смертный бой!",
+   "excerpt": false,
+   "background": "苏联红军歌曲《Красная Армия всех сильней》（红军最强大），又常以首句「Белая армия, чёрный барон」为人所知。",
+   "audio": "assets/audio/s42.mp3",
+   "video": "",
+   "sources": [
+    {
+     "pub": "网易云音乐",
+     "title": "红军最强大",
+     "url": "https://music.163.com/#/song?id=1407168854"
+    }
+   ]
   }
  ]
 }
