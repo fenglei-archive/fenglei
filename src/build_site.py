@@ -445,6 +445,9 @@ html = f"""<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
 <title>全球工人学生斗争纪事与革命文献库</title>
 {EVENTS_SHARE_META}
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23182428'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='%23F7F3EA'%3E%E5%9B%BE%3C/text%3E%3C/svg%3E">
@@ -1033,7 +1036,7 @@ html = html.replace("</style>", EXTRA_CSS + "\n</style>", 1)
 NAVMENU = [("index.html","首页"),("events.html","斗争纪事"),("flash.html","快讯"),("parties.html","国际共运"),("songs.html","红色歌曲"),("library.html","经典文献"),("about.html","关于")]
 def nav_html(active):
     return '<nav class="mainnav">' + "".join(
-        f'<a href="{u}" class="{"on" if u==active else ""}">{t}</a>' for u,t in NAVMENU) + '</nav>'
+        f'<a href="{u}?v={VERSION}" class="{"on" if u==active else ""}">{t}</a>' for u,t in NAVMENU) + '</nav>'
 
 BANNER = '<div class="banner"><img src="assets/marx-engels-lenin-stalin-mao.svg" alt="马克思 恩格斯 列宁 斯大林 毛泽东"></div><div class="wordmark"><img src="assets/fenglei-mao.png?v=2" alt="风雷（毛体）"></div>'
 html = html.replace("<header>", "<header>\n  " + BANNER, 1)
@@ -1051,6 +1054,9 @@ def _page(title, active, body, desc=None, path=None, image="og.png", sub=None):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
 <title>{title}</title>
 {share}
 <style>{_css}</style>
