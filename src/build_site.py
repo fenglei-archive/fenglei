@@ -556,6 +556,7 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
 </style>
 </head>
 <body>
+<div style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden;opacity:0"><img src="{SITE_URL}og.png" alt="风雷" width="1200" height="630"></div>
 <div class="wrap">
 <header>
   <h1{i18n("全球工人学生斗争纪事与革命文献库")}>全球工人学生斗争纪事与革命文献库</h1>
@@ -1062,6 +1063,7 @@ def _page(title, active, body, desc=None, path=None, image="og.png", sub=None):
 <style>{_css}</style>
 </head>
 <body>
+<div style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden;opacity:0"><img src="{SITE_URL}og.png" alt="风雷" width="1200" height="630"></div>
 <div class="wrap">
 <header>
   {BANNER}

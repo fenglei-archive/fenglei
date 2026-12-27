@@ -1,7 +1,12 @@
 {
- "version": "v3.1",
+ "version": "v3.2",
  "updated": "2026-12-27",
  "entries": [
+  {
+   "v": "v3.2",
+   "d": "2026-12-27",
+   "t": "修复微信分享缩略图：在页面 body 开头放置封面图（og.png）供微信抓取，配合 og:image 与 meta description。"
+  },
   {
    "v": "v3.1",
    "d": "2026-12-27",
