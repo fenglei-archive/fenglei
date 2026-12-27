@@ -970,6 +970,30 @@
      "url": "https://music.163.com/#/song?id=1407168854"
     }
    ]
+  },
+  {
+   "id": "s42",
+   "title": "嘿，翔隼（波兰语）",
+   "originalTitle": "Hej, sokoły",
+   "country": "波兰",
+   "lang": "波兰语",
+   "year": "—",
+   "lyricist": "—",
+   "composer": "—",
+   "singer": "Marcin Lewandowski",
+   "theme": "其他",
+   "lyrics": "（原文歌词见来源页面。）",
+   "excerpt": false,
+   "background": "《Hej, sokoły》（嘿，翔隼）的波兰语版本，是与乌克兰语《Гей, соколи》同源、在波兰与乌克兰广为流传的民歌。",
+   "audio": "assets/audio/s43.mp3",
+   "video": "",
+   "sources": [
+    {
+     "pub": "网易云音乐",
+     "title": "Hej sokoły",
+     "url": "https://music.163.com/#/song?id=1412653288"
+    }
+   ]
   }
  ]
 }
