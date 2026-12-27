@@ -1,15 +1,15 @@
 {
- "fetched_at": "2026-12-27 02:12 UTC",
+ "fetched_at": "2026-12-27 04:54 UTC",
  "source": "Google News RSS（共产党/工人党关键词）",
  "note": "自动采集的候选动态，未经核实；由编者审核后写入 data/parties.json 的 news。",
- "count": 17,
- "zh": 4,
+ "count": 16,
+ "zh": 3,
  "items": [
   {
    "title": "把手从古巴拿开！——当全世界共产党人站在同一条战线上 - 乌有之乡网刊",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xMk04NVZFc1VrTWNyZzBaekw2R0t4UEdIQ0R2OG5xLWVOazFzMXB4U3E1SjM1bWZQMUN4THVLSVpsaXNxbVJ2bnBSUjJqTjk0dUVuenFseHhLQzZrSl9SWk1QeFRZcnM?oc=5",
    "source": "乌有之乡网刊",
-   "published": "Wed, 23 Dec 2026 04:08:32 GMT",
+   "published": "Wed, 23 Dec 2026 04:16:13 GMT",
    "lang": "zh",
    "query": "共产党和工人党国际会议",
    "id": "0a4cf7b3d558",
@@ -33,16 +33,6 @@
    "lang": "zh",
    "query": "南非共产党",
    "id": "5329511803e2",
-   "status": "待核实"
-  },
-  {
-   "title": "美国共产党加州州委就梁杰财案发表声明 - 乌有之乡网刊",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vaDZUZXJTSXNhbFdWcXktc1lsTDFtdklqTmtaSWl6YlJtUktycWx2RVNrcXdRRmpCRDk4Y1ZMRW1FbDA0dlRmRDM0WkpYREhLUnBjT2Y3QUYtLUR1NmJvTzROdk5RVUE?oc=5",
-   "source": "乌有之乡网刊",
-   "published": "Sun, 20 Dec 2026 03:27:24 GMT",
-   "lang": "zh",
-   "query": "美国共产党",
-   "id": "29eba29cf277",
    "status": "待核实"
   },
   {
@@ -73,6 +63,16 @@
    "lang": "en",
    "query": "Communist Party of India Marxist",
    "id": "651f1ae33fd8",
+   "status": "待核实"
+  },
+  {
+   "title": "CPI(M) Objects to Election Schedule Announcement, Seeks Rescheduling of Civic and Panchayat Polls - ANDAMAN SHEEKHA",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9HeXpNb0dXOUVPa1E2aURoYjNSQWlrLTEtWWtEa2ZtemNVM0FGaUI3WmVfcGh5bDNaVy16MGd3VHhKaUZYXzNVSVRR?oc=5",
+   "source": "ANDAMAN SHEEKHA",
+   "published": "Tue, 22 Dec 2026 18:17:34 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "a237f1c61328",
    "status": "待核实"
   },
   {
@@ -133,16 +133,6 @@
    "lang": "en",
    "query": "Communist and Workers' Parties",
    "id": "00ec06b40149",
-   "status": "待核实"
-  },
-  {
-   "title": "CPI(M) demands permanent school building for Piribanda tribal village - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdVdEalRFRW1BX3V5V1RpR1dhd1JnMndNLWs4eHFkQlZDUXR0MU1Xd0lpcC1fb243ekw1bTZIYjJCSzFfMGlzME05TENVRWc2cThQNkxYOFJ1bExjVnBHRHY1X0ZmOW5QVEVTSG5NWnZIbWhkRk1XNU0tU1VZcUVTUjIteWNNQkU3OGlCWUVESmh0eWRjUXZna1RnajAtREtzazk3a1JGSzhYcjlraWk3clI5d1VvdXM2YkRjWmFMOG5mWElB0gHLAUFVX3lxTE95OGJWWnNrYjVrN0dmWGlMdGdXYUdQLW9Rbmdma2tRU2hXclA4aGhKc2dTM25UaENQbS1MVkdRNGMxMHRzQW14dC1VZUhSRzE4MXlSWm1VQ2ZESm5mVU9lZks3a3ZsV2dQU01ISklEaVR6SW42anpZbzlGVWJPclA4ckVldzdBRmluZ1Q2bFhVUU5PZmNtNXZCaDhiTVJaSjhGNWNOZzZOUlcwRWZGWWlFMkdVSlJKaVBGcXRLcGhia0ZUb04xM2wyRXhj?oc=5",
-   "source": "The Hindu",
-   "published": "Sun, 20 Dec 2026 05:44:12 GMT",
-   "lang": "en",
-   "query": "Communist Party of India Marxist",
-   "id": "5ed583874010",
    "status": "待核实"
   },
   {

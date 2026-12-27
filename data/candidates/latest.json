@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-27 02:11 UTC",
+ "fetched_at": "2026-12-27 04:53 UTC",
  "source": "Google News RSS（含官媒/进步媒体定向）· 工劳网 RSS · Telegram 公开频道",
  "note": "自动采集的候选报道，未经人工核实；可能重复、失焦或误报，仅供审核线索。",
- "count": 204,
- "zh": 84,
+ "count": 203,
+ "zh": 83,
  "items": [
   {
    "title": "尽管大学生举行反对游行，赵大熙弹劾审判程序仍已启动 - 재경일보",
@@ -153,81 +153,25 @@
    "status": "待核实"
   },
   {
-   "title": "韩国央行员工当众剃光头，抗议总部迁出首尔 - ThePaper.cn",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DWDlnbnJrMHRwSS1nM2Y0all0QlcwdDhZLVE3aFVIWTh6UTVxRnBRNUN5UkJvUzk5M1lYT3FuVVV5aERIR0paeW9RQUVyZmtLOXdzOTlRVVl2WWtSc1lYSg?oc=5",
-   "source": "ThePaper.cn",
-   "published": "Thu, 24 Dec 2026 04:49:53 GMT",
+   "title": "​涅坦雅胡特拉维夫召集会 数千人抗议以色列新政府 - 国际 - 即时国际 - Sin Chew",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKYlNmTnhuSWNxMkdJS3dwaElYN2M2dEFBbVpQRV9ZVkJCekltWnJwV252ZXFyT2x6cGNIQ1kzVTF0V2s1VHhTMnpfd2NYakVvN3hqbWRvRmNlQklQbThGNURLNmhuYkxTeWR2U1pOdw?oc=5",
+   "source": "Sin Chew",
+   "published": "Sun, 27 Dec 2026 04:21:38 GMT",
    "lang": "zh",
-   "query": "site:thepaper.cn 抗议",
+   "query": "抗议 示威",
    "src": "google_news",
-   "tag": "进步媒体",
-   "id": "c35074dbf372",
+   "id": "2af88b70aa1e",
    "status": "待核实"
   },
   {
-   "title": "一个烟头立刻罚几百，环卫工被气得全部罢工，领导：不想干走人 - 网易新闻客户端",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBYazVWc3d4SHJCenhJWUVHaFVGVGpZMjRyTHdnbWQ1Z1I2U21YWlhnZDFUeE8ya2J0N0hpRFVRbEZmYWQ3eERhS19xbnpNQUM4OFVB?oc=5",
-   "source": "网易新闻客户端",
-   "published": "Thu, 24 Dec 2026 04:38:26 GMT",
+   "title": "尼丹亚胡号召示威爆冲突 123人伤29人被捕 - China Press",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNcnJrOHNTN1VMN3o5U09uSWF2WFNtUHBTb1VmU0ZBYUdFLVNWTGk5Mmx2d3ljQzFxRjhUSUgxV0pTSU94aFR5cFp6ZWxZcjJtQTViUmNQWUoxMHd6cTZPZGNXQ1dsYm9abXYyWkFvSWZyYmwwdTJQUmxGN1FhVnVkenJMRVhUbjktRnFjYTgtalRlWHMzb0lJOVRBVExTMnBWME9HOEZDbDl5ZlhOMmVOQlBIZHlNd2EzYzQ3WVpVTENWcnlBdXd4Qmlra3F0cTBoTE9zc1VScGtTN1BSOC1oQkl5R19RbFNxOWYwTkpRUTZTbUFGVkMxU2lKWUE4ejRGRVVRTE5DallmS0l5VWVoUnNGc082U0hKWVE?oc=5",
+   "source": "China Press",
+   "published": "Sun, 27 Dec 2026 03:29:01 GMT",
    "lang": "zh",
-   "query": "环卫 罢工",
+   "query": "抗议 示威",
    "src": "google_news",
-   "id": "02dd08a57c0a",
-   "status": "待核实"
-  },
-  {
-   "title": "8500名大学生向国会游行……张东赫从公州出发……开启4晚5天徒步游行 - 재경일보",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85YllHaTJ5VThUc3Y3YWZ4ZnNZSlVrTGtDNUVEX2FOOGhsSy1kRnN1NGxfM3lqR1c0blNySkdFUFZhVTdOU3ByS042TWR3UVlYbHVGRkszQlJFVzBiNXJISW9B?oc=5",
-   "source": "재경일보",
-   "published": "Thu, 24 Dec 2026 04:10:10 GMT",
-   "lang": "zh",
-   "query": "学生 游行",
-   "src": "google_news",
-   "id": "319f86956e80",
-   "status": "待核实"
-  },
-  {
-   "title": "大众新的一年，以员工罢工开始？ - 汽车之家",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04TU5YZlQ4MjJIdC1tUXZqSFJfQUt1eWg0cThJVmRRM05zcU0xWlRiTmpXOUwzU1FYUmRlUGh6SlZHMmpRWGM4M2NPT0laQW5XRjBxZThzeVZ5WU0?oc=5",
-   "source": "汽车之家",
-   "published": "Thu, 24 Dec 2026 03:01:32 GMT",
-   "lang": "zh",
-   "query": "员工 罢工",
-   "src": "google_news",
-   "id": "256a928dc049",
-   "status": "待核实"
-  },
-  {
-   "title": "张东赫开启从公州到国会为期4晚5天的徒步游行 - 재경일보",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FZndHb1dvUTFsQTdFcWVGM0lRZFVVQWxYejIzYV9wOFhIYWtVRUItcHQzMjlFekR4U1RPMVNva0NXU24ySTZWU3hGSDlOM2tLQTBlZ2YyUFhXT3dXU0FHWFd3?oc=5",
-   "source": "재경일보",
-   "published": "Thu, 24 Dec 2026 02:55:09 GMT",
-   "lang": "zh",
-   "query": "学生 游行",
-   "src": "google_news",
-   "id": "1b182c55d08f",
-   "status": "待核实"
-  },
-  {
-   "title": "南韩逾8000学生游行抗议大法院院长遭弹劾 - VanPeople",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YMTYwQ053ejE5RVI1Ty1lUHJWTE45dzRLZUNGLS0yZndNSXZwcWZHeXM5VFFMTjdTVlgzZ0p5d2pJbV85UGc1OUcxVEpOZm5V?oc=5",
-   "source": "VanPeople",
-   "published": "Thu, 24 Dec 2026 02:37:38 GMT",
-   "lang": "zh",
-   "query": "学生 游行",
-   "src": "google_news",
-   "id": "3b2ff310e9cf",
-   "status": "待核实"
-  },
-  {
-   "title": "The Warehouse奥克兰配送中心员工平安夜罢工 约百人离岗_天维新闻频道 - Skykiwi.com - SKYKIWI",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MZHlCbTFEWndiVW8wNEVlU1NsTWNwT0JPUzRXMWRMZDVHeW9qY3RxX3V6dDJzRW92WUd5dWp4UjAwQUd4NHVnakoxVkhPMHpSaGxUQW5SX2gtaVZwc1ZDQUJEU3Q?oc=5",
-   "source": "SKYKIWI",
-   "published": "Thu, 24 Dec 2026 02:15:27 GMT",
-   "lang": "zh",
-   "query": "员工 罢工",
-   "src": "google_news",
-   "id": "a21805355177",
+   "id": "ae5f24857cb7",
    "status": "待核实"
   },
   {
@@ -242,6 +186,28 @@
    "status": "待核实"
   },
   {
+   "title": "暴力抗议示威进入第三个周末 内塔尼亚胡再喊话 - 网易新闻客户端",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE84Wl9Yb2dzckJRU0FxcC1qLUlCWUQzS3VpcWJfT2NaZW01amZCY05IV0l3cHBacGc0Vmh1czBOWHJsXzZQR1lQZ3lOQ3NPejZ3c1NvQ2xvU25KekRu?oc=5",
+   "source": "网易新闻客户端",
+   "published": "Sun, 27 Dec 2026 01:48:00 GMT",
+   "lang": "zh",
+   "query": "抗议 示威",
+   "src": "google_news",
+   "id": "ba89b8c74254",
+   "status": "待核实"
+  },
+  {
+   "title": "以色列街头再次爆发激烈冲突，数千名示威者封锁主干道并在路面纵火，至少13名警察受伤，内塔尼亚胡称抗议将持续至新政府倒台 - 腾讯新闻",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lQXhZQmk3LXpKSmxwSzB1X1lnN29hTWxSZU9MYjFYOFNuUHlHc2NqZDFlZ2F4N3FDdG42UFBYNFlQWTZYNVU0UTRYeTl4YXdUbl9qUEpR?oc=5",
+   "source": "腾讯新闻",
+   "published": "Sun, 27 Dec 2026 01:28:12 GMT",
+   "lang": "zh",
+   "query": "抗议 示威",
+   "src": "google_news",
+   "id": "dc6a34d984ef",
+   "status": "待核实"
+  },
+  {
    "title": "以色列数千人反政府示威 爆发警民冲突 - SWI swissinfo.ch",
    "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPZF96VGc4WlVOTTVwcUlUcUJXbDZTYTZucjhXYmZENHhIQnpOUGxfOGktZllyYnhOdEkxNG1WWjd3bXJkdDAyUTVFTzNEMFZuV0U5UlZyY3FSVnlVOTZWZzJHSkhibzdpbUNKUm5jLV9GR2hIN3dWUW5iZDBPWGxXUEtWWmpnek9yZ05SMmtPSl81WVdvV2xRWmNyN2ViQVpMX3dmdVJodWxabkEwakF4a2V1dnY0VWZOS09DWExCUno3dDd6aF8zc3dybkZJZktWblhnSFdnS3ZDdUw0aU1Oanp4dFY3YUxPdmp3cWFNTXJ3eUJjSWthbks5ekJpeFBLTzQ3VElFSkx2cmlKY2ZFU2oyb1BrY0JORlYxbzc0ZkpiN2Z0a3d3?oc=5",
    "source": "SWI swissinfo.ch",
@@ -250,6 +216,18 @@
    "query": "抗议 示威",
    "src": "google_news",
    "id": "58eadd9b6e6c",
+   "status": "待核实"
+  },
+  {
+   "title": "现场视频：以色列再次爆发大规模反政府抗议，有民众朝骑警投掷铁棍、发射烟花；警方用动用高压水炮，至少13名警察受伤 - ThePaper.cn",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56TjdEVy1IYXJVTnF0T3BSczA0WXVfNXQ4Tk1nMG02R0lJQlExa2JQcVNyREVtM2laUVJGMHJtQzBGb3NDclJNVHI1VFU2LUtQenVHMlcxYWlkTUl1a2tFRw?oc=5",
+   "source": "ThePaper.cn",
+   "published": "Sun, 27 Dec 2026 00:55:52 GMT",
+   "lang": "zh",
+   "query": "site:thepaper.cn 抗议",
+   "src": "google_news",
+   "tag": "进步媒体",
+   "id": "967ebb0bb7ed",
    "status": "待核实"
   },
   {
@@ -287,6 +265,17 @@
    "status": "待核实"
   },
   {
+   "title": "大众新的一年，以员工罢工开始？ - 汽车之家",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uTzBPWjM5UEdyaTc3RFNHaUJ1Wm1iYjZ4bGZ1TGV0ai1FTXBHRk1wcF96YTB3QllWNkt6RGV1X0xsZlFzS2Q2aFVQa3R0TWQ0dGZlVkxEQ2hJYWFxVVE?oc=5",
+   "source": "汽车之家",
+   "published": "Sat, 26 Dec 2026 16:36:58 GMT",
+   "lang": "zh",
+   "query": "员工 罢工",
+   "src": "google_news",
+   "id": "7218ac240af4",
+   "status": "待核实"
+  },
+  {
    "title": "日本2027财年防卫预算再创新高 民众集会抗议扩军备武 - 光明网",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yQVIyWkdpekFiVUNWalY1ZGJ5TkgteTBMSDMyZWtqb2pHRG1BNjRYeHpZUVJudnZodk0wZi11T2tnS1hoSGZXbkRocDVuZmZYOHpfa1VJUU9hT2Nmc3N4d2Zn?oc=5",
    "source": "光明网",
@@ -300,13 +289,13 @@
   },
   {
    "title": "大众劳资谈判破裂，德国工会最快元旦罢工 - 汽车之家",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1dDNoSy1LdVBlMF9pT2FSejM5YUF0blRSTXM0REpjcG5oTkJMcWFMOFk2TDViWUVPZElMMy0zNWxOMGpiTEJiRXppbllrNGM2cGlSc2dLVThINW8?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90OEdONnYyZUtNWjlyQmhJM1FZT0VHcDRyOTI0cEQzd0NqVWo0TUEyQV9jaVd0SFR0RGNmRm1YYlJrTC1lYlQ1dFBMclkxeEd4U3J1Y1ptQUpCWWZfd2c?oc=5",
    "source": "汽车之家",
    "published": "Sat, 26 Dec 2026 06:38:13 GMT",
    "lang": "zh",
    "query": "工会 罢工",
    "src": "google_news",
-   "id": "a405afbcf97b",
+   "id": "4a9920f2e091",
    "status": "待核实"
   },
   {
@@ -1436,17 +1425,6 @@
    "status": "待核实"
   },
   {
-   "title": "Warning strikes at VW: Germany’s IG Metall union subverts industrial action against layoffs - World Socialist Web Site",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OaUozZFJpQ1NNMmplcW8xTzdaSXJuNHlYRHUyWUtnTWJFNEVUOWljU1dDVEdoMk1uUDI3bnY5bl9EbmM4dVBXZF9OeVBNRUE1ZGllMnlsNDFfbkFhLThaWmlMelJ1blVS?oc=5",
-   "source": "World Socialist Web Site",
-   "published": "Thu, 24 Dec 2026 05:06:11 GMT",
-   "lang": "en",
-   "query": "workers strike",
-   "src": "google_news",
-   "id": "628e55f4cd01",
-   "status": "待核实"
-  },
-  {
    "title": "Luta de Classes. Todo apoio à greve dos Correios em São Paulo! - Esquerda Diário",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaXRQMW94UjdSR2w4WG1QeHJGSmx3MFNQQlVLSEhzY0pyQTU1THlVX2htUWVsS0tveGtHSENYaEMzajdvZ3l3Y1ItaXMtUUdGc2g5UDNFSmpwWTNaR0g1NWVFdUR4b3llQXdBLWVFNVpRNWkwNkFOZDhCdTdRMk1DbVYxWjA?oc=5",
    "source": "Esquerda Diário",
@@ -1469,70 +1447,108 @@
    "status": "待核实"
   },
   {
-   "title": "Protesting Korean students call for democratic dialogue, compromise and deliberation - Hankyoreh : English Edition",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmbHJ4VDZYLXY1UUJPa2hmMzdvOEpFRTY4OWV6aGtiNUZpN0psOEsxUDZuS0NEbHFOQk1Nd09wLXlsVkNMLWsxcmtIaTQtUEJJSWNBb1F3b3VkREMzVWJ4MXRVcWZBVkM3aXNuNFVoS0otM3lFM25UM3VUWQ?oc=5",
-   "source": "Hankyoreh : English Edition",
-   "published": "Thu, 24 Dec 2026 04:17:00 GMT",
+   "title": "School uniforms take up the democracy chant under subzero Seoul - Aju Press",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NTUE3SEJSZU12UER1NVZXN2NKVmwxcjdfZXFTQ0h2UFVvRlhhVEtMWWMxM0ZOZTk3S3dpTkUzNUs3N0h1TkluOUdsdUZ0dG1qSVBGS2dJenNVdGc?oc=5",
+   "source": "Aju Press",
+   "published": "Sun, 27 Dec 2026 04:28:23 GMT",
    "lang": "en",
    "query": "student protest",
    "src": "google_news",
-   "id": "3c4fa13f5e8b",
+   "id": "a575a683c54d",
    "status": "待核实"
   },
   {
-   "title": "South Korean students march on parliament for democracy over judge impeachment - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZE1rek9NcnJkQWRES3hvamhIN0NHUUNhSW4zZkN0N2N5TXBtb1AySHlTNXUyUVNJSzE0WFdjeEtObDZ5bkFNYjBiLU1VeW5xWVhqNEZHVlE0UnRBZjg0aWctSWNyeE84WGlpa21Md0dCbFpISkozZXhaTHJsbUdzc3FDUEVKaVIzNERBM24yUGsyQnd4MUVRYUNRT0doOTY2MldqcUhLVmlhV1lVM3BUWXJUX3hpWmNfNUgxaWtPc1dlZFk?oc=5",
-   "source": "Reuters",
-   "published": "Thu, 24 Dec 2026 04:09:45 GMT",
+   "title": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut - Al Jazeera",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVnJ6ZG1RUUhJMUxSU0RqZ2FHanFDV2ZlUGsycUNraUxKR3RvVk5VQWNlRVFiYTZxcl9MYnhuT1BUWV9PbTcyMFFibGtWajJkMDhFQm5tTmlLd2dLc25seUM5ZjFiQ3ExeXpsUVlwQ0FGc1Mwc0dCR1NMWmJJV1FSc0Npdkw2R0hNc29TeFo0cmpyaWpBdjNhRUpaenhkck5SMkRpckRhV0FDd0JodEtB0gG0AUFVX3lxTE9fRlRXaVNhLVJ5WW5wRXlMZDB1VjhMUFVaU0ZKQ04tNHhVY1BBQWtxbnY0ODJLbHo4dFZzZnhONmF2Mlc5MHUwY3EzVTFfSTdfdDJ5MUx2dWtKX1VBLU1LYnp2dTdvdEpXZkdPTVdITTlibVhzaHl3QkdQY2d5RUhsRGpWMXBoTUE2NUI3R045Y1d0dzhad29oZGRkYWRtcGtQYUxkd2hQeUZSaWZ6Y1UwUWctTg?oc=5",
+   "source": "Al Jazeera",
+   "published": "Sun, 27 Dec 2026 03:16:59 GMT",
    "lang": "en",
-   "query": "student protest",
+   "query": "site:aljazeera.com protest",
    "src": "google_news",
-   "id": "43e16e70a8b3",
-   "status": "待核实"
-  },
-  {
-   "title": "Poco más de 600.000 trabajadores secundaron la huelga general del 11-N - Heraldo de Aragón",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQm1sbGNfMzJfZVYwOE5ONmxGb3BNRVhIWUs3NmNIeDJRVkVKOFRzck1qX3RabEg3d0xGR1VpTmlGcEJIR0pKMUtBSVhmY3d6OVhFX0gzOExBYWw3bktxT0doLTJyaW9iVjgwdnUzaHFJX3ByNmRsX1E5Ujcta2VZOHhrQTdCRmhCTDhRekl3VFF6c3RxQ3FxNVpPZkRZTENTd0xwUFhjY1NVSjJUZURTT3k5eVF3MlFZNzJwZ0RfQ0xyOTQ?oc=5",
-   "source": "Heraldo de Aragón",
-   "published": "Thu, 24 Dec 2026 04:00:00 GMT",
-   "lang": "es",
-   "query": "huelga trabajadores",
-   "src": "google_news",
-   "id": "19165e4bc1fd",
-   "status": "待核实"
-  },
-  {
-   "title": "Students return to anti-martial law protest site to condemn impeachment of chief justice - Hankyoreh : English Edition",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HMVNuMlJ5QzZKSEthZUFaUmRFTmRhaUd0blRVYWVFcDBGQ1dwQnpXY1FJSnlXbGZOT29OdVc4ck5leEhjY2V6dnVVWWRmUkcyT1BTYWFFb09fVVpkbFdEcmFfRXBKblZkbzA0aVRuS1FyT0pTVzNxSlBjRQ?oc=5",
-   "source": "Hankyoreh : English Edition",
-   "published": "Thu, 24 Dec 2026 03:45:00 GMT",
-   "lang": "en",
-   "query": "student protest",
-   "src": "google_news",
-   "id": "98ef0136a56a",
-   "status": "待核实"
-  },
-  {
-   "title": "Inside Wednesday night’s student rally: What we saw and heard - The Korea Herald",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5uRXZNNG10MEx3VVFDdWFaQ1FsV1JQWnhJc2kyNzJTQnNmRU9vZXc5SXMzMl9LUkFpcjVTd2ltbFE2a3ByaElHdGhSU093aU1oOXkya2pBTQ?oc=5",
-   "source": "The Korea Herald",
-   "published": "Thu, 24 Dec 2026 03:35:49 GMT",
-   "lang": "en",
-   "query": "student protest",
-   "src": "google_news",
-   "id": "aea4ffcf9ff1",
+   "tag": "官媒",
+   "id": "0b02f230584a",
    "status": "待核实"
   },
   {
    "title": "Hezbollah protesters burn tyres and dump rubble on airport road as Lebanon's disarmament standoff deepens - DW.com",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbVBZREpGOXAzNUF5ZGs5MUpSdG1fS294ekYyVUNBejduazR0MFAzZTB6VTdFd0tLb2ZOTnQxVjBGREw1THBPLUpkZXUyYVFGSi1LOUhnM19QSTdMV3VITjN4SUdxVUFGTkJ3MFNBMlZaN0UxT2x1SVhIenBoVjV4OW9RaEhjM201S2lWcjVKVlYyM0NK0gGUAUFVX3lxTE1MUDkwNEk5RXA5LTA1ai1KOWNHR2U2QVVNRnlNSldKWGhNaWJndk1zOUNER3EzYnhweFVOSVltUmhjZG5xSVZLamlXY1lQV1R6S1pUbDZEck9rNzVILXl6U0lsOUV1QWVweUFjV3FrMkVESzY4Uml4SUY1ZW5TUGNhaDBaVHlza05uV2hZMHN3dWhPZ3M?oc=5",
    "source": "DW.com",
-   "published": "Sun, 27 Dec 2026 00:17:30 GMT",
+   "published": "Sun, 27 Dec 2026 02:58:53 GMT",
    "lang": "en",
    "query": "site:dw.com protest",
    "src": "google_news",
    "tag": "官媒",
    "id": "6912bd1fbc57",
+   "status": "待核实"
+  },
+  {
+   "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv - Al Jazeera",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTVQWC1COGdnN1dWV1hNVFpfWWdTUDBrM04xV2k5QVB4Y0p2VWV5bkVGUS1tRjlSR0t3MTlITElFVm1RWkkyb0tDa1FvbFVVN3ktNjdMeUFPREJOTEN5d1NjYzNfTmJ0SVhXbXJxUG5ZYk5nR0dXTlZtdGRtaGNja3N6S3ZfWTRVMHdjRTk1dE53ZnpRUXdGZGl1MnNxZ0o0UW56bVpYNDhQd18xNWozaVh30gG3AUFVX3lxTE5HclM4YUZIdmFYdjlBdzM3X25Mbmc0Z0VVeGNZUE45QlItVVdsZmRuT0l3UlNCbEM3VlY5ak9JZGk1VmhHcGtMSTlRdlJOdjhlY0ZkbTd3dDBjcEV5QmFBNjNVQUg2aDBkVERLLXRkVVR6NHVuY05KdkRRNjVaSXliTEkxeGtLdHVyYnN0Zm1FVmpNb1FDdXJWOU5BVzFvWlFhV3BueF9OMFVXZTVzSU1uZXhWQk9wRQ?oc=5",
+   "source": "Al Jazeera",
+   "published": "Sun, 27 Dec 2026 02:49:08 GMT",
+   "lang": "en",
+   "query": "site:aljazeera.com protest",
+   "src": "google_news",
+   "tag": "官媒",
+   "id": "d013bdf52862",
+   "status": "待核实"
+  },
+  {
+   "title": "Karnataka Anganwadi Workers Call Off 11-Day Strike After Government Assurance - Deccan Chronicle",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTGtZSzFGQ0kzQ3RmQm9ZT2prV2lLRVBLYXBmYTlocFdyWjVDNXlJTkZmVnU1VXNFZWFTVk11X3JkcjlWS3F4QWxTNTBPNVhQMnd6dHFGMldYWVJ4YmVCMGhIME1rZDVaeEJxMXJGNF9ROFhrcElQdU13Y244SFpXcFNzQ21TRGVyOWNEVWhDTHdhN1p5T3JPQzBVMGJwbm00aVBEN0xXekptMXJMUklSUEJtRURNRjdtMEs2anB5Qkw3ZU1tbEc1alh2RWJ4NGc4WE9FTkhoZVhzZjDSAeABQVVfeXFMTWlzdGlQMldUejQxU3RLeVRWTUVzOWpjTTFYcHNteC00WTVKLW5xa3dsZWM4UDloSkVWRFQ2bmZMYmF5SWNySVh6ZGJIazJIdWg1dGN0ZW52ZFcyWDhPaERIOHd6cTRiU3QzZU9WY29yMW52OFpSaUJkY0RTSklfdkh2VmhveDJRV3BqeTRBNUN3clZvdmZxY0xmb0hmVWFZcnFTOVowbWlHODdvM0ZyX1ZVaS1CUDJLVGhFMy0wcUFYSGlPVFB4MnlmWWxJQXgwOGtYRnpDblZKZTFYSjB5UUw?oc=5",
+   "source": "Deccan Chronicle",
+   "published": "Sun, 27 Dec 2026 02:46:08 GMT",
+   "lang": "en",
+   "query": "workers strike",
+   "src": "google_news",
+   "id": "c2561b72ad47",
+   "status": "待核实"
+  },
+  {
+   "title": "Large protest against new government in Israel erupts into ‘severe violence’ - The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcDVvNHlkLWhVVTBNbWxkazJQWTN0QnFLa1Y1VDN6NWtsM1k5elM2QW1uMlZIeVdGQnA3cl8zMjVPYU82OTVfZnB1aTB6UUNtd3dlc1RpdHY5LWZkbzRvNjljSzU0SnN2aklXZjRMQkdKSGhmemNMNnVZQ2tZZUFqRldEeHNuTWhWZWFPczE2OFpJdw?oc=5",
+   "source": "The Guardian",
+   "published": "Sun, 27 Dec 2026 02:37:00 GMT",
+   "lang": "en",
+   "query": "site:theguardian.com protest",
+   "src": "google_news",
+   "tag": "进步媒体",
+   "id": "25aad2843639",
+   "status": "待核实"
+  },
+  {
+   "title": "02h Trabalhadores da Ryanair que prestam serviços de assistência em terra em greve total - RTP",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcGR6akJnb2w5UXFoaldud0doVWxVVWFSeVluYnVSVGs2bjkteFU0UVNIUndZZkZnMHQ4UmlzWVhrbW5yMVpWdHpyVF9Jck9abEc0dlVLU1F5RkFTSDBnY2lWN1diQ1VWUU5COC03UHBQYTB0QWRtTlVjQ1ZCTzhzTVlGWnBqY010bkE0Y3JfT3hGQ3hmLThBd1FNd3FBYWZCUDRHQTlHTm9IQVczUFJLMGdXQVppNFE3Z2xlRVNYMTZZLTUwNVZlZXk0eV81dHBSTU5XTTMyb2Izcmh0TC1F?oc=5",
+   "source": "RTP",
+   "published": "Sun, 27 Dec 2026 02:21:02 GMT",
+   "lang": "pt",
+   "query": "greve trabalhadores",
+   "src": "google_news",
+   "id": "3dabb63211eb",
+   "status": "待核实"
+  },
+  {
+   "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police - BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqNlR1VjZva1NNYkFvekZxbmZHbEYyWG1GU25vektRWkxMdTBBa19IbHpOY3RDS045SFVaakFyVS1BSjlTUldUZ3RuVEtOaG5tY05nMVVRS28xMkU?oc=5",
+   "source": "BBC",
+   "published": "Sun, 27 Dec 2026 00:40:13 GMT",
+   "lang": "en",
+   "query": "site:bbc.com protest",
+   "src": "google_news",
+   "tag": "官媒",
+   "id": "07e3450c9bbb",
+   "status": "待核实"
+  },
+  {
+   "title": "Sixty-seven people injured after protest action in Tel Aviv - TASS",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE94OWl3NFpSa29NU3VGQ2t6YVFfdklOeTdRajJGT0NvbHQ0UHVRWTFCakdVSUNSZDlYRGlsSFMzbGVjaHN20gFKQVVfeXFMTXV4MWVrOEhQR1VBUkRrT19fWmJ6dWR3YlRvMm1YY1NIc3c3TE40UlRzc0czdG1INjQ1MnM0VGhoYWdvRWhHMF91aHc?oc=5",
+   "source": "TASS",
+   "published": "Sun, 27 Dec 2026 00:15:22 GMT",
+   "lang": "en",
+   "query": "site:tass.com strike",
+   "src": "google_news",
+   "tag": "官媒",
+   "id": "d53c228e8418",
    "status": "待核实"
   },
   {
@@ -1545,18 +1561,6 @@
    "src": "google_news",
    "tag": "官媒",
    "id": "60266da7a889",
-   "status": "待核实"
-  },
-  {
-   "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv - Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTVQWC1COGdnN1dWV1hNVFpfWWdTUDBrM04xV2k5QVB4Y0p2VWV5bkVGUS1tRjlSR0t3MTlITElFVm1RWkkyb0tDa1FvbFVVN3ktNjdMeUFPREJOTEN5d1NjYzNfTmJ0SVhXbXJxUG5ZYk5nR0dXTlZtdGRtaGNja3N6S3ZfWTRVMHdjRTk1dE53ZnpRUXdGZGl1MnNxZ0o0UW56bVpYNDhQd18xNWozaVh30gG3AUFVX3lxTE5HclM4YUZIdmFYdjlBdzM3X25Mbmc0Z0VVeGNZUE45QlItVVdsZmRuT0l3UlNCbEM3VlY5ak9JZGk1VmhHcGtMSTlRdlJOdjhlY0ZkbTd3dDBjcEV5QmFBNjNVQUg2aDBkVERLLXRkVVR6NHVuY05KdkRRNjVaSXliTEkxeGtLdHVyYnN0Zm1FVmpNb1FDdXJWOU5BVzFvWlFhV3BueF9OMFVXZTVzSU1uZXhWQk9wRQ?oc=5",
-   "source": "Al Jazeera",
-   "published": "Sat, 26 Dec 2026 23:36:40 GMT",
-   "lang": "en",
-   "query": "site:aljazeera.com protest",
-   "src": "google_news",
-   "tag": "官媒",
-   "id": "d013bdf52862",
    "status": "待核实"
   },
   {
@@ -1619,7 +1623,7 @@
    "status": "待核实"
   },
   {
-   "title": "Thousands rally in Tel Aviv against Israel's new govt - RFI",
+   "title": "Thousands rally against Israel's new govt, sparking clashes with police - RFI",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRV9qRDU0NE80UmNIUUl4WExORGhQejZIaXRuc2xiVUJselV1cVFXMExGTVNhcGVJWkRKZ2FCWDZJYi1vSk9Ub2o3VzFQYVNGOUprblJMVTNpZ1JycGk5bUpMX3J0cUpDdWFxUEQzeE0wQVlsRzliRHVOWk9RUUc4VEVxcWZGM3NFcHYwNXEzZU5EaE54cU92VnRPY2IxM25zYUhrLURn?oc=5",
    "source": "RFI",
    "published": "Sat, 26 Dec 2026 21:09:58 GMT",
@@ -1627,7 +1631,7 @@
    "query": "site:rfi.fr protest",
    "src": "google_news",
    "tag": "官媒",
-   "id": "30b29ce2b774",
+   "id": "bcd18d2768ee",
    "status": "待核实"
   },
   {
@@ -1667,17 +1671,6 @@
    "status": "待核实"
   },
   {
-   "title": "BMC acts tough as sanitation workers’ strike fails to take off - The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONnkza1JsWVRLYTJBY1hEMVFrc1FEVjdITURpLUM5NzRnZ20xcGZiNm1qbDIzSmRwSnM1MExnMlZWNXZhSU9STTVfUFh0MnlEUlB5OG0wNDFzSDB5MUlxMi1JNThjMnhjcWxtN0xTQmt2TF9wQzhiQjI0NkphaUc4WlpTbGFpYnZNUUZuOV9XU1JkTGRYQVpucGpfb2pfdmpfTVN1OC1oT2V5WWdpOUJzb3NGbDhEQ1NGemllV1p6MUt0NXQtWVQzY2UtdzJScUVs0gHWAUFVX3lxTE9aenUybElnSFZrZUNxaDd3aVB6UVhURnR0X1FoMEFuQnk2SlpTMGFFTHhCdlo5Y0FkYVpxZUxURlVUMHc1QXhyNktPdHMyTk5HXzJSbEp4YkJuNHk5R0phTVMzMmJEUjE5UHh5VnRDZjRHSzZ4MnVqN3cwNzAtZEtxMGVLWmI3R0stcldaOWxoSklZeHdKaXVmcmxDOGd3eGpybThWTkJwOUI4bXUtODZyUUcyRFZCcVdYa19FaC1DdmVYU1ZrcFI1Rk1JYVEwWWsyVXFLVHc?oc=5",
-   "source": "The Times of India",
-   "published": "Sat, 26 Dec 2026 19:30:00 GMT",
-   "lang": "en",
-   "query": "workers strike",
-   "src": "google_news",
-   "id": "dd4214433986",
-   "status": "待核实"
-  },
-  {
    "title": "Lebanon’s Middle East Airlines cancels Doha flight amid Hezbollah supporters’ protests - Anadolu Ajansı",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRGJwWk1Zd0Z1WVp1LURpa0MxbjRxRHZKQ0MzY3d1d1pra2dNaDlQM1hURnBPekM3VEZ5bm9oa1lGa193dFpJempOZVBZcTZYaWYwV2I2aGk5aHhRaXhkRlZXbUItNllVMWc3LVVaeEdwRXZQWWFrUmc0bS1TN2poOUJCTlJWd21lSXRTa3gyVFRWM0trdEhwQVpsVzRkTEhfMnZiUGg2RG96MkJ4bWl0MFdFTkNCekFEQTlPdDI5TGo1NEdDT3dSNnlR?oc=5",
    "source": "Anadolu Ajansı",
@@ -1687,17 +1680,6 @@
    "src": "google_news",
    "tag": "官媒",
    "id": "ac866e949e96",
-   "status": "待核实"
-  },
-  {
-   "title": "Falta de profissionais leva trabalhadores do Hospital de Santarém à greve - O Mirante",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOUhTMVpxTXdmNFdVMzBFX3VFZnh3VXd6MWhHTzdMVHZWdDlIXzdrRnEtc2VXVXF0RGg3VUE2a1M0UGFtZWpwcFpUalFTcmpvWVptcHBScjd5TFlDZWRoZkVIWURKYlBsOS05SkNxYzRXNE9LczByRWFXVl9ZTWRTYko4LWxFcVJLTlFSdnRKdFZ6ZndhMENMNlJ1OFd4eEd4dGlxM1gwd2JpV2taMWJzeUdPM2N0RkxVR1lzalpmbVI?oc=5",
-   "source": "O Mirante",
-   "published": "Sat, 26 Dec 2026 18:00:00 GMT",
-   "lang": "pt",
-   "query": "greve trabalhadores",
-   "src": "google_news",
-   "id": "af6bb62cc344",
    "status": "待核实"
   },
   {
@@ -1814,17 +1796,6 @@
    "status": "待核实"
   },
   {
-   "title": "Sitava acusa Ryanair de \"conviver mal com lei\" e denuncia ilegalidades nos serviços mínimos - Diário de Notícias",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNWViSUYzb25RNnB2dHBxbGpPVFZ0YXZqNWF6a3h5eWVpcnU3QkZYOTVvNHdFMkd6MVkyVTQyVng0aE50Y2JWS095RkFuZF9hZ0dzZFZOZ3RTZVFnUFNXMUhHbG1TWFVWUkRzTzBrZUxuOXV3U2R1b3VpTWxPNEF1NXRoTTRPUVVYVGlOLXhYajdfV1J5RkZxamlHLWE3aGtScWhWSS1kRTNiNFF3aHhiN1lJck82dw?oc=5",
-   "source": "Diário de Notícias",
-   "published": "Sat, 26 Dec 2026 13:46:18 GMT",
-   "lang": "pt",
-   "query": "greve trabalhadores",
-   "src": "google_news",
-   "id": "6c020ae14882",
-   "status": "待核实"
-  },
-  {
    "title": "Agentes da RP Mobi entram em greve em Ribeirão Preto após briga por nova escala de trabalho - THMais",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxON3YzaDZIUjRWNmVmZEhUTGxSdkJzTExjVGc0NmpDUEVDc25uUXBFOFJ6YnNscE8xekFfUE1lNmNmNWMzQzFNQzhfTnFiTlpGSzNRek9ONWczc3p6bGo1c09WY1hSMVpaZkZOX0RUZWpZS0VCWTVNYUw3d0xhejBueTBDQnJOa3QtWG5KUWZOdkdyM1RHQ0dzZnlGNENoUXREX0JZMmZ2eGlhdXFSY0toYUNJSGhmX2phME5WT0tNMEw2bkVtc00zdU5xdGRJaXNqaG5B?oc=5",
    "source": "THMais",
@@ -1844,17 +1815,6 @@
    "query": "grève travailleurs",
    "src": "google_news",
    "id": "f7ce6c5ddde7",
-   "status": "待核实"
-  },
-  {
-   "title": "Seguimiento «amplio» de la huelga de Navidad de los repartidores de Globo y Uber Eats - El Món",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcVJDQ0J2RlBtUWZMYTRyaWpVaGExR0lNcjh4cV9DNW9UQmI2ajhIZHMyTnJVWFN6QjNPbEQ2OURfRjg5NnpCbzk0WlJabG5BSGVlQjhuWHRIcUZuNG44SmRwVEtHUGVrMlRBa1RpQlpnRjhRZ21td3kxRXNCOVNFVFZMQzAyRUlVV2k2amU1dF9MNVRPdkJmdU9laFp0dnY0OUg3bUFDLTd4aW51XzY3TGkzNkxCWGhua2pjM2l5M0JXOVYyN3Bad3IzTjRxTFphY2p4eg?oc=5",
-   "source": "El Món",
-   "published": "Sat, 26 Dec 2026 12:42:27 GMT",
-   "lang": "es",
-   "query": "huelga trabajadores",
-   "src": "google_news",
-   "id": "83d28857333a",
    "status": "待核实"
   },
   {
@@ -1900,6 +1860,18 @@
    "query": "huelga trabajadores",
    "src": "google_news",
    "id": "d24ce3ca4b9f",
+   "status": "待核实"
+  },
+  {
+   "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year - DW.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQendvR3hWT2oxN056RjlxM01IZFZqQTNjSjhvSm9PSGl6YVhaRUNpdzhEMkdxSUFUcGgtLWY5aGRZZEJFcDVaRVFYRjdmMFJ2dnhtWU53S3JMOXhab3VNZ2ZqREZYT0Q4S1Z1amhKeFhXYkVVMDJMVHJPR0ZiblRmT2VXLTFtRERULWZvak5mSmotb2VjdVJvOXJTelhhWG1KR0E?oc=5",
+   "source": "DW.com",
+   "published": "Sat, 26 Dec 2026 10:48:41 GMT",
+   "lang": "en",
+   "query": "site:dw.com protest",
+   "src": "google_news",
+   "tag": "官媒",
+   "id": "3c97d0132a05",
    "status": "待核实"
   },
   {
@@ -1960,41 +1932,6 @@
    "status": "待核实"
   },
   {
-   "title": "Los trabajadores de los teatros Goya y Comtal se plantan y harán huelga en Nochevieja: \"La cultura se vende a precio de oro\" - Metrópoli Abierta",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOVVU2UFc1NTJRdFRmN3VHUTVIM3FEMTZNdWF3bG1TbXFJMTFRRzBuRUtMa0ZuYjRWMkVsMTRfeUxoN24yTmZwOWdDcEJVeEdtc3ppX2dxSVZsaDlGZzBYRkVVLTI1U3l0MFByVE9ia1dmaDNZUU5DVTlONVNvZnpQcS1FQnduMUx1V2oxSDVWckVVMVF5UDEzXzRKVHZQY2dZSlJLeXFEV0RFcTFld0RSREljNnVuX3hPT01sNUFDdXRJamcyaUY2LXMxbVprTzFOWldwUmxxOWZzZ3h6ZGxCZHMtaUQxYk1fcXFLLVRxcFU0VkZUc1JsQ0RPb0dpelJlcHQ5RnRZS2o0UFRJ0gGSAkFVX3lxTE81TGRQWHpLc3JHODhxZ2pGeXpmS0lYTnByaDV3TmxqS0pWT3lVVUhmUWNyLW1NUzd5XzNUc0c3SlQ3ZzJ1WkxsTWN1VVpkaW0tYVE4bXB3TzlHSjRVWk1MZk9QN0NfMEg1OEVpZWh3b0xmNmx2cW5odHhnNmdYaTR4M1RSVFBQSV9IbFBnXzJCeV8xbkVlU05mUXAxdXFxUm9za2xYa2cxUlJwWWJQRkRJY1JJUDVsYl95UHJhVWpSV2s2TnBkcG9WTW94N0hNRHJDQ2pFU0V0Um0zbUtLQXE4QVl3MzZBamFYU0ZfUjdLelktVzF2c2E2RXJxeWpBMHZPTEs3b1VyTnZHM0RVWTZFbXc?oc=5",
-   "source": "Metrópoli Abierta",
-   "published": "Sat, 26 Dec 2026 08:48:35 GMT",
-   "lang": "es",
-   "query": "huelga trabajadores",
-   "src": "google_news",
-   "id": "ebdb049b74a4",
-   "status": "待核实"
-  },
-  {
-   "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year - DW.com",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQendvR3hWT2oxN056RjlxM01IZFZqQTNjSjhvSm9PSGl6YVhaRUNpdzhEMkdxSUFUcGgtLWY5aGRZZEJFcDVaRVFYRjdmMFJ2dnhtWU53S3JMOXhab3VNZ2ZqREZYT0Q4S1Z1amhKeFhXYkVVMDJMVHJPR0ZiblRmT2VXLTFtRERULWZvak5mSmotb2VjdVJvOXJTelhhWG1KR0E?oc=5",
-   "source": "DW.com",
-   "published": "Sat, 26 Dec 2026 08:48:01 GMT",
-   "lang": "en",
-   "query": "site:dw.com protest",
-   "src": "google_news",
-   "tag": "官媒",
-   "id": "3c97d0132a05",
-   "status": "待核实"
-  },
-  {
-   "title": "Iran: Victims waiting for justice one year after protests that ended in bloody crackdown - DW.com",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcTNQdGJGdEJkWHgtaG5wMjVMX0dPRXIxaUZ2T2ViX19JcTEtSHhydzROclByNWRuYnoxeDEtcTRYcE5CVHJSTWhkSVVWMmFhb3RHT3NvSU84Z3JpMmdpQXlrUFYxal9fRjNFMTctYVJjc3prQUl3M2hOaURwelhxSVl4YVhxSU1JaGpOOTBR0gGOAUFVX3lxTE9UcUR0bkR3cDBvaF9FaWFRRl9jbVVQZk02Y3VlTWM5WnZoSnRTaVl0Q3o5RlEyRTU0T0xJcm5XZGZzYVlpY1VpbGR3Z2Nwbkh6TndrMGJxRTdkVXR3N3lnR0VEVW9WTDdvM0xqdVRTRFBqNWMwUU5qRWtTXy1FZm5kbHVDNnVtS3FJQ1VjRGc?oc=5",
-   "source": "DW.com",
-   "published": "Sat, 26 Dec 2026 08:27:42 GMT",
-   "lang": "en",
-   "query": "site:dw.com protest",
-   "src": "google_news",
-   "tag": "官媒",
-   "id": "c53f47f9e64c",
-   "status": "待核实"
-  },
-  {
    "title": "US warship spotted off Cuban coast as fears of a strike grow - Al Jazeera",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ0M4Sy04V2tDWDFpcllHa3JCNURjQlRVb0ZOaFl1RFZoZTlpcjRHdUN0R05zcGtnYUEtbXhuWGphUENhV3MtYlVBZHRZZ3ZxV1htb1ctLV91a1lfY2ZkeDFLeHM2ekp4MkY5N3JzdXhzM1lnS3FZTnFJVkJQcmxIbFpORzdzbFpRVGpVb0tXSVQ3WWhoR1Y0ZUhhS2NIM3R3ZXfSAacBQVVfeXFMUGQwMlgwdHRrZ0JMUkcxNFJOZmtfVWdsSlpjRE1aVHNHWFJITWZiZmJ2T0xOUlZFYkRELWhUdzZhSjBsMThteVR2dlkxdVdSZ3VLNnN0THZ6ZVIwM3VhMDFodkhXd1NXZkpsTjlkemJBUkNQWEI3d2FtMG1SNElydHFyNFBxNWdOcGpGenZyUnAxaHotaTR5XzBvMHRFZ3JsellpVXpaLUU?oc=5",
    "source": "Al Jazeera",
@@ -2004,6 +1941,18 @@
    "src": "google_news",
    "tag": "官媒",
    "id": "d20f5a5565c5",
+   "status": "待核实"
+  },
+  {
+   "title": "Iran: Victims waiting for justice one year after protests that ended in bloody crackdown - DW.com",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcTNQdGJGdEJkWHgtaG5wMjVMX0dPRXIxaUZ2T2ViX19JcTEtSHhydzROclByNWRuYnoxeDEtcTRYcE5CVHJSTWhkSVVWMmFhb3RHT3NvSU84Z3JpMmdpQXlrUFYxal9fRjNFMTctYVJjc3prQUl3M2hOaURwelhxSVl4YVhxSU1JaGpOOTBR0gGOAUFVX3lxTE9UcUR0bkR3cDBvaF9FaWFRRl9jbVVQZk02Y3VlTWM5WnZoSnRTaVl0Q3o5RlEyRTU0T0xJcm5XZGZzYVlpY1VpbGR3Z2Nwbkh6TndrMGJxRTdkVXR3N3lnR0VEVW9WTDdvM0xqdVRTRFBqNWMwUU5qRWtTXy1FZm5kbHVDNnVtS3FJQ1VjRGc?oc=5",
+   "source": "DW.com",
+   "published": "Sat, 26 Dec 2026 07:43:59 GMT",
+   "lang": "en",
+   "query": "site:dw.com protest",
+   "src": "google_news",
+   "tag": "官媒",
+   "id": "c53f47f9e64c",
    "status": "待核实"
   },
   {
@@ -2049,6 +1998,17 @@
    "src": "google_news",
    "tag": "官媒",
    "id": "39c976ba1d1f",
+   "status": "待核实"
+  },
+  {
+   "title": "State workers strike - LAist",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObmljeGttRVF0OW5jbWZ6NkZ3aHdSU0VHMVZtNzJaSDhxUXpCeHpuRmZaT3M1ZDBoNnNCQkNkRDdFWVlub1lCU1RacTlvekhYclhGb3lOR0h5andMRWp1eGdHWnpjN0xMenFYdWpuV04yNkxadjN0SzA5aUVwSFpDc1F6VEdfRy1oZEktS01UTlhVcG5JZUdsaHhoYnJoaFF1VUdyWDByQWJSd054TUljZU1sSTdOR0U?oc=5",
+   "source": "LAist",
+   "published": "Sat, 26 Dec 2026 00:53:00 GMT",
+   "lang": "en",
+   "query": "workers strike",
+   "src": "google_news",
+   "id": "0733e1bdcf61",
    "status": "待核实"
   },
   {
@@ -2152,17 +2112,6 @@
    "status": "待核实"
   },
   {
-   "title": "Socialist Workers Party holds its 50th convention - The Militant",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTkVreTdXcktrVmJwbzdvc2RuM0ZXYWlEdDFlQi1VZlF6VVpwbHJJcXp3RW1nV0s0a2U4OVk1MnJBXzZ0SnBvQW1oY2kyN3RTWmJiamFURzhIQWYtOVJtMmV2SnI0U2VDeE1fVFhRRV8wdDhFNUdENmp2SHdheXd4ZjlHR0hSV29RUVdHcnFR?oc=5",
-   "source": "The Militant",
-   "published": "Fri, 25 Dec 2026 17:09:46 GMT",
-   "lang": "en",
-   "query": "workers strike",
-   "src": "google_news",
-   "id": "67fcd9495849",
-   "status": "待核实"
-  },
-  {
    "title": "Canada Supreme Court upholds attack on union, religious rights - The Militant",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUnFpS0lzNEdQdWxMWlRnTzh2SWtXY0pDdHhBUTdfM0VUWWdIamtkTmpHQ2plYWQ3Vzg4Q3NNRWxtUk5rZDRmWERCWlJPUGRzdEZYckNIMEtodUNEN0pOalFCRTVmd3pCaFRNLWUwUmJLeEVVeTlaTW1WYS1nSTRuUmJPTlIzOE5rUzNVdW1waFlBek5ZaUx4bzRJclNyUQ?oc=5",
    "source": "The Militant",
@@ -2197,14 +2146,14 @@
   },
   {
    "title": "Israeli premier warns against violence, racism ahead of Netanyahu-backed protests - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM0UxUGFlUjBOMThPTWpCS3k5MXZXdDFTNE9WOVlLMjh6MmpIS0tSTGRNZG9mdktXQThpQTBRUDlwQWRscGJQc2xKNm1YcU9SVkp1Nlh1SjIzTUZCeF85WE1Uakx6RUtvbDUxZEZuLWUwRUxraVRwS0YzS3E0QlRrbVJDUGd5OWV0SXd2WDc2Mmt0WGdWTDZYQkhXRy1RcHJvQVJKa2hCMUc4YVlSZWRyRk84aC1MV293M3ZPLUJxV2FmZmZTREE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWFBnUlo5OVFzQnRxVy05ZTRYZmZreUxxdkJBZ1M2bDcyODRpTTNwQ2xBVnRNMXBseTVTcGd0MWpJUmhNbEVSTTNpMVJkQ2JsakpSVDU2VFZvUV9pWG1DMGVJWndodVc1ekp2dHJoeWFMWVR4QmZBemJfME5uRWlKQ0FVM2FoeU1TMHJzSXgtbkpNa1dQLUJPcDB0b1hDbnFCMGYtNFdvMlhIeXpMZnYtVFFlUEtBNDh6OGdBaEpn?oc=5",
    "source": "Anadolu Ajansı",
    "published": "Fri, 25 Dec 2026 15:22:53 GMT",
    "lang": "en",
    "query": "site:aa.com.tr protest",
    "src": "google_news",
    "tag": "官媒",
-   "id": "00f4d7aabb63",
+   "id": "5b7b63d0ef58",
    "status": "待核实"
   },
   {
@@ -2309,6 +2258,17 @@
    "status": "待核实"
   },
   {
+   "title": "Student Hesam Bakhshi sentenced to 26 years in prison over January protests - Hengaw",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1weE1JelRsclVYQWl5TjRuakIyc2t4TWY4OHo2ZVRiYWcwQ1Nya0hzQkJrd1RZbm84MXRsZTI3VE9SOC1fVnltVDUyanJKcEk3bzFsM3RGWjRnWDU2UFQ0SnN2ZlZLMVBfN1ZUX2l3?oc=5",
+   "source": "Hengaw",
+   "published": "Fri, 25 Dec 2026 09:04:25 GMT",
+   "lang": "en",
+   "query": "student protest",
+   "src": "google_news",
+   "id": "ff414de35c15",
+   "status": "待核实"
+  },
+  {
    "title": "Greve dos ônibus em Uberaba é suspensa no Natal e será retomada em janeiro - JM Online",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeVRaQUtjZlRfd3pvRXFUc2M2ZGdYUVc0SFA2eVFMQlhyQURVem5KVC1ZaXg0QVU1OXBRMnVlb0RNVWo5Rk43dzNMWDd6R093Q3VtcXplTGpjVDJFVk5yYS1PM25Kd1NXTEJRWXVKemVlMUlHOUx0OS0xWHhKdTd4ZDY2RERWMVBDcE92cFdydjFDcDlVclZlRm8zSUoySVFMSmZ2ZWJSR1ltOXZDSGNDZHREdXc?oc=5",
    "source": "JM Online",
@@ -2339,6 +2299,40 @@
    "query": "huelga trabajadores",
    "src": "google_news",
    "id": "bc8e4d0627b8",
+   "status": "待核实"
+  },
+  {
+   "title": "'Time for the 86 generation to leave': Student protest rattles DP lawmakers who once led campus rallies - Korea JoongAng Daily",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUXEza1IwZjRYblJMRkRScFl6aHZYUTh0ajJ3eXdtcVQyX2ZhcFdRUEVsNW9ObFU3TUFDeUxubUJPTjRSdHdSYThGQkp4S0U1SU1IU0VMUkNwQlBrSkJnckZUOVlqUVlwRHZicmJLMVNxTlNnVGxPQU94cUd6bGlMa0tWUC1vc295MEFGVDFuMkQyWFFzQjZITEVDd3VYUDF2MG1meUVFekltdDhQMnpOQW9tQUxQU3htamJpWGI0NklSa1pEY3dxLXVVT3ZkNUJXaFB1dlo5X3FSZVFUU0E1S2ZIRzM?oc=5",
+   "source": "Korea JoongAng Daily",
+   "published": "Fri, 25 Dec 2026 02:55:53 GMT",
+   "lang": "en",
+   "query": "student protest",
+   "src": "google_news",
+   "id": "9421b79423b1",
+   "status": "待核实"
+  },
+  {
+   "title": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home - Al Jazeera",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPanR1ZVlsNUVpYVhGUlpYSG8zLWUydE9ZajZmQmFRUTVZVXpDc21yZ3JkQWh2VzFzaFFWVFNkbzQwRGFzTVF3QVVNWUo0SjJVZi1WalB4Q19INHp1cS0yQllSVGlVd3hkTm9EX0RmQ29UZFN0c1pGRWFBQzdsckhjTEgtZW1JRjItdnZwallSVUoxcWEzYktVamlISERfRzRUZEl4c3F0a2xraFk1OGprQjdPUm9UTVhoVUNNR2d5SGJKSm_SAcgBQVVfeXFMTklGVE1jSWxhOWprdFlZS3I1ejFrdDVrai01eW41dkpJQkEwRlVzQlNyU3dUUXNVS2pncEE3c2tTNHpKWlE2cFBLcDFGaVFwczRDVzZZNEU4TjlHUHJMV21JclZ0RWpOTVNqc25iRlZlcm1ER25tbk5GQ3Y5NkRueDVtajNVMXZTVm43LTNhVVk2by0xYThWMmpPbUNjOE5DZ1hsTHJFV0hMZjItM3FsMzhCQi1oNEtIX1NLWTYwWUpnWTI1T1VWcXE?oc=5",
+   "source": "Al Jazeera",
+   "published": "Fri, 25 Dec 2026 02:44:19 GMT",
+   "lang": "en",
+   "query": "site:aljazeera.com protest",
+   "src": "google_news",
+   "tag": "官媒",
+   "id": "a63f5a2cd613",
+   "status": "待核实"
+  },
+  {
+   "title": "College Students Protest Impeachment and Vow to Reject Hatred - SBS 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53a0RqRWxfcUVnUDhIbUxaUHRWeUdtakxLWGZzeHJjZFMyaXp4WHFfdVpJclI2M2lIeGZ0blZSbXZMY2Q0ejlQNW1BSjdwVnBDSkRVbENpakRfRXNxNFRwY09nNWVEMVl1bHBWTVd30gFmQVVfeXFMUEFMRzJ2Y25LYWpvb19PaEM2eTN3UFBpc3pZT3FkbFNJbnQtOE9kaTJST0o1cW1PUUpBN2o5Rk5ISWFVSnhjVHJCdmZrbzRkQldaY3dCMW1KZjlISGNVNjhpNG1wQl93?oc=5",
+   "source": "SBS 뉴스",
+   "published": "Fri, 25 Dec 2026 00:40:00 GMT",
+   "lang": "en",
+   "query": "student protest",
+   "src": "google_news",
+   "id": "e3df555650ca",
    "status": "待核实"
   }
  ]
