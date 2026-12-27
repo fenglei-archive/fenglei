@@ -1051,6 +1051,7 @@ EXTRA_CSS += THEME_CSS
 
 html = html.replace("</style>", EXTRA_CSS + "\n</style>", 1)
 
+CF_ANALYTICS = """<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "839d71d8de384ff4ab3e6ca043bc029c"}'></script><!-- End Cloudflare Web Analytics -->"""
 NAVMENU = [("index.html","首页"),("events.html","斗争纪事"),("flash.html","快讯"),("parties.html","国际共运"),("songs.html","红色歌曲"),("library.html","经典文献"),("about.html","关于")]
 def nav_html(active):
     return '<nav class="mainnav">' + "".join(
@@ -1059,7 +1060,7 @@ def nav_html(active):
 BANNER = f'<div class="banner"><img src="assets/marx-engels-lenin-stalin-mao.svg?v={VERSION}" alt="马克思 恩格斯 列宁 斯大林 毛泽东"></div><div class="wordmark"><img src="assets/fenglei-mao.png?v=2" alt="风雷（毛体）"></div>'
 html = html.replace("<header>", "<header>\n  " + BANNER, 1)
 html = html.replace("</header>", "</header>\n" + nav_html("events.html") + FOLD_TOOLBAR, 1)
-html = html.replace("</body>", FOLD_JS + "\n</body>", 1)
+html = html.replace("</body>", FOLD_JS + "\n" + CF_ANALYTICS + "\n</body>", 1)
 
 _name = "全球工人学生斗争纪事与革命文献库"
 _css = re.search(r"<style>(.*?)</style>", html, re.S).group(1)
@@ -1097,6 +1098,7 @@ def _page(title, active, body, desc=None, path=None, image="og.png", sub=None):
 <button id="themeBtn" title="切换深色/浅色模式" aria-label="切换深色/浅色模式">🌙</button>
 <script>(function(){{var b=document.getElementById('topBtn');window.addEventListener('scroll',function(){{b.classList.toggle('show',window.scrollY>600);}});b.addEventListener('click',function(){{window.scrollTo({{top:0,behavior:'smooth'}});}});}})();</script>
 {FOLD_JS}
+{CF_ANALYTICS}
 </body>
 </html>"""
 

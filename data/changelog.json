@@ -1,7 +1,12 @@
 {
- "version": "v4.3",
+ "version": "v4.4",
  "updated": "2026-12-27",
  "entries": [
+  {
+   "v": "v4.4",
+   "d": "2026-12-27",
+   "t": "接入 Cloudflare Web Analytics（无 Cookie，站点 token 已配置），所有页面（首页、各栏目、事件详情页）自动上报访问数据；站长在 Cloudflare 后台私密查看每日访问量、访客数、国家/地区。"
+  },
   {
    "v": "v4.3",
    "d": "2026-12-27",
