@@ -1,9 +1,9 @@
 {
- "total": 275,
+ "total": 265,
  "countries": 78,
  "worker": 112,
- "student": 41,
- "citizen": 122,
+ "student": 40,
+ "citizen": 113,
  "region_count": 6,
  "operations": 6,
  "updated": "2026-12-27"
