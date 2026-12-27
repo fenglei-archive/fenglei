@@ -45,3 +45,13 @@ python3 src/build_site.py
 - 页面/代码：MIT
 - 数据：CC BY-SA 4.0
 - 被引用报道的版权归原发布者
+
+## 更新约定
+
+每次改动站点内容（新增事件、栏目、功能等）后，除重建页面外，还要同步更新关于页的声明与版本日志：
+
+1. 运行 `python3 src/release_note.py vX.Y YYYY-MM-DD "本次更新说明"`（递增版本号、更新日期、在日志顶部追加一条）
+2. 若更新涉及栏目或内容范围变化，同时修改 `src/build_site.py` 中 `_about_body` 的口径说明
+3. 运行 `python3 src/build_site.py` 重建并发布
+
+版本号、更新日期与修订日志现在都从 `data/changelog.json` 读取。

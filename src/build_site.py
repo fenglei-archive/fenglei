@@ -15,8 +15,14 @@ SITE_URL = "https://fenglei-archive.github.io/protest-atlas/"
 MIRROR_URL = "https://protest-atlas-2026.deed.page/"
 FEEDBACK_EMAIL = "ok20090704@outlook.com"
 from urllib.parse import quote
-VERSION = "v2.8"
-UPDATED = "2026-12-27"
+_CHLOG_PATH = BASE.parent / "data" / "changelog.json"
+_CHLOG = {}
+try:
+    _CHLOG = json.loads(_CHLOG_PATH.read_text(encoding="utf-8"))
+except Exception:
+    _CHLOG = {}
+VERSION = _CHLOG.get("version") or "v3.0"
+UPDATED = _CHLOG.get("updated") or "2026-12-27"
 esc = H.escape
 SITE_NAME = "全球工人学生斗争纪事与革命文献库"
 SITE_DESC = "全球工人学生斗争纪事与革命文献库：跨年份记录全球工人与学生斗争、红色歌曲与经典文献；可按区域、年份、主题筛选，每条附来源。"
@@ -1189,6 +1195,9 @@ _parties_body = f'''<h2>国际共运</h2>
 <h2>各国共产党与工人党（部分）</h2>
 <div class="chart" style="font-size:13px;line-height:1.8;column-width:320px;column-gap:20px">{_pp_html or "<p style='color:#8A9499'>整理中。</p>"}</div>'''
 
+_chlog_html = "".join(
+    f'<b>{esc(x.get("v",""))}</b>{("（" + esc(x.get("d","")) + "）") if x.get("d") else ""}：{esc(x.get("t",""))}<br>\n'
+    for x in _CHLOG.get("entries", []))
 _about_body = f'''<h2>立场声明</h2>
 <div class="chart" style="font-size:13px;line-height:1.9;color:#4A5A60">
 本网站以马克思列宁主义为立场，用阶级分析的视角记录全球工人、学生与民众的斗争，关注雇佣劳动与资本的对立、教育与社会权利、反战与民族解放。事实条目只写可核验的公开报道并逐条附来源；立场性判断与评论另设栏目，不与事实混写。
@@ -1202,7 +1211,15 @@ _about_body = f'''<h2>立场声明</h2>
 <h2>快讯与审核</h2>
 <div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
 「快讯」页展示自动采集的候选报道，来源包括 Google News RSS（中文关键词为主，并对新华社、人民网、央视网等官媒与澎湃、财新等进步媒体做站点定向）、工劳网 RSS、Telegram 公开频道（LabourStart、Huelga）以及各国工会站点检索。<br>
-候选每日自动采集，未经核实，可能重复、失焦或误报；审核由编者负责，确认的会整理进「斗争纪事」事件库，并标为「已确认」；明显无关或重复的标「已驳回」。
+候选每 6 小时自动采集，未经核实，可能重复、失焦或误报；审核由编者负责，确认的会整理进「斗争纪事」事件库，并标为「已确认」；明显无关或重复的标「已驳回」。国际共运的候选动态也纳入同一审核流程。
+</div>
+<h2>国际共运</h2>
+<div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
+「国际共运」栏目展示国外共产党和工人党的最新动态，目前收录 {len(_pnews)} 条经核实的动态和 {len(_pplist)} 个政党名录（附官网链接）；候选动态由自动采集进入「待核实动态」，经审核后写入正式列表。
+</div>
+<h2>经典文献与 PDF</h2>
+<div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
+「经典文献」栏目收录 {len(_library_books)} 部著作全文（HTML）与 {len(_library_pdfs)} 份 PDF 原文，并提供站内 PDF 阅读器（连续滚动、滑动翻页、缩放、下载）。
 </div>
 <h2>引用</h2>
 <div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
@@ -1211,14 +1228,7 @@ _about_body = f'''<h2>立场声明</h2>
 </div>
 <h2>修订日志</h2>
 <div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
-<b>v2.8</b>（2026-12-27）：回填 2020–2025 历史事件（114 条），全站 262 条；新增事件详情页与 media 图片字段；快讯页与多来源采集上线；时间线改为按年份；筛选区可折叠；KPI 改为动态统计并接入 stats.json。<br>
-<b>v2.5</b>：多页面布局 + 顶部导航；页首加入马恩列斯毛五人画像（CC0）。<br>
-<b>v2.4</b>：网站定名“{_name}”。<br>
-<b>v2.3</b>：更名为“风雷 · 全球工人学生斗争与革命文献库”。<br>
-<b>v2.2</b>：站名去掉年份限定；章节编号修复；术语“行动条目”改为“事件记录”；主域名切到 GitHub Pages；新增立场声明。<br>
-<b>v2.1</b>：年份筛选；多年份数据合并（data/*.json）；时间线改为“年-月”。<br>
-<b>v2.0</b>：日期与规模字段；地图、时间线、主题/规模/月份筛选；相关事件、分享二维码、CSV/JSON 导出、英文界面。<br>
-<b>v1.x</b>：中国及台港澳条目、逐条来源。
+{_chlog_html}
 </div>
 <h2>反馈</h2>
 <div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
