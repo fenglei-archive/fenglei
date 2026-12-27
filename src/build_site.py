@@ -457,6 +457,8 @@ html = f"""<!DOCTYPE html>
 <title>全球工人学生斗争纪事与革命文献库</title>
 {THEME_INIT}
 <link rel="alternate" type="application/rss+xml" title="斗争纪事 RSS" href="{SITE_URL}feed.xml">
+<link rel="preconnect" href="https://static.cloudflareinsights.com" crossorigin>
+<link rel="preconnect" href="https://protest-atlas-2026.deed.page">
 {EVENTS_SHARE_META}
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23182428'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='%23F7F3EA'%3E%E5%9B%BE%3C/text%3E%3C/svg%3E">
 <style>
@@ -1047,6 +1049,12 @@ input::placeholder{color:var(--ink3)}
 .search,.sel,.foldbar input{color:var(--ink)}
 """
 EXTRA_CSS += THEME_CSS
+PERF_CSS = """
+.card{content-visibility:auto;contain-intrinsic-size:auto 260px}
+details.fold-section{content-visibility:auto;contain-intrinsic-size:auto 180px}
+.song-item{content-visibility:auto;contain-intrinsic-size:auto 220px}
+"""
+EXTRA_CSS += PERF_CSS
 
 html = html.replace("</style>", EXTRA_CSS + "\n</style>", 1)
 
@@ -1056,7 +1064,13 @@ def nav_html(active):
     return '<nav class="mainnav">' + "".join(
         f'<a href="{u}?v={VERSION}" class="{"on" if u==active else ""}">{t}</a>' for u,t in NAVMENU) + '</nav>'
 
-BANNER = f'<div class="banner"><img src="assets/marx-engels-lenin-stalin-mao.svg?v={VERSION}" alt="马克思 恩格斯 列宁 斯大林 毛泽东"></div><div class="wordmark"><img src="assets/fenglei-mao.png?v=2" alt="风雷（毛体）"></div>'
+def _asset_v(p):
+    try:
+        import hashlib
+        return hashlib.md5((ROOT / p).read_bytes()).hexdigest()[:8]
+    except Exception:
+        return VERSION
+BANNER = f'<div class="banner"><img src="assets/mentors.png?v={_asset_v("assets/mentors.png")}" alt="马克思 恩格斯 列宁 斯大林 毛泽东" decoding="async" fetchpriority="high"></div><div class="wordmark"><img src="assets/fenglei-mao.png?v=2" alt="风雷（毛体）" decoding="async"></div>'
 html = html.replace("<header>", "<header>\n  " + BANNER, 1)
 html = html.replace("</header>", "</header>\n" + nav_html("events.html") + FOLD_TOOLBAR, 1)
 html = html.replace("</body>", FOLD_JS + "\n" + CF_ANALYTICS + "\n</body>", 1)
@@ -1079,6 +1093,8 @@ def _page(title, active, body, desc=None, path=None, image="og.png", sub=None, t
 <title>{title}</title>
 {THEME_INIT}
 <link rel="alternate" type="application/rss+xml" title="斗争纪事 RSS" href="{SITE_URL}feed.xml">
+<link rel="preconnect" href="https://static.cloudflareinsights.com" crossorigin>
+<link rel="preconnect" href="https://protest-atlas-2026.deed.page">
 {share}
 <style>{_css}</style>
 </head>

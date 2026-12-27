@@ -1,7 +1,12 @@
 {
- "version": "v4.10",
+ "version": "v4.11",
  "updated": "2026-12-27",
  "entries": [
+  {
+   "v": "v4.11",
+   "d": "2026-12-27",
+   "t": "性能优化：头图由 249KB SVG 改为约 60KB PNG 并按内容哈希缓存；事件卡片/折叠区/歌曲条目启用 content-visibility 懒渲染；页面加 preconnect（Cloudflare 统计、镜像站点）；PDF 阅读器改为按需加载 pdf.js。"
+  },
   {
    "v": "v4.10",
    "d": "2026-12-27",
