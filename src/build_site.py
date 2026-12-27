@@ -28,7 +28,7 @@ SRC_CHECKED = UPDATED
 SRC_LEGEND = "直接＝事件直接相关报道；相关＝间接/补充报道；背景＝百科或追踪数据库"
 esc = H.escape
 SITE_NAME = "全球工人学生斗争纪事与革命文献库"
-SITE_DESC = "全球工人学生斗争纪事与革命文献库：跨年份记录全球工人与学生斗争、红色歌曲与经典文献；可按区域、年份、主题筛选，每条附来源。"
+SITE_DESC = "全球工人学生斗争纪事与革命文献库：跨年份记录全球工人与学生斗争、革命文化与经典文献；可按区域、年份、主题筛选，每条附来源。"
 def share_meta(title, desc, url_path="", image_path="og.png"):
     img = SHARE_IMG if image_path == "og.png" else (image_path if image_path.startswith("http") else SITE_URL + image_path)
     url = SITE_URL + (url_path or "")
@@ -1056,7 +1056,7 @@ EXTRA_CSS += THEME_CSS
 html = html.replace("</style>", EXTRA_CSS + "\n</style>", 1)
 
 CF_ANALYTICS = """<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "839d71d8de384ff4ab3e6ca043bc029c"}'></script><!-- End Cloudflare Web Analytics -->"""
-NAVMENU = [("index.html","首页"),("events.html","斗争纪事"),("flash.html","快讯"),("parties.html","国际共运"),("songs.html","红色歌曲"),("library.html","经典文献"),("about.html","关于")]
+NAVMENU = [("index.html","首页"),("events.html","斗争纪事"),("flash.html","快讯"),("parties.html","国际共运"),("songs.html","革命文化"),("library.html","经典文献"),("about.html","关于")]
 def nav_html(active):
     return '<nav class="mainnav">' + "".join(
         f'<a href="{u}?v={VERSION}" class="{"on" if u==active else ""}">{t}</a>' for u,t in NAVMENU) + '</nav>'
@@ -1069,9 +1069,10 @@ html = html.replace("</body>", FOLD_JS + "\n" + CF_ANALYTICS + "\n</body>", 1)
 _name = "全球工人学生斗争纪事与革命文献库"
 _css = re.search(r"<style>(.*?)</style>", html, re.S).group(1)
 
-def _page(title, active, body, desc=None, path=None, image="og.png", sub=None):
+def _page(title, active, body, desc=None, path=None, image="og.png", sub=None, toolbar=True):
     share = share_meta(title, desc or SITE_DESC, path if path is not None else (active or ""), image)
     _sub = sub or f"记录 {year_label} 年全球工人、学生与民众的斗争 · {total} 条事件 · {len(countries)} 个国家/地区 · {VERSION}"
+    _foldbar = FOLD_TOOLBAR if toolbar else ""
     return f"""<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -1095,7 +1096,7 @@ def _page(title, active, body, desc=None, path=None, image="og.png", sub=None):
   <div class="sub">{_sub}</div>
 </header>
 {nav_html(active)}
-{FOLD_TOOLBAR}
+{_foldbar}
 {body}
 <footer>WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · {VERSION} · 数据截至 {UPDATED} · <a href="feed.xml">RSS</a> · {SITE_URL}</footer>
 </div>
@@ -1126,7 +1127,7 @@ _n_parties = _data_count("parties.json", "parties")
 _release_banner = ('<div style="margin:8px 0 12px;padding:12px 10px;text-align:center;border-radius:12px;'
                    'background:var(--banner-bg);border:1px solid var(--banner-line);color:var(--banner-ink);font-weight:800;font-size:15px;line-height:1.6">'
                    '🎉 庆祝 v4.0 正式发行 · 全球工人学生斗争纪事与革命文献库 🎉<br>'
-                   '<span style="font-size:12px;font-weight:500;color:var(--banner-sub)">275 条事件 · 43 首歌曲 · 59 部文献 · 10 份 PDF · 7 个语种《国际歌》</span>'
+                   f'<span style="font-size:12px;font-weight:500;color:var(--banner-sub)">{total} 条事件 · {_n_songs} 首歌曲 · {_n_books} 部文献 · {_n_pdfs} 份 PDF · 7 个语种《国际歌》</span>'
                    '</div>')
 _index_body = f'''{_release_banner}<div class="chart" style="margin:6px 0 14px;font-size:12.5px;line-height:1.8">
   <b>立场声明</b><br>
@@ -1143,7 +1144,7 @@ _index_body = f'''{_release_banner}<div class="chart" style="margin:6px 0 14px;f
   <a class="entry" href="events.html"><b>斗争纪事</b><span>{total} 条事件记录 · 世界地图 · 时间线 · 按区域/年份/主题筛选</span></a>
   <a class="entry" href="flash.html"><b>快讯 · 待核实</b><span>自动采集的候选快讯 · 每 6 小时更新 · 经审核后整理</span></a>
   <a class="entry" href="parties.html"><b>国际共运</b><span>国外共产党与工人党动态 · {_n_pnews} 条动态 · {_n_parties} 个政党名录</span></a>
-  <a class="entry" href="songs.html"><b>红色歌曲</b><span>{_n_songs} 首歌曲：中国老红歌、多语言《国际歌》与国际红歌，站内播放</span></a>
+  <a class="entry" href="songs.html"><b>革命文化</b><span>革命歌曲 {_n_songs} 首：中国歌曲与国际歌曲；以后还会增加更多革命文艺板块</span></a>
   <a class="entry" href="library.html"><b>经典文献</b><span>{_n_books} 部著作全文 · {_n_pdfs} 份 PDF 原文 · 站内阅读器</span></a>
   <a class="entry" href="about.html"><b>关于本站</b><span>立场声明 · 口径说明 · 引用格式 · 修订日志 · 反馈</span></a>
 </div>
@@ -1182,10 +1183,100 @@ def _song_block(_s):
             f'<p style="font-size:12px;margin-top:8px"><b>背景：</b>{esc(_s.get("background",""))}</p>'
             f'<div style="font-size:11px;color:var(--ink3)">来源：{_srcs}</div></div>')
 
-_songs_body = (f'<div class="chart" style="font-size:13px;line-height:1.9;color:var(--ink2)">'
-               f'<p>收录各国工人运动与革命歌曲，当前共 <b>{len(_songs)}</b> 首（以中国老红歌为主）。点标题可展开/折叠，用顶部“本页检索”可按歌名或歌词查找。</p>'
-               f'<p style="font-size:12px;color:var(--ink3)">歌词版本可能因流传而有差异；欢迎纠错补充：<a href="mailto:ok20090704@outlook.com" style="color:var(--blue)">ok20090704@outlook.com</a></p>'
-               f'</div>' + "".join(_song_block(_s) for _s in _songs))
+_cn_songs = [x for x in _songs if x.get("country") == "中国"]
+_int_songs = [x for x in _songs if x.get("country") != "中国"]
+
+def _slang(x):
+    return x.get("lang") or ("汉语" if x.get("country") == "中国" else "")
+
+def _song_item(x):
+    _g = "中国" if x.get("country") == "中国" else "国际"
+    return ('<div class="song-item" data-group="' + _g + '" data-country="' + esc(x.get("country", "")) + '" data-lang="' + esc(_slang(x)) + '">'
+            + _song_block(x) + '</div>')
+
+_songs_langs = sorted({_slang(x) for x in _songs if _slang(x)})
+_song_lang_opts = "".join(f'<option value="{esc(l)}">{esc(l)}</option>' for l in _songs_langs)
+
+_songs_js = """<script>
+(function(){
+  function init(){
+    var q = document.getElementById('songSearch');
+    var items = Array.prototype.slice.call(document.querySelectorAll('.song-item'));
+    if(!q || !items.length) return;
+    var sel = document.getElementById('songLang');
+    var cnt = document.getElementById('songCount');
+    var chips = Array.prototype.slice.call(document.querySelectorAll('.song-chips .chip'));
+    var curG = '全部';
+    function apply(){
+      var s = (q.value || '').trim().toLowerCase();
+      var lang = sel ? sel.value : '全部';
+      var n = 0, nc = 0, ni = 0;
+      items.forEach(function(it){
+        var g = it.getAttribute('data-group');
+        var ok = (curG === '全部' || g === curG)
+              && (lang === '全部' || (it.getAttribute('data-lang') || '') === lang)
+              && (!s || it.textContent.toLowerCase().indexOf(s) >= 0);
+        it.style.display = ok ? '' : 'none';
+        if(ok){ n++; if(g === '中国') nc++; else ni++; }
+        var d = it.querySelector('details.fold-section');
+        if(d){
+          if(s || curG !== '全部' || lang !== '全部'){ if(ok) d.open = true; }
+          else { d.open = d.dataset.defaultOpen === '1'; }
+        }
+      });
+      var g1 = document.getElementById('grp-cn'), g2 = document.getElementById('grp-intl');
+      if(g1) g1.style.display = nc ? '' : 'none';
+      if(g2) g2.style.display = ni ? '' : 'none';
+      var c1 = document.getElementById('cnt-cn'), c2 = document.getElementById('cnt-intl');
+      if(c1) c1.textContent = nc + ' 首';
+      if(c2) c2.textContent = ni + ' 首';
+      if(cnt) cnt.textContent = '显示 ' + n + ' / ' + items.length + ' 首';
+    }
+    chips.forEach(function(c){
+      c.addEventListener('click', function(){
+        chips.forEach(function(x){ x.classList.remove('on'); });
+        c.classList.add('on');
+        curG = c.getAttribute('data-v');
+        apply();
+      });
+    });
+    q.addEventListener('input', apply);
+    if(sel) sel.addEventListener('change', apply);
+    var clr = document.getElementById('songClear');
+    if(clr) clr.addEventListener('click', function(){
+      q.value = ''; if(sel) sel.value = '全部'; curG = '全部';
+      chips.forEach(function(x){ x.classList.toggle('on', x.getAttribute('data-v') === '全部'); });
+      apply();
+    });
+    apply();
+  }
+  if(document.readyState === 'loading'){ window.addEventListener('load', init); } else { setTimeout(init, 0); }
+})();
+</script>"""
+
+_songs_body = (
+    '<div class="chart" style="font-size:13px;line-height:1.9;color:var(--ink2)">'
+    + f'<p><b>革命文化</b>：目前收录各国工人运动与革命歌曲，共 <b>{len(_songs)}</b> 首 —— 中国歌曲 <b>{len(_cn_songs)}</b> 首、国际歌曲 <b>{len(_int_songs)}</b> 首。</p>'
+    + '<p style="font-size:12px;color:var(--ink3)">以后还会陆续增加更多革命文艺内容板块（如革命诗歌、戏剧、小说、版画、电影、口号等），敬请期待。</p>'
+    + '<p style="font-size:12px;color:var(--ink3)">歌词版本可能因流传而有差异；欢迎纠错补充：<a href="mailto:ok20090704@outlook.com" style="color:var(--blue)">ok20090704@outlook.com</a></p>'
+    + '</div>'
+    + '<div class="chart" style="font-size:13px;line-height:1.9;color:var(--ink2);margin-top:8px">'
+    + '<div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center">'
+    + '<input id="songSearch" type="search" placeholder="搜索歌名、歌词、演唱者、背景、国家…" style="flex:1;min-width:170px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-size:13px">'
+    + '<button class="btn" id="songClear" type="button">清除</button>'
+    + '</div>'
+    + '<div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:6px">'
+    + '<span class="flab">范围</span>'
+    + '<span class="song-chips chips"><button class="chip on" data-v="全部" type="button">全部</button><button class="chip" data-v="中国" type="button">中国</button><button class="chip" data-v="国际" type="button">国际</button></span>'
+    + '<span class="flab">语种</span><select id="songLang" class="sel"><option value="全部">全部语种</option>' + _song_lang_opts + '</select>'
+    + '<span id="songCount" style="font-size:11.5px;color:var(--ink3)"></span>'
+    + '</div></div>'
+    + '<div class="song-group" id="grp-cn"><h3 style="font-size:16px;margin:22px 0 8px">中国歌曲 · <span id="cnt-cn" style="font-size:12px;font-weight:400;color:var(--ink3)">' + str(len(_cn_songs)) + ' 首</span></h3>'
+    + "".join(_song_item(x) for x in _cn_songs) + '</div>'
+    + '<div class="song-group" id="grp-intl"><h3 style="font-size:16px;margin:22px 0 8px">国际歌曲 · <span id="cnt-intl" style="font-size:12px;font-weight:400;color:var(--ink3)">' + str(len(_int_songs)) + ' 首</span></h3>'
+    + "".join(_song_item(x) for x in _int_songs) + '</div>'
+    + _songs_js
+)
 
 _library_books = []
 _library_doc = {}
@@ -1323,7 +1414,7 @@ _about_body = f'''<h2>立场声明</h2>
 (ROOT / "data").mkdir(exist_ok=True)
 (ROOT / "events.html").write_text(html, encoding="utf-8")
 (ROOT / "index.html").write_text(_page(_name + " · 首页", "index.html", _index_body, sub=f"记录 {year_label} 年全球工人、学生与民众的斗争 · {total} 条事件 · {len(countries)} 个国家/地区 · {VERSION}"), encoding="utf-8")
-(ROOT / "songs.html").write_text(_page("红色歌曲 · " + _name, "songs.html", _songs_body, sub=f"各国工人运动与革命歌曲 · {len(_songs)} 首"), encoding="utf-8")
+(ROOT / "songs.html").write_text(_page("革命文化 · " + _name, "songs.html", _songs_body, sub=f"中国与国际革命歌曲 · {len(_songs)} 首", toolbar=False), encoding="utf-8")
 (ROOT / "library.html").write_text(_page("经典文献 · " + _name, "library.html", _library_body, sub=f"{len(_library_books)} 部著作全文 · {len(_library_pdfs)} 份 PDF 原文 · 站内阅读"), encoding="utf-8")
 (ROOT / "about.html").write_text(_page("关于 · " + _name, "about.html", _about_body, sub="关于本站 · 立场 · 口径 · 修订日志"), encoding="utf-8")
 (ROOT / "parties.html").write_text(_page("国际共运 · " + _name, "parties.html", _parties_body, sub=f"国外共产党与工人党动态 · {len(_pnews)} 条动态 · {len(_pplist)} 个政党名录"), encoding="utf-8")
