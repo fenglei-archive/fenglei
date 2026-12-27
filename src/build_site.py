@@ -686,7 +686,7 @@ footer{{font-size:11px;color:var(--ink4);margin-top:24px;line-height:1.7}}
   <div style="margin-top:10px;font-size:12px;color:var(--ink2)"><a href="mailto:ok20090704@outlook.com?subject=%E6%8A%97%E8%AE%AE%E5%9B%BE%E8%B0%B1%E7%BA%A0%E9%94%99%E4%B8%8E%E8%A1%A5%E5%85%85&body=%E6%83%B3%E5%8F%8D%E9%A6%88%E7%9A%84%E6%9D%A1%E7%9B%AE%E7%BC%96%E5%8F%B7%EF%BC%88%E5%A6%82E128%EF%BC%89%EF%BC%9A%0A%E9%97%AE%E9%A2%98%E6%88%96%E8%A1%A5%E5%85%85%EF%BC%9A%0A%E6%9D%A5%E6%BA%90%E9%93%BE%E6%8E%A5%EF%BC%9A%0A" style="color:var(--blue)">反馈 / 纠错</a>：请在邮件中写明条目编号（如 #E128）、问题与来源链接。反馈邮箱：<b>ok20090704@outlook.com</b>（点击后邮件应用的收件人、主题与模板已预填）。</div>
 </div>
 
-<footer>风雷 FENGLEI · WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · {VERSION} · 数据截至 {UPDATED} · 来源 {len(SOURCES)} 条 · <a href="feed.xml">RSS</a> · {SITE_URL} · 镜像 {MIRROR_URL}</footer>
+<footer>风雷 FENGLEI · WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · {VERSION} · 数据截至 {UPDATED} · 来源 {len(SOURCES)} 条 · <a href="feed.xml">RSS</a> · <a href="support.html">支持本站</a> · {SITE_URL} · 镜像 {MIRROR_URL}</footer>
 </div>
 
 <dialog id="shareDlg">
@@ -1113,7 +1113,7 @@ def _page(title, active, body, desc=None, path=None, image="og.png", sub=None, t
 {nav_html(active)}
 {_foldbar}
 {body}
-<footer>风雷 FENGLEI · WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · {VERSION} · 数据截至 {UPDATED} · <a href="feed.xml">RSS</a> · {SITE_URL}</footer>
+<footer>风雷 FENGLEI · WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · {VERSION} · 数据截至 {UPDATED} · <a href="feed.xml">RSS</a> · <a href="support.html">支持本站</a> · {SITE_URL}</footer>
 </div>
 <button id="topBtn" title="回到顶部">↑</button>
 <button id="themeBtn" title="切换深色/浅色模式" aria-label="切换深色/浅色模式">🌙</button>
@@ -1161,6 +1161,7 @@ _index_body = f'''{_release_banner}
 </div>
 <h2>最新记录</h2>
 <div class="chart"><ol class="plainlist">{_latest_html}</ol></div>
+<p style="font-size:12px;color:var(--ink3);margin-top:10px">觉得本站有用？<a href="support.html" style="color:var(--blue)">支持本站 →</a></p>
 '''
 
 _songs = []
@@ -1392,6 +1393,30 @@ _parties_list_body = f'''<p><a href="parties.html">← 返回国际共运</a></p
 <h2>各国共产党与工人党（部分）</h2>
 <div class="chart" style="font-size:13px;line-height:1.8;column-width:320px;column-gap:20px">{_pp_html or "<p style='color:var(--ink3)'>整理中。</p>"}</div>'''
 
+
+def _support_qr(fn, label):
+    p = ROOT / "assets" / fn
+    if p.exists():
+        import hashlib
+        hv = hashlib.md5(p.read_bytes()).hexdigest()[:8]
+        return ('<div class="chart" style="text-align:center;margin:6px 0">'
+                f'<div style="font-weight:700;font-size:14px;margin-bottom:6px">{esc(label)}</div>'
+                f'<img src="assets/{fn}?v={hv}" loading="lazy" alt="{esc(label)} 打赏二维码" style="width:200px;max-width:70%;border-radius:10px;background:#fff;padding:6px">'
+                f'<div style="font-size:11px;color:var(--ink3);margin-top:6px">自愿打赏 · 非付费内容</div></div>')
+    return ('<div class="chart" style="text-align:center;font-size:12px;color:var(--ink3);margin:6px 0">'
+            f'<b>{esc(label)}</b> 二维码待添加</div>')
+
+_support_body = f'''<div class="chart" style="font-size:13px;line-height:1.9;color:var(--ink2)">
+<p><b>支持风雷</b></p>
+<p>风雷是一个个人维护、非商业性的资料整理站点，所有内容免费开放浏览。如果你觉得它对你有帮助，可以自愿打赏，支持网站运营（服务器、采集与维护等成本）。</p>
+<p style="font-size:12px;color:var(--ink3)">打赏是完全自愿的捐赠，不是购买商品或付费内容，不附带任何回报、权限或版权授权。站内整理/转载的文献、歌曲、图片等版权归原作者或权利人所有，打赏不构成对这些内容的购买或授权。</p>
+</div>
+<div class="entry-grid" style="margin-top:8px">
+{_support_qr("support-wechat.png", "微信支付")}
+{_support_qr("support-alipay.png", "支付宝")}
+</div>
+<p style="font-size:12px;color:var(--ink3);margin-top:8px">如认为本站内容侵犯了你的权利，请通过 <a href="mailto:ok20090704@outlook.com" style="color:var(--blue)">ok20090704@outlook.com</a> 联系，我们会尽快处理（删除或更正）。</p>'''
+
 _chlog_html = "".join(
     f'<b>{esc(x.get("v",""))}</b>{("（" + esc(x.get("d","")) + "）") if x.get("d") else ""}：{esc(x.get("t",""))}<br>\n'
     for x in _CHLOG.get("entries", []))
@@ -1432,6 +1457,10 @@ _about_body = f'''<h2>立场声明</h2>
 <div class="chart" style="font-size:12.5px;line-height:1.9;color:var(--ink2)">
 反馈邮箱：<b>ok20090704@outlook.com</b>；请在邮件中写明条目编号（如 E128）、问题与来源链接。
 </div>
+<h2>支持本站</h2>
+<div class="chart" style="font-size:12.5px;line-height:1.9;color:var(--ink2)">
+本站免费开放、非商业运营。如愿意可<a href="support.html">自愿打赏支持网站运营 →</a>
+</div>
 <div class="tlnote">页首五人画像：OwcaGierka，CC0，Wikimedia Commons。毛体“风雷”使用草檀斋毛泽东字体渲染。</div>
 '''
 
@@ -1441,6 +1470,7 @@ _about_body = f'''<h2>立场声明</h2>
 (ROOT / "songs.html").write_text(_page("革命文化 · " + _name, "songs.html", _songs_body, sub=f"中国与国际革命歌曲 · {len(_songs)} 首", toolbar=False), encoding="utf-8")
 (ROOT / "library.html").write_text(_page("经典文献 · " + _name, "library.html", _library_body, sub=f"{len(_library_books)} 部著作全文 · {len(_library_pdfs)} 份 PDF 原文 · 站内阅读"), encoding="utf-8")
 (ROOT / "about.html").write_text(_page("关于 · " + _name, "about.html", _about_body, sub="关于本站 · 立场 · 口径 · 修订日志"), encoding="utf-8")
+(ROOT / "support.html").write_text(_page("支持本站 · " + _name, "", _support_body, sub="自愿打赏 · 非商业性支持网站运营", toolbar=False), encoding="utf-8")
 (ROOT / "parties.html").write_text(_page("国际共运 · " + _name, "parties.html", _parties_overview_body, sub=f"国外共产党与工人党动态 · {len(_pnews)} 条动态 · {len(_pplist)} 个政党名录", toolbar=False), encoding="utf-8")
 (ROOT / "parties-news.html").write_text(_page("最新动态 · 国际共运 · " + _name, "parties.html", _parties_news_body, sub=f"国际共运 · 最新动态 · {len(_pnews)} 条"), encoding="utf-8")
 (ROOT / "parties-candidates.html").write_text(_page("待核实动态 · 国际共运 · " + _name, "parties.html", _parties_cand_body, sub=f"国际共运 · 待核实动态（自动采集） · {_pc_n} 条"), encoding="utf-8")
@@ -1560,7 +1590,7 @@ def _rfc(d):
     except Exception:
         return ""
 
-_sm = [SITE_URL + p for p in ["index.html", "events.html", "flash.html", "parties.html", "parties-news.html", "parties-candidates.html", "parties-list.html", "songs.html", "library.html", "about.html", "pdf.html"]]
+_sm = [SITE_URL + p for p in ["index.html", "events.html", "flash.html", "parties.html", "parties-news.html", "parties-candidates.html", "parties-list.html", "songs.html", "library.html", "about.html", "support.html", "pdf.html"]]
 _sm += [SITE_URL + f"e{e['id']}.html" for e in events]
 for _b in _library_books:
     _f = _b.get("file", "")
