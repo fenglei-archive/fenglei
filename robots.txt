@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fenglei-archive.github.io/protest-atlas/sitemap.xml
