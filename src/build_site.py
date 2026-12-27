@@ -1005,7 +1005,7 @@ EXTRA_CSS = """
 """
 html = html.replace("</style>", EXTRA_CSS + "\n</style>", 1)
 
-NAVMENU = [("index.html","首页"),("events.html","斗争纪事"),("flash.html","快讯"),("songs.html","红色歌曲"),("library.html","经典文献"),("about.html","关于")]
+NAVMENU = [("index.html","首页"),("events.html","斗争纪事"),("flash.html","快讯"),("parties.html","国际共运"),("songs.html","红色歌曲"),("library.html","经典文献"),("about.html","关于")]
 def nav_html(active):
     return '<nav class="mainnav">' + "".join(
         f'<a href="{u}" class="{"on" if u==active else ""}">{t}</a>' for u,t in NAVMENU) + '</nav>'
@@ -1063,6 +1063,7 @@ _index_body = f'''<div class="chart" style="margin:6px 0 14px;font-size:12.5px;l
 <div class="entry-grid">
   <a class="entry" href="events.html"><b>斗争纪事</b><span>事件记录 · 世界地图 · 时间线 · 按区域/年份/主题筛选</span></a>
   <a class="entry" href="flash.html"><b>快讯 · 待核实</b><span>自动采集的候选报道（每日更新，未核实）</span></a>
+  <a class="entry" href="parties.html"><b>国际共运</b><span>国外共产党与工人党最新动态</span></a>
   <a class="entry" href="songs.html"><b>红色歌曲</b><span>各国工人运动与革命歌曲（筹备中）</span></a>
   <a class="entry" href="library.html"><b>经典文献</b><span>马列毛主义经典著作与理论导读（筹备中）</span></a>
   <a class="entry" href="about.html"><b>关于本站</b><span>立场声明 · 口径说明 · 引用格式 · 修订日志 · 反馈</span></a>
@@ -1112,6 +1113,37 @@ _library_body = f'''<h2>经典文献</h2>
 <h2>HTML 全文</h2>
 <div class="chart" style="font-size:13px;line-height:1.8;column-width:320px;column-gap:20px">{_lib_rows or "<p style='color:#8A9499'>书目正在整理中。</p>"}</div>'''
 
+_parties_doc = {}
+_pp = ROOT / "data" / "parties.json"
+if _pp.exists():
+    try:
+        _parties_doc = json.loads(_pp.read_text(encoding="utf-8"))
+    except Exception:
+        _parties_doc = {}
+_pnews = sorted(_parties_doc.get("news", []), key=lambda x: x.get("date", ""), reverse=True)
+_pplist = _parties_doc.get("parties", [])
+_pnews_html = ""
+for n in _pnews:
+    _pnews_html += (f'<div class="chart" style="font-size:13px;line-height:1.8;color:#4A5A60;margin-bottom:6px">'
+        f'<div style="font-size:11.5px;color:#8A9499">{esc(n.get("date",""))} · {esc(n.get("party",""))} · {esc(n.get("country",""))}</div>'
+        f'<a href="{esc(n.get("url",""), quote=True)}" target="_blank" rel="noopener" style="color:#2F6DAE;font-weight:700;text-decoration:none">{esc(n.get("title",""))}</a>'
+        f'<div style="margin-top:3px">{esc(n.get("summary",""))}</div>'
+        f'<div style="font-size:11px;color:#8A9499">来源：{esc(n.get("source",""))}</div></div>')
+_pp_html = ""
+for _p in _pplist:
+    _site = _p.get("site", "")
+    _link = f' <a href="{esc(_site, quote=True)}" target="_blank" rel="noopener" style="color:#2F6DAE;font-size:11px">官网</a>' if _site else ""
+    _pp_html += (f'<div style="break-inside:avoid;margin:3px 0"><b style="font-size:13px">{esc(_p.get("name",""))}</b> '
+                 f'<span style="color:#8A9499;font-size:11px">{esc(_p.get("abbr",""))} · {esc(_p.get("country",""))}</span>{_link}</div>')
+_parties_body = f'''<h2>国际共运</h2>
+<div class="chart" style="font-size:13px;line-height:1.9;color:#4A5A60">
+<p>{esc(_parties_doc.get("intro",""))}</p>
+</div>
+<h2>最新动态</h2>
+{_pnews_html or "<div class='chart'>暂无内容。</div>"}
+<h2>各国共产党与工人党（部分）</h2>
+<div class="chart" style="font-size:13px;line-height:1.8;column-width:320px;column-gap:20px">{_pp_html or "<p style='color:#8A9499'>整理中。</p>"}</div>'''
+
 _about_body = f'''<h2>立场声明</h2>
 <div class="chart" style="font-size:13px;line-height:1.9;color:#4A5A60">
 本网站以马克思列宁主义为立场，用阶级分析的视角记录全球工人、学生与民众的斗争，关注雇佣劳动与资本的对立、教育与社会权利、反战与民族解放。事实条目只写可核验的公开报道并逐条附来源；立场性判断与评论另设栏目，不与事实混写。
@@ -1156,6 +1188,7 @@ _about_body = f'''<h2>立场声明</h2>
 (ROOT / "songs.html").write_text(_page("红色歌曲 · " + _name, "songs.html", _songs_body), encoding="utf-8")
 (ROOT / "library.html").write_text(_page("经典文献 · " + _name, "library.html", _library_body), encoding="utf-8")
 (ROOT / "about.html").write_text(_page("关于 · " + _name, "about.html", _about_body), encoding="utf-8")
+(ROOT / "parties.html").write_text(_page("国际共运 · " + _name, "parties.html", _parties_body), encoding="utf-8")
 
 # ================= 事件详情页 =================
 def _detail_page(e):

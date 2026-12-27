@@ -1,0 +1,209 @@
+{
+ "updated": "2026-12-27",
+ "intro": "本栏目介绍国外共产党和工人党的最新动态，展示当代国际共运的丰富内涵。内容来自各党官网与公开报道，持续更新。",
+ "news": [
+  {
+   "date": "2026-12-24",
+   "party": "日本共产党",
+   "country": "日本",
+   "title": "日本共产党批评政治资金“申合せ”",
+   "summary": "书记局长小池晃批评国会各党仅由部分会派就政治资金规则达成一致，要求全面禁止企业·团体献金，并反对众议院比例定数削减法案。",
+   "source": "しんぶん赤旗",
+   "url": "https://www.jcp.or.jp/akahata/aik26/2026-12-24/2026122402_02_0.php"
+  },
+  {
+   "date": "2026-12-09",
+   "party": "印度共产党（马克思主义）",
+   "country": "印度",
+   "title": "政治局会议（新德里）：反对选区划分法案",
+   "summary": "12月8-9日政治局会议，就宪法第132修正案与选区划分法案等发表声明，强调左翼保持团结反对BJP。",
+   "source": "CPI(M) 官网",
+   "url": "https://cpim.org/polit-bureau-communique-27/"
+  },
+  {
+   "date": "2026-12-07",
+   "party": "希腊共产党（KKE）",
+   "country": "希腊",
+   "title": "国际主义活动：27个共产党和工人党参加并发表联合声明",
+   "summary": "活动主题为“帝国战争背景下资本主义的野蛮与共产主义者争取社会主义的当代斗争”；联合声明声援法、西、希、德等国工人与青年斗争，以及22国113港口的码头工人国际罢工。",
+   "source": "KKE 英文网站",
+   "url": "https://inter.kke.gr/en/m-article/Joint-Statement-of-Communist-Workers-Parties"
+  },
+  {
+   "date": "2026-11-18",
+   "party": "美国共产党（CPUSA）",
+   "country": "美国",
+   "title": "全国委员会会议：2026年中期选举后的组织工作",
+   "summary": "政治行动委员会报告提出在中期选举后继续从基层推进组织工作、保护并巩固选举成果。",
+   "source": "CPUSA 官网",
+   "url": "https://cpusa.org/article/an-organizing-moment-like-never-before/"
+  },
+  {
+   "date": "2026-08-07",
+   "party": "古巴共产党（PCC）",
+   "country": "古巴",
+   "title": "第24届共产党和工人党国际会议在哈瓦那举行",
+   "summary": "48个政党的100多名代表参加，主题聚焦菲德尔·卡斯特罗诞辰百年、声援古巴社会主义、加强联合行动和为和平反对帝国主义侵略而团结力量。",
+   "source": "古巴外交部 / AKEL",
+   "url": "https://misiones.cubaminrex.cu/en/articulo/akel-party-statement-occasion-24th-international-meeting-communist-and-workers-parties-held"
+  },
+  {
+   "date": "2026-02-09",
+   "party": "日本共产党",
+   "country": "日本",
+   "title": "就众议院选举结果发表声明",
+   "summary": "2月8日众议院选举后，日本共产党发表声明，承认席位减少的结果。",
+   "source": "JCP 英文网站",
+   "url": "https://www.jcp.or.jp/english/17296/"
+  },
+  {
+   "date": "2026-02-02",
+   "party": "希腊共产党（KKE）",
+   "country": "希腊",
+   "title": "第22次代表大会闭幕",
+   "summary": "大会选出95人中央委员会和9人中央审计委员会，库楚姆巴斯再次当选中央委员会总书记。",
+   "source": "KKE 英文网站",
+   "url": "https://inter.kke.gr/en/news/index.html?reloaded&page=12&sort=date_desc"
+  }
+ ],
+ "parties": [
+  {
+   "name": "希腊共产党",
+   "abbr": "KKE",
+   "country": "希腊",
+   "site": "https://www.kke.gr/"
+  },
+  {
+   "name": "葡萄牙共产党",
+   "abbr": "PCP",
+   "country": "葡萄牙",
+   "site": "https://www.pcp.pt/"
+  },
+  {
+   "name": "法国共产党",
+   "abbr": "PCF",
+   "country": "法国",
+   "site": "https://www.pcf.fr/"
+  },
+  {
+   "name": "西班牙共产党",
+   "abbr": "PCE",
+   "country": "西班牙",
+   "site": "https://www.pce.es/"
+  },
+  {
+   "name": "德国共产党",
+   "abbr": "DKP",
+   "country": "德国",
+   "site": "https://www.dkp.de/"
+  },
+  {
+   "name": "德国左翼党",
+   "abbr": "Die Linke",
+   "country": "德国",
+   "site": "https://www.die-linke.de/"
+  },
+  {
+   "name": "英国共产党",
+   "abbr": "CPB",
+   "country": "英国",
+   "site": "https://www.communistparty.org.uk/"
+  },
+  {
+   "name": "美国共产党",
+   "abbr": "CPUSA",
+   "country": "美国",
+   "site": "https://www.cpusa.org/"
+  },
+  {
+   "name": "加拿大共产党",
+   "abbr": "CPC",
+   "country": "加拿大",
+   "site": "https://www.communistpartycanada.ca/"
+  },
+  {
+   "name": "日本共产党",
+   "abbr": "JCP",
+   "country": "日本",
+   "site": "https://www.jcp.or.jp/"
+  },
+  {
+   "name": "印度共产党（马克思主义）",
+   "abbr": "CPI(M)",
+   "country": "印度",
+   "site": "https://cpim.org/"
+  },
+  {
+   "name": "古巴共产党",
+   "abbr": "PCC",
+   "country": "古巴",
+   "site": "https://www.pcc.cu/"
+  },
+  {
+   "name": "越南共产党",
+   "abbr": "CPV",
+   "country": "越南",
+   "site": "https://dangcongsan.vn/"
+  },
+  {
+   "name": "俄罗斯联邦共产党",
+   "abbr": "CPRF",
+   "country": "俄罗斯",
+   "site": "https://kprf.ru/"
+  },
+  {
+   "name": "南非共产党",
+   "abbr": "SACP",
+   "country": "南非",
+   "site": "https://www.sacp.org.za/"
+  },
+  {
+   "name": "塞浦路斯劳动人民进步党",
+   "abbr": "AKEL",
+   "country": "塞浦路斯",
+   "site": "https://www.akel.org.cy/"
+  },
+  {
+   "name": "奥地利共产党",
+   "abbr": "KPÖ",
+   "country": "奥地利",
+   "site": "https://www.kpoe.at/"
+  },
+  {
+   "name": "巴西共产党",
+   "abbr": "PCdoB",
+   "country": "巴西",
+   "site": "https://www.pcdob.org.br/"
+  },
+  {
+   "name": "智利共产党",
+   "abbr": "PCCh",
+   "country": "智利",
+   "site": "https://www.pcchile.cl/"
+  },
+  {
+   "name": "土耳其共产党",
+   "abbr": "TKP",
+   "country": "土耳其",
+   "site": "https://www.tkp.org.tr/"
+  },
+  {
+   "name": "澳大利亚共产党",
+   "abbr": "CPA",
+   "country": "澳大利亚",
+   "site": "https://cpa.org.au/"
+  },
+  {
+   "name": "捷克和摩拉维亚共产党",
+   "abbr": "KSČM",
+   "country": "捷克",
+   "site": "https://www.kscm.cz/"
+  },
+  {
+   "name": "意大利共产党",
+   "abbr": "PCI",
+   "country": "意大利",
+   "site": "https://www.ilpartitocomunista.it/"
+  }
+ ]
+}
