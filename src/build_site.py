@@ -1388,10 +1388,13 @@ if _pcs_path.exists():
         _pc_status = json.loads(_pcs_path.read_text(encoding="utf-8"))
     except Exception:
         _pc_status = {}
-_pc_n = sum(1 for _c in _pc_items if _pc_status.get(_c.get("id", ""), "待核实") != "已驳回")
+def _pst_x(cid):
+    _v = _pc_status.get(cid, "待核实")
+    return _v.get("status", "待核实") if isinstance(_v, dict) else _v
+_pc_n = sum(1 for _c in _pc_items if _pst_x(_c.get("id", "")) != "已驳回")
 _pc_html = ""
 for _c in _pc_items:
-    _st = _pc_status.get(_c.get("id", ""), "待核实")
+    _st = _pst_x(_c.get("id", ""))
     if _st == "已驳回":
         continue
     _col = "var(--green2)" if _st == "已确认" else "var(--red)"
