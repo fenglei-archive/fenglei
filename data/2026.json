@@ -870,31 +870,6 @@
    "y": "2026"
   },
   {
-   "id": 33,
-   "r": "欧洲",
-   "c": "立陶宛",
-   "t": "反移民示威",
-   "a": "公民",
-   "th": [
-    "其他"
-   ],
-   "d": "维尔纽斯",
-   "date": "2026-10-03",
-   "st": "300余人",
-   "tier": "百人级",
-   "srcs": [
-    {
-     "pub": "LRT",
-     "title": "维尔纽斯反移民游行（300 余人）及反制集会",
-     "url": "https://www.lrt.lt/en/news-in-english/19/3071097/hundreds-protest-against-migration-in-vilnius-more-than-100-hold-counter-protest",
-     "date": "2026-10-03",
-     "kind": "公共媒体",
-     "match": "直接"
-    }
-   ],
-   "y": "2026"
-  },
-  {
    "id": 34,
    "r": "欧洲",
    "c": "立陶宛",
@@ -938,39 +913,6 @@
      "title": "数百人集会要求住房改革",
      "url": "https://today-prod.rtl.lu/news/luxembourg/hundreds-rally-in-luxembourg-city-demanding-urgent-housing-reforms-802749143",
      "date": "2026-11-14",
-     "kind": "公共媒体",
-     "match": "直接"
-    }
-   ],
-   "y": "2026"
-  },
-  {
-   "id": 36,
-   "r": "亚洲",
-   "c": "韩国",
-   "t": "全国大学生联合抗议",
-   "a": "学生",
-   "th": [
-    "政治与反腐"
-   ],
-   "d": "反对国会弹劾大法院院长曹喜大；24所大学，警方估约8500人",
-   "date": "2026-12-23",
-   "st": "约8500人（警方）",
-   "tier": "千人级",
-   "srcs": [
-    {
-     "pub": "Yonhap（韩联社）",
-     "title": "约 8500 名学生与市民集会反对弹劾大法院院长",
-     "url": "https://m-fr.yna.co.kr/view/AFR20261224000800884?section=news",
-     "date": "2026-12-24",
-     "kind": "官方通讯社",
-     "match": "直接"
-    },
-    {
-     "pub": "YTN",
-     "title": "24 所大学、8500 人：国会前学生总会",
-     "url": "https://www.ytn.co.kr/_ln/0103_202612241446079162",
-     "date": "2026-12-24",
      "kind": "公共媒体",
      "match": "直接"
     }
@@ -3930,128 +3872,6 @@
    ],
    "y": "2026",
    "id": 151
-  },
-  {
-   "r": "中东",
-   "c": "以色列",
-   "t": "特拉维夫反政府抗议",
-   "a": "公民",
-   "th": [
-    "政治与反腐"
-   ],
-   "d": "以色列新政府上台后，特拉维夫爆发数千人反政府抗议，内塔尼亚胡支持者也举行集会。",
-   "date": "2026-12-26",
-   "st": "数千人",
-   "tier": "千人级",
-   "srcs": [
-    {
-     "pub": "France 24",
-     "title": "Thousands rally in Tel Aviv against Israel's new govt - France 24",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2NNSVAyNmcxMnRYOHFudC1tN3R6TjBBQmpsLUJoNmRkNGZFWEdfSkkxN2dxNlRvWk1VVHI3dnpHbDdUR01BNHh0aVQtMG40US1yNjJpdlhHV1hvSHBFd2JQTTNnQmxhV0JpREdRU0NXX09HQ2JEb3dTQ0IyckpQQi1EM19zRGNkZnlfYVAxNlJycUZfX0Qya1BlS3NwcTFMRXc?oc=5",
-     "date": "2026-12-26",
-     "kind": "媒体",
-     "match": "直接"
-    },
-    {
-     "pub": "AP News",
-     "title": "Israel’s new leader warns against incitement as latest anti-government protest begins - AP News",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5",
-     "date": "2026-12-26",
-     "kind": "媒体",
-     "match": "直接"
-    },
-    {
-     "pub": "Anadolu Ajansı",
-     "title": "Netanyahu supporters protest against Eisenkot government in Tel Aviv - Anadolu Ajansı",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSWt2SDBiQVl5cDV6N2c0dVVyM3MzN0pfUTBiQ2U3NllWQ1FzQmUwajBBWVNBeHpfaXV1N1M1MHQ5ME9YLU5KU2NNR2lhOXpidnBmSlFZQ2xQSEVwZ2tZbk9mYW4xZ1NWTDJlVlJ2R01XNGxxRTZBUFZMd0hhWkJieEhsa2h6M0V2VnRGVFBhNXdIRy0yLWpSWW9fTlRheThaSGZMQUVfQkcwRkZ4cTIyX2FtNA?oc=5",
-     "date": "2026-12-26",
-     "kind": "媒体",
-     "match": "直接"
-    },
-    {
-     "pub": "Anadolu Ajansı",
-     "title": "Right-wing Israeli protesters stage rallies against Eisenkot government - Anadolu Ajansı",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb0hnQUdxSXI4Rm5oNWNWbm1MTjZMZUVobFFISlhycmZienlPSlFSckpYTTNtdHktQlhxSUZaY3ZWVGdnZnVxZFVQOWxaMTkxQTdVUU9sUmV5MnRac2lGVlZ5Ml9pU25MOWRqLUJGVHB3THBSbjE5Z1VtclFSTzhYNGdkdEFVZ2dNR3V3VUhvQUtXNzMwZDE3UVgwR1F6UnJFMnlpdmk2b0pCemJkajFNZVBR?oc=5",
-     "date": "2026-12-24",
-     "kind": "媒体",
-     "match": "直接"
-    },
-    {
-     "pub": "Anadolu Ajansı",
-     "title": "Israeli premier warns against violence, racism ahead of Netanyahu-backed protests - Anadolu Ajansı",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM0UxUGFlUjBOMThPTWpCS3k5MXZXdDFTNE9WOVlLMjh6MmpIS0tSTGRNZG9mdktXQThpQTBRUDlwQWRscGJQc2xKNm1YcU9SVkp1Nlh1SjIzTUZCeF85WE1Uakx6RUtvbDUxZEZuLWUwRUxraVRwS0YzS3E0QlRrbVJDUGd5OWV0SXd2WDc2Mmt0WGdWTDZYQkhXRy1RcHJvQVJKa2hCMUc4YVlSZWRyRk84aC1MV293M3ZPLUJxV2FmZmZTREE?oc=5",
-     "date": "2026-12-25",
-     "kind": "媒体",
-     "match": "直接"
-    }
-   ],
-   "y": "2026",
-   "id": 152
-  },
-  {
-   "r": "中东",
-   "c": "黎巴嫩",
-   "t": "真主党支持者抗议并封锁机场道路",
-   "a": "公民",
-   "th": [
-    "政治与反腐"
-   ],
-   "d": "真主党支持者持续抗议并封锁贝鲁特机场道路，导致航班取消或延误。",
-   "date": "2026-12-26",
-   "st": "",
-   "tier": "",
-   "srcs": [
-    {
-     "pub": "Al Jazeera",
-     "title": "Hezbollah supporters block Beirut airport road as protests resume - Al Jazeera",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLWJ6eXo4bjVST1dBUWlqVVNvLXVkWXk3ZWdpa0l5dmVNOU5FSm9MSllsTU9xRnVBN2xDd3hmNno5MTdlRDFRejNrVW9vOXQyMURqaVNnU0N5NWRsUEVDajhJRVlJcVFCX29rbGlBSEJzR2pvUzQ5aF9IQ05iRWVmc1pLaVAtU2ZocXlhekQ1SmFuak5Ycm5yTXdIYXBmUXRiSnlYUnNTNGRkdzdSd2JJTjhaa0F0LXhB0gG-AUFVX3lxTE5FNnVZdERIRVZYakRvc1ItdVJ6YTIzVVl1Zk1kTGx5bFNrY25hTUFaVWd0TUF6ZVlzLWJ1OXpYa0hqdjBvRkdiZUNMdHFjWGRROUxLRlk0NGVHOGhWSXRaSmFCZ0Zjc1dTUjl6b0MydEc0MzdCRzAyNk53NXpDa3NsQklKZXlXNDVBX29zWmJjS2ZyRktXaVZwNUFVSVRYcGtJNlA4UVRxX2dJNUpMMDIzNFVpckFMWTcyQkZDVkE?oc=5",
-     "date": "2026-12-26",
-     "kind": "媒体",
-     "match": "直接"
-    },
-    {
-     "pub": "BBC",
-     "title": "Hezbollah protests hit airport again after Christmas pause in Beirut - BBC",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4ZGxoWUpUTWpNUHU2RFVudDlDS2steElRN01CVHFkWE05dmptWnBpWG8tT1JuOXZZYjlXOU81cmYtQ3FPRU9yZ1NMNFVDaGFhbkhRMVFIX2o4LVE?oc=5",
-     "date": "2026-12-26",
-     "kind": "媒体",
-     "match": "直接"
-    },
-    {
-     "pub": "Anadolu Ajansı",
-     "title": "Lebanese army begins reopening roads amid ongoing Hezbollah protests - Anadolu Ajansı",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUVNLVV9fZ2RlNEswNk5CZFBKQ0V0a1hRNEp0dkEzOU9WZDRGVWxKTEZxaWVnSkh6OHNjdU9udkY0X1N3QkN4UFJNTURxcjlUMVIxb29PQmNSSllLVThVY2N6eWxxcDVKMVFzOEt0V2wxWXNpQVFsTzhhMnpaSTFxOW9RWUpPWG9uZk1VUWxXclV0XzhnQmJ1STFiWEx3ZXdWOXZIVW42UHpHcVJLMzc2SA?oc=5",
-     "date": "2026-12-23",
-     "kind": "媒体",
-     "match": "直接"
-    },
-    {
-     "pub": "Anadolu Ajansı",
-     "title": "Lebanon suspends flights at Beirut airport for 6 hours over protests - Anadolu Ajansı",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkNDU1dOZGJReVJMckhNcEZyLTlKdnU1eUdyRmRrWnhnTDlETkZGQVNiX1hQZ3BpQ0t1bG9uN1d3Z3IwNklOb2g0MV91dW93Vk5faDM2RXFfa3N0Tmx4MmJGMURPYThUdnhfdllEclFvZFlRYWNMRHhFU0szcm9VMlNFX19POXRSRnNyajNlSktsSVR4a1hjQTgyNzhQbDVhOHZTWGl6N3Nua1JhMkhyNjlaZw?oc=5",
-     "date": "2026-12-26",
-     "kind": "媒体",
-     "match": "直接"
-    },
-    {
-     "pub": "RFI",
-     "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh anti-govt protests - RFI",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPN2wwRDN5RGYzdWdOb0ZtU2FuZWVJWnJlSGw0VFYtalpXc3M1LUU3SEtiamluMF9uOEpQQml6NVFWb0JGdFUxUm1rMlducXZBcFczYVMzekc1d1dQRUFnZTN6aUtGUDZ5RnhEa0hrT1cxMGVpaFkzRjVOTGdJdDMyZEpNNm1zbE5yWHA3cnBsWjdONktJcUltcmZVbFN6M2Y4VGFHcDNHcDNsWkwxN2NUNjNLQkVwMEJxRGFsNndtdjZKM3BNYnBvVVlfazdLSnRXN2c?oc=5",
-     "date": "2026-12-26",
-     "kind": "媒体",
-     "match": "直接"
-    },
-    {
-     "pub": "France 24",
-     "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests - France 24",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQlM5Yks1dkVkUUxGOXpLdU1ac3JFSnNjZEp2dldsdnZ6ejhqSzdKMmllWnNSdXoyRjQwM1I3RXBEOFJuRkxvYXBYODVnY3o1Mmo3eDFWc3J5cGpVZDhFLXpUS3B2OS1wckFWSHdfN3I1bGYtdElsQzU4TGpaTWtLdW5uNTJIdkZCcHpkSEYzUHFrUXE2WXpXQzBOdjlFSFNFTFVrUDk2amJYekVuZTBJamNpbFJseTdmbnBlNzl3czRIU0U?oc=5",
-     "date": "2026-12-26",
-     "kind": "媒体",
-     "match": "直接"
-    }
-   ],
-   "y": "2026",
-   "id": 153
   },
   {
    "r": "亚洲",

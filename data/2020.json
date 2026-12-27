@@ -355,39 +355,6 @@
    "y": "2020"
   },
   {
-   "id": 9,
-   "r": "欧洲",
-   "c": "塞尔维亚",
-   "t": "反封锁抗议",
-   "a": "公民",
-   "th": [
-    "其他"
-   ],
-   "d": "反对疫情封锁措施的抗议。",
-   "date": "2020-07-07",
-   "st": "数千人",
-   "tier": "千人级",
-   "srcs": [
-    {
-     "pub": "Carnegie Endowment",
-     "title": "Global Protest Tracker",
-     "url": "https://carnegieendowment.org/features/global-protest-tracker",
-     "date": "2026-09-09",
-     "kind": "智库",
-     "match": "背景"
-    },
-    {
-     "pub": "BBC News",
-     "title": "Serbian parliament protests turn violent",
-     "url": "https://www.bbc.co.uk/news/av/world-europe-53336097",
-     "date": "2020-07-08",
-     "kind": "媒体",
-     "match": "相关"
-    }
-   ],
-   "y": "2020"
-  },
-  {
    "id": 10,
    "r": "欧洲",
    "c": "俄罗斯",

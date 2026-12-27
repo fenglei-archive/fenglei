@@ -389,39 +389,6 @@
    "y": "2022"
   },
   {
-   "id": 11,
-   "r": "美洲",
-   "c": "巴西",
-   "t": "大选后抗议",
-   "a": "公民",
-   "th": [
-    "政治与反腐"
-   ],
-   "d": "博索纳罗支持者抗议选举结果，封锁公路。",
-   "date": "2022-10-31",
-   "st": "数万人",
-   "tier": "万人级",
-   "srcs": [
-    {
-     "pub": "Carnegie Endowment",
-     "title": "Global Protest Tracker",
-     "url": "https://carnegieendowment.org/features/global-protest-tracker",
-     "date": "2026-09-09",
-     "kind": "智库",
-     "match": "背景"
-    },
-    {
-     "pub": "BBC News",
-     "title": "Protests in Brazil follow Lula's election win",
-     "url": "https://www.bbc.co.uk/news/av/world-latin-america-63483023",
-     "date": "2022-11-02",
-     "kind": "媒体",
-     "match": "相关"
-    }
-   ],
-   "y": "2022"
-  },
-  {
    "id": 12,
    "r": "美洲",
    "c": "秘鲁",
