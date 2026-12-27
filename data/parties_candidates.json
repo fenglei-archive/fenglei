@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27 11:34 UTC",
+ "fetched_at": "2026-12-27 13:04 UTC",
  "source": "Google News RSS（共产党/工人党关键词）",
  "note": "自动采集的候选动态，未经核实；由编者审核后写入 data/parties.json 的 news。",
  "count": 16,
@@ -17,12 +17,12 @@
   },
   {
    "title": "中国驻伊斯坦布尔总领事馆举办中国共产党二十届五中全会专题宣讲会 - 搜狐网",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc1VwT01IdVdBSXZkTWhkb0RyalJiaE5XYnpyNGNjTjQ4ZV96SmdFemk3Smt4d0NvQ1pVM0xVSTktQmhNZjlVYTV5NEJEQjdzNUVpWGR1blN1QUZVZjVWTzhNWG9RdHAwZ1BiLWdoRFYzOFJmWGF2d2JGVWwyMEdsUi1qeDdSN3JMWG55Sw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GcTVHSTdPQWZtTERuYnRaSTBjREdmdDNCbTBYN1llcVAxcXlRQmw2eFhodjZDYkZ6aWJYUndZZmRLai1ZWGxid0llOVljUkMzcVlZUHpn?oc=5",
    "source": "搜狐网",
    "published": "Thu, 24 Dec 2026 03:25:00 GMT",
    "lang": "zh",
    "query": "土耳其共产党",
-   "id": "905629fe5599",
+   "id": "1611bf315ef8",
    "status": "待核实"
   },
   {
