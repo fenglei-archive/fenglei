@@ -8,9 +8,9 @@ from enrich import ENRICH
 from sources import S as SOURCES
 from card_sources import EVENT_SOURCES
 
-REGION_COLORS = {"欧洲":"#2F6DAE","亚洲":"#D9822B","美洲":"#B3425A","非洲":"#3F8F5B",
-                 "大洋洲":"#7B5EA7","中东":"#A07B45","全球":"#2E4A5A"}
-ACTOR_COLORS = {"工人":"#2E4A5A","公民":"#7B5EA7","学生":"#D9822B"}
+REGION_COLORS = {"欧洲":"var(--blue)","亚洲":"var(--orange)","美洲":"var(--red)","非洲":"var(--green)",
+                 "大洋洲":"var(--purple)","中东":"var(--brown)","全球":"var(--slate)"}
+ACTOR_COLORS = {"工人":"var(--slate)","公民":"var(--purple)","学生":"var(--orange)"}
 SITE_URL = "https://fenglei-archive.github.io/protest-atlas/"
 MIRROR_URL = "https://protest-atlas-2026.deed.page/"
 SHARE_IMG = "https://protest-atlas-2026.deed.page/og.png"
@@ -145,7 +145,7 @@ region_chart = "\n".join(
     f'<div class="brow"><span class="lab">{esc(r)}</span><div class="track">'
     f'<div class="fill" style="width:{reg_cnt[r]/max(reg_cnt.values())*100:.1f}%;background:{REGION_COLORS[r]}"></div></div>'
     f'<span class="val">{reg_cnt[r]} 条 · {rc.get(r,0)} 国</span></div>' for r in reg_order)
-theme_chart = bar_rows([(t, th_cnt[t], "#B3425A" if th_cnt[t] >= 20 else "#2E4A5A") for t in theme_order],
+theme_chart = bar_rows([(t, th_cnt[t], "var(--red)" if th_cnt[t] >= 20 else "var(--slate)") for t in theme_order],
                        max(th_cnt.values()), lab_w=104)
 actor_chart = bar_rows([("工人", act_cnt["工人"], ACTOR_COLORS["工人"]),
                         ("学生", act_cnt["学生"], ACTOR_COLORS["学生"]),
@@ -268,8 +268,8 @@ def color_for(n):
     if n == 0: return "#E7DFCE"
     if n == 1: return "#F2CE97"
     if n == 2: return "#E9AA60"
-    if n <= 4: return "#D9822B"
-    return "#B3425A"
+    if n <= 4: return "var(--orange)"
+    return "var(--red)"
 
 paths = []
 for g in topo["objects"]["countries"]["geometries"]:
@@ -285,13 +285,13 @@ for g in topo["objects"]["countries"]["geometries"]:
     if n and cn:
         extra = f' data-cn="{esc(cn)}" class="mcountry"'
     title = f"{cn or nm} · {n} 条" if n else nm
-    paths.append(f'<path d="{d}" fill="{fill}" stroke="#F7F3EA" stroke-width="0.6"{extra}><title>{esc(title)}</title></path>')
+    paths.append(f'<path d="{d}" style="fill:{fill};stroke:var(--paper)" stroke-width="0.6"{extra}><title>{esc(title)}</title></path>')
 
 # 小地区/岛国圆点
 dots = [("中国香港", 114.2, 22.3, 1), ("中国澳门", 113.5, 22.2, 1), ("马尔代夫", 73.5, 3.2, 1)]
 for cn, lon, lat, n in dots:
     x, y = proj(lon, lat)
-    paths.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.6" fill="#B3425A" stroke="#F7F3EA" stroke-width="1.2" '
+    paths.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.6" style="fill:var(--red);stroke:var(--paper)" stroke-width="1.2" '
                  f'class="mcountry" data-cn="{esc(cn)}"><title>{esc(cn)} · {n} 条</title></circle>')
 map_svg = (f'<svg viewBox="0 0 {W} {HH}" xmlns="http://www.w3.org/2000/svg" role="img" '
            f'aria-label="2026 年抗议行动地理分布">' + "".join(paths) + "</svg>")
@@ -325,7 +325,7 @@ def src_links(e):
         badge = f'<span class="mb m{s["match"]}">{s["match"]}</span>' if s["match"] != "直接" else ""
         _dt = ('·' + esc(s["date"])) if s.get("date") else ""
         out.append(f'<a href="{esc(s["url"], quote=True)}" target="_blank" rel="noopener">{esc(s["pub"])}{_dt}</a>{badge}')
-    _bgnote = ' <span style="color:#8A9499;font-size:11px">（仅背景来源）</span>' if all(x.get("match") == "背景" for x in e["srcs"]) else ""
+    _bgnote = ' <span style="color:var(--ink3);font-size:11px">（仅背景来源）</span>' if all(x.get("match") == "背景" for x in e["srcs"]) else ""
     return '<div class="srcs"><span class="srclab">来源</span>' + "".join(out) + _bgnote + "</div>"
 
 def meta_line(e):
@@ -443,6 +443,7 @@ EVENTS_SHARE_META = share_meta(
     f"跨 {year_label} 年 · {total} 条事件记录 · {len(countries)} 个国家/地区，按区域/年份/主题筛选，每条附来源。",
     "events.html")
 
+THEME_INIT = """<script>(function(){try{var t=localStorage.getItem("dsh-theme");if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>"""
 html = f"""<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -452,10 +453,12 @@ html = f"""<!DOCTYPE html>
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
 <title>全球工人学生斗争纪事与革命文献库</title>
+{THEME_INIT}
 {EVENTS_SHARE_META}
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23182428'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='%23F7F3EA'%3E%E5%9B%BE%3C/text%3E%3C/svg%3E">
 <style>
-:root{{--paper:#F7F3EA;--ink:#182428;--muted:#5E6E74;--line:#E2DACA;--card:#FFFFFF;--blue:#2F6DAE;--red:#B3425A}}
+:root{{--paper:#F7F3EA;--ink:#182428;--muted:#5E6E74;--line:#E2DACA;--card:#FFFFFF;--blue:#2F6DAE;--red:#B3425A;--ink2:#4A5A60;--ink3:#8A9499;--ink4:#96A0A4;--chip:#EDE7DA;--card2:#F3EDE0;--track:#F1ECE0;--orange:#D9822B;--green:#3F8F5B;--purple:#7B5EA7;--slate:#2E4A5A;--brown:#A07B45;--green2:#2E7D32;--on-accent:#FFFFFF;--tag-line:#EADFC8;--tag-ink:#6B5836;--mrel-bg:#F1E7D2;--mrel-ink:#7A5B22;--mbg-bg:#E5EEF5;--mbg-ink:#2F5F8E;--banner-bg:#FFF3E0;--banner-line:#E8C48A;--banner-ink:#B3261E;--banner-sub:#8A6A3A;--dot:#9DB9D8;--hover-line:#B9AE97;--chip-hover:#F0E8D8;--ink-detail:#546268;--sticky:rgba(247,243,234,.96)}}
+html[data-theme="dark"]{{color-scheme:dark;--paper:#10171A;--ink:#E6EDEF;--muted:#9FB0B6;--line:#2B373D;--card:#182226;--blue:#8AB9EE;--red:#E88FA3;--ink2:#C2CFD4;--ink3:#8FA2A8;--ink4:#7D9198;--chip:#25323A;--card2:#202C32;--track:#223036;--orange:#E3A05A;--green:#62B07E;--purple:#A48BD0;--slate:#8A9BAA;--brown:#C9A477;--green2:#59B67F;--on-accent:#0E1417;--tag-line:#3A4040;--tag-ink:#D8C18E;--mrel-bg:#3A3220;--mrel-ink:#E3C285;--mbg-bg:#1F2E3B;--mbg-ink:#9DC3E8;--banner-bg:#2A2418;--banner-line:#5B4A28;--banner-ink:#F0B08A;--banner-sub:#C9A97A;--dot:#3F5D79;--hover-line:#4B5C64;--chip-hover:#243239;--ink-detail:#B9C6CB;--sticky:rgba(16,23,26,.96)}}
 *{{box-sizing:border-box;-webkit-tap-highlight-color:transparent}}
 html,body{{margin:0;padding:0}}
 body{{background:var(--paper);color:var(--ink);font-family:"Noto Sans CJK SC","Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.55;padding-bottom:60px}}
@@ -464,20 +467,20 @@ header{{padding:24px 0 8px}}
 h1{{font-size:25px;margin:0;letter-spacing:.5px}}
 .sub{{color:var(--muted);font-size:12.5px;margin-top:6px}}
 .toolbar{{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}}
-.btn,.toolbar a,.toolbar button{{font:inherit;font-size:12.5px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 12px;color:var(--ink);cursor:pointer;text-decoration:none}}
-.btn:hover{{border-color:#B9AE97}}
+.btn,.toolbar a,.toolbar button{{font:inherit;font-size:12.5px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 12px;color:var(--ink);cursor:pointer;text-decoration:none}}
+.btn:hover{{border-color:var(--hover-line)}}
 .kpis{{display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:8px;margin:14px 0 16px}}
 .kpi{{background:var(--card);border-radius:12px;padding:10px 12px}}
 .kpi b{{display:block;font-size:22px;line-height:1.2}}
 .kpi span{{font-size:11px;color:var(--muted)}}
-.kpi small{{display:block;font-size:10px;color:#96A0A4;margin-top:2px}}
+.kpi small{{display:block;font-size:10px;color:var(--ink4);margin-top:2px}}
 h2{{font-size:15px;margin:24px 0 10px;display:flex;align-items:center;gap:8px}}
 h2::before{{content:"";width:4px;height:16px;border-radius:2px;background:var(--red)}}
 .chart{{background:var(--card);border-radius:14px;padding:12px 14px}}
-.chartt{{font-size:12px;color:#8A9499;margin-bottom:6px;font-weight:600}}
+.chartt{{font-size:12px;color:var(--ink3);margin-bottom:6px;font-weight:600}}
 .brow{{display:flex;align-items:center;gap:8px;padding:4px 0;font-size:12.5px}}
 .brow .lab{{width:86px;flex:none;color:var(--ink)}}
-.brow .track{{flex:1;height:14px;background:#F1ECE0;border-radius:7px;overflow:hidden}}
+.brow .track{{flex:1;height:14px;background:var(--track);border-radius:7px;overflow:hidden}}
 .brow .fill{{height:100%;border-radius:7px}}
 .brow .val{{width:66px;text-align:right;color:var(--muted);font-size:11.5px;flex:none}}
 .two{{display:grid;grid-template-columns:1fr;gap:14px}}
@@ -485,77 +488,77 @@ h2::before{{content:"";width:4px;height:16px;border-radius:2px;background:var(--
 /* timeline */
 .tlwrap{{position:relative;height:150px;display:flex;gap:6px;align-items:flex-end;padding:18px 4px 0}}
 .tlcol{{flex:1;border:0;background:transparent;padding:0;cursor:pointer;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;min-width:0}}
-.tlcol .tlbar{{display:block;width:100%;max-width:36px;background:#D9822B;border-radius:5px 5px 0 0;min-height:0}}
+.tlcol .tlbar{{display:block;width:100%;max-width:36px;background:var(--orange);border-radius:5px 5px 0 0;min-height:0}}
 .tlcol .tlnum{{font-size:10px;color:var(--muted);margin-bottom:2px}}
 .tlcol .tllab{{font-size:10.5px;color:var(--muted);margin-top:4px}}
-.tlcol.on .tlbar{{background:#B3425A}}
-.tlcol.on .tllab{{color:#182428;font-weight:700}}
-.tlnote{{font-size:11px;color:#8A9499;margin-top:8px}}
+.tlcol.on .tlbar{{background:var(--red)}}
+.tlcol.on .tllab{{color:var(--ink);font-weight:700}}
+.tlnote{{font-size:11px;color:var(--ink3);margin-top:8px}}
 /* map */
 .mapwrap{{background:var(--card);border-radius:14px;padding:10px}}
 .mapwrap svg{{width:100%;height:auto;display:block;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}}
 .mapbox{{position:relative}}
 .mapctl{{position:absolute;right:8px;top:8px;display:flex;flex-direction:column;gap:6px;z-index:3}}
-.mbtn{{width:34px;height:34px;border-radius:9px;border:1px solid var(--line);background:#fff;font-size:16px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.12)}}
-.mappick{{display:flex;align-items:center;gap:8px;font-size:12px;color:#5E6E74;margin-top:10px;flex-wrap:wrap}}
+.mbtn{{width:34px;height:34px;border-radius:9px;border:1px solid var(--line);background:var(--card);font-size:16px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.12)}}
+.mappick{{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted);margin-top:10px;flex-wrap:wrap}}
 .mappick select{{flex:1;min-width:150px}}
 .mcountry{{cursor:pointer}}
 .mcountry:hover{{opacity:.75}}
 .maplegend{{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:11px;color:var(--muted);padding:6px 4px 0}}
 .lg i{{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-2px}}
 /* filters */
-.sticky{{position:sticky;top:0;z-index:20;background:rgba(247,243,234,.96);backdrop-filter:blur(6px);padding:8px 0 6px;border-bottom:1px solid var(--line);margin-bottom:6px}}
-.search{{width:100%;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:#fff;font-size:14px;outline:none}}
+.sticky{{position:sticky;top:0;z-index:20;background:var(--sticky);backdrop-filter:blur(6px);padding:8px 0 6px;border-bottom:1px solid var(--line);margin-bottom:6px}}
+.search{{width:100%;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-size:14px;outline:none}}
 .searchrow{{display:flex;gap:8px;align-items:center}}
 .searchrow .search{{flex:1;min-width:0}}
 .fbody[hidden]{{display:none}}
 .frow{{display:flex;align-items:flex-start;gap:8px;margin-top:6px}}
-.flab{{flex:none;width:58px;font-size:11.5px;color:#8A9499;padding-top:5px}}
+.flab{{flex:none;width:58px;font-size:11.5px;color:var(--ink3);padding-top:5px}}
 .chips{{display:flex;flex-wrap:wrap;gap:5px;flex:1}}
-.chip{{font-size:11.5px;padding:3px 9px;border-radius:20px;background:#EDE7DA;color:#4A5A60;cursor:pointer;border:none;white-space:nowrap}}
-.chip.on{{background:var(--ink);color:#fff}}
-.sel{{font:inherit;font-size:12px;padding:4px 8px;border-radius:9px;border:1px solid var(--line);background:#fff;color:var(--ink)}}
+.chip{{font-size:11.5px;padding:3px 9px;border-radius:20px;background:var(--chip);color:var(--ink2);cursor:pointer;border:none;white-space:nowrap}}
+.chip.on{{background:var(--ink);color:var(--on-accent)}}
+.sel{{font:inherit;font-size:12px;padding:4px 8px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--ink)}}
 .count{{font-size:12px;color:var(--muted);margin:8px 2px}}
 .grid{{display:grid;grid-template-columns:1fr;gap:10px}}
 @media(min-width:760px){{.grid{{grid-template-columns:1fr 1fr}}}}
 .card{{background:var(--card);border-radius:14px;padding:12px 14px;border-left:4px solid var(--muted);scroll-margin-top:150px}}
 .card.hide{{display:none}}
-.card.flash{{box-shadow:0 0 0 3px #D9822B}}
+.card.flash{{box-shadow:0 0 0 3px var(--orange)}}
 .card .top{{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:11.5px}}
-.badge{{color:#fff;padding:1px 8px;border-radius:10px;font-size:10.5px}}
+.badge{{color:var(--on-accent);padding:1px 8px;border-radius:10px;font-size:10.5px}}
 .actor{{margin-left:auto;color:var(--muted);font-size:11px}}
 .card h3{{font-size:14.5px;margin:6px 0 4px}}
 .card h3 a{{color:inherit;text-decoration:none}}
 .card h3 a:hover{{text-decoration:underline}}
 .card .country{{font-size:12px;color:var(--muted);margin-bottom:2px}}
-.meta{{font-size:11px;color:#8A9499;margin:0 0 2px}}
-.card .detail{{font-size:12px;color:#546268;margin-top:4px}}
+.meta{{font-size:11px;color:var(--ink3);margin:0 0 2px}}
+.card .detail{{font-size:12px;color:var(--ink-detail);margin-top:4px}}
 .detail.clamp .dtext{{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}}
-.more{{margin-left:4px;font-size:11px;color:#8A9499;background:none;border:0;cursor:pointer;padding:0;text-decoration:underline;text-underline-offset:2px}}
+.more{{margin-left:4px;font-size:11px;color:var(--ink3);background:none;border:0;cursor:pointer;padding:0;text-decoration:underline;text-underline-offset:2px}}
 .tags{{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}}
-.tag{{font-size:10.5px;padding:1px 7px;border-radius:8px;background:#F3EDE0;color:#6B5836;border:1px solid #EADFC8;cursor:pointer}}
-.srcs{{margin-top:9px;padding-top:8px;border-top:1px dashed #EDE7DA;font-size:11px;line-height:1.7;color:#8A9499;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}}
-.srclab,.rellab{{color:#96A0A4;flex:none;margin-right:2px}}
-.srcs a{{color:var(--blue);text-decoration:none;border-bottom:1px dotted #9DB9D8}}
+.tag{{font-size:10.5px;padding:1px 7px;border-radius:8px;background:var(--card2);color:var(--tag-ink);border:1px solid var(--tag-line);cursor:pointer}}
+.srcs{{margin-top:9px;padding-top:8px;border-top:1px dashed var(--chip);font-size:11px;line-height:1.7;color:var(--ink3);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}}
+.srclab,.rellab{{color:var(--ink4);flex:none;margin-right:2px}}
+.srcs a{{color:var(--blue);text-decoration:none;border-bottom:1px dotted var(--dot)}}
 .mb{{font-size:9px;padding:0 4px;border-radius:4px;margin-left:3px;vertical-align:1px}}
-.m相关{{background:#F1E7D2;color:#7A5B22}}
-.m背景{{background:#E5EEF5;color:#2F5F8E}}
-.rel{{margin-top:7px;font-size:11px;color:#8A9499;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}}
-.rel a{{color:#2F6DAE;text-decoration:none;border-bottom:1px dotted #9DB9D8}}
+.m相关{{background:var(--mrel-bg);color:var(--mrel-ink)}}
+.m背景{{background:var(--mbg-bg);color:var(--mbg-ink)}}
+.rel{{margin-top:7px;font-size:11px;color:var(--ink3);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}}
+.rel a{{color:var(--blue);text-decoration:none;border-bottom:1px dotted var(--dot)}}
 .cfb{{margin-top:6px;font-size:11px}}
-.cfb a{{color:#96A0A4;text-decoration:none;border-bottom:1px dotted #C3CBCF}}
-.authors{{font-size:12px;color:#4A5A60;line-height:1.9}}
-.authors code{{background:#F3EDE0;padding:2px 6px;border-radius:6px;font-size:11.5px;word-break:break-all}}
-.clog{{font-size:12px;color:#4A5A60;line-height:1.9}}
-.clog b{{color:#182428}}
+.cfb a{{color:var(--ink4);text-decoration:none;border-bottom:1px dotted var(--dot)}}
+.authors{{font-size:12px;color:var(--ink2);line-height:1.9}}
+.authors code{{background:var(--card2);padding:2px 6px;border-radius:6px;font-size:11.5px;word-break:break-all}}
+.clog{{font-size:12px;color:var(--ink2);line-height:1.9}}
+.clog b{{color:var(--ink)}}
 dialog#shareDlg{{border:none;border-radius:16px;padding:18px;max-width:min(92vw,320px);text-align:center;box-shadow:0 10px 40px rgba(0,0,0,.25)}}
 dialog#shareDlg img{{width:200px;height:200px}}
-dialog#shareDlg p{{font-size:12px;word-break:break-all;color:#4A5A60}}
-#topBtn{{position:fixed;left:14px;bottom:16px;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:18px;display:none;cursor:pointer;z-index:30;box-shadow:0 2px 8px rgba(0,0,0,.15)}}
+dialog#shareDlg p{{font-size:12px;word-break:break-all;color:var(--ink2)}}
+#topBtn{{position:fixed;left:14px;bottom:16px;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--card);font-size:18px;display:none;cursor:pointer;z-index:30;box-shadow:0 2px 8px rgba(0,0,0,.15)}}
 #topBtn.show{{display:block}}
-.enbanner{{display:none;background:#EDE7DA;border-radius:10px;padding:8px 12px;font-size:12px;color:#4A5A60;margin:10px 0}}
+.enbanner{{display:none;background:var(--chip);border-radius:10px;padding:8px 12px;font-size:12px;color:var(--ink2);margin:10px 0}}
 body.en .enbanner{{display:block}}
-footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
+footer{{font-size:11px;color:var(--ink4);margin-top:24px;line-height:1.7}}
 </style>
 </head>
 <body>
@@ -616,8 +619,8 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
   <div class="maplegend"><span>颜色越深＝该国家/地区条目越多</span>
     <span class="lg"><i style="background:#F2CE97"></i>1</span>
     <span class="lg"><i style="background:#E9AA60"></i>2</span>
-    <span class="lg"><i style="background:#D9822B"></i>3–4</span>
-    <span class="lg"><i style="background:#B3425A"></i>5+</span>
+    <span class="lg"><i style="background:var(--orange)"></i>3–4</span>
+    <span class="lg"><i style="background:var(--red)"></i>5+</span>
     <span>小国/地区以圆点表示；多国合并条目在相关国家各计 1 条。</span></div>
   <div class="mappick"><label for="countrySel" data-i18n="精确选择国家/地区">精确选择国家/地区</label>
     <select class="sel" id="countrySel">{country_options}</select></div>
@@ -652,11 +655,11 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
 </div>
 
 <h2{i18n("06 / 口径说明")}>06 / 口径说明</h2>
-<div class="chart" style="font-size:12px;line-height:1.8;color:#4A5A60">
+<div class="chart" style="font-size:12px;line-height:1.8;color:var(--ink2)">
   <b>每条报道来源已直接标在对应事件卡片底部</b>（点击发布方可打开原文）；来源分「直接」「相关」「背景」三级。<br>
-  中国（含台港澳）仅收录规模 100 人以上、有公开报道可查证的行动，共 20 条（大陆 10 · 台湾 9 · 香港 1）；澳门 2026 年未检索到百人以上记录（<a href="https://hojemacau.com.mo/wp-content/uploads/2026/05/HM-8-5-26.pdf" target="_blank" rel="noopener" style="color:#2F6DAE">Hoje Macau 关于当年五一无示威的报道</a>）。<br>
+  中国（含台港澳）仅收录规模 100 人以上、有公开报道可查证的行动，共 20 条（大陆 10 · 台湾 9 · 香港 1）；澳门 2026 年未检索到百人以上记录（<a href="https://hojemacau.com.mo/wp-content/uploads/2026/05/HM-8-5-26.pdf" target="_blank" rel="noopener" style="color:var(--blue)">Hoje Macau 关于当年五一无示威的报道</a>）。<br>
   <b>统计口径</b>：以事件记录为单位，一条多国联合行动计 1 条（含 {reg_cnt["全球"]} 组跨国行动）；国家/地区数 {len(countries)} 个（含中国、中国澳门，澳门 0 条）。日期与规模取自所附来源；未注明者为空白。主题、行动者归类为编表判断，未作独立核验。<br>
-  <span style="font-size:11px;color:#8A9499">来源链接体检于 2026-12-26 对当时条目抽查：138 条中 73 条本地网络直接可达，22 条被站点反爬拦截（403），其余因网络限制超时/不可达（非必然失效）；1 条 404 已替换。此前新增历史条目的来源尚未逐条体检。当前来源共 {n_src} 条。</span>
+  <span style="font-size:11px;color:var(--ink3)">来源链接体检于 2026-12-26 对当时条目抽查：138 条中 73 条本地网络直接可达，22 条被站点反爬拦截（403），其余因网络限制超时/不可达（非必然失效）；1 条 404 已替换。此前新增历史条目的来源尚未逐条体检。当前来源共 {n_src} 条。</span>
 </div>
 
 <h2{i18n("07 / 引用 · 修订 · 反馈")}>07 / 引用 · 修订 · 反馈</h2>
@@ -675,7 +678,7 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
     <b>v1.2 / v1.1</b>：补充中国及台港澳条目与逐条来源。<br>
     <b>v1.0</b>：原始 128 条全球工人与学生行动清单。
   </div>
-  <div style="margin-top:10px;font-size:12px;color:#4A5A60"><a href="mailto:ok20090704@outlook.com?subject=%E6%8A%97%E8%AE%AE%E5%9B%BE%E8%B0%B1%E7%BA%A0%E9%94%99%E4%B8%8E%E8%A1%A5%E5%85%85&body=%E6%83%B3%E5%8F%8D%E9%A6%88%E7%9A%84%E6%9D%A1%E7%9B%AE%E7%BC%96%E5%8F%B7%EF%BC%88%E5%A6%82E128%EF%BC%89%EF%BC%9A%0A%E9%97%AE%E9%A2%98%E6%88%96%E8%A1%A5%E5%85%85%EF%BC%9A%0A%E6%9D%A5%E6%BA%90%E9%93%BE%E6%8E%A5%EF%BC%9A%0A" style="color:#2F6DAE">反馈 / 纠错</a>：请在邮件中写明条目编号（如 #E128）、问题与来源链接。反馈邮箱：<b>ok20090704@outlook.com</b>（点击后邮件应用的收件人、主题与模板已预填）。</div>
+  <div style="margin-top:10px;font-size:12px;color:var(--ink2)"><a href="mailto:ok20090704@outlook.com?subject=%E6%8A%97%E8%AE%AE%E5%9B%BE%E8%B0%B1%E7%BA%A0%E9%94%99%E4%B8%8E%E8%A1%A5%E5%85%85&body=%E6%83%B3%E5%8F%8D%E9%A6%88%E7%9A%84%E6%9D%A1%E7%9B%AE%E7%BC%96%E5%8F%B7%EF%BC%88%E5%A6%82E128%EF%BC%89%EF%BC%9A%0A%E9%97%AE%E9%A2%98%E6%88%96%E8%A1%A5%E5%85%85%EF%BC%9A%0A%E6%9D%A5%E6%BA%90%E9%93%BE%E6%8E%A5%EF%BC%9A%0A" style="color:var(--blue)">反馈 / 纠错</a>：请在邮件中写明条目编号（如 #E128）、问题与来源链接。反馈邮箱：<b>ok20090704@outlook.com</b>（点击后邮件应用的收件人、主题与模板已预填）。</div>
 </div>
 
 <footer>WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · {VERSION} · 数据截至 {UPDATED} · 来源 {len(SOURCES)} 条 · {SITE_URL} · 镜像 {MIRROR_URL}</footer>
@@ -690,6 +693,7 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
 </dialog>
 
 <button id="topBtn" title="回到顶部">↑</button>
+<button id="themeBtn" title="切换深色/浅色模式" aria-label="切换深色/浅色模式">🌙</button>
 
 <script id="site-data" type="application/json">{data_json}</script>
 <script>
@@ -1002,17 +1006,19 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
 # ================= 多页面站点：公共头图 + 导航 + 其余页面 =================
 FOLD_CSS = """
 .foldbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}
-.foldbar input{flex:1;min-width:120px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;font-size:13px;background:#fff;outline:none}
-.foldbar .btn{padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:#fff;font-size:12px;color:#4A5A60;cursor:pointer}
-.foldcount{font-size:11px;color:#8A9499}
-details.fold-section{background:#fff;border:1px solid var(--line);border-radius:12px;margin:8px 0;padding:0 12px}
+.foldbar input{flex:1;min-width:120px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;font-size:13px;background:var(--card);outline:none}
+.foldbar .btn{padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:12px;color:var(--ink2);cursor:pointer}
+.foldcount{font-size:11px;color:var(--ink3)}
+details.fold-section{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:8px 0;padding:0 12px}
 details.fold-section>summary{cursor:pointer;list-style:none;font-size:15px;font-weight:700;padding:10px 0}
 details.fold-section>summary::-webkit-details-marker{display:none}
-details.fold-section>summary::before{content:"▸ ";color:#B3425A}
+details.fold-section>summary::before{content:"▸ ";color:var(--red)}
 details.fold-section[open]>summary::before{content:"▾ "}
 """
 FOLD_TOOLBAR = '<div class="foldbar" id="foldbar">\n  <input id="pageSearch" type="search" placeholder="本页检索关键词…">\n  <button class="btn" id="unfoldAll" type="button">展开全部</button>\n  <button class="btn" id="foldAll" type="button">折叠全部</button>\n  <span id="foldCount" class="foldcount"></span>\n</div>'
 FOLD_JS = "<script>\n(function(){\n  function init(){\n    var root = document.querySelector('.wrap') || document.body;\n    var hs = Array.prototype.slice.call(root.querySelectorAll('h2')).filter(function(h){\n      return !h.closest('header,nav,footer,details.fold-section');\n    });\n    if(!hs.length) return;\n    var sections = [];\n    hs.forEach(function(h){\n      var d = document.createElement('details');\n      d.className = 'fold-section';\n      var sm = document.createElement('summary');\n      sm.innerHTML = h.innerHTML;\n      var k = h.getAttribute('data-i18n'); if(k) sm.setAttribute('data-i18n', k);\n      d.appendChild(sm);\n      h.parentNode.insertBefore(d, h);\n      h.parentNode.removeChild(h);\n      var n = d.nextSibling, keep = false;\n      while(n && !(n.nodeType===1 && (n.tagName==='H2' || n.tagName==='FOOTER'))){\n        if(n.nodeType===1 && (n.id==='grid' || n.id==='filterbar' || (n.querySelector && n.querySelector('#grid')))) keep = true;\n        var nx = n.nextSibling; d.appendChild(n); n = nx;\n      }\n      if(sections.length === 0) keep = true;\n      d.open = keep;\n      d.dataset.defaultOpen = keep ? '1' : '0';\n      sections.push(d);\n    });\n    var bar = document.getElementById('foldbar');\n    if(!bar) return;\n    var inp = document.getElementById('pageSearch');\n    var cnt = document.getElementById('foldCount');\n    function apply(){\n      var q = ((inp && inp.value) || '').trim().toLowerCase();\n      var shown = 0;\n      sections.forEach(function(d){\n        if(!q){ d.style.display=''; d.open = d.dataset.defaultOpen==='1'; shown++; return; }\n        var hit = d.textContent.toLowerCase().indexOf(q) >= 0;\n        d.style.display = hit ? '' : 'none';\n        if(hit){ d.open = true; shown++; }\n      });\n      if(cnt) cnt.textContent = q ? ('匹配 ' + shown + ' 个栏目') : '';\n    }\n    var b1 = document.getElementById('unfoldAll'), b2 = document.getElementById('foldAll');\n    if(b1) b1.onclick = function(){ sections.forEach(function(d){ d.style.display=''; d.open = true; }); };\n    if(b2) b2.onclick = function(){ sections.forEach(function(d){ d.style.display=''; d.open = false; }); };\n    if(inp) inp.addEventListener('input', apply);\n  }\n  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();\n})();\n</script>"
+THEME_JS = """<script>(function(){var b=document.getElementById('themeBtn');if(!b)return;function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀️':'🌙';b.title=d?'切换到浅色模式':'切换到深色模式';b.setAttribute('aria-label',b.title);}b.addEventListener('click',function(){var cur=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',cur);try{localStorage.setItem('dsh-theme',cur);}catch(e){}upd();});upd();})();</script>"""
+FOLD_JS += THEME_JS
 
 EXTRA_CSS = """
 .banner{text-align:center;margin:0 0 8px}
@@ -1021,19 +1027,27 @@ EXTRA_CSS = """
 .wordmark img{height:56px;width:auto;max-width:56%}
 .mainnav{display:flex;flex-wrap:nowrap;gap:4px;margin:8px 0 6px;border-bottom:1px solid var(--line);padding:2px 0 8px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
 .mainnav::-webkit-scrollbar{display:none}
-.mainnav a{flex:0 0 auto;white-space:nowrap;font-size:13.5px;color:#5E6E74;text-decoration:none;padding:7px 12px;border-radius:999px;line-height:1.2}
-.mainnav a.on{background:#182428;color:#FFF;font-weight:700}
-.mainnav a:hover{background:#F0E8D8}
-.mainnav a.on{background:#182428;color:#fff}
+.mainnav a{flex:0 0 auto;white-space:nowrap;font-size:13.5px;color:var(--muted);text-decoration:none;padding:7px 12px;border-radius:999px;line-height:1.2}
+.mainnav a.on{background:var(--ink);color:var(--on-accent);font-weight:700}
+.mainnav a:hover{background:var(--chip-hover)}
+.mainnav a.on{background:var(--ink);color:var(--on-accent)}
 .entry-grid{display:grid;grid-template-columns:1fr;gap:10px}
 @media(min-width:760px){.entry-grid{grid-template-columns:1fr 1fr}}
-.entry{display:block;background:#fff;border-radius:14px;padding:14px;text-decoration:none;color:inherit;border-left:4px solid #B3425A}
-.entry b{font-size:15px;color:#182428}
-.entry span{display:block;font-size:12px;color:#5E6E74;margin-top:4px}
-.plainlist{font-size:13px;line-height:1.9;color:#4A5A60;padding-left:18px}
-.plainlist a{color:#2F6DAE}
+.entry{display:block;background:var(--card);border-radius:14px;padding:14px;text-decoration:none;color:inherit;border-left:4px solid var(--red)}
+.entry b{font-size:15px;color:var(--ink)}
+.entry span{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+.plainlist{font-size:13px;line-height:1.9;color:var(--ink2);padding-left:18px}
+.plainlist a{color:var(--blue)}
 """
 EXTRA_CSS += FOLD_CSS
+THEME_CSS = """
+#themeBtn{position:fixed;right:14px;bottom:16px;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;line-height:1;cursor:pointer;z-index:31;box-shadow:0 2px 8px rgba(0,0,0,.18);display:flex;align-items:center;justify-content:center;padding:0}
+html[data-theme="dark"] .banner img,html[data-theme="dark"] .wordmark img{filter:invert(1) brightness(1.08)}
+dialog#shareDlg{background:var(--card);color:var(--ink)}
+input::placeholder{color:var(--ink3)}
+.search,.sel,.foldbar input{color:var(--ink)}
+"""
+EXTRA_CSS += THEME_CSS
 
 html = html.replace("</style>", EXTRA_CSS + "\n</style>", 1)
 
@@ -1062,6 +1076,7 @@ def _page(title, active, body, desc=None, path=None, image="og.png", sub=None):
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
 <title>{title}</title>
+{THEME_INIT}
 {share}
 <style>{_css}</style>
 </head>
@@ -1079,6 +1094,7 @@ def _page(title, active, body, desc=None, path=None, image="og.png", sub=None):
 <footer>WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · {VERSION} · 数据截至 {UPDATED} · {SITE_URL}</footer>
 </div>
 <button id="topBtn" title="回到顶部">↑</button>
+<button id="themeBtn" title="切换深色/浅色模式" aria-label="切换深色/浅色模式">🌙</button>
 <script>(function(){{var b=document.getElementById('topBtn');window.addEventListener('scroll',function(){{b.classList.toggle('show',window.scrollY>600);}});b.addEventListener('click',function(){{window.scrollTo({{top:0,behavior:'smooth'}});}});}})();</script>
 {FOLD_JS}
 </body>
@@ -1086,7 +1102,7 @@ def _page(title, active, body, desc=None, path=None, image="og.png", sub=None):
 
 _latest = sorted([e for e in events if e.get("date")], key=lambda e: e["date"], reverse=True)[:6]
 _latest_html = "".join(
-    f'<li><a href="events.html#e{e["id"]}">{esc(e["t"])}</a> <span style="color:#8A9499">· {esc(e["date"] or "")} · {esc(e["c"])}</span></li>'
+    f'<li><a href="events.html#e{e["id"]}">{esc(e["t"])}</a> <span style="color:var(--ink3)">· {esc(e["date"] or "")} · {esc(e["c"])}</span></li>'
     for e in _latest)
 
 def _data_count(path, key):
@@ -1101,9 +1117,9 @@ _n_pdfs = _data_count("pdfs.json", "pdfs")
 _n_pnews = _data_count("parties.json", "news")
 _n_parties = _data_count("parties.json", "parties")
 _release_banner = ('<div style="margin:8px 0 12px;padding:12px 10px;text-align:center;border-radius:12px;'
-                   'background:#FFF3E0;border:1px solid #E8C48A;color:#B3261E;font-weight:800;font-size:15px;line-height:1.6">'
+                   'background:var(--banner-bg);border:1px solid var(--banner-line);color:var(--banner-ink);font-weight:800;font-size:15px;line-height:1.6">'
                    '🎉 庆祝 v4.0 正式发行 · 全球工人学生斗争纪事与革命文献库 🎉<br>'
-                   '<span style="font-size:12px;font-weight:500;color:#8A6A3A">275 条事件 · 43 首歌曲 · 59 部文献 · 10 份 PDF · 7 个语种《国际歌》</span>'
+                   '<span style="font-size:12px;font-weight:500;color:var(--banner-sub)">275 条事件 · 43 首歌曲 · 59 部文献 · 10 份 PDF · 7 个语种《国际歌》</span>'
                    '</div>')
 _index_body = f'''{_release_banner}<div class="chart" style="margin:6px 0 14px;font-size:12.5px;line-height:1.8">
   <b>立场声明</b><br>
@@ -1141,27 +1157,27 @@ if _songs_path.exists():
 def _song_block(_s):
     _ly = esc(_s.get("lyrics", "")).replace("\n", "<br>")
     _srcs = "".join(
-        f'<a href="{esc(x.get("url",""), quote=True)}" target="_blank" rel="noopener" style="color:#2F6DAE">{esc(x.get("pub",""))}</a> '
+        f'<a href="{esc(x.get("url",""), quote=True)}" target="_blank" rel="noopener" style="color:var(--blue)">{esc(x.get("pub",""))}</a> '
         for x in _s.get("sources", []))
     _audio = (f'<audio controls preload="none" src="{esc(_s.get("audio",""), quote=True)}?v={VERSION}" style="width:100%;margin:6px 0"></audio>'
               if _s.get("audio") else "")
-    _video = (f'<div style="font-size:12px"><a href="{esc(_s.get("video",""), quote=True)}" target="_blank" rel="noopener" style="color:#2F6DAE">观看/收听链接</a></div>'
+    _video = (f'<div style="font-size:12px"><a href="{esc(_s.get("video",""), quote=True)}" target="_blank" rel="noopener" style="color:var(--blue)">观看/收听链接</a></div>'
               if _s.get("video") else "")
     _ex = "（节选）" if _s.get("excerpt") else ""
     _singer = f' · 演唱/演奏：{esc(_s.get("singer",""))}' if _s.get("singer") else ""
     _lang = f' · {esc(_s.get("lang",""))}' if _s.get("lang") else ""
     return (f'<h2>{esc(_s.get("title",""))}</h2>'
-            f'<div class="chart" style="font-size:13px;line-height:1.9;color:#4A5A60">'
-            f'<div style="font-size:11.5px;color:#8A9499">{esc(_s.get("country",""))}{_lang} · {esc(_s.get("year",""))} · '
+            f'<div class="chart" style="font-size:13px;line-height:1.9;color:var(--ink2)">'
+            f'<div style="font-size:11.5px;color:var(--ink3)">{esc(_s.get("country",""))}{_lang} · {esc(_s.get("year",""))} · '
             f'词：{esc(_s.get("lyricist",""))} · 曲：{esc(_s.get("composer",""))}{_singer}</div>{_audio}{_video}'
-            f'<div style="font-size:12px;color:#8A9499;margin-top:6px">歌词{_ex}</div>'
+            f'<div style="font-size:12px;color:var(--ink3);margin-top:6px">歌词{_ex}</div>'
             f'<div style="font-size:13px;line-height:1.9">{_ly}</div>'
             f'<p style="font-size:12px;margin-top:8px"><b>背景：</b>{esc(_s.get("background",""))}</p>'
-            f'<div style="font-size:11px;color:#8A9499">来源：{_srcs}</div></div>')
+            f'<div style="font-size:11px;color:var(--ink3)">来源：{_srcs}</div></div>')
 
-_songs_body = (f'<div class="chart" style="font-size:13px;line-height:1.9;color:#4A5A60">'
+_songs_body = (f'<div class="chart" style="font-size:13px;line-height:1.9;color:var(--ink2)">'
                f'<p>收录各国工人运动与革命歌曲，当前共 <b>{len(_songs)}</b> 首（以中国老红歌为主）。点标题可展开/折叠，用顶部“本页检索”可按歌名或歌词查找。</p>'
-               f'<p style="font-size:12px;color:#8A9499">歌词版本可能因流传而有差异；欢迎纠错补充：<a href="mailto:ok20090704@outlook.com" style="color:#2F6DAE">ok20090704@outlook.com</a></p>'
+               f'<p style="font-size:12px;color:var(--ink3)">歌词版本可能因流传而有差异；欢迎纠错补充：<a href="mailto:ok20090704@outlook.com" style="color:var(--blue)">ok20090704@outlook.com</a></p>'
                f'</div>' + "".join(_song_block(_s) for _s in _songs))
 
 _library_books = []
@@ -1174,8 +1190,8 @@ if _library_path.exists():
     except Exception:
         _library_books = []
 _lib_rows = "".join(
-    f'<div style="break-inside:avoid;margin:3px 0"><a href="{esc(b.get("file",""), quote=True)}" style="color:#2F6DAE;text-decoration:none">{esc(b.get("title",""))}</a> '
-    f'<span style="color:#8A9499;font-size:11px"> {esc(b.get("author",""))}{(" · " + esc(b.get("year",""))) if b.get("year") else ""}</span></div>'
+    f'<div style="break-inside:avoid;margin:3px 0"><a href="{esc(b.get("file",""), quote=True)}" style="color:var(--blue);text-decoration:none">{esc(b.get("title",""))}</a> '
+    f'<span style="color:var(--ink3);font-size:11px"> {esc(b.get("author",""))}{(" · " + esc(b.get("year",""))) if b.get("year") else ""}</span></div>'
     for b in _library_books)
 _library_pdfs = []
 _pdfs_path = ROOT / "data" / "pdfs.json"
@@ -1185,18 +1201,18 @@ if _pdfs_path.exists():
     except Exception:
         _library_pdfs = []
 _pdf_rows = "".join(
-    f'<div style="break-inside:avoid;margin:3px 0"><a href="pdf.html?file={esc(p.get("file",""), quote=True)}" style="color:#2F6DAE;text-decoration:none">{esc(p.get("title",""))}</a> '
-    f'<span style="color:#8A9499;font-size:11px"> {esc(p.get("author",""))}</span></div>'
+    f'<div style="break-inside:avoid;margin:3px 0"><a href="pdf.html?file={esc(p.get("file",""), quote=True)}" style="color:var(--blue);text-decoration:none">{esc(p.get("title",""))}</a> '
+    f'<span style="color:var(--ink3);font-size:11px"> {esc(p.get("author",""))}</span></div>'
     for p in _library_pdfs)
 _library_body = f'''<h2>经典文献</h2>
-<div class="chart" style="font-size:13px;line-height:1.9;color:#4A5A60">
+<div class="chart" style="font-size:13px;line-height:1.9;color:var(--ink2)">
 <p>收录马克思列宁主义、毛泽东思想经典著作，共 <b>{len(_library_books)}</b> 部全文、<b>{len(_library_pdfs)}</b> 份 PDF 原文；点标题可在站内阅读。</p>
-<p style="font-size:12px;color:#8A9499">PDF 用站内阅读器打开；HTML 为整理文本。</p>
+<p style="font-size:12px;color:var(--ink3)">PDF 用站内阅读器打开；HTML 为整理文本。</p>
 </div>
 <h2>PDF 原文</h2>
-<div class="chart" style="font-size:13px;line-height:1.8;column-width:320px;column-gap:20px">{_pdf_rows or "<p style='color:#8A9499'>PDF 整理中。</p>"}</div>
+<div class="chart" style="font-size:13px;line-height:1.8;column-width:320px;column-gap:20px">{_pdf_rows or "<p style='color:var(--ink3)'>PDF 整理中。</p>"}</div>
 <h2>HTML 全文</h2>
-<div class="chart" style="font-size:13px;line-height:1.8;column-width:320px;column-gap:20px">{_lib_rows or "<p style='color:#8A9499'>书目正在整理中。</p>"}</div>'''
+<div class="chart" style="font-size:13px;line-height:1.8;column-width:320px;column-gap:20px">{_lib_rows or "<p style='color:var(--ink3)'>书目正在整理中。</p>"}</div>'''
 
 _parties_doc = {}
 _pp = ROOT / "data" / "parties.json"
@@ -1209,17 +1225,17 @@ _pnews = sorted(_parties_doc.get("news", []), key=lambda x: x.get("date", ""), r
 _pplist = _parties_doc.get("parties", [])
 _pnews_html = ""
 for n in _pnews:
-    _pnews_html += (f'<div class="chart" style="font-size:13px;line-height:1.8;color:#4A5A60;margin-bottom:6px">'
-        f'<div style="font-size:11.5px;color:#8A9499">{esc(n.get("date",""))} · {esc(n.get("party",""))} · {esc(n.get("country",""))}</div>'
-        f'<a href="{esc(n.get("url",""), quote=True)}" target="_blank" rel="noopener" style="color:#2F6DAE;font-weight:700;text-decoration:none">{esc(n.get("title",""))}</a>'
+    _pnews_html += (f'<div class="chart" style="font-size:13px;line-height:1.8;color:var(--ink2);margin-bottom:6px">'
+        f'<div style="font-size:11.5px;color:var(--ink3)">{esc(n.get("date",""))} · {esc(n.get("party",""))} · {esc(n.get("country",""))}</div>'
+        f'<a href="{esc(n.get("url",""), quote=True)}" target="_blank" rel="noopener" style="color:var(--blue);font-weight:700;text-decoration:none">{esc(n.get("title",""))}</a>'
         f'<div style="margin-top:3px">{esc(n.get("summary",""))}</div>'
-        f'<div style="font-size:11px;color:#8A9499">来源：{esc(n.get("source",""))}</div></div>')
+        f'<div style="font-size:11px;color:var(--ink3)">来源：{esc(n.get("source",""))}</div></div>')
 _pp_html = ""
 for _p in _pplist:
     _site = _p.get("site", "")
-    _link = f' <a href="{esc(_site, quote=True)}" target="_blank" rel="noopener" style="color:#2F6DAE;font-size:11px">官网</a>' if _site else ""
+    _link = f' <a href="{esc(_site, quote=True)}" target="_blank" rel="noopener" style="color:var(--blue);font-size:11px">官网</a>' if _site else ""
     _pp_html += (f'<div style="break-inside:avoid;margin:3px 0"><b style="font-size:13px">{esc(_p.get("name",""))}</b> '
-                 f'<span style="color:#8A9499;font-size:11px">{esc(_p.get("abbr",""))} · {esc(_p.get("country",""))}</span>{_link}</div>')
+                 f'<span style="color:var(--ink3);font-size:11px">{esc(_p.get("abbr",""))} · {esc(_p.get("country",""))}</span>{_link}</div>')
 _pc_items = []
 _pc_path = ROOT / "data" / "parties_candidates.json"
 if _pc_path.exists():
@@ -1240,58 +1256,58 @@ for _c in _pc_items:
     _st = _pc_status.get(_c.get("id", ""), "待核实")
     if _st == "已驳回":
         continue
-    _col = "#2E7D32" if _st == "已确认" else "#B3425A"
+    _col = "var(--green2)" if _st == "已确认" else "var(--red)"
     _pc_html += (f'<div style="margin:4px 0;font-size:12px;line-height:1.6"><span style="color:{_col};font-size:11px">[{esc(_st)}]</span> '
-                 f'<a href="{esc(_c.get("link",""), quote=True)}" target="_blank" rel="noopener" style="color:#2F6DAE;text-decoration:none">{esc(_c.get("title",""))}</a> '
-                 f'<span style="color:#8A9499">— {esc(_c.get("source",""))} · {esc(_c.get("published",""))}</span></div>')
+                 f'<a href="{esc(_c.get("link",""), quote=True)}" target="_blank" rel="noopener" style="color:var(--blue);text-decoration:none">{esc(_c.get("title",""))}</a> '
+                 f'<span style="color:var(--ink3)">— {esc(_c.get("source",""))} · {esc(_c.get("published",""))}</span></div>')
 _parties_body = f'''<h2>国际共运</h2>
-<div class="chart" style="font-size:13px;line-height:1.9;color:#4A5A60">
+<div class="chart" style="font-size:13px;line-height:1.9;color:var(--ink2)">
 <p>{esc(_parties_doc.get("intro",""))}</p>
 </div>
 <h2>待核实动态（自动采集）</h2>
-<div class="chart" style="font-size:12px;line-height:1.7;color:#4A5A60">{_pc_html or "<p style='color:#8A9499'>暂无候选，等待采集。</p>"}</div>
+<div class="chart" style="font-size:12px;line-height:1.7;color:var(--ink2)">{_pc_html or "<p style='color:var(--ink3)'>暂无候选，等待采集。</p>"}</div>
 <h2>最新动态</h2>
 {_pnews_html or "<div class='chart'>暂无内容。</div>"}
 <h2>各国共产党与工人党（部分）</h2>
-<div class="chart" style="font-size:13px;line-height:1.8;column-width:320px;column-gap:20px">{_pp_html or "<p style='color:#8A9499'>整理中。</p>"}</div>'''
+<div class="chart" style="font-size:13px;line-height:1.8;column-width:320px;column-gap:20px">{_pp_html or "<p style='color:var(--ink3)'>整理中。</p>"}</div>'''
 
 _chlog_html = "".join(
     f'<b>{esc(x.get("v",""))}</b>{("（" + esc(x.get("d","")) + "）") if x.get("d") else ""}：{esc(x.get("t",""))}<br>\n'
     for x in _CHLOG.get("entries", []))
 _about_body = f'''<h2>立场声明</h2>
-<div class="chart" style="font-size:13px;line-height:1.9;color:#4A5A60">
+<div class="chart" style="font-size:13px;line-height:1.9;color:var(--ink2)">
 本网站以马克思列宁主义为立场，用阶级分析的视角记录全球工人、学生与民众的斗争，关注雇佣劳动与资本的对立、教育与社会权利、反战与民族解放。事实条目只写可核验的公开报道并逐条附来源；立场性判断与评论另设栏目，不与事实混写。
 </div>
 <h2>口径说明</h2>
-<div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
+<div class="chart" style="font-size:12.5px;line-height:1.9;color:var(--ink2)">
 数据范围：2020–2026 年，共 {total} 条事件记录（数据存于 data/2020.json 至 data/2026.json）。以事件记录为单位，一条多国联合行动计 1 条（含 {reg_cnt["全球"]} 组跨国行动）；国家/地区数 {len(countries)} 个（含中国、中国台湾、中国香港、中国澳门，澳门 0 条）。<br>
 日期与规模取自所附来源，未注明者为空白；主题、行动者归类为编表判断，未作独立核验。中国（含台港澳）仅收录规模 100 人以上、有公开报道可查证的行动。<br>
 来源分「直接 / 相关 / 背景」三级，逐条附在事件卡片底部。2020–2025 历史条目目前主要依据维基百科、Carnegie Global Protest Tracker 等背景来源，直接报道链接将陆续补充。
 </div>
 <h2>快讯与审核</h2>
-<div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
+<div class="chart" style="font-size:12.5px;line-height:1.9;color:var(--ink2)">
 「快讯」页展示自动采集的候选报道，来源包括 Google News RSS（中文关键词为主，并对新华社、人民网、央视网等官媒与澎湃、财新等进步媒体做站点定向）、工劳网 RSS、Telegram 公开频道（LabourStart、Huelga）以及各国工会站点检索。<br>
 候选每 6 小时自动采集，未经核实，可能重复、失焦或误报；审核由编者负责，确认的会整理进「斗争纪事」事件库，并标为「已确认」；明显无关或重复的标「已驳回」。国际共运的候选动态也纳入同一审核流程。
 </div>
 <h2>国际共运</h2>
-<div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
+<div class="chart" style="font-size:12.5px;line-height:1.9;color:var(--ink2)">
 「国际共运」栏目展示国外共产党和工人党的最新动态，目前收录 {len(_pnews)} 条经核实的动态和 {len(_pplist)} 个政党名录（附官网链接）；候选动态由自动采集进入「待核实动态」，经审核后写入正式列表。
 </div>
 <h2>经典文献与 PDF</h2>
-<div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
+<div class="chart" style="font-size:12.5px;line-height:1.9;color:var(--ink2)">
 「经典文献」栏目收录 {len(_library_books)} 部著作全文（HTML）与 {len(_library_pdfs)} 份 PDF 原文，并提供站内 PDF 阅读器（连续滚动、滑动翻页、缩放、下载）。
 </div>
 <h2>引用</h2>
-<div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
+<div class="chart" style="font-size:12.5px;line-height:1.9;color:var(--ink2)">
 <code>《{_name}》，{VERSION}，数据截至 {UPDATED}，{SITE_URL}</code><br>
 引用具体条目时，请同时引用事件卡片底部所列原始报道。
 </div>
 <h2>修订日志</h2>
-<div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
+<div class="chart" style="font-size:12.5px;line-height:1.9;color:var(--ink2)">
 {_chlog_html}
 </div>
 <h2>反馈</h2>
-<div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
+<div class="chart" style="font-size:12.5px;line-height:1.9;color:var(--ink2)">
 反馈邮箱：<b>ok20090704@outlook.com</b>；请在邮件中写明条目编号（如 E128）、问题与来源链接。
 </div>
 <div class="tlnote">页首五人画像：OwcaGierka，CC0，Wikimedia Commons。毛体“风雷”使用草檀斋毛泽东字体渲染。</div>
@@ -1309,7 +1325,7 @@ _about_body = f'''<h2>立场声明</h2>
 def _detail_page(e):
     srcs = "".join(
         f'<li><a href="{esc(x.get("url",""), quote=True)}" target="_blank" rel="noopener">{esc(x.get("pub",""))}：{esc(x.get("title",""))}</a> '
-        f'<span style="color:#8A9499">· {esc(x.get("date",""))} · {esc(x.get("kind",""))}'
+        f'<span style="color:var(--ink3)">· {esc(x.get("date",""))} · {esc(x.get("kind",""))}'
         f'{" · " + esc(x.get("match","")) if x.get("match") else ""}</span></li>'
         for x in e.get("srcs", []))
     media = e.get("media") or []
@@ -1321,26 +1337,26 @@ def _detail_page(e):
             cap = m.get("caption", "") if isinstance(m, dict) else ""
             credit = m.get("credit", "") if isinstance(m, dict) else ""
             figs.append(f'<figure style="margin:12px 0"><img src="{esc(u, quote=True)}" alt="{esc(cap)}" loading="lazy" '
-                        f'style="max-width:100%;border-radius:10px"><figcaption style="font-size:11px;color:#8A9499;margin-top:4px">'
+                        f'style="max-width:100%;border-radius:10px"><figcaption style="font-size:11px;color:var(--ink3);margin-top:4px">'
                         f'{esc(cap)}{" · " + esc(credit) if credit else ""}</figcaption></figure>')
         media_html = '<h2>图片</h2><div class="chart">' + "".join(figs) + "</div>"
     rel = related_for(e["id"])
-    rel_html = "".join(f'<li><a href="e{j}.html">{esc(events[j]["t"])}</a> <span style="color:#8A9499">· {esc(events[j]["c"])}</span></li>' for j in rel)
+    rel_html = "".join(f'<li><a href="e{j}.html">{esc(events[j]["t"])}</a> <span style="color:var(--ink3)">· {esc(events[j]["c"])}</span></li>' for j in rel)
     tags = " ".join(f'<span class="tag">{esc(t)}</span>' for t in e.get("th", []))
     meta = []
     if e.get("date"): meta.append("日期：" + e["date"])
     if e.get("st"): meta.append("规模：" + e["st"])
     meta.append("行动者：" + e.get("a", "") + "主导")
-    return f'''<div class="chart" style="font-size:13px;line-height:1.9;color:#4A5A60">
+    return f'''<div class="chart" style="font-size:13px;line-height:1.9;color:var(--ink2)">
 <p><a href="events.html#e{ e["id"] }">← 返回斗争纪事</a></p>
 <h2 style="margin:4px 0 6px">{esc(e["t"])}</h2>
-<p style="color:#182428">{esc(e["c"])} · {esc(e["r"])} · {" · ".join(esc(x) for x in meta)}</p>
+<p style="color:var(--ink)">{esc(e["c"])} · {esc(e["r"])} · {" · ".join(esc(x) for x in meta)}</p>
 <p>{esc(e["d"])}</p>
 <div class="tags">{tags}</div>
 </div>
 {media_html}
 <h2>来源</h2>
-<div class="chart"><ul style="font-size:12px;line-height:1.9;color:#4A5A60">{srcs or "<li>暂无来源</li>"}</ul>{('<p style="font-size:12px;color:#8A9499;margin-top:6px">本条目前仅有背景来源（百科/追踪数据库），尚未补充直接报道。</p>' if (e.get("srcs") and all(x.get("match") == "背景" for x in e["srcs"])) else "")}</div>
+<div class="chart"><ul style="font-size:12px;line-height:1.9;color:var(--ink2)">{srcs or "<li>暂无来源</li>"}</ul>{('<p style="font-size:12px;color:var(--ink3);margin-top:6px">本条目前仅有背景来源（百科/追踪数据库），尚未补充直接报道。</p>' if (e.get("srcs") and all(x.get("match") == "背景" for x in e["srcs"])) else "")}</div>
 <h2>相关事件</h2>
 <div class="chart"><ul class="plainlist">{rel_html or "<li>暂无</li>"}</ul></div>'''
 
@@ -1369,10 +1385,10 @@ def _cst(it):
     return (_status.get(it.get("id", ""), {}) or {}).get("status") or it.get("status") or "待核实"
 def _cli(it):
     st = _cst(it)
-    col = "#2E7D32" if st == "已确认" else ("#8A9499" if st == "已驳回" else "#B3425A")
+    col = "var(--green2)" if st == "已确认" else ("var(--ink3)" if st == "已驳回" else "var(--red)")
     return (f'<li><span style="color:{col};font-size:11px">[{esc(st)}]</span> '
             f'<a href="{esc(it.get("link",""), quote=True)}" target="_blank" rel="noopener">{esc(it.get("title",""))}</a> '
-            f'<span style="color:#8A9499">— {esc(it.get("source",""))}{(" · " + it.get("tag")) if it.get("tag") else ""} · {esc(it.get("published",""))} · <code>{esc(it.get("id",""))}</code></span></li>')
+            f'<span style="color:var(--ink3)">— {esc(it.get("source",""))}{(" · " + it.get("tag")) if it.get("tag") else ""} · {esc(it.get("published",""))} · <code>{esc(it.get("id",""))}</code></span></li>')
 _zh_items = [it for it in _cand.get("items", []) if it.get("lang") == "zh" and _cst(it) != "已驳回"]
 _fo_items = [it for it in _cand.get("items", []) if it.get("lang") != "zh" and _cst(it) != "已驳回"]
 _zh_items.sort(key=lambda x: x.get("published", ""), reverse=True)
@@ -1382,20 +1398,20 @@ _fo_rows = "".join(_cli(it) for it in _fo_items[:120])
 _conf_items = [v for v in _status.values() if (v or {}).get("status") == "已确认"]
 _conf_rows = "".join(
     f'<li><a href="{esc(v.get("link",""), quote=True)}" target="_blank" rel="noopener">{esc(v.get("title",""))}</a> '
-    f'<span style="color:#8A9499">— {esc(v.get("source",""))}</span></li>' for v in _conf_items[:60])
+    f'<span style="color:var(--ink3)">— {esc(v.get("source",""))}</span></li>' for v in _conf_items[:60])
 _flash_body = f'''<h2>快讯 · 待核实</h2>
-<div class="chart" style="font-size:12.5px;line-height:1.9;color:#4A5A60">
+<div class="chart" style="font-size:12.5px;line-height:1.9;color:var(--ink2)">
 <p><b>自动采集的候选报道，由编者审核后整理</b>：可能重复、失焦或误报。中文候选优先展示，外语候选折叠在下方（未翻译）。</p>
 <p>采集时间：{esc(_cand.get("fetched_at",""))} · 来源：{esc(_cand.get("source",""))} · 共 {_cand.get("count",0)} 条（中文 {len(_zh_items)} / 外语 {len(_fo_items)}）</p>
 
 </div>
 <h2>中文候选</h2>
-<div class="chart">{("<ol class='plainlist'>" + _zh_rows + "</ol>") if _zh_rows else "<p style='font-size:12.5px;color:#8A9499'>暂无中文候选。</p>"}</div>
-<details class="chart" style="margin-top:10px"><summary style="cursor:pointer;font-size:12.5px;color:#5E6E74">外语候选（{len(_fo_items)} 条，未翻译，点击展开）</summary>
-{(("<ol class='plainlist'>" + _fo_rows + "</ol>") if _fo_rows else "<p style='font-size:12.5px;color:#8A9499'>暂无。</p>")}
+<div class="chart">{("<ol class='plainlist'>" + _zh_rows + "</ol>") if _zh_rows else "<p style='font-size:12.5px;color:var(--ink3)'>暂无中文候选。</p>"}</div>
+<details class="chart" style="margin-top:10px"><summary style="cursor:pointer;font-size:12.5px;color:var(--muted)">外语候选（{len(_fo_items)} 条，未翻译，点击展开）</summary>
+{(("<ol class='plainlist'>" + _fo_rows + "</ol>") if _fo_rows else "<p style='font-size:12.5px;color:var(--ink3)'>暂无。</p>")}
 </details>
 <h2>已确认（待整理进事件库）</h2>
-<div class="chart">{("<ol class='plainlist'>" + _conf_rows + "</ol>") if _conf_rows else "<p style='font-size:12.5px;color:#8A9499'>暂无已确认条目。</p>"}</div>'''
+<div class="chart">{("<ol class='plainlist'>" + _conf_rows + "</ol>") if _conf_rows else "<p style='font-size:12.5px;color:var(--ink3)'>暂无已确认条目。</p>"}</div>'''
 (ROOT / "flash.html").write_text(_page("快讯 · " + _name, "flash.html", _flash_body, sub="自动采集的候选快讯 · 中文优先 · 经编者审核后整理"), encoding="utf-8")
 
 if len(data_files) == 1 and data_files[0].name == "2026.json":
