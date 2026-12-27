@@ -987,6 +987,20 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
 """
 
 # ================= 多页面站点：公共头图 + 导航 + 其余页面 =================
+FOLD_CSS = """
+.foldbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}
+.foldbar input{flex:1;min-width:120px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;font-size:13px;background:#fff;outline:none}
+.foldbar .btn{padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:#fff;font-size:12px;color:#4A5A60;cursor:pointer}
+.foldcount{font-size:11px;color:#8A9499}
+details.fold-section{background:#fff;border:1px solid var(--line);border-radius:12px;margin:8px 0;padding:0 12px}
+details.fold-section>summary{cursor:pointer;list-style:none;font-size:15px;font-weight:700;padding:10px 0}
+details.fold-section>summary::-webkit-details-marker{display:none}
+details.fold-section>summary::before{content:"▸ ";color:#B3425A}
+details.fold-section[open]>summary::before{content:"▾ "}
+"""
+FOLD_TOOLBAR = '<div class="foldbar" id="foldbar">\n  <input id="pageSearch" type="search" placeholder="本页检索关键词…">\n  <button class="btn" id="unfoldAll" type="button">展开全部</button>\n  <button class="btn" id="foldAll" type="button">折叠全部</button>\n  <span id="foldCount" class="foldcount"></span>\n</div>'
+FOLD_JS = "<script>\n(function(){\n  function init(){\n    var root = document.querySelector('.wrap') || document.body;\n    var hs = Array.prototype.slice.call(root.querySelectorAll('h2')).filter(function(h){\n      return !h.closest('header,nav,footer,details.fold-section');\n    });\n    if(!hs.length) return;\n    var sections = [];\n    hs.forEach(function(h){\n      var d = document.createElement('details');\n      d.className = 'fold-section';\n      var sm = document.createElement('summary');\n      sm.innerHTML = h.innerHTML;\n      var k = h.getAttribute('data-i18n'); if(k) sm.setAttribute('data-i18n', k);\n      d.appendChild(sm);\n      h.parentNode.insertBefore(d, h);\n      h.parentNode.removeChild(h);\n      var n = d.nextSibling, keep = false;\n      while(n && !(n.nodeType===1 && (n.tagName==='H2' || n.tagName==='FOOTER'))){\n        if(n.nodeType===1 && (n.id==='grid' || n.id==='filterbar' || (n.querySelector && n.querySelector('#grid')))) keep = true;\n        var nx = n.nextSibling; d.appendChild(n); n = nx;\n      }\n      d.open = keep;\n      d.dataset.defaultOpen = keep ? '1' : '0';\n      sections.push(d);\n    });\n    var bar = document.getElementById('foldbar');\n    if(!bar) return;\n    var inp = document.getElementById('pageSearch');\n    var cnt = document.getElementById('foldCount');\n    function apply(){\n      var q = ((inp && inp.value) || '').trim().toLowerCase();\n      var shown = 0;\n      sections.forEach(function(d){\n        if(!q){ d.style.display=''; d.open = d.dataset.defaultOpen==='1'; shown++; return; }\n        var hit = d.textContent.toLowerCase().indexOf(q) >= 0;\n        d.style.display = hit ? '' : 'none';\n        if(hit){ d.open = true; shown++; }\n      });\n      if(cnt) cnt.textContent = q ? ('匹配 ' + shown + ' 个栏目') : '';\n    }\n    var b1 = document.getElementById('unfoldAll'), b2 = document.getElementById('foldAll');\n    if(b1) b1.onclick = function(){ sections.forEach(function(d){ d.style.display=''; d.open = true; }); };\n    if(b2) b2.onclick = function(){ sections.forEach(function(d){ d.style.display=''; d.open = false; }); };\n    if(inp) inp.addEventListener('input', apply);\n  }\n  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();\n})();\n</script>"
+
 EXTRA_CSS = """
 .banner{text-align:center;margin:0 0 8px}
 .banner img{height:76px;max-width:100%;width:auto}
@@ -1003,6 +1017,8 @@ EXTRA_CSS = """
 .plainlist{font-size:13px;line-height:1.9;color:#4A5A60;padding-left:18px}
 .plainlist a{color:#2F6DAE}
 """
+EXTRA_CSS += FOLD_CSS
+
 html = html.replace("</style>", EXTRA_CSS + "\n</style>", 1)
 
 NAVMENU = [("index.html","首页"),("events.html","斗争纪事"),("flash.html","快讯"),("parties.html","国际共运"),("songs.html","红色歌曲"),("library.html","经典文献"),("about.html","关于")]
@@ -1012,7 +1028,8 @@ def nav_html(active):
 
 BANNER = '<div class="banner"><img src="assets/marx-engels-lenin-stalin-mao.svg" alt="马克思 恩格斯 列宁 斯大林 毛泽东"></div><div class="wordmark"><img src="assets/fenglei-mao.png?v=2" alt="风雷（毛体）"></div>'
 html = html.replace("<header>", "<header>\n  " + BANNER, 1)
-html = html.replace("</header>", "</header>\n" + nav_html("events.html"), 1)
+html = html.replace("</header>", "</header>\n" + nav_html("events.html") + FOLD_TOOLBAR, 1)
+html = html.replace("</body>", FOLD_JS + "\n</body>", 1)
 
 _name = "全球工人学生斗争纪事与革命文献库"
 _css = re.search(r"<style>(.*?)</style>", html, re.S).group(1)
@@ -1036,11 +1053,13 @@ def _page(title, active, body, desc=None, path=None, image="og.png"):
   <div class="sub">覆盖 {year_label} 年 · 据公开报道整理 · {len(countries)} 个国家/地区 + {reg_cnt["全球"]} 组跨国联合行动 · {VERSION} · 更新 {UPDATED}</div>
 </header>
 {nav_html(active)}
+{FOLD_TOOLBAR}
 {body}
 <footer>WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · {VERSION} · 数据截至 {UPDATED} · {SITE_URL}</footer>
 </div>
 <button id="topBtn" title="回到顶部">↑</button>
 <script>(function(){{var b=document.getElementById('topBtn');window.addEventListener('scroll',function(){{b.classList.toggle('show',window.scrollY>600);}});b.addEventListener('click',function(){{window.scrollTo({{top:0,behavior:'smooth'}});}});}})();</script>
+{FOLD_JS}
 </body>
 </html>"""
 
