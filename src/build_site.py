@@ -27,8 +27,9 @@ UPDATED = _CHLOG.get("updated") or "2026-12-27"
 SRC_CHECKED = UPDATED
 SRC_LEGEND = "直接＝事件直接相关报道；相关＝间接/补充报道；背景＝百科或追踪数据库"
 esc = H.escape
-SITE_NAME = "全球工人学生斗争纪事与革命文献库"
-SITE_DESC = "全球工人学生斗争纪事与革命文献库：跨年份记录全球工人与学生斗争、革命文化与经典文献；可按区域、年份、主题筛选，每条附来源。"
+SITE_NAME = "风雷"
+SITE_TAGLINE = "全球工人学生斗争纪事与革命文献库"
+SITE_DESC = "风雷（全球工人学生斗争纪事与革命文献库）：跨年份记录全球工人与学生斗争、革命文化与经典文献；可按区域、年份、主题筛选，每条附来源。"
 def share_meta(title, desc, url_path="", image_path="og.png"):
     img = SHARE_IMG if image_path == "og.png" else (image_path if image_path.startswith("http") else SITE_URL + image_path)
     url = SITE_URL + (url_path or "")
@@ -398,6 +399,7 @@ data_json = json.dumps(site_data, ensure_ascii=False).replace("</", "<\\/")
 
 # ---------- HTML ----------
 EN = {
+ "风雷": "Fenglei",
  "全球工人学生斗争纪事与革命文献库": "Chronicle of Global Worker-Student Struggles & Revolutionary Archives",
  "截至 2026-12-26 · 据公开报道整理 · 63 个国家/地区 + 6 组跨国联合行动": "As of 2026-12-26 · Compiled from public reporting · 63 countries/regions + 6 global actions",
  "国家 / 地区": "Countries / regions", "事件记录": "Actions", "工人主导": "Worker-led",
@@ -454,7 +456,7 @@ html = f"""<!DOCTYPE html>
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<title>全球工人学生斗争纪事与革命文献库</title>
+<title>风雷 · 全球工人学生斗争纪事与革命文献库</title>
 {THEME_INIT}
 <link rel="alternate" type="application/rss+xml" title="斗争纪事 RSS" href="{SITE_URL}feed.xml">
 <link rel="preconnect" href="https://static.cloudflareinsights.com" crossorigin>
@@ -570,7 +572,8 @@ footer{{font-size:11px;color:var(--ink4);margin-top:24px;line-height:1.7}}
 <div style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden;opacity:0"><img src="{SHARE_IMG}" alt="风雷" width="1200" height="630"></div>
 <div class="wrap">
 <header>
-  <h1{i18n("全球工人学生斗争纪事与革命文献库")}>全球工人学生斗争纪事与革命文献库</h1>
+  <h1>风雷</h1>
+  <div class="sub" style="margin-top:2px;font-size:12.5px" data-i18n="全球工人学生斗争纪事与革命文献库">全球工人学生斗争纪事与革命文献库</div>
   <div class="sub">斗争纪事 · {total} 条事件记录 · {year_label} 年 · {len(countries)} 个国家/地区 · {reg_cnt["全球"]} 组跨国联合行动 · {VERSION} · 更新 {UPDATED}</div>
   <div class="toolbar">
     <button class="btn" id="shareBtn">{esc("分享 / 二维码")}</button>
@@ -667,7 +670,7 @@ footer{{font-size:11px;color:var(--ink4);margin-top:24px;line-height:1.7}}
 <h2{i18n("07 / 引用 · 修订 · 反馈")}>07 / 引用 · 修订 · 反馈</h2>
 <div class="chart">
   <div class="authors"><b>引用本文</b><br>
-    <code id="citeText">《全球工人学生斗争纪事与革命文献库》，{VERSION}，数据截至 {UPDATED}，{SITE_URL}</code>
+    <code id="citeText">《风雷——全球工人学生斗争纪事与革命文献库》，{VERSION}，数据截至 {UPDATED}，{SITE_URL}</code>
     <button class="btn" id="copyCite" style="margin-left:6px">复制</button><br>
     引用具体条目时，请同时引用卡片底部所列原始报道。
   </div>
@@ -683,7 +686,7 @@ footer{{font-size:11px;color:var(--ink4);margin-top:24px;line-height:1.7}}
   <div style="margin-top:10px;font-size:12px;color:var(--ink2)"><a href="mailto:ok20090704@outlook.com?subject=%E6%8A%97%E8%AE%AE%E5%9B%BE%E8%B0%B1%E7%BA%A0%E9%94%99%E4%B8%8E%E8%A1%A5%E5%85%85&body=%E6%83%B3%E5%8F%8D%E9%A6%88%E7%9A%84%E6%9D%A1%E7%9B%AE%E7%BC%96%E5%8F%B7%EF%BC%88%E5%A6%82E128%EF%BC%89%EF%BC%9A%0A%E9%97%AE%E9%A2%98%E6%88%96%E8%A1%A5%E5%85%85%EF%BC%9A%0A%E6%9D%A5%E6%BA%90%E9%93%BE%E6%8E%A5%EF%BC%9A%0A" style="color:var(--blue)">反馈 / 纠错</a>：请在邮件中写明条目编号（如 #E128）、问题与来源链接。反馈邮箱：<b>ok20090704@outlook.com</b>（点击后邮件应用的收件人、主题与模板已预填）。</div>
 </div>
 
-<footer>WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · {VERSION} · 数据截至 {UPDATED} · 来源 {len(SOURCES)} 条 · <a href="feed.xml">RSS</a> · {SITE_URL} · 镜像 {MIRROR_URL}</footer>
+<footer>风雷 FENGLEI · WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · {VERSION} · 数据截至 {UPDATED} · 来源 {len(SOURCES)} 条 · <a href="feed.xml">RSS</a> · {SITE_URL} · 镜像 {MIRROR_URL}</footer>
 </div>
 
 <dialog id="shareDlg">
@@ -1075,7 +1078,7 @@ html = html.replace("<header>", "<header>\n  " + BANNER, 1)
 html = html.replace("</header>", "</header>\n" + nav_html("events.html") + FOLD_TOOLBAR, 1)
 html = html.replace("</body>", FOLD_JS + "\n" + CF_ANALYTICS + "\n</body>", 1)
 
-_name = "全球工人学生斗争纪事与革命文献库"
+_name = "风雷"
 _css = re.search(r"<style>(.*?)</style>", html, re.S).group(1)
 
 def _page(title, active, body, desc=None, path=None, image="og.png", sub=None, toolbar=True):
@@ -1104,12 +1107,13 @@ def _page(title, active, body, desc=None, path=None, image="og.png", sub=None, t
 <header>
   {BANNER}
   <h1>{_name}</h1>
+  <div class="sub" style="margin-top:2px;font-size:12.5px">{SITE_TAGLINE}</div>
   <div class="sub">{_sub}</div>
 </header>
 {nav_html(active)}
 {_foldbar}
 {body}
-<footer>WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · {VERSION} · 数据截至 {UPDATED} · <a href="feed.xml">RSS</a> · {SITE_URL}</footer>
+<footer>风雷 FENGLEI · WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · {VERSION} · 数据截至 {UPDATED} · <a href="feed.xml">RSS</a> · {SITE_URL}</footer>
 </div>
 <button id="topBtn" title="回到顶部">↑</button>
 <button id="themeBtn" title="切换深色/浅色模式" aria-label="切换深色/浅色模式">🌙</button>
@@ -1137,7 +1141,7 @@ _n_pnews = _data_count("parties.json", "news")
 _n_parties = _data_count("parties.json", "parties")
 _release_banner = ('<div style="margin:8px 0 12px;padding:12px 10px;text-align:center;border-radius:12px;'
                    'background:var(--banner-bg);border:1px solid var(--banner-line);color:var(--banner-ink);font-weight:800;font-size:15px;line-height:1.6">'
-                   '🎉 庆祝 v4.0 正式发行 · 全球工人学生斗争纪事与革命文献库 🎉<br>'
+                   '🎉 庆祝 v4.0 正式发行 · 风雷（全球工人学生斗争纪事与革命文献库）🎉<br>'
                    f'<span style="font-size:12px;font-weight:500;color:var(--banner-sub)">{total} 条事件 · {_n_songs} 首歌曲 · {_n_books} 部文献 · {_n_pdfs} 份 PDF · 7 个语种《国际歌》</span>'
                    '</div>')
 _index_body = f'''{_release_banner}
@@ -1381,6 +1385,7 @@ _chlog_html = "".join(
     for x in _CHLOG.get("entries", []))
 _about_body = f'''<h2>立场声明</h2>
 <div class="chart" style="font-size:13px;line-height:1.9;color:var(--ink2)">
+本站名为<b>风雷</b>，全称《风雷——全球工人学生斗争纪事与革命文献库》。<br>
 本网站以马克思列宁主义为立场，用阶级分析的视角记录全球工人、学生与民众的斗争，关注雇佣劳动与资本的对立、教育与社会权利、反战与民族解放。事实条目只写可核验的公开报道并逐条附来源；立场性判断与评论另设栏目，不与事实混写。
 </div>
 <h2>口径说明</h2>
