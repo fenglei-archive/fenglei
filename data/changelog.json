@@ -1,7 +1,12 @@
 {
- "version": "v3.2",
+ "version": "v3.3",
  "updated": "2026-12-27",
  "entries": [
+  {
+   "v": "v3.3",
+   "d": "2026-12-27",
+   "t": "微信分享缩略图改用镜像站可访问地址（deed.page/og.png），并同步 og:image、twitter:image、image_src 与页面首图。"
+  },
   {
    "v": "v3.2",
    "d": "2026-12-27",

@@ -13,6 +13,7 @@ REGION_COLORS = {"欧洲":"#2F6DAE","亚洲":"#D9822B","美洲":"#B3425A","非�
 ACTOR_COLORS = {"工人":"#2E4A5A","公民":"#7B5EA7","学生":"#D9822B"}
 SITE_URL = "https://fenglei-archive.github.io/protest-atlas/"
 MIRROR_URL = "https://protest-atlas-2026.deed.page/"
+SHARE_IMG = "https://protest-atlas-2026.deed.page/og.png"
 FEEDBACK_EMAIL = "ok20090704@outlook.com"
 from urllib.parse import quote
 _CHLOG_PATH = BASE.parent / "data" / "changelog.json"
@@ -27,7 +28,7 @@ esc = H.escape
 SITE_NAME = "全球工人学生斗争纪事与革命文献库"
 SITE_DESC = "全球工人学生斗争纪事与革命文献库：跨年份记录全球工人与学生斗争、红色歌曲与经典文献；可按区域、年份、主题筛选，每条附来源。"
 def share_meta(title, desc, url_path="", image_path="og.png"):
-    img = image_path if image_path.startswith("http") else SITE_URL + image_path
+    img = SHARE_IMG if image_path == "og.png" else (image_path if image_path.startswith("http") else SITE_URL + image_path)
     url = SITE_URL + (url_path or "")
     t = esc(title); d = esc(desc); i = esc(img); u = esc(url)
     return f'''<meta name="description" content="{d}">
@@ -556,7 +557,7 @@ footer{{font-size:11px;color:#96A0A4;margin-top:24px;line-height:1.7}}
 </style>
 </head>
 <body>
-<div style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden;opacity:0"><img src="{SITE_URL}og.png" alt="风雷" width="1200" height="630"></div>
+<div style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden;opacity:0"><img src="{SHARE_IMG}" alt="风雷" width="1200" height="630"></div>
 <div class="wrap">
 <header>
   <h1{i18n("全球工人学生斗争纪事与革命文献库")}>全球工人学生斗争纪事与革命文献库</h1>
@@ -1063,7 +1064,7 @@ def _page(title, active, body, desc=None, path=None, image="og.png", sub=None):
 <style>{_css}</style>
 </head>
 <body>
-<div style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden;opacity:0"><img src="{SITE_URL}og.png" alt="风雷" width="1200" height="630"></div>
+<div style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden;opacity:0"><img src="{SHARE_IMG}" alt="风雷" width="1200" height="630"></div>
 <div class="wrap">
 <header>
   {BANNER}
