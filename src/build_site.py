@@ -1131,9 +1131,10 @@ def _song_block(_s):
               if _s.get("video") else "")
     _ex = "（节选）" if _s.get("excerpt") else ""
     _singer = f' · 演唱/演奏：{esc(_s.get("singer",""))}' if _s.get("singer") else ""
+    _lang = f' · {esc(_s.get("lang",""))}' if _s.get("lang") else ""
     return (f'<h2>{esc(_s.get("title",""))}</h2>'
             f'<div class="chart" style="font-size:13px;line-height:1.9;color:#4A5A60">'
-            f'<div style="font-size:11.5px;color:#8A9499">{esc(_s.get("country",""))} · {esc(_s.get("year",""))} · '
+            f'<div style="font-size:11.5px;color:#8A9499">{esc(_s.get("country",""))}{_lang} · {esc(_s.get("year",""))} · '
             f'词：{esc(_s.get("lyricist",""))} · 曲：{esc(_s.get("composer",""))}{_singer}</div>{_audio}{_video}'
             f'<div style="font-size:12px;color:#8A9499;margin-top:6px">歌词{_ex}</div>'
             f'<div style="font-size:13px;line-height:1.9">{_ly}</div>'
