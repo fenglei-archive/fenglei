@@ -77,6 +77,14 @@
      "date": "2026-09-09",
      "kind": "智库",
      "match": "背景"
+    },
+    {
+     "pub": "BBC News",
+     "title": "Why Colombia's protests are unlikely to fizzle out",
+     "url": "https://www.bbc.co.uk/news/world-latin-america-56986821",
+     "date": "2021-05-05",
+     "kind": "媒体",
+     "match": "相关"
     }
    ],
    "y": "2021"
@@ -385,6 +393,14 @@
      "date": "2026-09-09",
      "kind": "智库",
      "match": "背景"
+    },
+    {
+     "pub": "AP News",
+     "title": "Israeli protesters call on PM Netanyahu to step down",
+     "url": "https://apnews.com/article/israel-middle-east-coronavirus-pandemic-benjamin-netanyahu-jerusalem-618f8e6f8457ed28dc17adc069d2b72a",
+     "date": "2021-02-06",
+     "kind": "媒体",
+     "match": "相关"
     }
    ],
    "y": "2021"
@@ -577,6 +593,14 @@
      "date": "2026-09-09",
      "kind": "智库",
      "match": "背景"
+    },
+    {
+     "pub": "AP News",
+     "title": "Marcha indígena en Ecuador contra el alza de combustibles",
+     "url": "https://apnews.com/article/noticias-17e709edaa36137f4209f1ede38490f9",
+     "date": "2021-06-11",
+     "kind": "媒体",
+     "match": "相关"
     }
    ],
    "y": "2021"
@@ -668,6 +692,14 @@
      "date": "2026-09-09",
      "kind": "智库",
      "match": "背景"
+    },
+    {
+     "pub": "BBC News Mundo",
+     "title": "Chile: con marchas y algunos episodios de violencia vivió el país su segundo aniversario del \"estallido social\"",
+     "url": "https://www.bbc.com/mundo/noticias-america-latina-58963040",
+     "date": "2021-10-19",
+     "kind": "媒体",
+     "match": "相关"
     }
    ],
    "y": "2021"

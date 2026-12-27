@@ -276,6 +276,14 @@
      "date": "2026-09-09",
      "kind": "智库",
      "match": "背景"
+    },
+    {
+     "pub": "BBC News Tiếng Việt",
+     "title": "Bulgaria: Bắt 60 người biểu tình vì đòi thủ tướng từ chức",
+     "url": "https://www.bbc.com/vietnamese/vietnam-54015157",
+     "date": "2020-09-03",
+     "kind": "媒体",
+     "match": "相关"
     }
    ],
    "y": "2020"
@@ -301,6 +309,14 @@
      "date": "2026-09-09",
      "kind": "智库",
      "match": "背景"
+    },
+    {
+     "pub": "BBC News",
+     "title": "Netanyahu focus of Israeli protests against 'the king'",
+     "url": "https://www.bbc.com/news/world-middle-east-53724095",
+     "date": "2020-08-14",
+     "kind": "媒体",
+     "match": "相关"
     }
    ],
    "y": "2020"
@@ -359,6 +375,14 @@
      "date": "2026-09-09",
      "kind": "智库",
      "match": "背景"
+    },
+    {
+     "pub": "BBC News",
+     "title": "Serbian parliament protests turn violent",
+     "url": "https://www.bbc.co.uk/news/av/world-europe-53336097",
+     "date": "2020-07-08",
+     "kind": "媒体",
+     "match": "相关"
     }
    ],
    "y": "2020"
@@ -518,6 +542,14 @@
      "date": "2026-09-09",
      "kind": "智库",
      "match": "背景"
+    },
+    {
+     "pub": "Colombia Reports",
+     "title": "Colombia's national strike: the beginning of the end of Ivan Duque",
+     "url": "https://colombiareports.com/colombias-national-strike-the-beginning-of-the-end-of-ivan-duque/",
+     "date": "2020-11-21",
+     "kind": "媒体",
+     "match": "相关"
     }
    ],
    "y": "2020"
@@ -543,6 +575,14 @@
      "date": "2026-09-09",
      "kind": "智库",
      "match": "背景"
+    },
+    {
+     "pub": "BBC News",
+     "title": "Peru's President Merino resigns after deadly crackdown on protesters",
+     "url": "https://www.bbc.com/news/world-latin-america-54953546.amp",
+     "date": "2020-11-15",
+     "kind": "媒体",
+     "match": "相关"
     }
    ],
    "y": "2020"

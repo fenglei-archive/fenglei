@@ -1276,6 +1276,14 @@
      "date": "2026-06-03",
      "kind": "研究机构",
      "match": "背景"
+    },
+    {
+     "pub": "Samakal",
+     "title": "জ্বালানি তেলের দাম বাড়ায় সারাদেশে ক্ষুব্ধ প্রতিক্রিয়া",
+     "url": "https://samakal.com/index.php/bangladesh/article/374067/",
+     "date": "2026-09-22",
+     "kind": "媒体",
+     "match": "相关"
     }
    ],
    "y": "2026"
@@ -1484,16 +1492,8 @@
      "title": "南亚多国燃油/生活成本抗议（含三国）",
      "url": "https://acleddata.com/report/economic-shockwaves-iran-war-fuel-protests-across-south-asia",
      "date": "2026-06-03",
-     "kind": "研究机构",
-     "match": "背景"
-    },
-    {
-     "pub": "ACLED",
-     "title": "伊朗战争经济冲击引发南亚 1200+ 场示威",
-     "url": "https://acleddata.com/report/economic-shockwaves-iran-war-fuel-protests-across-south-asia",
-     "date": "2026-06-03",
-     "kind": "研究机构",
-     "match": "背景"
+     "kind": "智库",
+     "match": "相关"
     }
    ],
    "y": "2026"
@@ -2354,6 +2354,14 @@
      "date": "2026-11-26",
      "kind": "媒体",
      "match": "背景"
+    },
+    {
+     "pub": "Newsweek",
+     "title": "2026, the year of protests: Hundreds of millions of people said “Enough”",
+     "url": "https://www.newsweek.com/2026-the-year-of-protests-hundreds-of-millions-of-people-said-enough-11213480",
+     "date": "2026-12-02",
+     "kind": "媒体",
+     "match": "相关"
     }
    ],
    "y": "2026"

@@ -357,6 +357,14 @@
      "date": "2026-09-09",
      "kind": "智库",
      "match": "背景"
+    },
+    {
+     "pub": "BBC World Service",
+     "title": "South Korean teachers on strike",
+     "url": "https://www.bbc.co.uk/programmes/w172z0vzjn9d7rk",
+     "date": "2023-09-04",
+     "kind": "媒体",
+     "match": "相关"
     }
    ],
    "y": "2023"
@@ -481,6 +489,14 @@
      "date": "2026-09-09",
      "kind": "智库",
      "match": "背景"
+    },
+    {
+     "pub": "BBC News",
+     "title": "Pita Limjaroenrat: Thai reformist leader who won election will not be PM",
+     "url": "https://www.bbc.co.uk/news/world-asia-66219602",
+     "date": "2023-07-19",
+     "kind": "媒体",
+     "match": "相关"
     }
    ],
    "y": "2023"

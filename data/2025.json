@@ -27,6 +27,14 @@
      "date": "2026-09-09",
      "kind": "智库",
      "match": "背景"
+    },
+    {
+     "pub": "BBC Documentary Podcast",
+     "title": "Nepal - “Shot like enemies”",
+     "url": "https://www.bbc.co.uk/programmes/p0n7wkyq",
+     "date": "2026-03-22",
+     "kind": "媒体",
+     "match": "相关"
     }
    ],
    "y": "2025"
@@ -160,6 +168,22 @@
      "date": "2026-09-09",
      "kind": "智库",
      "match": "背景"
+    },
+    {
+     "pub": "澎湃新闻（搜狐转载）",
+     "title": "“封锁法国”，超百人被捕，发生了什么？",
+     "url": "https://www.sohu.com/a/934034523_260616",
+     "date": "2025-09-11",
+     "kind": "媒体",
+     "match": "相关"
+    },
+    {
+     "pub": "BBC News Русская служба",
+     "title": "«Заблокируем все»: во Франции масштабные протесты, почти 250 задержанных и транспортный коллапс",
+     "url": "https://www.bbc.com/russian/articles/cqxz9wd0dq3o.lite",
+     "date": "2025-09-10",
+     "kind": "媒体",
+     "match": "相关"
     }
    ],
    "y": "2025"
@@ -185,6 +209,14 @@
      "date": "2026-09-09",
      "kind": "智库",
      "match": "背景"
+    },
+    {
+     "pub": "BBC News",
+     "title": "Watch: Philippines anti-corruption protests turn violent",
+     "url": "https://www.bbc.com/news/videos/c3vzz1p1r76o",
+     "date": "2025-09-21",
+     "kind": "媒体",
+     "match": "相关"
     }
    ],
    "y": "2025"
@@ -284,6 +316,22 @@
      "date": "2026-09-09",
      "kind": "智库",
      "match": "背景"
+    },
+    {
+     "pub": "BBC News عربي",
+     "title": "إسرائيليون يتظاهرون ضد الحكومة، ونتنياهو يهدد بالاستيلاء على أراضٍ في قطاع غزة",
+     "url": "https://www.bbc.com/arabic/articles/cm2y5ddp7nro",
+     "date": "2025-03-27",
+     "kind": "媒体",
+     "match": "相关"
+    },
+    {
+     "pub": "BBC Sounds (Weekend)",
+     "title": "Israelis protests against Netanyahu's Shin Bet chief dismissal",
+     "url": "https://www.bbc.co.uk/sounds/play/w172zcxhy5fw2mc",
+     "date": "2025-03-23",
+     "kind": "媒体",
+     "match": "相关"
     }
    ],
    "y": "2025"
@@ -375,6 +423,14 @@
      "date": "2026-09-09",
      "kind": "智库",
      "match": "背景"
+    },
+    {
+     "pub": "Eunews",
+     "title": "The two demonstrations in Budapest: Orbán vs. Magyar, the opposition leader",
+     "url": "https://www.eunews.it/en/2025/03/17/the-two-demonstrations-in-budapest-orban-vs-magyar-the-opposition-leader/",
+     "date": "2025-03-17",
+     "kind": "媒体",
+     "match": "相关"
     }
    ],
    "y": "2025"
@@ -492,6 +548,14 @@
      "date": "2026-09-09",
      "kind": "智库",
      "match": "背景"
+    },
+    {
+     "pub": "BBC News",
+     "title": "Thousands protest against far-right in Berlin",
+     "url": "https://www.bbc.com/news/articles/cpqlyr02125o",
+     "date": "2025-02-02",
+     "kind": "媒体",
+     "match": "相关"
     }
    ],
    "y": "2025"

@@ -211,6 +211,14 @@
      "date": "2026-09-09",
      "kind": "智库",
      "match": "背景"
+    },
+    {
+     "pub": "ABC News (Australia)",
+     "title": "Tens of thousands take to the streets of Paris to protest soaring cost of living",
+     "url": "https://www.abc.net.au/news/2022-10-17/march-against-inflation-turns-up-political-heat-in-france/101541490",
+     "date": "2022-10-16",
+     "kind": "媒体",
+     "match": "相关"
     }
    ],
    "y": "2022"
@@ -401,6 +409,14 @@
      "date": "2026-09-09",
      "kind": "智库",
      "match": "背景"
+    },
+    {
+     "pub": "BBC News",
+     "title": "Protests in Brazil follow Lula's election win",
+     "url": "https://www.bbc.co.uk/news/av/world-latin-america-63483023",
+     "date": "2022-11-02",
+     "kind": "媒体",
+     "match": "相关"
     }
    ],
    "y": "2022"
@@ -567,6 +583,14 @@
      "date": "2026-09-09",
      "kind": "智库",
      "match": "背景"
+    },
+    {
+     "pub": "BBC News Русская служба",
+     "title": "В Аргентине тысячи человек вышли на марш против бедности",
+     "url": "https://www.bbc.com/russian/media-61765729",
+     "date": "2022-06-10",
+     "kind": "媒体",
+     "match": "相关"
     }
    ],
    "y": "2022"

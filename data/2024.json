@@ -244,6 +244,14 @@
      "date": "2026-09-09",
      "kind": "智库",
      "match": "背景"
+    },
+    {
+     "pub": "BBC World Service",
+     "title": "More protests against far-right party in Germany",
+     "url": "https://www.bbc.co.uk/programmes/w172z09vw1066w8",
+     "date": "2024-01-21",
+     "kind": "媒体",
+     "match": "相关"
     }
    ],
    "y": "2024"
@@ -641,6 +649,14 @@
      "date": "2026-09-09",
      "kind": "智库",
      "match": "背景"
+    },
+    {
+     "pub": "ICRT",
+     "title": "Colombia Protests Against President Reforms",
+     "url": "https://www.icrt.com.tw/info_details.php?mlevel1=6&mlevel2=12&news_id=262809",
+     "date": "2024-04-22",
+     "kind": "媒体",
+     "match": "相关"
     }
    ],
    "y": "2024"
@@ -667,6 +683,14 @@
      "date": "2026-09-09",
      "kind": "智库",
      "match": "背景"
+    },
+    {
+     "pub": "BBC News",
+     "title": "Cubans stage rare street protest over power blackouts",
+     "url": "https://www.bbc.com/news/world-latin-america-68595885",
+     "date": "2024-03-18",
+     "kind": "媒体",
+     "match": "相关"
     }
    ],
    "y": "2024"
@@ -692,6 +716,14 @@
      "date": "2026-09-09",
      "kind": "智库",
      "match": "背景"
+    },
+    {
+     "pub": "BBC The Global Story",
+     "title": "Venezuela: What's next after disputed election?",
+     "url": "https://www.bbc.com/audio/play/w3ct6fb2",
+     "date": "2024-07-30",
+     "kind": "媒体",
+     "match": "相关"
     }
    ],
    "y": "2024"
