@@ -1,15 +1,15 @@
 {
- "fetched_at": "2026-12-28 01:04 UTC",
+ "fetched_at": "2026-12-28 03:14 UTC",
  "source": "Google News RSS（共产党/工人党关键词）",
  "note": "自动采集的候选动态，未经核实；由编者审核后写入 data/parties.json 的 news。",
- "count": 15,
+ "count": 14,
  "zh": 3,
  "items": [
   {
    "title": "把手从古巴拿开！——当全世界共产党人站在同一条战线上 - 乌有之乡网刊",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xMk04NVZFc1VrTWNyZzBaekw2R0t4UEdIQ0R2OG5xLWVOazFzMXB4U3E1SjM1bWZQMUN4THVLSVpsaXNxbVJ2bnBSUjJqTjk0dUVuenFseHhLQzZrSl9SWk1QeFRZcnM?oc=5",
    "source": "乌有之乡网刊",
-   "published": "Wed, 23 Dec 2026 04:16:13 GMT",
+   "published": "Wed, 23 Dec 2026 04:08:32 GMT",
    "lang": "zh",
    "query": "共产党和工人党国际会议",
    "id": "0a4cf7b3d558",
@@ -83,16 +83,6 @@
    "lang": "en",
    "query": "Communist and Workers' Parties",
    "id": "583fece5b163",
-   "status": "待核实"
-  },
-  {
-   "title": "UDF’s liquor policy caters to liquor lobby, including other State distilleries, by disallowing liquor manufacturing units in Keralam: CPI(M) - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQR1YxRkUybm15cEJ4OXI4UVlyUnNtU2ZVRFQxMnd0ZTY0ejNIZFF2N1JFVFZ1SmlUNmkyemsyMDVndVNibjYzckpaNDV6TEFkSk9tdVZENHNSWTdfSlJFT1FseVh2d0pmUGh5ZEJLcGt3eC1TZ2N3ZUVCVENtZ0NNVHlYRlZqSUJodjR6NkV0TWdNdVFpeXU2ZC10UlY3ckdCMHBfdlZScThVTTQ2ZXpFSjZIQmFNOUxubkNlRmFTYnc1OFoySkN6cllrWi1WOTJ5SjZZa2tBUUswTHlsVDVkS0hjX2R2dVQ2a0g4ei1LUTV5WjhVRkhHeTBnSnFWRzdrSC1tQ0RpNmMxTGxXUElBeXNNUU5MSWR3UWVPODgtTjNJajhMTjY40gGuAkFVX3lxTE1FelhRYmpOOXBQTGt3NFZDS1VpVUI3Njlnd3ZyR3JiVFZ1c0ZiYXhKMTA2bmo0aDhGckdJU3JXSDBzWGIxUkE0RjN2aUlnZVhyTFM3M3RHVWxkLWdSbDNxT1FCaXo0TGNidl9OalBrWHpXbDFKTTNvQTRBUHExcEVOM3E3RnhaTHhabExnNmpJVHlwT1ZIUDJyZDdqck4zX0ItdDR1a2lFS0pKWGItT2lNVGxHdU5JRE9IcEhCTnhTZW03ZFE0VVhkRE5GdEJBaERtVkJ5T3BvME1rZVZJLThUc2RmaTdtR2xyNVphLUF6WDRyZmxZSTYyMXBVcmtfeGJHNjJXN0F2a2hpQ3VjaXM0WnVhRG1XWl9jWjdLVUVNRFBkcHdkOGQwdmZmbVRB?oc=5",
-   "source": "The Hindu",
-   "published": "Tue, 22 Dec 2026 14:55:24 GMT",
-   "lang": "en",
-   "query": "Communist Party of India Marxist",
-   "id": "bf991160c20e",
    "status": "待核实"
   },
   {
