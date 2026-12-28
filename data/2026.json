@@ -4749,6 +4749,390 @@
    ],
    "y": "2026",
    "sid": 280
+  },
+  {
+   "r": "亚洲",
+   "c": "韩国",
+   "t": "韩国青少年反对弹劾大法院院长集会",
+   "a": "学生",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "韩国中学生和大学生在首尔集会游行，反对国会弹劾大法院院长曹喜大，主张司法独立与三权分立。",
+   "date": "2026-12-27",
+   "st": "2000余人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "韩联社",
+     "title": "韩国青少年集会游行谴责国会弹劾最高院院长 - 韩联社",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9McnFEQk0xWkhRdy1Ga2d5OEJsb3B6WXBJNEJYd2JpVUZUdFhFY2dSV1djQlBxQ0tod1JBd0dxcjhJckhPQW9NVXhJUkRoeEx5YzlYU0lfcy1jLUItcHNvcU5NV0MxSUJYRUdPNWJYd21jemNqZ1E?oc=5",
+     "date": "2026-12-27",
+     "kind": "媒体",
+     "match": "相关"
+    },
+    {
+     "pub": "联合早报",
+     "title": "韩国青少年首尔集会游行 抗议国会弹劾最高院院长 - 联合早报",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GbFR3a01zd3MtaUxYZnVHZ3RoV1BpR1FYUVNDQlBaak9JR1R4WHNWYTNFX0g3ZHF6S25VTER1cUtpVnBQOTZ3bWpRSURsU3lLWWpiYndLYzVTYVIxT3lUNnM4cWtEOVlXLVZz?oc=5",
+     "date": "2026-12-27",
+     "kind": "媒体",
+     "match": "相关"
+    },
+    {
+     "pub": "NHKニュース",
+     "title": "South Korean students protest chief justice's impeachment | NHK WORLD-JAPAN News - NHKニュース",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xV0FzZW1QNzQza0NFVnBKcUpoZU0xVU1QakFJR05ZYjFYWUxrbHBtSEpMUXZPbUQ3cVBQNHZVUFRuX3JWTENoMlhUbnJ0eWp3b3lBZHJEZGZZYjVzdnRleE1sbw?oc=5",
+     "date": "2026-12-27",
+     "kind": "媒体",
+     "match": "相关"
+    },
+    {
+     "pub": "Anadolu Ajansı",
+     "title": "Over 2,000 students protest chief justice’s impeachment in South Korea - Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMjVjZnhpVXRyaVFMMzNJdGJKSWFvS0hHNEw3NDlqS2NRcU0yLUlfZnVzV2hhNWhJcEt4YjJ5Z1pxVm9TRWIzVWVOSURMbk1SQ1NGaXI0N3dqTmNMbFhOSW8xZ3hsdlEtZ25OZzg0WnlnbkQxVVdvVjZIX0NqYUhLX2hxTHJfakRJRWJZOXJtSlphcUlGSGpDZXhPamRiYWI5U0NlWVBXNFFCcmFpbzlydEF3?oc=5",
+     "date": "2026-12-27",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "亚洲",
+   "c": "韩国",
+   "t": "现代摩比斯车灯业务出售引发工人抗议",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "现代摩比斯出售仍在盈利的车灯业务，韩国员工罢工、供应商索偿、股东要求回购。",
+   "date": "2026-12-25",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "QQ News",
+     "title": "中国工厂停工、韩国员工罢工、供应商索要补偿、股东要求回购，为何现代摩比斯执意出售仍在盈利的车灯业务？ - QQ News",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fTTBBbno5NEdlWHgtV1NzcTE3V1V4dDRseUxqTVFETUI3LXZORDJaYWViem5aenlxVTBRZ2J3blFlRE5tVDFtWWVpRGcyMjJjaGNhZERn?oc=5",
+     "date": "2026-12-25",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "欧洲",
+   "c": "葡萄牙",
+   "t": "葡萄牙瑞安航空地勤工人罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "瑞安航空葡萄牙地勤工人举行为期两天的罢工，参与率逾 90%，多个航班取消。",
+   "date": "2026-12-27",
+   "st": "参与率逾90%",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "Macau Business",
+     "title": "Portugal: Ryanair ground handling staff begin two-day strike - Macau Business",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOekJwdUFULU50Um1zUTA0YmRuc1FkQjZMeTFnSFpqM09WNXRFYW1JNE1LaEhfOGpoY3pQclVjNlBNc0JtUVBaZFRqaE5MVENUTUZTWE5wUVZUbUhuQ3Z6eDM4elNuQklLZklvcVVpcEF5Zy1zRzlYRmFZcUlzTjEwZWRPZlgtRXFHVEFldGxaZw?oc=5",
+     "date": "2026-12-27",
+     "kind": "媒体",
+     "match": "相关"
+    },
+    {
+     "pub": "Observador",
+     "title": "Greve na Ryanair com adesão de 90%. Só este domingo deverão ser afetados mais de 100 voos - Observador",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNS05BalZLd28ydlRXWXc0dkd2OFVlTzdpUUFwQUpIUnVsQVdsOU8zVVpNRTVBSndOYzFCUTZyMjV4LW5fclhxeFJrcjhjYXJ0Yl9fVU41dXJVY0lWRlB4UmVULXBpVDBmT0tLZW5GUlBIbUg5RGpud2xLSEs1VTZKUDRSeEJSUlZLQUlBLUhNRzJTUFhrYVRJWHNhTEdPeDVTMk1pejdxX29LT1dqbE93V3MwTGZLc3pYM1RhQkUzelc2WTVSZ25IVUNSUjNmVEFkMkhnUTZGOFhFcWtMRnRXTXBFOHJ5WWJyd3VJSzJGdmVpQQ?oc=5",
+     "date": "2026-12-27",
+     "kind": "媒体",
+     "match": "相关"
+    },
+    {
+     "pub": "RTP",
+     "title": "Trabalhadores do handling da Ryanair iniciam dois dias de greve total - RTP",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOXVablpPYkhzLUNLSUpVUEVmUlh0VjdkcGJSVFhyLTR4dnczRTRnRjI5cjRmUUd3eFhGNTVCTjZOY1RCeXhDNDJRSWZpb0pGdm5wczQyUXR4T0w1MGxKejVEQlBzaVlmV2ZRNEk1MGtoYmM4X091RHVxV0ZHTXFuUlFaUWZCSFd5Z0ptMzlHbVVTc1BpZ1FSM3IwZ3VOM01vTEJGay1DOExvS2s5NkpRdg?oc=5",
+     "date": "2026-12-27",
+     "kind": "媒体",
+     "match": "相关"
+    },
+    {
+     "pub": "Infobae",
+     "title": "Trabajadores de asistencia en tierra de Ryanair en Portugal inician huelga de dos días - Infobae",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNnF4bjh2bWFIUnFqbWZNSjZDUDBOOVVjTTMxMVZISkc5TE04UGRSRDYtN28tOEpmV2N4Xzk1cWUyM29SdUtLU2VQM3c0UFVQZmFZYlo4WjRQdm5LbkJGeW90ekJfcmt2WWQ5cWlpRlZwZkZRbWllNUl0LUF5RXVuVEhTLXFnNkZJUmZ5dEtnWDlKdm9ERDJ1SUJBVTY4QVN6cjFab3drWlh6aUlfcm9yR29pWnFwNDl4ZjByM191VEM4ZFIwTmg0X2ppRF83ZVhUOERneDRR0gHwAUFVX3lxTE9UMXBIZjZhVFVIVERkUGQyZ1BWdVA2SWhQVkgtajEyYWRrbUptWU5hdll0WGp3WlpUVzVZV3JjUGFDZnhZUjZrTXNST3lZa1pLUVYtQUNlMlluU2ltdzl3SGNMT2tYN3M2ZmVWaDZfX0RVVWotNXY2VS1NTm9wVVlOUHZPc1c1azNCeTVYUjNaMVRXbzZRV1BhOE4xQ2dwV2hyUGhVbGY1ZVhaRUZzUGUyTDFJbGQtQUhPckxnZGJLSFh5RC1iNEZkc0JSWTdRbkZRd2VoV2JxNC1nZEFMV0x0b2h4U2hRajh3N0t5YWFPQg?oc=5",
+     "date": "2026-12-27",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "美洲",
+   "c": "美国",
+   "t": "加州护士协会谴责凯撒医疗部分护士停工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "加州护士协会谴责凯撒医疗（Kaiser Permanente）在两天罢工后对部分护士实施停工。",
+   "date": "2026-12-27",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "WNY Labor Today",
+     "title": "California Nurses Association ‘Denounces Kaiser Permanente Partial Nurse Lockout ‘Following Two-Day Strike - WNY Labor Today",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNOUdrY0R5WEtrS2RlQm4xQjVSWDQ1MGE3TzI1TWFXZWgtVGdpRk9ONndaR2JoLUFhb2ZpM3gwME5OMV9LM05CZW1pbkVHTXNFekxaUkhMQThyX3FIX2JBNVg1cG5KVFMzS0loR09zMW5CbXlkNVduLW9fNXhTWE9SdjVwamN4d29QLU42MmZ0NEdGS1BqTnNMdUtDUlJoRHpwTVQtRHdmUUlpXzQybHlXLXZqdHVSeTVTUHZHTW82VkZCOUUzZmZIQk9fVVhWaXJWMDl5X0JnNU9FT2MtREVjZFhDemdFWWQ3RFpKeXNhcURWaDJBaU9qcVNwaW5qcTFf?oc=5",
+     "date": "2026-12-27",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "美洲",
+   "c": "加拿大",
+   "t": "温尼伯赌场工人罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "温尼伯赌场工人罢工，正值全年最盈利时段，赌场损失累积。",
+   "date": "2026-12-27",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "Winnipeg Free Press",
+     "title": "Casino losses pile up as workers’ strike cuts through most profitable time of year - Winnipeg Free Press",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLWNVeV83dXlHRE5STTg3X2NrMkFVVWtRNEFCWHBZNW05VTVnaVJhWnAwNkU2aENFT3ZTc0NmOUlZRU4zcVRPWFNQc2pOVEc0b0hhOVcteG4wSnBCdlNVV1Y5TThVQ1F1dWZKR0hmUUhCbEJxTjc3UW5HMURwRXNWc24wZFdOalNLWWZRTFhVU1doRjVRdGtUcmNzZ2FGVVc0azE1bTRQa0FtZ18wNDVPUXg2U3lMUHZoZTR3Nmc0M1dFQjdsSjN5TV9WdEo5d1RCMElZWkFB?oc=5",
+     "date": "2026-12-27",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "非洲",
+   "c": "加纳",
+   "t": "加纳科勒布教学医院实验室工人罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "加纳科勒布教学医院实验室工人罢工，院方称手术、检验与 X 光服务仍在运行。",
+   "date": "2026-12-27",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "Graphic Online",
+     "title": "Lab workers' strike: Korle Bu says surgeries, lab and X-Ray services still running - Graphic Online",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORDktYUFyMEFoNE42Ump5M25qUHRzOFl3LWZFSjliQWozWmcta0RrSHFHN3lSc1RKTGpPZDBjR3pKRktkaW1FM1M4Tm1PalRyNkhscHg2UWkzLVNYMTkxZVdGaUxuXzRvV0Z2SjZBQk04SE8tWUNVWnpwV3pUdG5rRVQtVGpKMDZncmpNeXlnNlhXUi10N0Y1OW81SXJYVmRLZm5iLU1BTlZ6ZTI0UGlRSjFWU1Z3aHJza0NXZmhDTzNXNS1jMDZ2bg?oc=5",
+     "date": "2026-12-27",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "美洲",
+   "c": "智利",
+   "t": "智利 13 频道工人濒临罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "Luksic 集团旗下 13 频道（Canal 13）工人拒绝资方方案，濒临罢工。",
+   "date": "2026-12-27",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "FEDERACIÓN NACIONALSINDICATOS HOLDING HEINEKEN CCU",
+     "title": "Chile. Trabajadores del Canal 13 del grupo Luksic al borde de la huelga: Rechazan próximos despidos masivos y externalización laboral - FEDERACIÓN NACIONALSINDICATOS HOLDING HEINEKEN CCU",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNmI1ZGt6bktUOV9VXzF4YUd1UE9DMUtJaG9CNHZjRXNpM2s5X09MSzd2SFlhVk1KeVZDN3RBb2N3bFZISUZHZU5VSEVPNjRyYmRoLU1QdHo0OWlxM1RvOUFkdVVnd29xcnd5WEJoWmpMUk0yLS1hWnZjLUE4VXdLa1FrWHQ1bTQ0ci1ZMzV0ZTZCQm5kNkctRFBvRzZlaWtoajROVUJKVFk5Qkk1R3hDZzNIcENmQzZuc2RudHN4ZGpiMzhTa1oweC03bWE2QUIyY2txeWdIS2t6anZSdEhUdFEtWGdPVWlZN1VscXRpMXBvcEJEdlhhR1lmSFU?oc=5",
+     "date": "2026-12-27",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "非洲",
+   "c": "塞内加尔",
+   "t": "塞内加尔高速公路公司工人威胁罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "塞内加尔 Segea 高速公路公司工人威胁自 1 月 3 日起罢工。",
+   "date": "2026-12-27",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "Leral.net - Sénégal",
+     "title": "Autoroute : les travailleurs de la Segea menacent de faire grève dès le 3 janvier - Leral.net - Sénégal",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTi1PT2l0SEJTeFRoc1BUOHNwNTRYUnVGZVJWOEFkQXRzNUhiWXpxbDNOZlh4R3ljcHRQb1hITWNhMjRHR2JFOHFRNUFGbUdMM3JPb0F4SF9GSjliNXpLcnhNbDViZ2xqUng4RklEOW05VC1vd2xTZU1mczQzS0RQa3BCLUVqSHh4OFBSZTNMaXg3SHhJWmtrR0VSS0ktNG45MDVqbU00S2Z6MWN3NW5qMVpmWWg?oc=5",
+     "date": "2026-12-27",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "中东",
+   "c": "伊朗",
+   "t": "伊朗学生抗议教室寒冷",
+   "a": "学生",
+   "th": [
+    "教育与科研"
+   ],
+   "d": "伊朗安全部队应对抗议教室寒冷的学生抗议。",
+   "date": "2026-12-27",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "Iran International",
+     "title": "Iran’s security forces confront students protesting freezing classrooms - Iran International",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82U3NObjNuVTk5Y0JRb2lLMVdKRXV3SFVZX0ZreElKUUxfYXNVMEtYZXpPLWxKTmI5MTBaanQtaWU2S2FoQlRWLVpHSERmWk9RSnc?oc=5",
+     "date": "2026-12-27",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "欧洲",
+   "c": "法国",
+   "t": "布尔日城市圈公共雇员抗议",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "法国布尔日（Bourges）城市圈公共部门雇员动员抗议。",
+   "date": "2026-12-27",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "ici.fr",
+     "title": "\"S'ils payaient correctement, ils trouveraient des conducteurs\" : à Bourges, des salariés d'Agglobus en grève - ici.fr",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOR1ZNZkNIT2N2aXk1NHJEZnBRdEZvQUlKYlZpVzZvdlV2QUZBbmNQWFcxaF80dUtIbGRzQS1WcHBTMlBnM3ZFaWNRQ2hzWE1oOC1GT0Zsd09kVXJ2bFBQODVOWllEbWVBbGl3RGd6VkpwLTNZYUdxaE5XZmxQVE5PWVMwVHR6a2VxQWpkMWxQQU5PZXp5Yl9tZ0dBd1RKaFlNeWhHdFVWbWpqc0hoS191ZF84OGx0QUtjbkpzR0QtcjhxVjlaLUJVWFNydU5reVZWSzgxY3Y0UDVySmEyUVFfd2FOX0JhSWZGOHlOa0dZQ09XNFkwTlM4?oc=5",
+     "date": "2026-12-27",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "欧洲",
+   "c": "葡萄牙",
+   "t": "葡萄牙卫生部门罢工持续",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "葡萄牙卫生部门因罢工累计 17.2 万天缺勤，新年已有新的停工安排。",
+   "date": "2026-12-27",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "Público",
+     "title": "Saúde soma 172 mil dias de ausência por greve e novo ano já tem paralisações marcadas - Público",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQd2RkNWFMNXZybW41OEVyR0x2TUtXWDJMamVZMWxlNFhfX2FXTGxxZnZROWJhbE02WmVSSklIa1lCSTE5U3NnRlB0OFlnUkhqTU5uNWlMNE04bGJKckQ3TzE5TlJDck54eDIwZ0JXYUFReVZCblZYYXQyYzlhX3NlM1g5Rmc5eEp3Zk1mUjJmX3ZCU1FVVzZ4bGNpUHFfVU1CWDUxWDVxbU43dDNsQnR5SDlrWEhjV0VsdERlLUxQYU85X1htMUVYOUFPV28?oc=5",
+     "date": "2026-12-27",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "欧洲",
+   "c": "西班牙",
+   "t": "西班牙 CCOO 举报 Glovo、Uber Eats 等外卖平台",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "西班牙 CCOO 就骑手劳动问题向劳动监察部门举报 Glovo、Uber Eats 及其车队。",
+   "date": "2026-12-26",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "Federación de Servicios a la Ciudadanía de CCOO",
+     "title": "FSC-CCOO denuncia a Glovo, Uber Eats y sus flotas ante la Inspección de Trabajo por posibles obstrucciones al derecho de huelga - Federación de Servicios a la Ciudadanía de CCOO",
+     "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPSnFWZjdlYWdLc0tlTjc3R0JzcTQyMm04MHdTSk1uOTZ1M29HQVE1cC1mbEhMdmtHZHVjWTZRUHhNdFFtZ1EzLUxIck5DMzREaHFsWGZSaGMycEo5MzA4WG15RWV5d2NNQXNsSEFodDNULVJNWFhBb1ZLYVV3RXVtRG0tV0RHeGlfNVNLMHp0ZmZfVmRFbmxWV2xFVkxsbnc0c1dKTkJieWNPMkVfYXlfQ0FpQlJ0UFhnTFRuMldDX2JEUXFwZXdkX2VSOUV4RlB4aElvMXJITXBMQnFuYXZuNmtUREtUU2pTaFpXb3llNkFMNTRTbHViUUJwUlFXQWN4MzFHN1hnWWV4OTdTY2MxWHFFMGpCTGtWZ2llV1hza254NkNYS3VxS2F3?oc=5",
+     "date": "2026-12-26",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "欧洲",
+   "c": "西班牙",
+   "t": "CNT 号召巴塞罗那剧院圣诞罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "CNT 工会号召 12 月 31 日在巴塞罗那 Goya、Condal 剧院罢工。",
+   "date": "2026-12-25",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "La Vanguardia",
+     "title": "CNT convoca una huelga para el día 31 de diciembre en los teatros Goya y Condal de Barcelona - La Vanguardia",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQajdRWFVOUExmQ0NsZ1hQYVgwVjc2UUZVNDNXY2JXcGtYWU5ERWo4RzN1VklHckhXZDJyWlJDR1NIQTlmUGFyNGpJWGJLS2lJeE9aY1pEQ29DSnJsZTZ4WF9kaGpoMjdRLTJGSTA2bWdOd3BvaWVrMEJ1MTRfSDl1TkFENDBBMllfY2hUVWRfTlVfVkpTaEh5bGV1SXZvQmktY3pneDdNY3ZaSmQza0FLaWV2UUpTRktuSHllYWFibGExTmvSAcgBQVVfeXFMUG1vdVJscFNyRE56ZW5aMFZmaVlNSXlrTnFIM25IbTNRVkJjbnhPd3pLNEV4V19mU2taOEd2YTdHZUdHVU1tNHI5ZkhoejZ5VzFCU0hGaFlJSG15cENsdVdsMVBYTjlRTVN2Um9MbEN5Z2RVSGFZTkFDZnBqdE93dTc4WU94d3UwZDh2b3NYb0VnYjl5UVhwUWItNUxabURaNW0zYjNsaVhyWGNuTDRvalNGZHYxd2hRdFdwclB2T1lBNU4wcGp6OEY?oc=5",
+     "date": "2026-12-25",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "亚洲",
+   "c": "土耳其",
+   "t": "土耳其科贾埃利 Vesuvius 工人持续罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "土耳其科贾埃利 Vesuvius 工人罢工持续，警方暴力驱散。",
+   "date": "2026-12-25",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "Bianet",
+     "title": "Vesuvius workers' strike continue in Kocaeli despite police brutality - Bianet",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQVZKNy12UTNLVjhIVVIzend4TEdQN0NrQnVwYk1PdzZqSXdFaFJQbEpqRzdHSERDcVcwZWdKWUd4YTl2SUhwaGYteWY1bWtEWVg0RDdxU2d5M0RRSlFmLU1IWm5hS0xRSmlQdmJCM19qMDc2SjVWeVY0Uk5Kai1jOTFnVU9jaEN5cklubUd4UC1FN0p2cFlEUnc3amgyX0dZdmc?oc=5",
+     "date": "2026-12-25",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
   }
  ]
 }
