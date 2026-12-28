@@ -1067,8 +1067,12 @@ html = html.replace("</style>", EXTRA_CSS + "\n</style>", 1)
 CF_ANALYTICS = """<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "839d71d8de384ff4ab3e6ca043bc029c"}'></script><!-- End Cloudflare Web Analytics -->"""
 NAVMENU = [("index.html","首页"),("events.html","斗争纪事"),("flash.html","快讯"),("commentary.html","时事评论"),("parties.html","国际共运"),("songs.html","革命文化"),("library.html","经典文献"),("about.html","关于")]
 def nav_html(active):
-    return '<nav class="mainnav" aria-label="主导航">' + "".join(
-        f'<a href="{u}?v={VERSION}" class="{"on" if u==active else ""}"{" aria-current=\"page\"" if u==active else ""}>{t}</a>' for u,t in NAVMENU) + '</nav>'
+    _out = []
+    for u, t in NAVMENU:
+        _cls = "on" if u == active else ""
+        _cur = ' aria-current="page"' if u == active else ""
+        _out.append(f'<a href="{u}?v={VERSION}" class="{_cls}"{_cur}>{t}</a>')
+    return '<nav class="mainnav" aria-label="主导航">' + "".join(_out) + '</nav>'
 
 def _asset_v(p):
     try:
