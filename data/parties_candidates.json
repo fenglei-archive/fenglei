@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-28 07:04 UTC",
+ "fetched_at": "2026-12-28 13:04 UTC",
  "source": "Google News RSS（共产党/工人党关键词）",
  "note": "自动采集的候选动态，未经核实；由编者审核后写入 data/parties.json 的 news。",
- "count": 17,
- "zh": 4,
+ "count": 22,
+ "zh": 6,
  "items": [
   {
    "title": "把手从古巴拿开！——当全世界共产党人站在同一条战线上 - 乌有之乡网刊",
@@ -43,6 +43,26 @@
    "lang": "zh",
    "query": "南非共产党",
    "id": "5329511803e2",
+   "status": "待核实"
+  },
+  {
+   "title": "从世界各国共产党到欧洲……美国空袭古巴遭批“别插手”“违反国际法”，批评声浪扩大- 阿视亚经济 - 아시아경제",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhNUtIS0xJV2VrWEYzRE9FTWtxVFVzblZ5bDZYYTZFdHpUWUtPZzBqMV8yQkZwUDBoWUUxUDRHa3RwS2VYV0VMSVpxaDhjV3ZuNURMY2l5dnRBVTg0WXBBOTgwOE8?oc=5",
+   "source": "아시아경제",
+   "published": "Mon, 28 Dec 2026 12:10:17 GMT",
+   "lang": "zh",
+   "query": "法国共产党",
+   "id": "7b302c5d1ed2",
+   "status": "待核实"
+  },
+  {
+   "title": "舆论调查显示：高市政权不支持率高于支持率 共产党支持率居在野党之首 - RFI",
+   "link": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxOS25zRENycWVRVUk2eHlPSk5WODVnMDdfMEUtUHBuaExPQnROSzl6M2NTaEkzWFhKLURDVk9zM3RhY29oMFl4LWVfaHdhMGVHbVNEUm9feFAwSGJWQUhBWXdVRlhKSkdSSHUyMHF0LW90WENLOG1oTVZJLXhLYUE4LVdMZlhIR2FkX1Z2ZUx4b0I1UlpfUHFRVExHNnh5N1V6eTBUX1RhTHVpWEs0cnNmWXlQTXZBLTN6dXRNblZYSnBlM2szY19yazE3b0ZBS3NxQ25nQlZCY0R0MTlnZDZQWklzLVM2MHI2aFFKOUxfak0yOEJYaHkwTjBVV2duRFg2TE93QnpUWC1GZUMxNEdZRHlnRXRLUmpRZHFJZndnZS1TVXhQTC1HdW9kcHFPWi10V3g0ZmxIeF9Nck1qY1p2MWVHNEJGTm9DbUN4MTNoM1Q3U0pMaHR6VEdfNmhzQXVjdnVBVU1aR0pVZHBfQjlYbVhVNEdNRDFwNUc5NXFYWldNWDBIdlBMa0w0NE5qRVZsRzR3ZDJQdi1HRHNLUEdoaloyWmJlMjdlRDg3QnlkYnhzSE4xcERqaTU3eXpsVnZlODdjc1o3UVdVTUI4ak1jTFRfM1RfUQ?oc=5",
+   "source": "RFI",
+   "published": "Mon, 28 Dec 2026 08:56:28 GMT",
+   "lang": "zh",
+   "query": "日本共产党",
+   "id": "e449333e2981",
    "status": "待核实"
   },
   {
@@ -96,6 +116,16 @@
    "status": "待核实"
   },
   {
+   "title": "UDF’s liquor policy caters to liquor lobby, including other State distilleries, by disallowing liquor manufacturing units in Keralam: CPI(M) - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQR1YxRkUybm15cEJ4OXI4UVlyUnNtU2ZVRFQxMnd0ZTY0ejNIZFF2N1JFVFZ1SmlUNmkyemsyMDVndVNibjYzckpaNDV6TEFkSk9tdVZENHNSWTdfSlJFT1FseVh2d0pmUGh5ZEJLcGt3eC1TZ2N3ZUVCVENtZ0NNVHlYRlZqSUJodjR6NkV0TWdNdVFpeXU2ZC10UlY3ckdCMHBfdlZScThVTTQ2ZXpFSjZIQmFNOUxubkNlRmFTYnc1OFoySkN6cllrWi1WOTJ5SjZZa2tBUUswTHlsVDVkS0hjX2R2dVQ2a0g4ei1LUTV5WjhVRkhHeTBnSnFWRzdrSC1tQ0RpNmMxTGxXUElBeXNNUU5MSWR3UWVPODgtTjNJajhMTjY40gGuAkFVX3lxTE1FelhRYmpOOXBQTGt3NFZDS1VpVUI3Njlnd3ZyR3JiVFZ1c0ZiYXhKMTA2bmo0aDhGckdJU3JXSDBzWGIxUkE0RjN2aUlnZVhyTFM3M3RHVWxkLWdSbDNxT1FCaXo0TGNidl9OalBrWHpXbDFKTTNvQTRBUHExcEVOM3E3RnhaTHhabExnNmpJVHlwT1ZIUDJyZDdqck4zX0ItdDR1a2lFS0pKWGItT2lNVGxHdU5JRE9IcEhCTnhTZW03ZFE0VVhkRE5GdEJBaERtVkJ5T3BvME1rZVZJLThUc2RmaTdtR2xyNVphLUF6WDRyZmxZSTYyMXBVcmtfeGJHNjJXN0F2a2hpQ3VjaXM0WnVhRG1XWl9jWjdLVUVNRFBkcHdkOGQwdmZmbVRB?oc=5",
+   "source": "The Hindu",
+   "published": "Tue, 22 Dec 2026 14:55:24 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "bf991160c20e",
+   "status": "待核实"
+  },
+  {
    "title": "‘Who Gave Santa a Visa?’ - Communist Party USA",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpbjY3VDNrQndRQVNmcXMxNGlaSnRrNWtUOFdPYUFVZXdoM2VHQk1YSjRKSFpJTUlCcnJfZEY1bE9QUGtFRjBtV2dIcTdxOFB6LUw5dm5rb3FWenFP?oc=5",
    "source": "Communist Party USA",
@@ -126,6 +156,16 @@
    "status": "待核实"
   },
   {
+   "title": "CPI(M) Condemns US Action Against Cuba, Calls f… - United News of India",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbkViR3pLTVBmNzJZaTBjMFExX1k0RmJFYWtVeEpwaXFCbzB4Ym5xaF9oOVNud1ZTZXFZWVlIaEoyZGtaeHZfOVJSUjM2eXVhYnJWWXZNWEhHUktsbC1vWGJ1bGNLQ20zbHZvTXhDRGc3d3Q2OU1FVS0xR1R6YlVnUU5QWVBsT2trOVJEdVpURGVsSDlTUEZ1di1xX0R4amk3d2RHckpFUU83cXc?oc=5",
+   "source": "United News of India",
+   "published": "Sun, 27 Dec 2026 20:13:00 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "ec6fc21c9bda",
+   "status": "待核实"
+  },
+  {
    "title": "CPI(M) slams Centre for denying Keralam MPs permission to visit Lakshadweep - The Hindu",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMU5hMl9QNkZKMlRTdDZCbzNoMGFUU3BKTlN1U2wyYmxOcFoxb0w1ajRKTktHMl9yNGs3ZUw2R2tJUlNpMEhFakYyV2RCdGFweHBNbGVrRVVfWmg1VXM2T01JZC1Vb3AycE9jZ2gtQVl5WC0tRlFpNUJqVjBFQm9odzlDZ2ZYWGpKaTZnTkx4N3JhcnA2cVlYcElPcXdaNmEwLWtpWThPdjRHSGNYMzFjSmtfQkl0bVRyNlk2WWdrU1pkYlhqcTVibjRmaGk5T0VyazlLT1JR0gHcAUFVX3lxTE9xemc0MnpxU3hubldLMWZFRENQem1BMHBaWFgzVWRjeGhhMWE3dFNLa0h2N0xleFAybWFGZlRmYXFVZkFlRlQ5UjZsSGszNnc3eGU0MS1pdWZ0blpUYnlMdDJQamZVSE1QMnl2WTRhbHQ2Y3NIVC1OejBnczBjdkVkQk1RWWhwQm9COFpQYjRMT1VyT1lPUDlndnBDbTQzblRXdEhId2tsYXRUWWFWMGNsT29YejdKMXp6Q2N2OFdYTktQMXBjcXVNYXV6cEZkVkxSU1ZncWNyRzBaWHE?oc=5",
    "source": "The Hindu",
@@ -153,6 +193,16 @@
    "lang": "en",
    "query": "Communist Party of India Marxist",
    "id": "5151cac6c717",
+   "status": "待核实"
+  },
+  {
+   "title": "CPI(M) urges Karnataka government to hold public consultation before developing two islands on Phalguni river for tourism purposes - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPRWRkV2NNVmQzWmxFZFNBZG9HRGV1NWxvOHl3QjlZR1U4enJKZlhaRVI1TGJjQXZ4WHR6ZGg2TmdyNlRpSmtJaDExbGU2aWZNLXVpQzcweGFraktBNFdmSkRpdzBvZVdUekI0Vk5vLTJ2MVZkZWhiV0NyeldQQ1FPSXpDbktwcy1Wdzlmd0FwaF96cG44WmVic3N2eDhNcUxRYzJOUHQ4aHJlYnUxa1NfNEREZy1Pd1RPSWtkbUNPLVcxby11dWcwRHRkeGNZamRLU2haM2VkR2o1SnNLUHZQbElmWEU5Zmc2U2NCVmJYSWppX1pVU2tYVlpsVldnUW9vNVg1YlFZUG11bkJ4QXU1VHBGTzlSYjJNN3VzVm9aamXSAacCQVVfeXFMUGZfYnNVZFljVXRxMjh2VU80X2dieWFhZGdKSDZwZ2hPVVNRbFdRUkRzNTVTS0NuM0JsYWNVWHZxc2JaQXFOM0pxR0FxUktPX0d3Z3Q2aXlVVkdUeV9MTDNuRC0yMVF1azNXNm1RZ254R2U1WDlubzg0SEpMbmhuM1J5TktmRDN5YjM4Nk5XcVVxRm5WX2l3b0xCdzgwSjcwdEJBTWJKRDNPOGs0czJ0WnFZZ1UwTlFfSG4xZjV3MXhWRE5wZU81RGFYNGNuMGpiQXBBMGxQZGt1S0pjWTF0bzcxWTdhQjFtdU56NUpTbjh4MUpDZjZoNnZ3cFE0dXhJblBkNE9UNktWYm9jY0dXNW5qcTRwX1MzdmtvQWVEMUR3bzluQUFnTQ?oc=5",
+   "source": "The Hindu",
+   "published": "Mon, 28 Dec 2026 12:39:12 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "c27a1b2a22e1",
    "status": "待核实"
   },
   {
