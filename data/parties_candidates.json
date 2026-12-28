@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-28 19:04 UTC",
+ "fetched_at": "2026-12-28 23:30 UTC",
  "source": "Google News RSS（共产党/工人党关键词）",
  "note": "自动采集的候选动态，未经核实；由编者审核后写入 data/parties.json 的 news。",
- "count": 20,
- "zh": 7,
+ "count": 25,
+ "zh": 9,
  "items": [
   {
    "title": "把手从古巴拿开！——当全世界共产党人站在同一条战线上 - 乌有之乡网刊",
@@ -76,6 +76,26 @@
    "status": "待核实"
   },
   {
+   "title": "美军空袭古巴后 五个共产党执政国家现况一览 - 茉莉花新闻网",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBCVjFLbEd2T1RBeEVfT1Q1NE9lTnJtRjRxM3lScDdNTkM5MkFsYnVYNFFMUHlWZ1BVTEVCNFlVSkxoNFB4ZHc?oc=5",
+   "source": "茉莉花新闻网",
+   "published": "Mon, 28 Dec 2026 07:54:42 GMT",
+   "lang": "zh",
+   "query": "古巴共产党",
+   "id": "e00eb8e3bcda",
+   "status": "待核实"
+  },
+  {
+   "title": "战争部长皮特·赫格塞思刚刚对古巴共产党政权抛出了这番话“我不会向观众透露[军事计划]……”古巴政权修改了其紧急防御计划 - 网易新闻客户端",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81cy14aVZmYVRvQjFoeWR4RU81UlE0YkZQeTdRVUtDY1pmYjJsb2IxQnFLTzhpdVA4V1BJc3U2TjJTUUFGdHdDdHhrdzB5U3M0WkpZ?oc=5",
+   "source": "网易新闻客户端",
+   "published": "Mon, 28 Dec 2026 03:53:15 GMT",
+   "lang": "zh",
+   "query": "古巴共产党",
+   "id": "6c44f036e248",
+   "status": "待核实"
+  },
+  {
    "title": "CPI(M), PDP flag 33.5% dip in enrolment of Muslim students in J&K’s higher educational institutions - The Hindu",
    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbXg3NnlZZkc4aVc2YktHam5qMzF0cUpwVXJXbjNxV1NCOE5SU29ibXJCUVMyY3JtWjY5Sk5oTkwyM0g0WVZhMDRsQzhMa2JuR21lYjc1OTVLYjM3dGQwRXQyU1VFVDByeWZsUjZ4TmNvbTlTNmdmNmh3b1hrQWpadGl3dVAtUlhEMm5RT3VZUHc2ZkVueFVCbkkxYWFlQlZua2hKY09Hd3JtRFFnbTdGNkVMMmJHeVpya0l2UEtmYWpndl84di1SU0VBWTBUYmtzMG1QVmFwYU44c2Y3SV9fTXVNVVNGNFBhM05JSmpEblAyYUlFSnNyRndiT1BEd9IBhAJBVV95cUxPWF9YRk11OE5NbkhmNHFXaGFmN1Y2enRHRUtCVDVyVkctLXZkQ3FPb3k1dURlaDhFVUtZMk14MHhvOURYdDhXMjlLUHI1ZG9ia051NkhQdEdiWjdzN1p2d3BzOHI1R1ExaV9ZekJpeVR6ODV3MlhlY2MxZUNITGhIaEZyRFZZeklSejl6azNGVW1DbTVUWkc2TXpwUVZDRzZBbHZMT3ZVV2NoRFZoRkRYdGhkelNlbm1wcUloa1NBNm1zRGRiS09uRFlLNUZfbnlsd3FNYnJPbW90QmREMDRTaUo1MXNrckdxdFZBR1FRZ1hJR2IySHdGN2xpTlZaNjBTMXI4Rg?oc=5",
    "source": "The Hindu",
@@ -83,6 +103,16 @@
    "lang": "en",
    "query": "Communist Party of India Marxist",
    "id": "116623420e99",
+   "status": "待核实"
+  },
+  {
+   "title": "Jammu and Kashmir: CPI(M) leader flags significant drop in Muslim student enrollment in higher education - The Chenab Times",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdUc1eUNpY0dMcVRiQ2hQblgzRUVLRTZyXzlMZ2NjWnNjM09WYmFJMXBfV2t5R2pmcHZkcHhleTcxaUdTcDUxSy1mQTVjTGR3VllRWDJQdUFxVnJMRnZRNWVhX2p4cURtS2ZFXzdRNnVlbF9XVWtYUU5LZ19RZXFWXzQ1Sy1HQ0pZZzVMOWJTQ2RnbkR5MHM0eW9nOVhsUndQaEM4VEp6Q1JPWGZ4bXFoRWVkRTVTV2VGaUd1R21FOThUUjJaVFlnZkFXeWZPVVMwN0NTNHBPdw?oc=5",
+   "source": "The Chenab Times",
+   "published": "Wed, 23 Dec 2026 10:44:24 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "ce33de29ff1a",
    "status": "待核实"
   },
   {
@@ -96,6 +126,16 @@
    "status": "待核实"
   },
   {
+   "title": "CPI(M) Objects to Election Schedule Announcement, Seeks Rescheduling of Civic and Panchayat Polls - ANDAMAN SHEEKHA",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9HeXpNb0dXOUVPa1E2aURoYjNSQWlrLTEtWWtEa2ZtemNVM0FGaUI3WmVfcGh5bDNaVy16MGd3VHhKaUZYXzNVSVRR?oc=5",
+   "source": "ANDAMAN SHEEKHA",
+   "published": "Tue, 22 Dec 2026 18:17:34 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "a237f1c61328",
+   "status": "待核实"
+  },
+  {
    "title": "Joint statement: Hands off Cuba! The peoples will win! - Communist Party USA",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNajFDUkwwRVVXTks3dUQ1RGpnakxCRlU4Z1pWRGJlLVliOWdlakotNkphRGpvTHNfU19TWnpjTlpqbHh6amlzbWR2SGNoRkZrSlROWnNWU2U1QXFWN0xWZlNpUEcybXlITHV2ZXpsdDEzSWt5bG45NHB4NUI2MHlZdGxyVWp0d1pvTFE?oc=5",
    "source": "Communist Party USA",
@@ -103,6 +143,16 @@
    "lang": "en",
    "query": "Communist and Workers' Parties",
    "id": "583fece5b163",
+   "status": "待核实"
+  },
+  {
+   "title": "UDF’s liquor policy caters to liquor lobby, including other State distilleries, by disallowing liquor manufacturing units in Keralam: CPI(M) - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQR1YxRkUybm15cEJ4OXI4UVlyUnNtU2ZVRFQxMnd0ZTY0ejNIZFF2N1JFVFZ1SmlUNmkyemsyMDVndVNibjYzckpaNDV6TEFkSk9tdVZENHNSWTdfSlJFT1FseVh2d0pmUGh5ZEJLcGt3eC1TZ2N3ZUVCVENtZ0NNVHlYRlZqSUJodjR6NkV0TWdNdVFpeXU2ZC10UlY3ckdCMHBfdlZScThVTTQ2ZXpFSjZIQmFNOUxubkNlRmFTYnc1OFoySkN6cllrWi1WOTJ5SjZZa2tBUUswTHlsVDVkS0hjX2R2dVQ2a0g4ei1LUTV5WjhVRkhHeTBnSnFWRzdrSC1tQ0RpNmMxTGxXUElBeXNNUU5MSWR3UWVPODgtTjNJajhMTjY40gGuAkFVX3lxTE1FelhRYmpOOXBQTGt3NFZDS1VpVUI3Njlnd3ZyR3JiVFZ1c0ZiYXhKMTA2bmo0aDhGckdJU3JXSDBzWGIxUkE0RjN2aUlnZVhyTFM3M3RHVWxkLWdSbDNxT1FCaXo0TGNidl9OalBrWHpXbDFKTTNvQTRBUHExcEVOM3E3RnhaTHhabExnNmpJVHlwT1ZIUDJyZDdqck4zX0ItdDR1a2lFS0pKWGItT2lNVGxHdU5JRE9IcEhCTnhTZW03ZFE0VVhkRE5GdEJBaERtVkJ5T3BvME1rZVZJLThUc2RmaTdtR2xyNVphLUF6WDRyZmxZSTYyMXBVcmtfeGJHNjJXN0F2a2hpQ3VjaXM0WnVhRG1XWl9jWjdLVUVNRFBkcHdkOGQwdmZmbVRB?oc=5",
+   "source": "The Hindu",
+   "published": "Tue, 22 Dec 2026 14:55:24 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "bf991160c20e",
    "status": "待核实"
   },
   {
