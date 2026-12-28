@@ -1146,19 +1146,20 @@ _release_banner = ('<div style="margin:8px 0 12px;padding:12px 10px;text-align:c
                    '</div>')
 
 _cuba_banner = ('<div class="chart" style="margin:12px 0 0;border:1px solid var(--red);background:var(--banner-bg);text-align:center">'
-  '<div style="font-size:15px;font-weight:800;color:var(--banner-ink)">声援古巴人民！反对美帝国主义的军事威胁与封锁</div>'
-  '<div style="font-size:12px;color:var(--banner-sub);margin:4px 0 8px">美军向加勒比集结、媒体披露打击预案；反对封锁，反对战争。</div>'
+  '<div style="font-size:15px;font-weight:800;color:var(--banner-ink)">声援古巴人民！谴责美帝国主义对古巴的军事打击</div>'
+  '<div style="font-size:12px;color:var(--banner-sub);margin:4px 0 8px">12 月 28 日美军空袭哈瓦那；谴责侵略，声援古巴人民。</div>'
   '<a href="solidarity-cuba.html" style="display:inline-block;background:var(--red);color:var(--on-accent);padding:6px 18px;border-radius:999px;font-size:12.5px;font-weight:700;text-decoration:none">阅读声明 →</a>'
   '</div>\n')
 
-_cuba_body = '''<h2>声援古巴人民！反对美帝国主义的军事威胁与封锁</h2>
+_cuba_body = '''<h2>声援古巴人民！谴责美帝国主义对古巴的军事打击</h2>
 <div class="chart" style="font-size:13.5px;line-height:2">
-<p>2026 年 12 月，美国对古巴的军事威胁急剧升级。公开报道显示，美军向佛罗里达和加勒比地区集结大批加油机、搜救机和军舰，在古巴附近的关塔那摩湾增派兵力并进行所谓“训练演习”；美国媒体披露，华盛顿正酝酿对古巴的军事打击和秘密行动预案。古巴保卫革命委员会、古巴工人中央工会和古巴共产主义青年联盟等组织已发表声明，反对美国对古巴的军事威胁。</p>
-<p>美国对古巴的经济、金融封锁和贸易禁运已持续数十年。在今年早些时候对委内瑞拉、伊朗动武后，美国总统特朗普多次扬言“下一个是古巴”。这是赤裸裸的帝国主义干涉和侵略威胁。</p>
-<p>古巴人民有权自主决定自己的命运。古巴的独立、主权和社会主义道路不容美国帝国主义践踏。我们坚决反对对古巴的军事威胁、制裁封锁和政权更迭图谋，声援古巴人民保卫祖国、保卫革命成果的斗争。</p>
+<p>2026 年 12 月 28 日凌晨，美国军队对古巴首都哈瓦那发动军事打击。美国总统特朗普称已对古巴无人机和导弹项目发动“精确打击”，摧毁哈瓦那港的军事设施和海军造船厂；美国国防部长赫格塞思称，打击由美军南方司令部主导、F-35 战斗机执行。新华社记者凌晨在哈瓦那听到爆炸声；美国媒体称此次打击击中了哈瓦那的四个仓库。</p>
+<p>在此之前，美军已向佛罗里达和加勒比地区大规模集结军机、军舰，美国媒体披露华盛顿正酝酿对古巴的军事打击和秘密行动预案。古巴国家主席迪亚斯-卡内尔 27 日表示，古巴不希望也不惧怕战争，将不惜一切代价捍卫自身主权。</p>
+<p>美国对古巴的经济、金融封锁和贸易禁运已持续数十年。在今年早些时候对委内瑞拉、伊朗动武后，美国总统特朗普多次扬言“下一个是古巴”。这是赤裸裸的帝国主义侵略和干涉。</p>
+<p>古巴人民有权自主决定自己的命运。古巴的独立、主权和社会主义道路不容美国帝国主义践踏。我们坚决反对对古巴的军事打击、制裁封锁和政权更迭图谋，声援古巴人民保卫祖国、保卫革命成果的斗争！</p>
 <p>我们呼吁：关注古巴局势，反对侵略战争，反对封锁古巴；支持古巴人民的正义事业！</p>
 <p style="font-size:12px;color:var(--ink3)">风雷编辑部 · 2026 年 12 月 28 日</p>
-<p style="font-size:11.5px;color:var(--ink3);line-height:1.8">说明：截至本声明发布，公开报道显示美军尚未对古巴发动实际军事打击，本声明针对的是美国正在升级的军事威胁、战略部署与长期封锁。相关报道：<a href="http://news.cri.cn/20261228/5e0b2fc8-48be-42c5-980c-714215477285.html" target="_blank" rel="noopener">央视新闻（2026-12-28）</a>；<a href="https://app.xinhuanet.com/news/article.html?articleId=20261228da96664e7db1423985d6443d737f0a7b" target="_blank" rel="noopener">新华社（2026-12-28）</a>；<a href="https://www.cnn.com/2026/12/23/americas/cuba-us-tensions-mood-in-havana-latam-hnk-intl" target="_blank" rel="noopener">CNN（2026-12-23）</a>；<a href="https://tass.com/world/2239695" target="_blank" rel="noopener">TASS（2026-12-23，特朗普称目前无立即军事行动）</a>。</p>
+<p style="font-size:11.5px;color:var(--ink3);line-height:1.8">相关报道：<a href="https://www.163.com/dy/article/LF8EOLFQ05346RC6.html" target="_blank" rel="noopener">新华社《美国对古巴发动军事打击》（2026-12-28）</a>；<a href="https://content-static.cctvnews.cctv.com/snow-book/index.html?item_id=10682496406313800814" target="_blank" rel="noopener">央视新闻《特朗普称美军已对古巴发动精确打击》（2026-12-28）</a>；<a href="http://intl.ce.cn/qqss/202612/t20261228_3344881.shtml" target="_blank" rel="noopener">新华社《美防长称F-35战机对古巴实施打击》（2026-12-28）</a>；<a href="https://www.163.com/dy/article/LF8DVR0I0514R9OJ.html" target="_blank" rel="noopener">新华网《美媒称美军打击古巴“规模有限” 无进一步行动计划》（2026-12-28）</a>；<a href="https://www.news.cn/world/20261228/c21fa8df0f354bbe9492f529f2f0682f/c.html" target="_blank" rel="noopener">新华社《古巴国家主席：不希望但也不惧怕发生战争》（2026-12-27）</a>。</p>
 </div>'''
 
 _index_body = f'''{_release_banner}{_cuba_banner}
