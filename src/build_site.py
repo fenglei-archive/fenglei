@@ -1056,8 +1056,6 @@ input::placeholder{color:var(--ink3)}
 """
 EXTRA_CSS += THEME_CSS
 PERF_CSS = """
-.card{content-visibility:auto;contain-intrinsic-size:auto 260px}
-details.fold-section{content-visibility:auto;contain-intrinsic-size:auto 180px}
 .song-item{content-visibility:auto;contain-intrinsic-size:auto 220px}
 """
 EXTRA_CSS += PERF_CSS

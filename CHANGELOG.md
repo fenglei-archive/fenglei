@@ -2,6 +2,11 @@
 
 风雷——全球工人学生斗争纪事与革命文献库。最新正式发行版：**v5.0**；其余版本标记为测试版（pre-release），见 GitHub Releases。
 
+## v5.16（测试版）
+日期：2026-12-28
+
+修复斗争纪事页折叠抽屉打开后内容不显示的问题：移除 details.fold-section 与 .card 上的 content-visibility:auto / contain-intrinsic-size（移动端浏览器首次或长时间未访问后，展开抽屉时可能仍保持跳过渲染，需点“收起全部”才恢复）。
+
 ## v5.15（测试版）
 日期：2026-12-28
 
