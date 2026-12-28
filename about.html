@@ -173,8 +173,6 @@ dialog#shareDlg{background:var(--card);color:var(--ink)}
 input::placeholder{color:var(--ink3)}
 .search,.sel,.foldbar input{color:var(--ink)}
 
-.card{content-visibility:auto;contain-intrinsic-size:auto 260px}
-details.fold-section{content-visibility:auto;contain-intrinsic-size:auto 180px}
 .song-item{content-visibility:auto;contain-intrinsic-size:auto 220px}
 
 </style>
@@ -188,7 +186,7 @@ details.fold-section{content-visibility:auto;contain-intrinsic-size:auto 180px}
   <div class="sub" style="margin-top:2px;font-size:12.5px">全球工人学生斗争纪事与革命文献库</div>
   <div class="sub">关于本站 · 立场 · 口径 · 修订日志</div>
 </header>
-<nav class="mainnav" aria-label="主导航"><a href="index.html?v=v5.15" class="">首页</a><a href="events.html?v=v5.15" class="">斗争纪事</a><a href="flash.html?v=v5.15" class="">快讯</a><a href="commentary.html?v=v5.15" class="">时事评论</a><a href="parties.html?v=v5.15" class="">国际共运</a><a href="songs.html?v=v5.15" class="">革命文化</a><a href="library.html?v=v5.15" class="">经典文献</a><a href="about.html?v=v5.15" class="on" aria-current="page">关于</a></nav>
+<nav class="mainnav" aria-label="主导航"><a href="index.html?v=v5.16" class="">首页</a><a href="events.html?v=v5.16" class="">斗争纪事</a><a href="flash.html?v=v5.16" class="">快讯</a><a href="commentary.html?v=v5.16" class="">时事评论</a><a href="parties.html?v=v5.16" class="">国际共运</a><a href="songs.html?v=v5.16" class="">革命文化</a><a href="library.html?v=v5.16" class="">经典文献</a><a href="about.html?v=v5.16" class="on" aria-current="page">关于</a></nav>
 <div class="foldbar" id="foldbar">
   <input id="pageSearch" type="search" placeholder="本页检索关键词…">
   <button class="btn" id="unfoldAll" type="button">展开全部</button>
@@ -221,11 +219,12 @@ details.fold-section{content-visibility:auto;contain-intrinsic-size:auto 180px}
 </div>
 <h2>引用</h2>
 <div class="chart" style="font-size:12.5px;line-height:1.9;color:var(--ink2)">
-<code>《风雷》，v5.15，数据截至 2026-12-28，https://fenglei-archive.github.io/fenglei/</code><br>
+<code>《风雷》，v5.16，数据截至 2026-12-28，https://fenglei-archive.github.io/fenglei/</code><br>
 引用具体条目时，请同时引用事件卡片底部所列原始报道。
 </div>
 <h2>修订日志</h2>
 <div class="chart" style="font-size:12.5px;line-height:1.9;color:var(--ink2)">
+<b>v5.16</b>（2026-12-28）：修复斗争纪事页折叠抽屉打开后内容不显示的问题：移除 details.fold-section 与 .card 上的 content-visibility:auto / contain-intrinsic-size（移动端浏览器首次或长时间未访问后，展开抽屉时可能仍保持跳过渲染，需点“收起全部”才恢复）。<br>
 <b>v5.15</b>（2026-12-28）：事件页工具栏精简：删除 EN/中文、下载信息图、导出 CSV、导出 JSON、反馈/纠错这 5 个按钮，只保留「二维码分享本页」按钮（弹窗内含二维码、复制链接和引用）；相关脚本做了空值保护。<br>
 <b>v5.14</b>（2026-12-28）：革命歌曲与革命诗歌列表改版：改为长方形列表小卡片（中等宽度、横幅式），点击进入各自详情页（song-sN.html / poem-pN.html），歌词全文、音频、背景与来源移入详情页；修复重复的歌曲 id（《嘿，翔隼》波兰语版改为 s63）；列表搜索仍可用；sitemap 加入 62 首歌曲与 5 首诗详情页。<br>
 <b>v5.13</b>（2026-12-28）：革命文化栏目重构：总览页改为板块卡片入口——革命歌曲（新子页 culture-songs.html）、革命诗歌（poems.html），以及革命戏剧、革命小说、版画、电影、口号等筹备中板块；歌曲与诗歌子页取消折叠抽屉、改为直接展示；子页加返回链接；首页卡片与 sitemap 同步。<br>
@@ -302,7 +301,7 @@ details.fold-section{content-visibility:auto;contain-intrinsic-size:auto 180px}
 </div>
 <div class="tlnote">页首五人画像：OwcaGierka，CC0，Wikimedia Commons。毛体“风雷”使用草檀斋毛泽东字体渲染。</div>
 
-<footer>风雷 FENGLEI · WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · v5.15 · 数据截至 2026-12-28 · <a href="feed.xml">RSS</a> · <a href="support.html">支持本站</a> · https://fenglei-archive.github.io/fenglei/</footer>
+<footer>风雷 FENGLEI · WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · v5.16 · 数据截至 2026-12-28 · <a href="feed.xml">RSS</a> · <a href="support.html">支持本站</a> · https://fenglei-archive.github.io/fenglei/</footer>
 </div>
 <button id="topBtn" title="回到顶部">↑</button>
 <button id="themeBtn" title="切换深色/浅色模式" aria-label="切换深色/浅色模式">🌙</button>
