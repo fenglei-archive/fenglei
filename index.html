@@ -151,6 +151,11 @@ footer{font-size:11px;color:var(--ink4);margin-top:24px;line-height:1.7}
 .entry span{display:block;font-size:11px;line-height:1.5;color:var(--muted);margin-top:3px}
 .plainlist{font-size:13px;line-height:1.9;color:var(--ink2);padding-left:18px}
 .plainlist a{color:var(--blue)}
+.culture-list{display:flex;flex-direction:column;gap:8px;max-width:680px;margin:10px auto 0}
+.culture-row{display:block;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:12px;padding:10px 14px;text-decoration:none;color:inherit}
+.culture-row:hover{background:var(--chip-hover)}
+.culture-row b{font-size:15px;color:var(--ink);font-weight:700}
+.culture-row .meta{display:block;font-size:11.5px;color:var(--ink3);margin-top:3px;line-height:1.5}
 
 .foldbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}
 .foldbar input{flex:1;min-width:120px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;font-size:13px;background:var(--card);outline:none}
@@ -181,9 +186,9 @@ details.fold-section{content-visibility:auto;contain-intrinsic-size:auto 180px}
   <div class="banner"><img src="assets/mentors.png?v=4eb6e103" alt="马克思 恩格斯 列宁 斯大林 毛泽东" decoding="async" fetchpriority="high"></div><div class="wordmark"><img src="assets/fenglei-mao.png?v=2" alt="风雷（毛体）" decoding="async"></div>
   <h1>风雷</h1>
   <div class="sub" style="margin-top:2px;font-size:12.5px">全球工人学生斗争纪事与革命文献库</div>
-  <div class="sub">记录 2020、2021、2022、2023、2024、2025、2026 年全球工人、学生与民众的斗争 · 293 条事件 · 80 个国家/地区 · v5.13</div>
+  <div class="sub">记录 2020、2021、2022、2023、2024、2025、2026 年全球工人、学生与民众的斗争 · 293 条事件 · 80 个国家/地区 · v5.14</div>
 </header>
-<nav class="mainnav" aria-label="主导航"><a href="index.html?v=v5.13" class="on" aria-current="page">首页</a><a href="events.html?v=v5.13" class="">斗争纪事</a><a href="flash.html?v=v5.13" class="">快讯</a><a href="commentary.html?v=v5.13" class="">时事评论</a><a href="parties.html?v=v5.13" class="">国际共运</a><a href="songs.html?v=v5.13" class="">革命文化</a><a href="library.html?v=v5.13" class="">经典文献</a><a href="about.html?v=v5.13" class="">关于</a></nav>
+<nav class="mainnav" aria-label="主导航"><a href="index.html?v=v5.14" class="on" aria-current="page">首页</a><a href="events.html?v=v5.14" class="">斗争纪事</a><a href="flash.html?v=v5.14" class="">快讯</a><a href="commentary.html?v=v5.14" class="">时事评论</a><a href="parties.html?v=v5.14" class="">国际共运</a><a href="songs.html?v=v5.14" class="">革命文化</a><a href="library.html?v=v5.14" class="">经典文献</a><a href="about.html?v=v5.14" class="">关于</a></nav>
 <div class="foldbar" id="foldbar">
   <input id="pageSearch" type="search" placeholder="本页检索关键词…">
   <button class="btn" id="unfoldAll" type="button">展开全部</button>
@@ -215,7 +220,7 @@ details.fold-section{content-visibility:auto;contain-intrinsic-size:auto 180px}
 <h2>最新记录</h2>
 <div class="chart"><ol class="plainlist"><li><a href="events.html#e279">韩国青少年反对弹劾大法院院长集会</a> <span style="color:var(--ink3)">· 2026-12-27 · 韩国</span></li><li><a href="events.html#e281">葡萄牙瑞安航空地勤工人罢工</a> <span style="color:var(--ink3)">· 2026-12-27 · 葡萄牙</span></li><li><a href="events.html#e282">加州护士协会谴责凯撒医疗部分护士停工</a> <span style="color:var(--ink3)">· 2026-12-27 · 美国</span></li><li><a href="events.html#e283">温尼伯赌场工人罢工</a> <span style="color:var(--ink3)">· 2026-12-27 · 加拿大</span></li><li><a href="events.html#e284">加纳科勒布教学医院实验室工人罢工</a> <span style="color:var(--ink3)">· 2026-12-27 · 加纳</span></li><li><a href="events.html#e285">智利 13 频道工人濒临罢工</a> <span style="color:var(--ink3)">· 2026-12-27 · 智利</span></li></ol></div>
 
-<footer>风雷 FENGLEI · WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · v5.13 · 数据截至 2026-12-28 · <a href="feed.xml">RSS</a> · <a href="support.html">支持本站</a> · https://fenglei-archive.github.io/fenglei/</footer>
+<footer>风雷 FENGLEI · WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · v5.14 · 数据截至 2026-12-28 · <a href="feed.xml">RSS</a> · <a href="support.html">支持本站</a> · https://fenglei-archive.github.io/fenglei/</footer>
 </div>
 <button id="topBtn" title="回到顶部">↑</button>
 <button id="themeBtn" title="切换深色/浅色模式" aria-label="切换深色/浅色模式">🌙</button>

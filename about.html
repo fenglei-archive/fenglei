@@ -151,6 +151,11 @@ footer{font-size:11px;color:var(--ink4);margin-top:24px;line-height:1.7}
 .entry span{display:block;font-size:11px;line-height:1.5;color:var(--muted);margin-top:3px}
 .plainlist{font-size:13px;line-height:1.9;color:var(--ink2);padding-left:18px}
 .plainlist a{color:var(--blue)}
+.culture-list{display:flex;flex-direction:column;gap:8px;max-width:680px;margin:10px auto 0}
+.culture-row{display:block;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:12px;padding:10px 14px;text-decoration:none;color:inherit}
+.culture-row:hover{background:var(--chip-hover)}
+.culture-row b{font-size:15px;color:var(--ink);font-weight:700}
+.culture-row .meta{display:block;font-size:11.5px;color:var(--ink3);margin-top:3px;line-height:1.5}
 
 .foldbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}
 .foldbar input{flex:1;min-width:120px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;font-size:13px;background:var(--card);outline:none}
@@ -183,7 +188,7 @@ details.fold-section{content-visibility:auto;contain-intrinsic-size:auto 180px}
   <div class="sub" style="margin-top:2px;font-size:12.5px">全球工人学生斗争纪事与革命文献库</div>
   <div class="sub">关于本站 · 立场 · 口径 · 修订日志</div>
 </header>
-<nav class="mainnav" aria-label="主导航"><a href="index.html?v=v5.13" class="">首页</a><a href="events.html?v=v5.13" class="">斗争纪事</a><a href="flash.html?v=v5.13" class="">快讯</a><a href="commentary.html?v=v5.13" class="">时事评论</a><a href="parties.html?v=v5.13" class="">国际共运</a><a href="songs.html?v=v5.13" class="">革命文化</a><a href="library.html?v=v5.13" class="">经典文献</a><a href="about.html?v=v5.13" class="on" aria-current="page">关于</a></nav>
+<nav class="mainnav" aria-label="主导航"><a href="index.html?v=v5.14" class="">首页</a><a href="events.html?v=v5.14" class="">斗争纪事</a><a href="flash.html?v=v5.14" class="">快讯</a><a href="commentary.html?v=v5.14" class="">时事评论</a><a href="parties.html?v=v5.14" class="">国际共运</a><a href="songs.html?v=v5.14" class="">革命文化</a><a href="library.html?v=v5.14" class="">经典文献</a><a href="about.html?v=v5.14" class="on" aria-current="page">关于</a></nav>
 <div class="foldbar" id="foldbar">
   <input id="pageSearch" type="search" placeholder="本页检索关键词…">
   <button class="btn" id="unfoldAll" type="button">展开全部</button>
@@ -216,11 +221,12 @@ details.fold-section{content-visibility:auto;contain-intrinsic-size:auto 180px}
 </div>
 <h2>引用</h2>
 <div class="chart" style="font-size:12.5px;line-height:1.9;color:var(--ink2)">
-<code>《风雷》，v5.13，数据截至 2026-12-28，https://fenglei-archive.github.io/fenglei/</code><br>
+<code>《风雷》，v5.14，数据截至 2026-12-28，https://fenglei-archive.github.io/fenglei/</code><br>
 引用具体条目时，请同时引用事件卡片底部所列原始报道。
 </div>
 <h2>修订日志</h2>
 <div class="chart" style="font-size:12.5px;line-height:1.9;color:var(--ink2)">
+<b>v5.14</b>（2026-12-28）：革命歌曲与革命诗歌列表改版：改为长方形列表小卡片（中等宽度、横幅式），点击进入各自详情页（song-sN.html / poem-pN.html），歌词全文、音频、背景与来源移入详情页；修复重复的歌曲 id（《嘿，翔隼》波兰语版改为 s63）；列表搜索仍可用；sitemap 加入 62 首歌曲与 5 首诗详情页。<br>
 <b>v5.13</b>（2026-12-28）：革命文化栏目重构：总览页改为板块卡片入口——革命歌曲（新子页 culture-songs.html）、革命诗歌（poems.html），以及革命戏剧、革命小说、版画、电影、口号等筹备中板块；歌曲与诗歌子页取消折叠抽屉、改为直接展示；子页加返回链接；首页卡片与 sitemap 同步。<br>
 <b>v5.12</b>（2026-12-28）：古巴声援声明改用作者林长宜的来稿全文并署名；时事评论栏目卡片与页面副标题作者信息同步。<br>
 <b>v5.11</b>（2026-12-28）：古巴声援声明改写为更符合马列毛主义的表述：加入列宁、毛泽东关于帝国主义与纸老虎的论述及“全世界人民团结起来，打败美国侵略者及其一切走狗”的口号，强化反帝、反封锁、反战争讹诈的立场。<br>
@@ -295,7 +301,7 @@ details.fold-section{content-visibility:auto;contain-intrinsic-size:auto 180px}
 </div>
 <div class="tlnote">页首五人画像：OwcaGierka，CC0，Wikimedia Commons。毛体“风雷”使用草檀斋毛泽东字体渲染。</div>
 
-<footer>风雷 FENGLEI · WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · v5.13 · 数据截至 2026-12-28 · <a href="feed.xml">RSS</a> · <a href="support.html">支持本站</a> · https://fenglei-archive.github.io/fenglei/</footer>
+<footer>风雷 FENGLEI · WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · v5.14 · 数据截至 2026-12-28 · <a href="feed.xml">RSS</a> · <a href="support.html">支持本站</a> · https://fenglei-archive.github.io/fenglei/</footer>
 </div>
 <button id="topBtn" title="回到顶部">↑</button>
 <button id="themeBtn" title="切换深色/浅色模式" aria-label="切换深色/浅色模式">🌙</button>
