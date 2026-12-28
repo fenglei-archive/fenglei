@@ -63,6 +63,7 @@ python3 src/build_site.py
 
 ## 发布约定
 
+- 只有出现**明确改动**（新增栏目/页面/功能、收录口径或标准调整、重要修复、批量数据修正、重大改版等）才升版本号并发 Release；日常审核新增事件/动态只做数据更新（build + push），不升版本、不创建 Release、不更新 CHANGELOG
 - 每次版本号更新（包括小版本）都要在 GitHub Releases 创建对应版本：
   - 正式发行版：`prerelease=false`
   - 小版本 / 测试版：`prerelease=true`
