@@ -136,12 +136,15 @@ footer{font-size:11px;color:var(--ink4);margin-top:24px;line-height:1.7}
 .banner img{height:76px;max-width:100%;width:auto}
 .wordmark{text-align:center;margin:2px 0 8px}
 .wordmark img{height:56px;width:auto;max-width:56%}
-.mainnav{display:flex;flex-wrap:nowrap;gap:4px;margin:8px 0 6px;border-bottom:1px solid var(--line);padding:2px 0 8px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
-.mainnav::-webkit-scrollbar{display:none}
-.mainnav a{flex:0 0 auto;white-space:nowrap;font-size:13.5px;color:var(--muted);text-decoration:none;padding:7px 12px;border-radius:999px;line-height:1.2}
+.mainnav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:8px 0 6px;border-bottom:1px solid var(--line);padding:2px 0 10px}
+.mainnav a{flex:0 0 auto;white-space:nowrap;font-size:13.5px;color:var(--muted);text-decoration:none;padding:7px 13px;border-radius:999px;line-height:1.2;border:1px solid transparent}
 .mainnav a.on{background:var(--ink);color:var(--on-accent);font-weight:700}
 .mainnav a:hover{background:var(--chip-hover)}
-.mainnav a.on{background:var(--ink);color:var(--on-accent)}
+@media (max-width:640px){
+  .mainnav{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:2px 0 10px}
+  .mainnav a{text-align:center;padding:8px 2px;font-size:13px;border:1px solid var(--line);background:var(--card)}
+  .mainnav a.on{border-color:var(--ink)}
+}
 .entry-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .entry{display:block;background:var(--card);border-radius:14px;padding:10px 11px;text-decoration:none;color:inherit;border-left:4px solid var(--red)}
 .entry b{font-size:14px;color:var(--ink)}
@@ -180,7 +183,7 @@ details.fold-section{content-visibility:auto;contain-intrinsic-size:auto 180px}
   <div class="sub" style="margin-top:2px;font-size:12.5px">全球工人学生斗争纪事与革命文献库</div>
   <div class="sub">2026-12-24 · 巴西 · 事件详情</div>
 </header>
-<nav class="mainnav"><a href="index.html?v=v5.9" class="">首页</a><a href="events.html?v=v5.9" class="on">斗争纪事</a><a href="flash.html?v=v5.9" class="">快讯</a><a href="commentary.html?v=v5.9" class="">时事评论</a><a href="parties.html?v=v5.9" class="">国际共运</a><a href="songs.html?v=v5.9" class="">革命文化</a><a href="library.html?v=v5.9" class="">经典文献</a><a href="about.html?v=v5.9" class="">关于</a></nav>
+<nav class="mainnav" aria-label="主导航"><a href="index.html?v=v5.10" class="">首页</a><a href="events.html?v=v5.10" class="on" aria-current="page">斗争纪事</a><a href="flash.html?v=v5.10" class="">快讯</a><a href="commentary.html?v=v5.10" class="">时事评论</a><a href="parties.html?v=v5.10" class="">国际共运</a><a href="songs.html?v=v5.10" class="">革命文化</a><a href="library.html?v=v5.10" class="">经典文献</a><a href="about.html?v=v5.10" class="">关于</a></nav>
 <div class="foldbar" id="foldbar">
   <input id="pageSearch" type="search" placeholder="本页检索关键词…">
   <button class="btn" id="unfoldAll" type="button">展开全部</button>
@@ -199,7 +202,7 @@ details.fold-section{content-visibility:auto;contain-intrinsic-size:auto 180px}
 <div class="chart"><ul style="font-size:12px;line-height:1.9;color:var(--ink2)"><li><a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxPUHpNRTJrcFJzQ01ZMGFMY0dmU21NYk80VkMyb0syUlowdzcxU21mZnVSVXdhSGVITGtFWG53bGFkMTUzN0FaSFYzdXgtc1RLcFlESzFtekNpQWtGbDRmbUpjYjhzR3lYVDhCOENhZlc3ZkQtOTEzdGJHYW5YZ2VKaWFocWY1RDdtQmc?oc=5" target="_blank" rel="noopener">Sindviários &lt;：RP Mobi: greve está mantida para todos os trabalhadores - Sindviários &lt;</a> <span style="color:var(--ink3)">· 2026-12-24 · 媒体 · 相关</span></li></ul><p style="font-size:11.5px;color:var(--ink3);margin-top:4px">来源标记：直接＝事件直接相关报道；相关＝间接/补充报道；背景＝百科或追踪数据库 · 来源核验：2026-12-28</p></div>
 <h2>相关事件</h2>
 <div class="chart"><ul class="plainlist"><li><a href="e178.html">银行、教师、汽车工人反紧缩罢工</a> <span style="color:var(--ink3)">· 巴西</span></li><li><a href="e179.html">码头工人罢工</a> <span style="color:var(--ink3)">· 巴西</span></li><li><a href="e271.html">伊瓜苏公交工人罢工</a> <span style="color:var(--ink3)">· 巴西</span></li></ul></div>
-<footer>风雷 FENGLEI · WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · v5.9 · 数据截至 2026-12-28 · <a href="feed.xml">RSS</a> · <a href="support.html">支持本站</a> · https://fenglei-archive.github.io/fenglei/</footer>
+<footer>风雷 FENGLEI · WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · v5.10 · 数据截至 2026-12-28 · <a href="feed.xml">RSS</a> · <a href="support.html">支持本站</a> · https://fenglei-archive.github.io/fenglei/</footer>
 </div>
 <button id="topBtn" title="回到顶部">↑</button>
 <button id="themeBtn" title="切换深色/浅色模式" aria-label="切换深色/浅色模式">🌙</button>
