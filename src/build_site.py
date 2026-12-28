@@ -1142,6 +1142,7 @@ def _data_count(path, key):
     except Exception:
         return 0
 _n_songs = _data_count("songs.json", "songs")
+_n_poems = _data_count("poems.json", "poems")
 _n_books = _data_count("library.json", "books")
 _n_pdfs = _data_count("pdfs.json", "pdfs")
 _n_pnews = _data_count("parties.json", "news")
@@ -1183,7 +1184,7 @@ _index_body = f'''{_release_banner}{_cuba_banner}
   <a class="entry" href="flash.html"><b>快讯 · 待核实</b><span>自动采集的候选报道，每 6 小时更新</span></a>
   <a class="entry" href="commentary.html"><b>时事评论</b><span>对当前国际局势的声明与评论 · 如声援古巴</span></a>
   <a class="entry" href="parties.html"><b>国际共运</b><span>国外共产党与工人党动态 · {_n_pnews} 条 · {_n_parties} 个政党</span></a>
-  <a class="entry" href="songs.html"><b>革命文化</b><span>革命歌曲 {_n_songs} 首，更多革命文艺内容陆续加入</span></a>
+  <a class="entry" href="songs.html"><b>革命文化</b><span>革命歌曲 {_n_songs} 首 · 革命诗歌 {_n_poems} 首 · 更多板块筹备中</span></a>
   <a class="entry" href="library.html"><b>经典文献</b><span>{_n_books} 部全文 · {_n_pdfs} 份 PDF</span></a>
   <a class="entry" href="about.html"><b>关于本站</b><span>立场 · 口径 · 引用 · 修订日志 · 反馈</span></a>
 </div>
@@ -1222,7 +1223,7 @@ def _song_block(_s):
     _ex = "（节选）" if _s.get("excerpt") else ""
     _singer = f' · 演唱/演奏：{esc(_s.get("singer",""))}' if _s.get("singer") else ""
     _lang = f' · {esc(_s.get("lang",""))}' if _s.get("lang") else ""
-    return (f'<h2>{esc(_s.get("title",""))}</h2>'
+    return (f'<h3 style="font-size:17px;margin:16px 0 4px">{esc(_s.get("title",""))}</h3>'
             f'<div class="chart" style="font-size:13px;line-height:1.9;color:var(--ink2)">'
             f'<div style="font-size:11.5px;color:var(--ink3)">{esc(_s.get("country",""))}{_lang} · {esc(_s.get("year",""))} · '
             f'词：{esc(_s.get("lyricist",""))} · 曲：{esc(_s.get("composer",""))}{_singer}</div>{_audio}{_video}'
@@ -1312,23 +1313,36 @@ if _poems_path.exists():
 
 def _poem_block(p):
     _txt = esc(p.get("text", "")).replace("\n", "<br>")
-    return (f'<h2>{esc(p.get("title", ""))}</h2>'
+    return (f'<h3 style="font-size:17px;margin:16px 0 4px">{esc(p.get("title", ""))}</h3>'
             f'<div class="chart" style="font-size:13px;line-height:1.9;color:var(--ink2)">'
             f'<div style="font-size:11.5px;color:var(--ink3)">{esc(p.get("author", ""))}{(" · " + esc(p.get("year", ""))) if p.get("year") else ""}</div>'
             f'<div style="margin:8px 0;font-family:Georgia,\'Noto Serif SC\',serif;line-height:2.1">{_txt}</div>'
             f'<p style="font-size:12px;margin-top:6px"><b>背景：</b>{esc(p.get("background", ""))}</p></div>')
 
-_poems_body = ('<div class="chart" style="font-size:13px;line-height:1.9;color:var(--ink2)">'
-               f'<p><b>革命诗歌</b>：革命文化的新板块，当前收录 {len(_poems)} 首。</p>'
-               '<p style="font-size:12px;color:var(--ink3)">以后还会陆续增加戏剧、小说、版画、电影、口号等内容。</p>'
+_poems_body = ('<p><a href="songs.html">← 返回革命文化</a></p>'
+               '<div class="chart" style="font-size:13px;line-height:1.9;color:var(--ink2)">'
+               f'<p><b>革命诗歌</b>：当前收录 {len(_poems)} 首。</p>'
                '</div>'
                + "".join(_poem_block(p) for p in _poems))
 
+_culture_hub_body = f'''<div class="chart" style="font-size:13px;line-height:1.9;color:var(--ink2)">
+<p>革命文化栏目收录革命文艺作品。点击下方板块进入子页面。</p>
+</div>
+<div class="entry-grid" style="margin-top:10px">
+  <a class="entry" href="culture-songs.html"><b>革命歌曲</b><span>中国与国际革命歌曲 {len(_songs)} 首 · 可检索、可在线收听</span></a>
+  <a class="entry" href="poems.html"><b>革命诗歌</b><span>{len(_poems)} 首 · 就义诗、囚歌、一句话等</span></a>
+  <div class="entry" style="opacity:.6"><b>革命戏剧</b><span>筹备中</span></div>
+  <div class="entry" style="opacity:.6"><b>革命小说</b><span>筹备中</span></div>
+  <div class="entry" style="opacity:.6"><b>版画</b><span>筹备中</span></div>
+  <div class="entry" style="opacity:.6"><b>电影</b><span>筹备中</span></div>
+  <div class="entry" style="opacity:.6"><b>口号</b><span>筹备中</span></div>
+</div>
+'''
 
 _songs_body = (
+    '<p><a href="songs.html">← 返回革命文化</a></p>'
     '<div class="chart" style="font-size:13px;line-height:1.9;color:var(--ink2)">'
-    + f'<p><b>革命文化</b>：目前收录各国工人运动与革命歌曲，共 <b>{len(_songs)}</b> 首 —— 中国歌曲 <b>{len(_cn_songs)}</b> 首、国际歌曲 <b>{len(_int_songs)}</b> 首。</p>'
-    + '<p style="font-size:12px;color:var(--ink3)">以后还会陆续增加更多革命文艺内容板块（如革命诗歌、戏剧、小说、版画、电影、口号等），敬请期待。已上线：<a href="poems.html" style="color:var(--blue)">革命诗歌 →</a></p>'
+    + f'<p><b>革命歌曲</b>：目前收录各国工人运动与革命歌曲，共 <b>{len(_songs)}</b> 首 —— 中国歌曲 <b>{len(_cn_songs)}</b> 首、国际歌曲 <b>{len(_int_songs)}</b> 首。</p>'
     + '<p style="font-size:12px;color:var(--ink3)">歌词版本可能因流传而有差异；欢迎纠错补充：<a href="mailto:ok20090704@outlook.com" style="color:var(--blue)">ok20090704@outlook.com</a></p>'
     + '</div>'
     + '<div class="chart" style="font-size:13px;line-height:1.9;color:var(--ink2);margin-top:8px">'
@@ -1529,8 +1543,9 @@ _about_body = f'''<h2>立场声明</h2>
 (ROOT / "data").mkdir(exist_ok=True)
 (ROOT / "events.html").write_text(html, encoding="utf-8")
 (ROOT / "index.html").write_text(_page(_name + " · 首页", "index.html", _index_body, sub=f"记录 {year_label} 年全球工人、学生与民众的斗争 · {total} 条事件 · {len(countries)} 个国家/地区 · {VERSION}"), encoding="utf-8")
-(ROOT / "songs.html").write_text(_page("革命文化 · " + _name, "songs.html", _songs_body, sub=f"中国与国际革命歌曲 · {len(_songs)} 首", toolbar=False), encoding="utf-8")
-(ROOT / "poems.html").write_text(_page("革命诗歌 · 革命文化 · " + _name, "songs.html", _poems_body, sub=f"革命文化 · 革命诗歌 · {len(_poems)} 首"), encoding="utf-8")
+(ROOT / "songs.html").write_text(_page("革命文化 · " + _name, "songs.html", _culture_hub_body, sub=f"革命歌曲 {len(_songs)} 首 · 革命诗歌 {len(_poems)} 首 · 更多板块筹备中", toolbar=False), encoding="utf-8")
+(ROOT / "culture-songs.html").write_text(_page("革命歌曲 · 革命文化 · " + _name, "songs.html", _songs_body, sub=f"中国与国际革命歌曲 · {len(_songs)} 首", toolbar=False), encoding="utf-8")
+(ROOT / "poems.html").write_text(_page("革命诗歌 · 革命文化 · " + _name, "songs.html", _poems_body, sub=f"革命文化 · 革命诗歌 · {len(_poems)} 首", toolbar=False), encoding="utf-8")
 (ROOT / "commentary.html").write_text(_page("时事评论 · " + _name, "commentary.html", _commentary_body, sub="时事评论与声明", toolbar=False), encoding="utf-8")
 (ROOT / "solidarity-cuba.html").write_text(_page("要古巴，不要美国！——声援古巴人民，谴责美帝国主义对古巴的军事打击", "commentary.html", _cuba_body, sub="时事评论 · 林长宜 · 2026-12-28"), encoding="utf-8")
 (ROOT / "library.html").write_text(_page("经典文献 · " + _name, "library.html", _library_body, sub=f"{len(_library_books)} 部著作全文 · {len(_library_pdfs)} 份 PDF 原文 · 站内阅读"), encoding="utf-8")
@@ -1655,7 +1670,7 @@ def _rfc(d):
     except Exception:
         return ""
 
-_sm = [SITE_URL + p for p in ["index.html", "events.html", "flash.html", "parties.html", "parties-news.html", "parties-candidates.html", "parties-list.html", "songs.html", "poems.html", "library.html", "about.html", "support.html", "solidarity-cuba.html", "commentary.html", "pdf.html"]]
+_sm = [SITE_URL + p for p in ["index.html", "events.html", "flash.html", "parties.html", "parties-news.html", "parties-candidates.html", "parties-list.html", "songs.html", "culture-songs.html", "poems.html", "library.html", "about.html", "support.html", "solidarity-cuba.html", "commentary.html", "pdf.html"]]
 _sm += [SITE_URL + f"e{e['id']}.html" for e in events]
 for _b in _library_books:
     _f = _b.get("file", "")
