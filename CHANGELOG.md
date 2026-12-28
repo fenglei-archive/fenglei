@@ -2,6 +2,11 @@
 
 风雷——全球工人学生斗争纪事与革命文献库。最新正式发行版：**v5.0**；其余版本标记为测试版（pre-release），见 GitHub Releases。
 
+## v5.5（测试版）
+日期：2026-12-28
+
+仓库更名为 fenglei（原 protest-atlas）；主站地址改为 https://fenglei-archive.github.io/fenglei/ ，同步更新站内绝对链接、sitemap、RSS、og:image、README 与 Worker 定时脚本的仓库配置；镜像站地址不变。
+
 ## v5.4（测试版）
 日期：2026-12-28
 

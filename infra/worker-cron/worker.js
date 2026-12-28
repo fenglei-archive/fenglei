@@ -1,6 +1,6 @@
-// protest-atlas 采集定时触发 Worker
+// fenglei 采集定时触发 Worker
 // 每 6 小时调用 GitHub Actions workflow_dispatch 触发 collect-candidates
-const DEFAULTS = { owner: "fenglei-archive", repo: "protest-atlas", workflow: "collect.yml", ref: "main" };
+const DEFAULTS = { owner: "fenglei-archive", repo: "fenglei", workflow: "collect.yml", ref: "main" };
 
 async function dispatch(env) {
   const owner = env.GH_OWNER || DEFAULTS.owner;
@@ -13,7 +13,7 @@ async function dispatch(env) {
     headers: {
       "Authorization": "Bearer " + env.GH_TOKEN,
       "Accept": "application/vnd.github+json",
-      "User-Agent": "protest-atlas-cron",
+      "User-Agent": "fenglei-cron",
       "Content-Type": "application/json",
     },
     body: JSON.stringify({ ref: ref }),
@@ -28,7 +28,7 @@ export default {
     await dispatch(env);
   },
   async fetch(request, env) {
-    return new Response("protest-atlas collect cron worker OK; runs on schedule\n", {
+    return new Response("fenglei collect cron worker OK; runs on schedule\n", {
       status: 200,
       headers: { "content-type": "text/plain; charset=utf-8" },
     });

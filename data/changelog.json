@@ -1,7 +1,12 @@
 {
- "version": "v5.4",
+ "version": "v5.5",
  "updated": "2026-12-28",
  "entries": [
+  {
+   "v": "v5.5",
+   "d": "2026-12-28",
+   "t": "仓库更名为 fenglei（原 protest-atlas）；主站地址改为 https://fenglei-archive.github.io/fenglei/ ，同步更新站内绝对链接、sitemap、RSS、og:image、README 与 Worker 定时脚本的仓库配置；镜像站地址不变。"
+  },
   {
    "v": "v5.4",
    "d": "2026-12-28",

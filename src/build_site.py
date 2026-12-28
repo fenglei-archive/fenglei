@@ -11,7 +11,7 @@ from card_sources import EVENT_SOURCES
 REGION_COLORS = {"欧洲":"var(--blue)","亚洲":"var(--orange)","美洲":"var(--red)","非洲":"var(--green)",
                  "大洋洲":"var(--purple)","中东":"var(--brown)","全球":"var(--slate)"}
 ACTOR_COLORS = {"工人":"var(--slate)","公民":"var(--purple)","学生":"var(--orange)"}
-SITE_URL = "https://fenglei-archive.github.io/protest-atlas/"
+SITE_URL = "https://fenglei-archive.github.io/fenglei/"
 MIRROR_URL = "https://protest-atlas-2026.deed.page/"
 SHARE_IMG = SITE_URL + "og.png"
 FEEDBACK_EMAIL = "ok20090704@outlook.com"
