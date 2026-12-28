@@ -1,28 +1,18 @@
 {
- "fetched_at": "2026-12-28 13:04 UTC",
+ "fetched_at": "2026-12-28 19:04 UTC",
  "source": "Google News RSS（共产党/工人党关键词）",
  "note": "自动采集的候选动态，未经核实；由编者审核后写入 data/parties.json 的 news。",
- "count": 22,
- "zh": 6,
+ "count": 20,
+ "zh": 7,
  "items": [
   {
    "title": "把手从古巴拿开！——当全世界共产党人站在同一条战线上 - 乌有之乡网刊",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WY2JCS1ZROXJoekIzU3NxclRqNmE4aU0xbFB3WkZkaGNETERoRVhMZW1KaFFveFFaSVFoaEJYSkwxc3NpeHlPUFR5WWpObm5HbWFmdEVnc25jMjFUbmdtbEtvRkg4ZGFqa1JMTHBzb2wtS0xt?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yZXJVZEFyZUh2VER3eXFoNmdsWjZOYkVJaE45TUNlSEhYdkFQa0ZESEd0YkNQSkZfUkVuVEdnQTBwazktSlhyZjdrM0d4SjdUSjlWMERXczVjS3NiUWlmeUI0Z0k?oc=5",
    "source": "乌有之乡网刊",
-   "published": "Wed, 23 Dec 2026 04:18:13 GMT",
+   "published": "Wed, 23 Dec 2026 04:08:32 GMT",
    "lang": "zh",
    "query": "共产党和工人党国际会议",
-   "id": "fdbe216b62a3",
-   "status": "待核实"
-  },
-  {
-   "title": "把手从古巴拿开！——当全世界共产党人站在同一条战线上 - 乌有之乡网刊",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xMk04NVZFc1VrTWNyZzBaekw2R0t4UEdIQ0R2OG5xLWVOazFzMXB4U3E1SjM1bWZQMUN4THVLSVpsaXNxbVJ2bnBSUjJqTjk0dUVuenFseHhLQzZrSl9SWk1QeFRZcnM?oc=5",
-   "source": "乌有之乡网刊",
-   "published": "Wed, 23 Dec 2026 04:16:13 GMT",
-   "lang": "zh",
-   "query": "希腊共产党",
-   "id": "0a4cf7b3d558",
+   "id": "46c9a207c5dd",
    "status": "待核实"
   },
   {
@@ -43,6 +33,26 @@
    "lang": "zh",
    "query": "南非共产党",
    "id": "5329511803e2",
+   "status": "待核实"
+  },
+  {
+   "title": "美国对古巴军事设施发动空袭，古巴仍是共产党一党执政的五国之一，其余为中国、老挝、朝鲜、越南 - DW.com",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOOE0tVFd1RXI1S1Noei1Mb2NEcDdnNjQ2NVhCS0lvbmxRTmxabWdSMF9nejJuRHRUR2RJXy1OSTVKSnlZU1pyck41cFFMdHNzWGRjZ2FvWnBBNGtjcE9iWHp1MlFfQVRwOUx2T1hyUzYzNHo1MlBRZjk4UTNWNE1nY2xvYTRxdm5jTTdaREhUUDk4Nm5vSjNUd2VVX0RNQzV5ZDh5SFNfdEVMc1RWNU03bkFENjR2M09XNU54SkcxYVMtWkMyZUs2aU1nbDdwOHlvMWRiSXRiNFg0QXBSSWpNYXNIREJwTmRHbVdsMnBMTjVreUdpQlAwV0hGZURxUdIB_gFBVV95cUxOcDNMeWRFcEo3NzRyaHpfdWM2cGVpQ25WN2Y0dU1WeVdiV1pVRGZXRHkwbndodmZtU0RUZk5LMFBNbC1ZdTNuWEhELXBHRGxzTFpxb0M4N19CVFM0TmVPUVJCdXkwaEN2SDB6TndrVUtVNUpiWHpPZGRhZndWZHJ0WFhuYWJacVJ2ZTQxdXhnUjFuM19raXJEbTJqYkhFVldsRzVXbnRJQWJOT2hWd0c3NEk5X1VOREJ5Wl9helhEVG1EcnFDTUFuRzlMNTlmSkZjVWVfWkZMRzRIVzB4bGllTUZmandnQzVoaVNlOXZ5Z2d1Y0NMODN2cng5MThzQQ?oc=5",
+   "source": "DW.com",
+   "published": "Mon, 28 Dec 2026 16:00:22 GMT",
+   "lang": "zh",
+   "query": "古巴共产党",
+   "id": "0073ca14a1a9",
+   "status": "待核实"
+  },
+  {
+   "title": "古巴共产党：古巴人民不会屈服于任何侵略、威胁和封锁 - 京报网",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DdnM3QmRzRnFZSm9GenN0S0RiRjdrM3pwWDU5MDRmOTRSSzFxMFR6V1g0eUU4V3RleFVhT1pZanVXLVYzdHppd2dXWUJpWUt3ZldwenRSWmpRVm5VSExjTFpkdUNXZHpyQTNCTVBwajhoQQ?oc=5",
+   "source": "京报网",
+   "published": "Mon, 28 Dec 2026 14:54:00 GMT",
+   "lang": "zh",
+   "query": "古巴共产党",
+   "id": "6499cba4a2b6",
    "status": "待核实"
   },
   {
@@ -76,16 +86,6 @@
    "status": "待核实"
   },
   {
-   "title": "Jammu and Kashmir: CPI(M) leader flags significant drop in Muslim student enrollment in higher education - The Chenab Times",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdUc1eUNpY0dMcVRiQ2hQblgzRUVLRTZyXzlMZ2NjWnNjM09WYmFJMXBfV2t5R2pmcHZkcHhleTcxaUdTcDUxSy1mQTVjTGR3VllRWDJQdUFxVnJMRnZRNWVhX2p4cURtS2ZFXzdRNnVlbF9XVWtYUU5LZ19RZXFWXzQ1Sy1HQ0pZZzVMOWJTQ2RnbkR5MHM0eW9nOVhsUndQaEM4VEp6Q1JPWGZ4bXFoRWVkRTVTV2VGaUd1R21FOThUUjJaVFlnZkFXeWZPVVMwN0NTNHBPdw?oc=5",
-   "source": "The Chenab Times",
-   "published": "Wed, 23 Dec 2026 10:44:24 GMT",
-   "lang": "en",
-   "query": "Communist Party of India Marxist",
-   "id": "ce33de29ff1a",
-   "status": "待核实"
-  },
-  {
    "title": "UDF govt has failed in handling pilgrim rush in Sabarimala: CPI(M) leader P. Rajeeve - The Hindu",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONEtYM0pSQ3VVZUo4LUI5SkdKdzVwYXhQUDloYXUycUtLbC1MRlF5djcwTXEzaVBSTGhEMEZUZEhESE56YjI5VnNaQ01jZnBoMlJNVjVjZnF0cEhkajZXM2RYY2xjRkRUM0VZVXp4MkhJeFlFeHBLX2RkblQ4S0tWS1JZZm5oRFBFYUJ6RzRIV0o5Yk85Qjl2bjhTZTJqWUU5amU3dWQ5V0JrQW5xS05KR3Z5M3EtaGVTNjA1OFBNblVXTTktdm1LR3h4dHdUTkxTWUJFNm1oODBSV3FEbm9z0gHmAUFVX3lxTE9VWWRTeXJMQVRxSVFqWjVwcW1TNTZHcFZVVk5obGxZUjBQZFZoX3VSbmhYalRzbGxNU2UyNDZnX3JRZENXTkRFdERLejdpdXg1dW9vREljUy1FTFc0VlR4ZVZyaTNrREhwQnFqNGFxSDMzdS1aeUtyMFdkTnM1blFMYlRad1JwMkFzWWhOVkwtc2ZfSkdMR28xS28wTGhxeGJPSVdZc1dXOWliYzJjOGRyMHVJcjZmbzM4aDhZbFhVQ3ZMcG5OSUJtVTNLUnY4VV85RnJGa3lUTkxSVi1yN3p3bWt6cGd3?oc=5",
    "source": "The Hindu",
@@ -96,16 +96,6 @@
    "status": "待核实"
   },
   {
-   "title": "CPI(M) Objects to Election Schedule Announcement, Seeks Rescheduling of Civic and Panchayat Polls - ANDAMAN SHEEKHA",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9HeXpNb0dXOUVPa1E2aURoYjNSQWlrLTEtWWtEa2ZtemNVM0FGaUI3WmVfcGh5bDNaVy16MGd3VHhKaUZYXzNVSVRR?oc=5",
-   "source": "ANDAMAN SHEEKHA",
-   "published": "Tue, 22 Dec 2026 18:17:34 GMT",
-   "lang": "en",
-   "query": "Communist Party of India Marxist",
-   "id": "a237f1c61328",
-   "status": "待核实"
-  },
-  {
    "title": "Joint statement: Hands off Cuba! The peoples will win! - Communist Party USA",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNajFDUkwwRVVXTks3dUQ1RGpnakxCRlU4Z1pWRGJlLVliOWdlakotNkphRGpvTHNfU19TWnpjTlpqbHh6amlzbWR2SGNoRkZrSlROWnNWU2U1QXFWN0xWZlNpUEcybXlITHV2ZXpsdDEzSWt5bG45NHB4NUI2MHlZdGxyVWp0d1pvTFE?oc=5",
    "source": "Communist Party USA",
@@ -113,26 +103,6 @@
    "lang": "en",
    "query": "Communist and Workers' Parties",
    "id": "583fece5b163",
-   "status": "待核实"
-  },
-  {
-   "title": "UDF’s liquor policy caters to liquor lobby, including other State distilleries, by disallowing liquor manufacturing units in Keralam: CPI(M) - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQR1YxRkUybm15cEJ4OXI4UVlyUnNtU2ZVRFQxMnd0ZTY0ejNIZFF2N1JFVFZ1SmlUNmkyemsyMDVndVNibjYzckpaNDV6TEFkSk9tdVZENHNSWTdfSlJFT1FseVh2d0pmUGh5ZEJLcGt3eC1TZ2N3ZUVCVENtZ0NNVHlYRlZqSUJodjR6NkV0TWdNdVFpeXU2ZC10UlY3ckdCMHBfdlZScThVTTQ2ZXpFSjZIQmFNOUxubkNlRmFTYnc1OFoySkN6cllrWi1WOTJ5SjZZa2tBUUswTHlsVDVkS0hjX2R2dVQ2a0g4ei1LUTV5WjhVRkhHeTBnSnFWRzdrSC1tQ0RpNmMxTGxXUElBeXNNUU5MSWR3UWVPODgtTjNJajhMTjY40gGuAkFVX3lxTE1FelhRYmpOOXBQTGt3NFZDS1VpVUI3Njlnd3ZyR3JiVFZ1c0ZiYXhKMTA2bmo0aDhGckdJU3JXSDBzWGIxUkE0RjN2aUlnZVhyTFM3M3RHVWxkLWdSbDNxT1FCaXo0TGNidl9OalBrWHpXbDFKTTNvQTRBUHExcEVOM3E3RnhaTHhabExnNmpJVHlwT1ZIUDJyZDdqck4zX0ItdDR1a2lFS0pKWGItT2lNVGxHdU5JRE9IcEhCTnhTZW03ZFE0VVhkRE5GdEJBaERtVkJ5T3BvME1rZVZJLThUc2RmaTdtR2xyNVphLUF6WDRyZmxZSTYyMXBVcmtfeGJHNjJXN0F2a2hpQ3VjaXM0WnVhRG1XWl9jWjdLVUVNRFBkcHdkOGQwdmZmbVRB?oc=5",
-   "source": "The Hindu",
-   "published": "Tue, 22 Dec 2026 14:55:24 GMT",
-   "lang": "en",
-   "query": "Communist Party of India Marxist",
-   "id": "bf991160c20e",
-   "status": "待核实"
-  },
-  {
-   "title": "‘Who Gave Santa a Visa?’ - Communist Party USA",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpbjY3VDNrQndRQVNmcXMxNGlaSnRrNWtUOFdPYUFVZXdoM2VHQk1YSjRKSFpJTUlCcnJfZEY1bE9QUGtFRjBtV2dIcTdxOFB6LUw5dm5rb3FWenFP?oc=5",
-   "source": "Communist Party USA",
-   "published": "Thu, 24 Dec 2026 17:16:51 GMT",
-   "lang": "en",
-   "query": "Communist Party USA",
-   "id": "557e997ec9d0",
    "status": "待核实"
   },
   {
@@ -166,26 +136,6 @@
    "status": "待核实"
   },
   {
-   "title": "CPI(M) slams Centre for denying Keralam MPs permission to visit Lakshadweep - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMU5hMl9QNkZKMlRTdDZCbzNoMGFUU3BKTlN1U2wyYmxOcFoxb0w1ajRKTktHMl9yNGs3ZUw2R2tJUlNpMEhFakYyV2RCdGFweHBNbGVrRVVfWmg1VXM2T01JZC1Vb3AycE9jZ2gtQVl5WC0tRlFpNUJqVjBFQm9odzlDZ2ZYWGpKaTZnTkx4N3JhcnA2cVlYcElPcXdaNmEwLWtpWThPdjRHSGNYMzFjSmtfQkl0bVRyNlk2WWdrU1pkYlhqcTVibjRmaGk5T0VyazlLT1JR0gHcAUFVX3lxTE9xemc0MnpxU3hubldLMWZFRENQem1BMHBaWFgzVWRjeGhhMWE3dFNLa0h2N0xleFAybWFGZlRmYXFVZkFlRlQ5UjZsSGszNnc3eGU0MS1pdWZ0blpUYnlMdDJQamZVSE1QMnl2WTRhbHQ2Y3NIVC1OejBnczBjdkVkQk1RWWhwQm9COFpQYjRMT1VyT1lPUDlndnBDbTQzblRXdEhId2tsYXRUWWFWMGNsT29YejdKMXp6Q2N2OFdYTktQMXBjcXVNYXV6cEZkVkxSU1ZncWNyRzBaWHE?oc=5",
-   "source": "The Hindu",
-   "published": "Sun, 27 Dec 2026 12:55:17 GMT",
-   "lang": "en",
-   "query": "Communist Party of India Marxist",
-   "id": "df752d9812d6",
-   "status": "待核实"
-  },
-  {
-   "title": "Communist Party Of India (Marxist) - cpim.org",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiMkhNM2ZJSWhGb2NFNjgzNzZ6MWw5VFdTNVpLZWtqMnRHalJ0cWQ5eGh3aEJkQXpkbUdfa2taWEZsYXlMa2l3NkVsZ08xQkVnYks1N0RSY3Focmp4U2cwX0ItcnozVkszSHBPSTZLSzdEc21sOWlUVHZ6U2RKT2c?oc=5",
-   "source": "cpim.org",
-   "published": "Sat, 26 Dec 2026 14:49:54 GMT",
-   "lang": "en",
-   "query": "Communist Party of India Marxist",
-   "id": "cc151a16007a",
-   "status": "待核实"
-  },
-  {
    "title": "CPI(M) launches Statewide house visit programme in Keralam - The Hindu",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVUNFR0FLV0RaSFhRRHZUcC1FME9CRVJuSFNwR0JDRi1iM2tNU19TSWprMEthNEs1TFdDUlg2alJydjF2cUZrX2lSX0Y3ZkxpREY3TVZ4UFpDR1YzUjVuUkV0bGpSdXdkNWV1eFUwWE5KYl9YRjZOc1ByaXZXazFFWDVNeWI4U25zMEY1NUVGMEJSN2xZMTNJWUdKbW8tQlUwcDdPUHF5LWlxSEtPTjVpdGtDN1pITXJkeUkwalpEUdIBxgFBVV95cUxOQ2RTeUZVblpaUnlBZ1pMUWNfS0UyRkVTYVdFc2pvRWhxTFRCSGtXamNEVEFiWXNhRkNtQ3FoQWNjajY3dmlURmJvUWcyUUlaZmFtUVhJaVZLNld2TnVEcTNVUE1RY2NYMlVjZ1BGMnBvMTZicXg4VWo1UzdsUXJDU3ZVZjBFRVdfcFl2dmhWM2ZwQlN6cGY0cXFIWUkwSVFkWklxUi04YjB4OWhtbzROYjdtMTVrbVVqb1pMQkg4c1BXRlo3REE?oc=5",
    "source": "The Hindu",
@@ -193,6 +143,36 @@
    "lang": "en",
    "query": "Communist Party of India Marxist",
    "id": "5151cac6c717",
+   "status": "待核实"
+  },
+  {
+   "title": "Jayakumar faced govt pressure over Sabarimala management before death, CPI(M) and BJP say - The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQRF9HX0VETlRBTThGY2FFaFdGOU5QbHB5QUJBZjIzVU5aNUsxQnFkdUNGMHZfT2ZSYkRGNHowZDdtcXNjVURwU3YycmxZT3NKNlo1QW1PSkZyLVFvN2VFd2VBWTA0SGktUHpXckxnWVM5REdnWFdFTlEtaE5nNG9YSXRfNjlGRURyRHB5Nlo2d0tnY2VEbFRvUDdyY21aN0V1WkVxd1FFdDRzTXVSUWVMN1ZkU0hCZllkRktkUy14VmUzYV9YM1Y2dUU5aGo0cVFyaldNUlExOGdjR0xYd3p2ZlV3SVFxd1FWZzNWaHprdFFKR0ozNklmcHZCRWt0dWRmU1N1bUQySEQ3ZjRYdzUtVtIBlwJBVV95cUxOS0xHTW5rNGI2QS1JUHJjc1R4cHhxcUp5WGx0azBNOU1mdXY3dnE4dGVPMVViNFBuVDhISTgxemVfOXI3SVRzZ0hVMjNWYllVVXdveEk4VVdPWUx6TXY5aU8yUTN0U3czV2ZDdGdzNWNZaE4teDFNdFVEWGtyZ3UwMmtoM2N2TEhEd21aYXVWNFJWekk4dXNZbmFUUkQwVWVyLU95dlQ4T0Mtb0JhUWlOUVU1cGRETTZqSU0xR3d4MnR5TlJULTRRZlBqYUl3a2xya1Q2aTV0XzVWWmVrTm1SczlPbGMzZDc0NFVTaDJDb0ZZU3prczQ0WlBnbzJpZHM5LUNHMG1FXzdqQUkyRDllWnpRNGJBc2s?oc=5",
+   "source": "The Indian Express",
+   "published": "Mon, 28 Dec 2026 16:32:35 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "f87a5df48646",
+   "status": "待核实"
+  },
+  {
+   "title": "CPI(M) accuses Centre, State of holding back funds for Madurai Corporation - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdnQwZW5XUjVFSWdJandzeFRiN0lSQWJPX1J4bWdkeWF6TFZGbkp0TGtjU2lTNHU2UlMxNE9hcFp4RERYdkd1U2RRdWZHTDdTQ0VlWVRHcTZrX25aSUlHbHRyc1RXTXl0d05tQkl2bm02NllmUVl4eHNyUFBtOUFfaE9rN3Q0NGEtclRXNjN5WUgxUnNSdkxTdGNsSlR3X0ZrN2dfdEpSZ00wQW9Ncm9fV0QzVDdneGRjQU5zcjlmZ1VESDg5RnpuY1NfZVNlamlydnfSAdgBQVVfeXFMTnRFLXlDSWVtaTJsb0loR0hjMWFXSkZKUlhJVWFES1JEV1FPTzk2NE5tUnJLbzdxd0NZQk1uVDZaTkRiSHgxZ3NRdUtLQnRycXZ5YjluZE5oUmZ3VHRwYVh6MkZwSjVBNkM3UUYyenRiUWN4a3hrclhuSFRINVJKNDJ5QV9INU9rakRnR1FwQjVPYmFwWWVFYzBLbDFMR04yUVpyNWdNQWRVQXRpRGM1VWJFNGZUZktDbUJpcE5JUC1YVU1xX0kwYmY0YUI4MldmNmNER3FaTW5t?oc=5",
+   "source": "The Hindu",
+   "published": "Mon, 28 Dec 2026 16:18:08 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "a088e39e3992",
+   "status": "待核实"
+  },
+  {
+   "title": "Stop collecting tolls at Karuppur and Thoppur toll plazas, demands CPI(M) - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQ0dmcU5qUFZoXzFjNVAyX19LbXE5M2ZYcER2QVRRVXhiakJCZDFGWjNBbUJjYU9BS1hvZlhPUzNGTHd4RGhNQnNyZFNySTJ6RW9rQmFuc2U0R1VJWFJUUXJrTHBjdTF0eGFMUHJ3UWhOdUJSY0M5dDU1d1lieWlkMDF1X3BnZWtxMG5RVWxZWUlVSTdHVkFiczRPazJob2xuWlc5Q2FLd2lhMFpGczB1NnZaRVMxNmxBWTgtVEM3Z2xaelJRek5mV09SWnBYbUwtUjBSRNIB2wFBVV95cUxPMHR6Q2VjMkRENDI5OG5aclZPR1g4ZHRwQmFZbHAxQlZXWExuUVViSTRRZjFrVk1ZcVFnMkx0QUNJbXhBUU0xVDN0ZmpaQThBOWoyY1hkTFl1UWowQmkxVUZGZnBOb25tT0s0Y0MtcmpOODVKSnc3UWNmdmVPMlRFUHlYbTZlVTdCNWVwT3IwMlNvRk9Eam5TaW5fV0ZOcHVVdmUwVXk1QVJ4TzNCR0hScXZrcTNaX3hnSDUxeTFHRDJiNnFuNkZNbUE2MGM3MGEzeGwzRm1WRk9WWTg?oc=5",
+   "source": "The Hindu",
+   "published": "Mon, 28 Dec 2026 14:01:54 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "a74c2931227b",
    "status": "待核实"
   },
   {
