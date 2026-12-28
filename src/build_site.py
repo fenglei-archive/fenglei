@@ -1146,13 +1146,14 @@ _release_banner = ('<div style="margin:8px 0 12px;padding:12px 10px;text-align:c
                    '</div>')
 
 _cuba_banner = ('<div class="chart" style="margin:12px 0 0;border:1px solid var(--red);background:var(--banner-bg);text-align:center">'
-  '<div style="font-size:15px;font-weight:800;color:var(--banner-ink)">声援古巴人民！谴责美帝国主义对古巴的军事打击</div>'
+  '<div style="font-size:15px;font-weight:800;color:var(--banner-ink)">要古巴，不要美国！——声援古巴人民，谴责美帝国主义对古巴的军事打击</div>'
   '<div style="font-size:12px;color:var(--banner-sub);margin:4px 0 8px">12 月 28 日美军空袭哈瓦那；谴责侵略，声援古巴人民。</div>'
   '<a href="solidarity-cuba.html" style="display:inline-block;background:var(--red);color:var(--on-accent);padding:6px 18px;border-radius:999px;font-size:12.5px;font-weight:700;text-decoration:none">阅读声明 →</a>'
   '</div>\n')
 
 _cuba_body = '''<h2>声援古巴人民！谴责美帝国主义对古巴的军事打击</h2>
 <div class="chart" style="font-size:13.5px;line-height:2">
+<p style="font-size:22px;font-weight:800;color:var(--red);text-align:center;letter-spacing:1px">要古巴，不要美国！</p>
 <p>2026 年 12 月 28 日凌晨，美国军队对古巴首都哈瓦那发动军事打击。美国总统特朗普称已对古巴无人机和导弹项目发动“精确打击”，摧毁哈瓦那港的军事设施和海军造船厂；美国国防部长赫格塞思称，打击由美军南方司令部主导、F-35 战斗机执行。新华社记者凌晨在哈瓦那听到爆炸声；美国媒体称此次打击击中了哈瓦那的四个仓库。</p>
 <p>在此之前，美军已向佛罗里达和加勒比地区大规模集结军机、军舰，美国媒体披露华盛顿正酝酿对古巴的军事打击和秘密行动预案。古巴国家主席迪亚斯-卡内尔 27 日表示，古巴不希望也不惧怕战争，将不惜一切代价捍卫自身主权。</p>
 <p>美国对古巴的经济、金融封锁和贸易禁运已持续数十年。在今年早些时候对委内瑞拉、伊朗动武后，美国总统特朗普多次扬言“下一个是古巴”。这是赤裸裸的帝国主义侵略和干涉。</p>
