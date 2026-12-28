@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-28 03:14 UTC",
+ "fetched_at": "2026-12-28 03:19 UTC",
  "source": "Google News RSS（含官媒/进步媒体定向）· 工劳网 RSS · Telegram 公开频道",
  "note": "自动采集的候选报道，未经人工核实；可能重复、失焦或误报，仅供审核线索。",
- "count": 210,
- "zh": 90,
+ "count": 211,
+ "zh": 91,
  "items": [
   {
    "title": "黎巴嫩首都现抗议活动 8名安全部队人员受伤 - 新华网",
@@ -441,6 +441,17 @@
    "query": "学生 抗议",
    "src": "google_news",
    "id": "36fa4e3ba77f",
+   "status": "待核实"
+  },
+  {
+   "title": "韩国政坛风波再起！多校学生联合游行，反对国会弹劾曹喜大 - 腾讯新闻",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UWFFvNE9VaGg2akh4b1Y5ZE81RmZrTG05WUZic0IzZXlWVERIZEwwVDNYaDlTR1RTanl5TXd4cFVaQ1UwRGN4U0hwVjN3cDV2cko4VGhB?oc=5",
+   "source": "腾讯新闻",
+   "published": "Fri, 25 Dec 2026 06:29:11 GMT",
+   "lang": "zh",
+   "query": "学生 游行",
+   "src": "google_news",
+   "id": "73ecf9f8e24f",
    "status": "待核实"
   },
   {
@@ -1155,6 +1166,18 @@
    "status": "待核实"
   },
   {
+   "title": "Ukraine strikes Russia with domestic ballistic missiles for first time - DW.com",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSXdnanIwMjdKenFmLVllTU96R2gxeHE3X0Z6dk1OY09qcHVtcjlkTkRGSVBRTldIQ0U0aENib3A3OXVSYlN3UzZJSmpVS1FPYzEwZU9LODFEVXFFQUx1R2JlZ2ZneTJyOU9pUkUwbE1LTHI4aVJ3enZ5SUFzM255V1VJTG1YaFR50gGIAUFVX3lxTFBtVjl0VGVoSWpzT3Y3a05wdXZUQkFqUUpyeFJwaFlieWJnVUt4c3MyZFJyLVBFdmZpbzJNMjk5ZFFZbVEwdHc4U29iYTBZRFI0NVgyWTZmVDBTY1dxZE5LUnM0aWRkQmdQWEI0bHhBck9qV0s2NTB0clN3Vm9iQmhHTFN6bTZ0MGo?oc=5",
+   "source": "DW.com",
+   "published": "Sun, 27 Dec 2026 21:09:05 GMT",
+   "lang": "en",
+   "query": "site:dw.com protest",
+   "src": "google_news",
+   "tag": "官媒",
+   "id": "9a222ff01e89",
+   "status": "待核实"
+  },
+  {
    "title": "Casino losses pile up as workers’ strike cuts through most profitable time of year - Winnipeg Free Press",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLWNVeV83dXlHRE5STTg3X2NrMkFVVWtRNEFCWHBZNW05VTVnaVJhWnAwNkU2aENFT3ZTc0NmOUlZRU4zcVRPWFNQc2pOVEc0b0hhOVcteG4wSnBCdlNVV1Y5TThVQ1F1dWZKR0hmUUhCbEJxTjc3UW5HMURwRXNWc24wZFdOalNLWWZRTFhVU1doRjVRdGtUcmNzZ2FGVVc0azE1bTRQa0FtZ18wNDVPUXg2U3lMUHZoZTR3Nmc0M1dFQjdsSjN5TV9WdEo5d1RCMElZWkFB?oc=5",
    "source": "Winnipeg Free Press",
@@ -1175,18 +1198,6 @@
    "src": "google_news",
    "tag": "官媒",
    "id": "0a5e32cc94a3",
-   "status": "待核实"
-  },
-  {
-   "title": "Ukraine strikes Russia with domestic ballistic missiles for first time - DW.com",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSXdnanIwMjdKenFmLVllTU96R2gxeHE3X0Z6dk1OY09qcHVtcjlkTkRGSVBRTldIQ0U0aENib3A3OXVSYlN3UzZJSmpVS1FPYzEwZU9LODFEVXFFQUx1R2JlZ2ZneTJyOU9pUkUwbE1LTHI4aVJ3enZ5SUFzM255V1VJTG1YaFR50gGIAUFVX3lxTFBtVjl0VGVoSWpzT3Y3a05wdXZUQkFqUUpyeFJwaFlieWJnVUt4c3MyZFJyLVBFdmZpbzJNMjk5ZFFZbVEwdHc4U29iYTBZRFI0NVgyWTZmVDBTY1dxZE5LUnM0aWRkQmdQWEI0bHhBck9qV0s2NTB0clN3Vm9iQmhHTFN6bTZ0MGo?oc=5",
-   "source": "DW.com",
-   "published": "Sun, 27 Dec 2026 18:09:05 GMT",
-   "lang": "en",
-   "query": "site:dw.com protest",
-   "src": "google_news",
-   "tag": "官媒",
-   "id": "9a222ff01e89",
    "status": "待核实"
   },
   {
@@ -1233,18 +1244,6 @@
    "src": "google_news",
    "tag": "官媒",
    "id": "ec955f3b33b4",
-   "status": "待核实"
-  },
-  {
-   "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement - AP News",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5",
-   "source": "AP News",
-   "published": "Sun, 27 Dec 2026 16:29:10 GMT",
-   "lang": "en",
-   "query": "site:apnews.com protest",
-   "src": "google_news",
-   "tag": "官媒",
-   "id": "60266da7a889",
    "status": "待核实"
   },
   {
@@ -1601,6 +1600,18 @@
    "src": "google_news",
    "tag": "官媒",
    "id": "83458fb2d11d",
+   "status": "待核实"
+  },
+  {
+   "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement - AP News",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5",
+   "source": "AP News",
+   "published": "Sun, 27 Dec 2026 02:31:00 GMT",
+   "lang": "en",
+   "query": "site:apnews.com protest",
+   "src": "google_news",
+   "tag": "官媒",
+   "id": "60266da7a889",
    "status": "待核实"
   },
   {
