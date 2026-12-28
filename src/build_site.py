@@ -1062,7 +1062,7 @@ EXTRA_CSS += PERF_CSS
 html = html.replace("</style>", EXTRA_CSS + "\n</style>", 1)
 
 CF_ANALYTICS = """<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "839d71d8de384ff4ab3e6ca043bc029c"}'></script><!-- End Cloudflare Web Analytics -->"""
-NAVMENU = [("index.html","首页"),("events.html","斗争纪事"),("flash.html","快讯"),("parties.html","国际共运"),("songs.html","革命文化"),("library.html","经典文献"),("about.html","关于")]
+NAVMENU = [("index.html","首页"),("events.html","斗争纪事"),("flash.html","快讯"),("commentary.html","时事评论"),("parties.html","国际共运"),("songs.html","革命文化"),("library.html","经典文献"),("about.html","关于")]
 def nav_html(active):
     return '<nav class="mainnav">' + "".join(
         f'<a href="{u}?v={VERSION}" class="{"on" if u==active else ""}">{t}</a>' for u,t in NAVMENU) + '</nav>'
@@ -1148,10 +1148,10 @@ _release_banner = ('<div style="margin:8px 0 12px;padding:12px 10px;text-align:c
 _cuba_banner = ('<div class="chart" style="margin:12px 0 0;border:1px solid var(--red);background:var(--banner-bg);text-align:center">'
   '<div style="font-size:15px;font-weight:800;color:var(--banner-ink)">要古巴，不要美国！——声援古巴人民，谴责美帝国主义对古巴的军事打击</div>'
   '<div style="font-size:12px;color:var(--banner-sub);margin:4px 0 8px">12 月 28 日美军空袭哈瓦那；谴责侵略，声援古巴人民。</div>'
-  '<a href="solidarity-cuba.html" style="display:inline-block;background:var(--red);color:var(--on-accent);padding:6px 18px;border-radius:999px;font-size:12.5px;font-weight:700;text-decoration:none">阅读声明 →</a>'
+  '<a href="commentary.html" style="display:inline-block;background:var(--red);color:var(--on-accent);padding:6px 18px;border-radius:999px;font-size:12.5px;font-weight:700;text-decoration:none">查看时事评论 →</a>'
   '</div>\n')
 
-_cuba_body = '''<h2>声援古巴人民！谴责美帝国主义对古巴的军事打击</h2>
+_cuba_body = '''<p><a href="commentary.html">← 返回时事评论</a></p>\n<h2>声援古巴人民！谴责美帝国主义对古巴的军事打击</h2>
 <div class="chart" style="font-size:13.5px;line-height:2">
 <p style="font-size:22px;font-weight:800;color:var(--red);text-align:center;letter-spacing:1px">要古巴，不要美国！</p>
 <p>2026 年 12 月 28 日凌晨，美国军队对古巴首都哈瓦那发动军事打击。美国总统特朗普称已对古巴无人机和导弹项目发动“精确打击”，摧毁哈瓦那港的军事设施和海军造船厂；美国国防部长赫格塞思称，打击由美军南方司令部主导、F-35 战斗机执行。新华社记者凌晨在哈瓦那听到爆炸声；美国媒体称此次打击击中了哈瓦那的四个仓库。</p>
@@ -1163,12 +1163,19 @@ _cuba_body = '''<h2>声援古巴人民！谴责美帝国主义对古巴的军事
 <p style="font-size:11.5px;color:var(--ink3);line-height:1.8">相关报道：<a href="https://www.163.com/dy/article/LF8EOLFQ05346RC6.html" target="_blank" rel="noopener">新华社《美国对古巴发动军事打击》（2026-12-28）</a>；<a href="https://content-static.cctvnews.cctv.com/snow-book/index.html?item_id=10682496406313800814" target="_blank" rel="noopener">央视新闻《特朗普称美军已对古巴发动精确打击》（2026-12-28）</a>；<a href="http://intl.ce.cn/qqss/202612/t20261228_3344881.shtml" target="_blank" rel="noopener">新华社《美防长称F-35战机对古巴实施打击》（2026-12-28）</a>；<a href="https://www.163.com/dy/article/LF8DVR0I0514R9OJ.html" target="_blank" rel="noopener">新华网《美媒称美军打击古巴“规模有限” 无进一步行动计划》（2026-12-28）</a>；<a href="https://www.news.cn/world/20261228/c21fa8df0f354bbe9492f529f2f0682f/c.html" target="_blank" rel="noopener">新华社《古巴国家主席：不希望但也不惧怕发生战争》（2026-12-27）</a>。</p>
 </div>'''
 
+_commentary_body = ('<p style="font-size:12.5px;color:var(--muted)">对当前国际局势的声明与评论。</p>'
+  '<div class="entry-grid">'
+  '<a class="entry" href="solidarity-cuba.html"><b>要古巴，不要美国！——声援古巴人民，谴责美帝国主义对古巴的军事打击</b>'
+  '<span>2026-12-28 · 风雷编辑部 · 谴责美军 12 月 28 日空袭哈瓦那，声援古巴人民</span></a>'
+  '</div>')
+
 _index_body = f'''{_release_banner}{_cuba_banner}
 <h2>栏目导航</h2>
 <p style="font-size:12.5px;color:var(--muted);margin:-4px 2px 8px">六个板块，点击卡片进入。</p>
 <div class="entry-grid">
   <a class="entry" href="events.html"><b>斗争纪事</b><span>{total} 条事件记录，按地区、年份、主题筛选</span></a>
   <a class="entry" href="flash.html"><b>快讯 · 待核实</b><span>自动采集的候选报道，每 6 小时更新</span></a>
+  <a class="entry" href="commentary.html"><b>时事评论</b><span>对当前国际局势的声明与评论 · 如声援古巴</span></a>
   <a class="entry" href="parties.html"><b>国际共运</b><span>国外共产党与工人党动态 · {_n_pnews} 条 · {_n_parties} 个政党</span></a>
   <a class="entry" href="songs.html"><b>革命文化</b><span>革命歌曲 {_n_songs} 首，更多革命文艺内容陆续加入</span></a>
   <a class="entry" href="library.html"><b>经典文献</b><span>{_n_books} 部全文 · {_n_pdfs} 份 PDF</span></a>
@@ -1518,7 +1525,8 @@ _about_body = f'''<h2>立场声明</h2>
 (ROOT / "index.html").write_text(_page(_name + " · 首页", "index.html", _index_body, sub=f"记录 {year_label} 年全球工人、学生与民众的斗争 · {total} 条事件 · {len(countries)} 个国家/地区 · {VERSION}"), encoding="utf-8")
 (ROOT / "songs.html").write_text(_page("革命文化 · " + _name, "songs.html", _songs_body, sub=f"中国与国际革命歌曲 · {len(_songs)} 首", toolbar=False), encoding="utf-8")
 (ROOT / "poems.html").write_text(_page("革命诗歌 · 革命文化 · " + _name, "songs.html", _poems_body, sub=f"革命文化 · 革命诗歌 · {len(_poems)} 首"), encoding="utf-8")
-(ROOT / "solidarity-cuba.html").write_text(_page("声援古巴人民 · 风雷声明", "", _cuba_body, sub="风雷编辑部声明 · 2026-12-28"), encoding="utf-8")
+(ROOT / "commentary.html").write_text(_page("时事评论 · " + _name, "commentary.html", _commentary_body, sub="时事评论与声明", toolbar=False), encoding="utf-8")
+(ROOT / "solidarity-cuba.html").write_text(_page("要古巴，不要美国！——声援古巴人民 · 风雷声明", "commentary.html", _cuba_body, sub="时事评论 · 声明 · 2026-12-28"), encoding="utf-8")
 (ROOT / "library.html").write_text(_page("经典文献 · " + _name, "library.html", _library_body, sub=f"{len(_library_books)} 部著作全文 · {len(_library_pdfs)} 份 PDF 原文 · 站内阅读"), encoding="utf-8")
 (ROOT / "about.html").write_text(_page("关于 · " + _name, "about.html", _about_body, sub="关于本站 · 立场 · 口径 · 修订日志"), encoding="utf-8")
 (ROOT / "support.html").write_text(_page("支持本站 · " + _name, "", _support_body, sub="自愿打赏 · 非商业性支持网站运营", toolbar=False), encoding="utf-8")
@@ -1641,7 +1649,7 @@ def _rfc(d):
     except Exception:
         return ""
 
-_sm = [SITE_URL + p for p in ["index.html", "events.html", "flash.html", "parties.html", "parties-news.html", "parties-candidates.html", "parties-list.html", "songs.html", "poems.html", "library.html", "about.html", "support.html", "solidarity-cuba.html", "pdf.html"]]
+_sm = [SITE_URL + p for p in ["index.html", "events.html", "flash.html", "parties.html", "parties-news.html", "parties-candidates.html", "parties-list.html", "songs.html", "poems.html", "library.html", "about.html", "support.html", "solidarity-cuba.html", "commentary.html", "pdf.html"]]
 _sm += [SITE_URL + f"e{e['id']}.html" for e in events]
 for _b in _library_books:
     _f = _b.get("file", "")
