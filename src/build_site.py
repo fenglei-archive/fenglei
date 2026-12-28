@@ -1045,6 +1045,11 @@ EXTRA_CSS = """
 .entry span{display:block;font-size:11px;line-height:1.5;color:var(--muted);margin-top:3px}
 .plainlist{font-size:13px;line-height:1.9;color:var(--ink2);padding-left:18px}
 .plainlist a{color:var(--blue)}
+.culture-list{display:flex;flex-direction:column;gap:8px;max-width:680px;margin:10px auto 0}
+.culture-row{display:block;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:12px;padding:10px 14px;text-decoration:none;color:inherit}
+.culture-row:hover{background:var(--chip-hover)}
+.culture-row b{font-size:15px;color:var(--ink);font-weight:700}
+.culture-row .meta{display:block;font-size:11.5px;color:var(--ink3);margin-top:3px;line-height:1.5}
 """
 EXTRA_CSS += FOLD_CSS
 THEME_CSS = """
@@ -1240,8 +1245,11 @@ def _slang(x):
 
 def _song_item(x):
     _g = "中国" if x.get("country") == "中国" else "国际"
-    return ('<div class="song-item" data-group="' + _g + '" data-country="' + esc(x.get("country", "")) + '" data-lang="' + esc(_slang(x)) + '">'
-            + _song_block(x) + '</div>')
+    _meta = " · ".join([p for p in [x.get("country", ""), x.get("year", ""), x.get("singer", "")] if p])
+    _srch = " ".join([x.get("title", ""), x.get("country", ""), x.get("lang", "") or "", x.get("lyrics", ""), x.get("background", ""), x.get("singer", "")]).lower()
+    return (f'<a class="song-item culture-row" href="song-{esc(x.get("id", ""))}.html" data-group="{esc(_g)}" data-country="{esc(x.get("country", ""))}" data-lang="{esc(_slang(x))}" data-search="{esc(_srch, quote=True)}">'
+            f'<b>{esc(x.get("title", ""))}</b>'
+            f'<span class="meta">{esc(_meta)}</span></a>')
 
 _songs_langs = sorted({_slang(x) for x in _songs if _slang(x)})
 _song_lang_opts = "".join(f'<option value="{esc(l)}">{esc(l)}</option>' for l in _songs_langs)
@@ -1264,7 +1272,7 @@ _songs_js = """<script>
         var g = it.getAttribute('data-group');
         var ok = (curG === '全部' || g === curG)
               && (lang === '全部' || (it.getAttribute('data-lang') || '') === lang)
-              && (!s || it.textContent.toLowerCase().indexOf(s) >= 0);
+              && (!s || ((it.getAttribute('data-search') || '') + ' ' + it.textContent).toLowerCase().indexOf(s) >= 0);
         it.style.display = ok ? '' : 'none';
         if(ok){ n++; if(g === '中国') nc++; else ni++; }
         var d = it.querySelector('details.fold-section');
@@ -1319,11 +1327,16 @@ def _poem_block(p):
             f'<div style="margin:8px 0;font-family:Georgia,\'Noto Serif SC\',serif;line-height:2.1">{_txt}</div>'
             f'<p style="font-size:12px;margin-top:6px"><b>背景：</b>{esc(p.get("background", ""))}</p></div>')
 
+def _poem_row(p):
+    _m = " · ".join([x for x in [p.get("author", ""), p.get("year", "")] if x])
+    return (f'<a class="culture-row" href="poem-{esc(p.get("id", ""))}.html"><b>{esc(p.get("title", ""))}</b>'
+            f'<span class="meta">{esc(_m)}</span></a>')
+
 _poems_body = ('<p><a href="songs.html">← 返回革命文化</a></p>'
                '<div class="chart" style="font-size:13px;line-height:1.9;color:var(--ink2)">'
-               f'<p><b>革命诗歌</b>：当前收录 {len(_poems)} 首。</p>'
+               f'<p><b>革命诗歌</b>：当前收录 {len(_poems)} 首，点击条目查看全文。</p>'
                '</div>'
-               + "".join(_poem_block(p) for p in _poems))
+               '<div class="culture-list">' + "".join(_poem_row(p) for p in _poems) + '</div>')
 
 _culture_hub_body = f'''<div class="chart" style="font-size:13px;line-height:1.9;color:var(--ink2)">
 <p>革命文化栏目收录革命文艺作品。点击下方板块进入子页面。</p>
@@ -1546,6 +1559,27 @@ _about_body = f'''<h2>立场声明</h2>
 (ROOT / "songs.html").write_text(_page("革命文化 · " + _name, "songs.html", _culture_hub_body, sub=f"革命歌曲 {len(_songs)} 首 · 革命诗歌 {len(_poems)} 首 · 更多板块筹备中", toolbar=False), encoding="utf-8")
 (ROOT / "culture-songs.html").write_text(_page("革命歌曲 · 革命文化 · " + _name, "songs.html", _songs_body, sub=f"中国与国际革命歌曲 · {len(_songs)} 首", toolbar=False), encoding="utf-8")
 (ROOT / "poems.html").write_text(_page("革命诗歌 · 革命文化 · " + _name, "songs.html", _poems_body, sub=f"革命文化 · 革命诗歌 · {len(_poems)} 首", toolbar=False), encoding="utf-8")
+for _i, _x in enumerate(_songs):
+    _pn = ""
+    if _i > 0:
+        _pn += f'<a href="song-{_songs[_i-1]["id"]}.html">← 上一首：{esc(_songs[_i-1]["title"])}</a>'
+    if _i + 1 < len(_songs):
+        _pn += (' · ' if _pn else '') + f'<a href="song-{_songs[_i+1]["id"]}.html">下一首：{esc(_songs[_i+1]["title"])} →</a>'
+    _sdetail = ('<p><a href="culture-songs.html">← 返回革命歌曲</a></p>' + _song_block(_x)
+                + (f'<p style="font-size:12.5px;margin-top:14px">{_pn}</p>' if _pn else ''))
+    _st = _x.get("title", "")
+    (ROOT / f'song-{_x["id"]}.html').write_text(_page(_st + " · 革命歌曲 · " + _name, "songs.html", _sdetail, sub=_x.get("country", ""), toolbar=False), encoding="utf-8")
+for _i, _p in enumerate(_poems):
+    _pn = ""
+    if _i > 0:
+        _pn += f'<a href="poem-{_poems[_i-1]["id"]}.html">← 上一首：{esc(_poems[_i-1]["title"])}</a>'
+    if _i + 1 < len(_poems):
+        _pn += (' · ' if _pn else '') + f'<a href="poem-{_poems[_i+1]["id"]}.html">下一首：{esc(_poems[_i+1]["title"])} →</a>'
+    _pdetail = ('<p><a href="poems.html">← 返回革命诗歌</a></p>' + _poem_block(_p)
+                + (f'<p style="font-size:12.5px;margin-top:14px">{_pn}</p>' if _pn else ''))
+    _pt = _p.get("title", "")
+    (ROOT / f'poem-{_p["id"]}.html').write_text(_page(_pt + " · 革命诗歌 · " + _name, "songs.html", _pdetail, sub=(_p.get("author", "") + " · " + _p.get("year", "")).strip(" ·"), toolbar=False), encoding="utf-8")
+
 (ROOT / "commentary.html").write_text(_page("时事评论 · " + _name, "commentary.html", _commentary_body, sub="时事评论与声明", toolbar=False), encoding="utf-8")
 (ROOT / "solidarity-cuba.html").write_text(_page("要古巴，不要美国！——声援古巴人民，谴责美帝国主义对古巴的军事打击", "commentary.html", _cuba_body, sub="时事评论 · 林长宜 · 2026-12-28"), encoding="utf-8")
 (ROOT / "library.html").write_text(_page("经典文献 · " + _name, "library.html", _library_body, sub=f"{len(_library_books)} 部著作全文 · {len(_library_pdfs)} 份 PDF 原文 · 站内阅读"), encoding="utf-8")
@@ -1672,6 +1706,8 @@ def _rfc(d):
 
 _sm = [SITE_URL + p for p in ["index.html", "events.html", "flash.html", "parties.html", "parties-news.html", "parties-candidates.html", "parties-list.html", "songs.html", "culture-songs.html", "poems.html", "library.html", "about.html", "support.html", "solidarity-cuba.html", "commentary.html", "pdf.html"]]
 _sm += [SITE_URL + f"e{e['id']}.html" for e in events]
+_sm += [SITE_URL + f"song-{x['id']}.html" for x in _songs]
+_sm += [SITE_URL + f"poem-{p['id']}.html" for p in _poems]
 for _b in _library_books:
     _f = _b.get("file", "")
     if _f.endswith(".html"):
