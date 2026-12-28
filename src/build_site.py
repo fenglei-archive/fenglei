@@ -1582,6 +1582,10 @@ for _i, _p in enumerate(_poems):
 (ROOT / "support.html").write_text(_page("支持本站 · " + _name, "", _support_body, sub="自愿打赏 · 非商业性支持网站运营", toolbar=False), encoding="utf-8")
 (ROOT / "parties.html").write_text(_page("国际共运 · " + _name, "parties.html", _parties_overview_body, sub=f"国外共产党与工人党动态 · {len(_pnews)} 条动态 · {len(_pplist)} 个政党名录", toolbar=False), encoding="utf-8")
 (ROOT / "parties-news.html").write_text(_page("最新动态 · 国际共运 · " + _name, "parties.html", _parties_news_body, sub=f"国际共运 · 最新动态 · {len(_pnews)} 条"), encoding="utf-8")
+_snc_path = ROOT / "data" / "solidnet-cuba.html"
+if _snc_path.exists():
+    _snc_html = '<p><a href="parties-news.html">← 返回最新动态</a></p>' + _snc_path.read_text(encoding="utf-8")
+    (ROOT / "parties-solidnet-cuba.html").write_text(_page("共产党和工人党联合声明：不许干涉古巴！人民必胜！ · 国际共运 · " + _name, "parties.html", _snc_html, sub="国际共运 · SolidNet 联合声明 · 2026-12-21"), encoding="utf-8")
 (ROOT / "parties-candidates.html").write_text(_page("待核实动态 · 国际共运 · " + _name, "parties.html", _parties_cand_body, sub=f"国际共运 · 待核实动态（自动采集） · {_pc_n} 条"), encoding="utf-8")
 (ROOT / "parties-list.html").write_text(_page("各国共产党与工人党 · 国际共运 · " + _name, "parties.html", _parties_list_body, sub=f"国际共运 · 各国共产党与工人党（部分） · {len(_pplist)} 个"), encoding="utf-8")
 
@@ -1699,7 +1703,7 @@ def _rfc(d):
     except Exception:
         return ""
 
-_sm = [SITE_URL + p for p in ["index.html", "events.html", "flash.html", "parties.html", "parties-news.html", "parties-candidates.html", "parties-list.html", "songs.html", "culture-songs.html", "poems.html", "library.html", "about.html", "support.html", "solidarity-cuba.html", "commentary.html", "pdf.html"]]
+_sm = [SITE_URL + p for p in ["index.html", "events.html", "flash.html", "parties.html", "parties-news.html", "parties-candidates.html", "parties-list.html", "parties-solidnet-cuba.html", "songs.html", "culture-songs.html", "poems.html", "library.html", "about.html", "support.html", "solidarity-cuba.html", "commentary.html", "pdf.html"]]
 _sm += [SITE_URL + f"e{e['id']}.html" for e in events]
 _sm += [SITE_URL + f"song-{x['id']}.html" for x in _songs]
 _sm += [SITE_URL + f"poem-{p['id']}.html" for p in _poems]
