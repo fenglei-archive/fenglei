@@ -64,9 +64,9 @@ python3 src/build_site.py
 ## 发布约定
 
 - 只有出现**明确改动**（新增栏目/页面/功能、收录口径或标准调整、重要修复、批量数据修正、重大改版等）才升版本号并发 Release；日常审核新增事件/动态只做数据更新（build + push），不升版本、不创建 Release、不更新 CHANGELOG
-- 每次版本号更新（包括小版本）都要在 GitHub Releases 创建对应版本：
-  - 正式发行版：`prerelease=false`
-  - 小版本 / 测试版：`prerelease=true`
-- 同步更新 `CHANGELOG.md`（由 `data/changelog.json` 生成）
-- 版本日志：`python3 src/release_note.py vX.Y YYYY-MM-DD "更新说明"`
+- 日常审核/数据更新（新增或修改事件、动态）**不单独发版**：只构建并推送站点，不升版本号、不建测试版 Release
+- 只有出现明确改动（新增栏目/页面/功能、收录口径或标准调整、重要修复、批量数据修正、重大改版等）才升版本：
+  - `python3 src/release_note.py vX.Y YYYY-MM-DD "更新说明"`
+  - 在 GitHub Releases 创建对应版本：正式版 `prerelease=false`，小版本/测试版 `prerelease=true`
+  - 同步更新 `CHANGELOG.md`（由 `data/changelog.json` 生成）
 - 构建并推送到 `main` 后确认 GitHub Pages 上线
