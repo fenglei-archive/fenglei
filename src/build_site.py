@@ -576,12 +576,7 @@ footer{{font-size:11px;color:var(--ink4);margin-top:24px;line-height:1.7}}
   <div class="sub" style="margin-top:2px;font-size:12.5px" data-i18n="全球工人学生斗争纪事与革命文献库">全球工人学生斗争纪事与革命文献库</div>
   <div class="sub">斗争纪事 · {total} 条事件记录 · {year_label} 年 · {len(countries)} 个国家/地区 · {reg_cnt["全球"]} 组跨国联合行动 · {VERSION} · 更新 {UPDATED}</div>
   <div class="toolbar">
-    <button class="btn" id="shareBtn">{esc("分享 / 二维码")}</button>
-    <button class="btn" id="enBtn">EN / 中文</button>
-    <a href="atlas.png" target="_blank">{esc("下载信息图")}</a>
-    <button class="btn" id="csvBtn">{esc("导出 CSV")}</button>
-    <button class="btn" id="jsonBtn">{esc("导出 JSON")}</button>
-    <a href="mailto:ok20090704@outlook.com?subject=%E6%8A%97%E8%AE%AE%E5%9B%BE%E8%B0%B1%E7%BA%A0%E9%94%99%E4%B8%8E%E8%A1%A5%E5%85%85&body=%E6%83%B3%E5%8F%8D%E9%A6%88%E7%9A%84%E6%9D%A1%E7%9B%AE%E7%BC%96%E5%8F%B7%EF%BC%88%E5%A6%82E128%EF%BC%89%EF%BC%9A%0A%E9%97%AE%E9%A2%98%E6%88%96%E8%A1%A5%E5%85%85%EF%BC%9A%0A%E6%9D%A5%E6%BA%90%E9%93%BE%E6%8E%A5%EF%BC%9A%0A" id="fbBtn">{esc("反馈 / 纠错")}</a>
+    <button class="btn" id="shareBtn">二维码分享本页</button>
   </div>
 </header>
 <div class="enbanner">Interface in English · Event texts and source titles remain in the original Chinese.</div>
@@ -944,7 +939,7 @@ footer{{font-size:11px;color:var(--ink4);margin-top:24px;line-height:1.7}}
     var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name;
     document.body.appendChild(a); a.click(); a.remove();
   }}
-  document.getElementById('csvBtn').addEventListener('click', function(){{
+  document.getElementById('csvBtn')?.addEventListener('click', function(){{
     var head = ['id','region','country','title','actors','themes','detail','date','scale','sources'];
     var rows = DATA.events.map(function(e){{
       var cells = [e.id, e.r, e.c, e.t, e.a, e.th.join('/'), e.d, e.date||'', e.st||'', (e.srcs||[]).map(function(s){{return s.pub+' '+s.url;}}).join(' ; ')];
@@ -952,7 +947,7 @@ footer{{font-size:11px;color:var(--ink4);margin-top:24px;line-height:1.7}}
     }});
     download('风雷-全球工人学生斗争记录.csv', '\\ufeff'+head.join(',')+'\\n'+rows.join('\\n'), 'text/csv');
   }});
-  document.getElementById('jsonBtn').addEventListener('click', function(){{
+  document.getElementById('jsonBtn')?.addEventListener('click', function(){{
     download('风雷-全球工人学生斗争记录.json', JSON.stringify(DATA, null, 2), 'application/json');
   }});
 
@@ -973,9 +968,9 @@ footer{{font-size:11px;color:var(--ink4);margin-top:24px;line-height:1.7}}
       var k = el.getAttribute('data-i18n-placeholder');
       el.placeholder = on ? (EN[k] || k) : k;
     }});
-    document.getElementById('enBtn').textContent = on ? '中文' : 'EN / 中文';
+    var _enb = document.getElementById('enBtn'); if(_enb) _enb.textContent = on ? '中文' : 'EN / 中文';
   }}
-  document.getElementById('enBtn').addEventListener('click', function(){{ setLang(!enOn); }});
+  document.getElementById('enBtn')?.addEventListener('click', function(){{ setLang(!enOn); }});
 
   // 回到顶部
   var topBtn = document.getElementById('topBtn');
