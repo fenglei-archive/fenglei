@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-27 23:06 UTC",
+ "fetched_at": "2026-12-28 01:04 UTC",
  "source": "Google News RSS（共产党/工人党关键词）",
  "note": "自动采集的候选动态，未经核实；由编者审核后写入 data/parties.json 的 news。",
- "count": 16,
+ "count": 15,
  "zh": 3,
  "items": [
   {
@@ -93,16 +93,6 @@
    "lang": "en",
    "query": "Communist Party of India Marxist",
    "id": "bf991160c20e",
-   "status": "待核实"
-  },
-  {
-   "title": "How can members express opinions in 40 seconds?: CPI(M) MP Sivadasan slams Centre over Parliament's legislative proceedings - ANI News",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPTkZHd1MyUE81dThXanQyZHhwNmRmdm5xLUllLVBZaFFGU0Rrdm9DX01tWFJqTjlLbG9FcFZxRF81WUtxb1RVWjhkV0J2eGtuR0pRU2JpNlVMTVplM0sxUWFaUi1nSXBiaUVNLWVmUTV2OHptel9XZjN0S3VZclp3MVZVSFZmSC1TTmZieEdVYUdiLVJDdjNvSDFBNmg3cGoxRUhoQnltZEd1d0x5MDkwTXpNVHFXUTJRZGhLb1RJZzVoTzQ2bHBqYWJpdTR5NlZsR21nUlh2WmtzZUhKN1VBUmo5akFkSmhOV2RNXzV2N3VEU0sxT1NQRkZZUFJLOHprYmNiajRFRHVidGs?oc=5",
-   "source": "ANI News",
-   "published": "Tue, 22 Dec 2026 03:24:00 GMT",
-   "lang": "en",
-   "query": "Communist Party of India Marxist",
-   "id": "05bc5db478f9",
    "status": "待核实"
   },
   {
