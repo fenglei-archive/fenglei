@@ -1144,7 +1144,24 @@ _release_banner = ('<div style="margin:8px 0 12px;padding:12px 10px;text-align:c
                    '🎉 庆祝 v5.0 正式发行 · 风雷（全球工人学生斗争纪事与革命文献库）🎉<br>'
                    f'<span style="font-size:12px;font-weight:500;color:var(--banner-sub)">{total} 条事件 · {_n_songs} 首歌曲 · {_n_books} 部文献 · {_n_pdfs} 份 PDF · 7 个语种《国际歌》</span>'
                    '</div>')
-_index_body = f'''{_release_banner}
+
+_cuba_banner = ('<div class="chart" style="margin:12px 0 0;border:1px solid var(--red);background:var(--banner-bg);text-align:center">'
+  '<div style="font-size:15px;font-weight:800;color:var(--banner-ink)">声援古巴人民！反对美帝国主义的军事威胁与封锁</div>'
+  '<div style="font-size:12px;color:var(--banner-sub);margin:4px 0 8px">美军向加勒比集结、媒体披露打击预案；反对封锁，反对战争。</div>'
+  '<a href="solidarity-cuba.html" style="display:inline-block;background:var(--red);color:var(--on-accent);padding:6px 18px;border-radius:999px;font-size:12.5px;font-weight:700;text-decoration:none">阅读声明 →</a>'
+  '</div>\n')
+
+_cuba_body = '''<h2>声援古巴人民！反对美帝国主义的军事威胁与封锁</h2>
+<div class="chart" style="font-size:13.5px;line-height:2">
+<p>2026 年 12 月，美国对古巴的军事威胁急剧升级。公开报道显示，美军向佛罗里达和加勒比地区集结大批加油机、搜救机和军舰，在古巴附近的关塔那摩湾增派兵力并进行所谓“训练演习”；美国媒体披露，华盛顿正酝酿对古巴的军事打击和秘密行动预案。古巴保卫革命委员会、古巴工人中央工会和古巴共产主义青年联盟等组织已发表声明，反对美国对古巴的军事威胁。</p>
+<p>美国对古巴的经济、金融封锁和贸易禁运已持续数十年。在今年早些时候对委内瑞拉、伊朗动武后，美国总统特朗普多次扬言“下一个是古巴”。这是赤裸裸的帝国主义干涉和侵略威胁。</p>
+<p>古巴人民有权自主决定自己的命运。古巴的独立、主权和社会主义道路不容美国帝国主义践踏。我们坚决反对对古巴的军事威胁、制裁封锁和政权更迭图谋，声援古巴人民保卫祖国、保卫革命成果的斗争。</p>
+<p>我们呼吁：关注古巴局势，反对侵略战争，反对封锁古巴；支持古巴人民的正义事业！</p>
+<p style="font-size:12px;color:var(--ink3)">风雷编辑部 · 2026 年 12 月 28 日</p>
+<p style="font-size:11.5px;color:var(--ink3);line-height:1.8">说明：截至本声明发布，公开报道显示美军尚未对古巴发动实际军事打击，本声明针对的是美国正在升级的军事威胁、战略部署与长期封锁。相关报道：<a href="http://news.cri.cn/20261228/5e0b2fc8-48be-42c5-980c-714215477285.html" target="_blank" rel="noopener">央视新闻（2026-12-28）</a>；<a href="https://app.xinhuanet.com/news/article.html?articleId=20261228da96664e7db1423985d6443d737f0a7b" target="_blank" rel="noopener">新华社（2026-12-28）</a>；<a href="https://www.cnn.com/2026/12/23/americas/cuba-us-tensions-mood-in-havana-latam-hnk-intl" target="_blank" rel="noopener">CNN（2026-12-23）</a>；<a href="https://tass.com/world/2239695" target="_blank" rel="noopener">TASS（2026-12-23，特朗普称目前无立即军事行动）</a>。</p>
+</div>'''
+
+_index_body = f'''{_release_banner}{_cuba_banner}
 <h2>栏目导航</h2>
 <p style="font-size:12.5px;color:var(--muted);margin:-4px 2px 8px">六个板块，点击卡片进入。</p>
 <div class="entry-grid">
@@ -1499,6 +1516,7 @@ _about_body = f'''<h2>立场声明</h2>
 (ROOT / "index.html").write_text(_page(_name + " · 首页", "index.html", _index_body, sub=f"记录 {year_label} 年全球工人、学生与民众的斗争 · {total} 条事件 · {len(countries)} 个国家/地区 · {VERSION}"), encoding="utf-8")
 (ROOT / "songs.html").write_text(_page("革命文化 · " + _name, "songs.html", _songs_body, sub=f"中国与国际革命歌曲 · {len(_songs)} 首", toolbar=False), encoding="utf-8")
 (ROOT / "poems.html").write_text(_page("革命诗歌 · 革命文化 · " + _name, "songs.html", _poems_body, sub=f"革命文化 · 革命诗歌 · {len(_poems)} 首"), encoding="utf-8")
+(ROOT / "solidarity-cuba.html").write_text(_page("声援古巴人民 · 风雷声明", "", _cuba_body, sub="风雷编辑部声明 · 2026-12-28"), encoding="utf-8")
 (ROOT / "library.html").write_text(_page("经典文献 · " + _name, "library.html", _library_body, sub=f"{len(_library_books)} 部著作全文 · {len(_library_pdfs)} 份 PDF 原文 · 站内阅读"), encoding="utf-8")
 (ROOT / "about.html").write_text(_page("关于 · " + _name, "about.html", _about_body, sub="关于本站 · 立场 · 口径 · 修订日志"), encoding="utf-8")
 (ROOT / "support.html").write_text(_page("支持本站 · " + _name, "", _support_body, sub="自愿打赏 · 非商业性支持网站运营", toolbar=False), encoding="utf-8")
@@ -1621,7 +1639,7 @@ def _rfc(d):
     except Exception:
         return ""
 
-_sm = [SITE_URL + p for p in ["index.html", "events.html", "flash.html", "parties.html", "parties-news.html", "parties-candidates.html", "parties-list.html", "songs.html", "poems.html", "library.html", "about.html", "support.html", "pdf.html"]]
+_sm = [SITE_URL + p for p in ["index.html", "events.html", "flash.html", "parties.html", "parties-news.html", "parties-candidates.html", "parties-list.html", "songs.html", "poems.html", "library.html", "about.html", "support.html", "solidarity-cuba.html", "pdf.html"]]
 _sm += [SITE_URL + f"e{e['id']}.html" for e in events]
 for _b in _library_books:
     _f = _b.get("file", "")
