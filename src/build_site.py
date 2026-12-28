@@ -1030,12 +1030,15 @@ EXTRA_CSS = """
 .banner img{height:76px;max-width:100%;width:auto}
 .wordmark{text-align:center;margin:2px 0 8px}
 .wordmark img{height:56px;width:auto;max-width:56%}
-.mainnav{display:flex;flex-wrap:nowrap;gap:4px;margin:8px 0 6px;border-bottom:1px solid var(--line);padding:2px 0 8px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
-.mainnav::-webkit-scrollbar{display:none}
-.mainnav a{flex:0 0 auto;white-space:nowrap;font-size:13.5px;color:var(--muted);text-decoration:none;padding:7px 12px;border-radius:999px;line-height:1.2}
+.mainnav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:8px 0 6px;border-bottom:1px solid var(--line);padding:2px 0 10px}
+.mainnav a{flex:0 0 auto;white-space:nowrap;font-size:13.5px;color:var(--muted);text-decoration:none;padding:7px 13px;border-radius:999px;line-height:1.2;border:1px solid transparent}
 .mainnav a.on{background:var(--ink);color:var(--on-accent);font-weight:700}
 .mainnav a:hover{background:var(--chip-hover)}
-.mainnav a.on{background:var(--ink);color:var(--on-accent)}
+@media (max-width:640px){
+  .mainnav{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:2px 0 10px}
+  .mainnav a{text-align:center;padding:8px 2px;font-size:13px;border:1px solid var(--line);background:var(--card)}
+  .mainnav a.on{border-color:var(--ink)}
+}
 .entry-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .entry{display:block;background:var(--card);border-radius:14px;padding:10px 11px;text-decoration:none;color:inherit;border-left:4px solid var(--red)}
 .entry b{font-size:14px;color:var(--ink)}
@@ -1064,8 +1067,8 @@ html = html.replace("</style>", EXTRA_CSS + "\n</style>", 1)
 CF_ANALYTICS = """<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "839d71d8de384ff4ab3e6ca043bc029c"}'></script><!-- End Cloudflare Web Analytics -->"""
 NAVMENU = [("index.html","首页"),("events.html","斗争纪事"),("flash.html","快讯"),("commentary.html","时事评论"),("parties.html","国际共运"),("songs.html","革命文化"),("library.html","经典文献"),("about.html","关于")]
 def nav_html(active):
-    return '<nav class="mainnav">' + "".join(
-        f'<a href="{u}?v={VERSION}" class="{"on" if u==active else ""}">{t}</a>' for u,t in NAVMENU) + '</nav>'
+    return '<nav class="mainnav" aria-label="主导航">' + "".join(
+        f'<a href="{u}?v={VERSION}" class="{"on" if u==active else ""}"{" aria-current=\"page\"" if u==active else ""}>{t}</a>' for u,t in NAVMENU) + '</nav>'
 
 def _asset_v(p):
     try:
