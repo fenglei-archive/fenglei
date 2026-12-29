@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-29 07:04 UTC",
+ "fetched_at": "2026-12-29 13:04 UTC",
  "source": "Google News RSS（共产党/工人党关键词）",
  "note": "自动采集的候选动态，未经核实；由编者审核后写入 data/parties.json 的 news。",
- "count": 28,
+ "count": 30,
  "zh": 11,
  "items": [
   {
@@ -126,6 +126,16 @@
    "status": "待核实"
   },
   {
+   "title": "‘One opposition candidate is a practical method to defeat BJP,’ CPI(M) gen sec MA Baby - The News Minute",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTmJRRWtXRnVEdzM5TFhhN2dHbWNyTjZlaDBYZnVBb0ZvV1RVYnZKakJxX2JaZDFjTzhsc0FraWZYdkpwQWxVVjRaZnJzQkY4SVRmb3BJblByaXo2dks1TzhtaFBjLW9zLUFvcEo4X0l1WWJDdWpaSDRnTE9NZWNmZnB3M3VHY1ZNVzJwRGc4M3hWYnZzb1d5N29jbFIyOFB4OXV2Vm54ZFlGeEpJN3o1S2pwaUV6VS1OMVE?oc=5",
+   "source": "The News Minute",
+   "published": "Wed, 23 Dec 2026 11:54:03 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "be80494dd23d",
+   "status": "待核实"
+  },
+  {
    "title": "Jammu and Kashmir: CPI(M) leader flags significant drop in Muslim student enrollment in higher education - The Chenab Times",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdUc1eUNpY0dMcVRiQ2hQblgzRUVLRTZyXzlMZ2NjWnNjM09WYmFJMXBfV2t5R2pmcHZkcHhleTcxaUdTcDUxSy1mQTVjTGR3VllRWDJQdUFxVnJMRnZRNWVhX2p4cURtS2ZFXzdRNnVlbF9XVWtYUU5LZ19RZXFWXzQ1Sy1HQ0pZZzVMOWJTQ2RnbkR5MHM0eW9nOVhsUndQaEM4VEp6Q1JPWGZ4bXFoRWVkRTVTV2VGaUd1R21FOThUUjJaVFlnZkFXeWZPVVMwN0NTNHBPdw?oc=5",
    "source": "The Chenab Times",
@@ -146,6 +156,16 @@
    "status": "待核实"
   },
   {
+   "title": "Communist Parties worldwide condemn US aggression against Cuba, reaffirm internationalist solidarity - In Defense of Communism",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRnJIUnRCN2I5OHA1Um82cGx4b0swVHRCc1l6eDVKZTdWZTdvOC1pcHhCTlFpYk5HV1RqbDc4bUdqTjZTY2RfTTdIMEpKa1F6UHRMSDBkeXE5TEZfSlpCNk5IaGFWX3g1V3lGNFJtRExNYVVqVG0yM2dtMFFEc0VTSnJNVGI1b0lpY0dQeHVTSktOeTZhb04zYmdDNUdGTGw5OTYtdE00bWFXSUI2SFp5V0xYQ3FKTGJZdV9CXzJCSEVsVkZRVkw2RU5sMmtqbjJsYUkxeVg5Zw?oc=5",
+   "source": "In Defense of Communism",
+   "published": "Tue, 29 Dec 2026 08:45:06 GMT",
+   "lang": "en",
+   "query": "Communist and Workers' Parties",
+   "id": "0039dbc0a503",
+   "status": "待核实"
+  },
+  {
    "title": "CPI(M) and BJP blames UDF govt for K Jayakumar’s death, alleges administrative pressure - The News Minute",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQzk3RkVFTjBXQjJmN205dy04OFc2cnNRMHJtZ2tFemNxQUxzSURpdTNRYW9HLXUyRjFYelA2bGZQSVNTLTNTelA5ay1HR3BUdTFoUHRwc3ZEaUdZVVhZX1FtbTFhQnZQR00tRGdkM3VKVkFqZTRCNFdiZnBqYjRJLXRoWkp4R2xrQ1FlU25oSEkxX2xzS0p0bzVJeVY1QTB1REl2TjVzc1N5bXZ2MHVXSVhVNmV1M1RBQW5WaQ?oc=5",
    "source": "The News Minute",
@@ -163,16 +183,6 @@
    "lang": "en",
    "query": "Communist Party USA",
    "id": "1ebdd12b575e",
-   "status": "待核实"
-  },
-  {
-   "title": "CPI(M) Objects to Election Schedule Announcement, Seeks Rescheduling of Civic and Panchayat Polls - ANDAMAN SHEEKHA",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9HeXpNb0dXOUVPa1E2aURoYjNSQWlrLTEtWWtEa2ZtemNVM0FGaUI3WmVfcGh5bDNaVy16MGd3VHhKaUZYXzNVSVRR?oc=5",
-   "source": "ANDAMAN SHEEKHA",
-   "published": "Tue, 22 Dec 2026 18:17:34 GMT",
-   "lang": "en",
-   "query": "Communist Party of India Marxist",
-   "id": "a237f1c61328",
    "status": "待核实"
   },
   {
@@ -233,6 +243,16 @@
    "lang": "en",
    "query": "Communist Party of India Marxist",
    "id": "5151cac6c717",
+   "status": "待核实"
+  },
+  {
+   "title": "CPI(M) reaffirms solidarity with Cuba, hands ov… - www.uniindia.com",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTHc4RnlkSTlRWHpPaXNmalROb2dIUC1mX3hjRGNpSlhBMzhmVE43TzZURnRaZXFpVmJoVFhXWjEta1QzbnktOC1oOTJSZzFQMHRoZEJTNGdEWUdIaUJHRFdyR3BPMVFRcTdVbnUwSWlQY0dYTHJQMm9WeEdxbTVscVVBSTd0WURXZkRYSjI2QXBKUV9YcHlrd0JMUzFMY0hsZUR0VWlMTkdJVWFqbnFpTlllYXRmcDRzb0VvRlBOOTgyVTJI?oc=5",
+   "source": "www.uniindia.com",
+   "published": "Mon, 28 Dec 2026 18:05:00 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "ff812372e379",
    "status": "待核实"
   },
   {
