@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-28 23:30 UTC",
+ "fetched_at": "2026-12-29 01:04 UTC",
  "source": "Google News RSS（共产党/工人党关键词）",
  "note": "自动采集的候选动态，未经核实；由编者审核后写入 data/parties.json 的 news。",
- "count": 25,
- "zh": 9,
+ "count": 27,
+ "zh": 10,
  "items": [
   {
    "title": "把手从古巴拿开！——当全世界共产党人站在同一条战线上 - 乌有之乡网刊",
@@ -33,6 +33,16 @@
    "lang": "zh",
    "query": "南非共产党",
    "id": "5329511803e2",
+   "status": "待核实"
+  },
+  {
+   "title": "共产党和工人党联合声明：不许干涉古巴！人民必胜！ - 乌有之乡网刊",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzdkFTRWhOM0c3bFduVW1jNmJvTHRjaFRMVmtqU2ZoUkcxWTdqX1NJT284N3owZEN2MV8wandmT0RSdXQ1VndqZDJJVzRjSG5tbTYzOEhKM0RXMWp3OWNXVXpiM1JZRUE?oc=5",
+   "source": "乌有之乡网刊",
+   "published": "Mon, 28 Dec 2026 23:43:09 GMT",
+   "lang": "zh",
+   "query": "希腊共产党",
+   "id": "e494df1c13bf",
    "status": "待核实"
   },
   {
@@ -123,6 +133,16 @@
    "lang": "en",
    "query": "Communist Party of India Marxist",
    "id": "651f1ae33fd8",
+   "status": "待核实"
+  },
+  {
+   "title": "YCL: Stand with Cuba! - Communist Party USA",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ISVN1bmpzRHVXT0lHNnpOUVJINVVqUjVfZ2NuNHdDN2szaHUwNGhsR1dvRGVuTV8ybW1ISUt4WEVzYmd0X2M3MlNBS3FpXzYyTzFjZlpjX05Mdw?oc=5",
+   "source": "Communist Party USA",
+   "published": "Tue, 29 Dec 2026 00:46:08 GMT",
+   "lang": "en",
+   "query": "Communist Party USA",
+   "id": "1ebdd12b575e",
    "status": "待核实"
   },
   {
