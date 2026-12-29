@@ -5083,6 +5083,350 @@
     }
    ],
    "y": "2026"
+  },
+  {
+   "r": "全球",
+   "c": "多国联合",
+   "t": "欧洲多国声援古巴抗议",
+   "a": "公民",
+   "th": [
+    "反战与军费"
+   ],
+   "d": "欧洲多地爆发声援古巴示威，反对美国对古巴发动军事行动。",
+   "date": "2026-12-28",
+   "st": "数千人",
+   "tier": "千人级",
+   "srcs": [
+    {
+     "pub": "8world",
+     "title": "欧洲多国爆发抗议活动 反对美国对古巴发动军事行动 - 8world",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZmtWT0o3N0hkNVdsVThrYnd0MWNXMExfRUdzVU1XUGM2c1RSX09tMHNUdV9uNWsyZ0VCNEhXRXAxeXcxanJ1Tml6VWloMlg3akpGTEdWWUtZRHA1c25PYmRUSF82Y1RxZmRWT2NrYjE0d0V5NDl4OExVekI4Y0d3TTZRZmw?oc=5",
+     "date": "2026-12-28",
+     "kind": "媒体",
+     "match": "相关"
+    },
+    {
+     "pub": "RFI",
+     "title": "欧洲多地爆发声援古巴示威 数千人抗议美国军事打击 - RFI",
+     "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQQWl6N1JTUmNPano4bEZfUmtWRmJQbzl3NzJGX0FpN1BmNDFXdWhBaTZaNDVvYmNEakx6SEU5Q1NweEdYUWUxelRhZ21USmxVQWVJMENkdkdCVmVidlhDTFNHSjlvRU0wRWdBVWU0ZXFvQnZPQ1dfb1Z6Z0lscWZNZzZFZG5US29DWEZ5YU5GYV9Tamx3aVdreU5KSkZJcURiYzdnUWJVT2NiOUxLLXpvQlNDaC1wX0xNcDFlZ3psenZEdHRZOG9WcTNtaEtTMWdqUGR2WHNuZkJQWWpIcGFONnVYdXRTczAyaGV6OXAxMXZLcUhwb2psb3BSODBEYUNCX2dVMVlwOV95OUtKLW1fMG5yNy1DanR2VHVid09aUjNYQTdjaDZoa2RORGw5dlVVX1lOaGt5YjNjaVRNQm9nOFpvSVpYR2l3S0Vza1pIRDl6LVkwN1hUenhpUFJ4ZklsN1p6X3pkWUlEMTktSy1qOHR6NUo?oc=5",
+     "date": "2026-12-28",
+     "kind": "媒体",
+     "match": "相关"
+    },
+    {
+     "pub": "ANSA",
+     "title": "在佛罗伦萨举行的声援古巴集会上，民主党代表团遭到抗议- 意大利 - ANSA",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaS02cDdxTDJtWUpnam9EWnVxeHhjTWdKdzR2MXh0QVNrcVlSVWxaNnJXX2NnZWZKd292TTdHenFkTVYwbDdoV3NOVjdwZjVrdVQzbmhiWjYzQ2Mtd0hQU0F2M1ZSQlNaNnl0clVBR19rVElaQnNyVUl2Mk16Mm9yaHQ1Qi1JMXc0QlNSUHpFc19iT0g1UmJiMzdB?oc=5",
+     "date": "2026-12-28",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "美洲",
+   "c": "巴西",
+   "t": "巴西民众抗议美国对古巴军事行动",
+   "a": "公民",
+   "th": [
+    "反战与军费"
+   ],
+   "d": "巴西民众抗议美国对古巴的军事行动。",
+   "date": "2026-12-28",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "新华网",
+     "title": "巴西民众抗议美国对古巴军事行动 - 新华网",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxcGNKZWVrSi1GY0lZTkVGRUJ0eXFwV1lXWmFXdXAyaEF2c2ZJSVlyUV9GRVN6Q1pXc3YxZHlYN08tRmNYcDdvQ1BHM1NuTUd6SnE4RlphTmwzSzBxcG9LMU5YaC1HNjNWMXlnWnlTLUk5WkdDaHZlSmFNdldNNVU?oc=5",
+     "date": "2026-12-28",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "美洲",
+   "c": "古巴",
+   "t": "古巴团体呼吁抗议美国军事打击",
+   "a": "公民",
+   "th": [
+    "反战与军费"
+   ],
+   "d": "古巴政治团体和民间组织呼吁民众抗议美国军事打击；古巴将举行抗议美国的游行。",
+   "date": "2026-12-28",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "新华网",
+     "title": "古巴将举行抗议美国的游行 - 新华网",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zU0N0NUFndjRucGxqUEd0NzBTNVd1cER4SjlaMWZGVFZkT25QM19vUmxJWFdDSlp6RmpkVnpoeGhHLWpUUndaZS16cG5zZnVVeXRsSG5jcmpfbzlJVTAtQ3pVcjRfZWR4aEJfQkM0WTAyeEdmQ25MUkZmdXNNQQ?oc=5",
+     "date": "2026-12-28",
+     "kind": "媒体",
+     "match": "相关"
+    },
+    {
+     "pub": "新华网",
+     "title": "古巴政治团体和民间组织呼吁民众抗议美国军事打击 - 新华网",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81MElxTkU1ZXFNTnZ5V1IxSG9iZGtacU9WYU8zZlZyUk9YSHhENGFKT3U2VE9DY29TSEVmSWJneVc1Q0tMSDg0X2FNV1lhWk10djZhNWExaExfUWtRS0xhR29EdHBVNDhYdHRBRmRoM0UzV3BaY2c?oc=5",
+     "date": "2026-12-28",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "亚洲",
+   "c": "印度",
+   "t": "印度 OPPO 诺伊达工厂工人罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "OPPO 印度诺伊达工厂发生工人罢工。",
+   "date": "2026-12-28",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "iheima",
+     "title": "OPPO印度诺伊达工厂发生罢工 - iheima",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QMGV4Yk5yM1VOcUU5bWFsNmpEVE40bVh6Z3Q0UWxmN3FXdDdXSTNncS01T0NSMUVPMElOMHZtU0F0Y1pKdmlIRzlVbXA5OGhCR2hv?oc=5",
+     "date": "2026-12-28",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "亚洲",
+   "c": "菲律宾",
+   "t": "菲律宾可口可乐工人罢工落幕",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "菲律宾可口可乐罢工风波结束。",
+   "date": "2026-12-28",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "搜狐网",
+     "title": "菲律宾可口可乐罢工风波终于落幕 - 搜狐网",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ1FPdWZxdDZJUlQwYkVDTG9NYk9HUnNXTk1pSzBzUWVVOXVXeFhVNTFZZGNYWF9OMUs3eHpIMk55dl9raUdNclMxUG1SVGUtaWdXOVFzQ2NubFF4UFhLQm9Pa3dZQlNZTDlfZnRkSmRYRzBPQzljbE9lUklCeV9scUJna3RwV2RR?oc=5",
+     "date": "2026-12-28",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "美洲",
+   "c": "巴西",
+   "t": "巴西纳塔尔 Walfredo Gurgel 医院外包工人罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "巴西纳塔尔 Walfredo Gurgel 医院外包工人在医院前示威并维持罢工，要求支付第 13 期工资。",
+   "date": "2026-12-28",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "Blog do BG",
+     "title": "Terceirizados mantêm greve após protesto em frente ao Walfredo Gurgel por pagamento do 13º - Blog do BG",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTFExZHZWbHdBV09fMzRCdnpCNlhhMmE1VFNtRzUxUjc1akVYQ2lKWUpkcDRMMURGcjRDTVNQUkc1QzhfY3BLSzZSOFp6QThyWXEwaUhRNHBHVzBtQnB4M3RfR0NVZFIxdUE4VHpXRHE2VDNWdEdkMlYtWURaTkJCdUpydGxHZEdtT2tpNTF1Y2Q1SXVsb2tLWXhBamJpY2hFaW5UbUt1ZTJDbG9fUjhzVXRJNW42MUd4bERZ?oc=5",
+     "date": "2026-12-28",
+     "kind": "媒体",
+     "match": "相关"
+    },
+    {
+     "pub": "Blog de Daltro Emerenciano",
+     "title": "Em greve, trabalhadores da saúde protestam em frente ao Walfredo Gurgel, em Natal - Blog de Daltro Emerenciano",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOX2pEZk9pazVQb05vM1lBY1IzY3NCd2xtUmlmaU9qei1FcUs2SjhzRktETTZzMGlBMmdTaEwyRjRfbVhhQmNZSlhsMmRRamphenNOMXp1dmJlZnVidnkzd0RvVGY4cEJLZG1mVHZfS05DUEFVSUNDZ0t2YzkxMHdkSF9yNzh1WTc0aERGVmp2Uk5CUXpPS1AxaXdoQ0o2MzNwUFQydFRXV3JPRFN5T2FRR1Q1LXJ0N2xHOWFwQWdSQWZoWjJ4a09MM0lxbw?oc=5",
+     "date": "2026-12-28",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "美洲",
+   "c": "美国",
+   "t": "美国攀岩馆工人罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "美国一攀岩馆工人为声援被解雇员工举行五天罢工。",
+   "date": "2026-12-28",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "The Chief-Leader",
+     "title": "Climbing gym workers hold five-day strike in support of fired employee - The Chief-Leader",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTWdpNzFIZTJBb0FmSFlJNlZOTk1jU09yaURBT2NZWURXbHVqX3hQVDVnOGhxRFFDY20teHdoNUtaVEVWZ0dyRlZKeVBRSjNSdWpNR0w2YjBKal82MnY0RlMwelVIZk1mV19BYl95R185UWRxVVNuWFRlWExEZHhINnBqOENIV1VMRVRob0FfaEx6c0pHM2VINzZWZUNfV3I5a0EwQ1VIRmo3dDRfS0FhYQ?oc=5",
+     "date": "2026-12-28",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "亚洲",
+   "c": "土耳其",
+   "t": "土耳其盖布泽金属工人声援被解雇工人",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "土耳其盖布泽（Gebze）金属工人为声援被解雇的 Vesuvius 工人准备罢工。",
+   "date": "2026-12-28",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "World Socialist Web Site",
+     "title": "Turkish metalworkers in Gebze to walk out in defense of fired Vesuvius workers - World Socialist Web Site",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03b3NFM0xOTVZyN0VYSTlkUy1KYmNPbVdxYjNXbHNRRWJINkJUZTJpVkFscFJucWcxWUNxMWtjTGstNHowQ05kX1RpT3pvYTl4WGdVeHc0cnlkdnNtczUxVFBZSzVVUXhp?oc=5",
+     "date": "2026-12-28",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "美洲",
+   "c": "美国",
+   "t": "美国达拉斯喜剧俱乐部工人罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "美国达拉斯喜剧俱乐部工人在店外罢工，要求恢复被解雇员工的工作。",
+   "date": "2026-12-28",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "WNY Labor Today",
+     "title": "‘This Is No Joke:’ Comedy Club Workers In Dallas Picket, ‘Demand Reinstatement Of Fired Employees & Union Recognition’ - WNY Labor Today",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxORm5wN0luUkFWbGpUMlYxbUdBY2ZXdU0zNlR0Q2lITHlIUkZ1MDliTnNaNG5JcVpLb0NLemt5eG9oSGlnRXZLenFmd0VhRm9mbWppNnJ6VzVmSVZqQzE4ZFJMbjBMeVBMLUZ6ZlUteEk1SHJvbU1oeHNROTczWWM2dXgwQVdVY3g5STEtS3JVbWF4c2RORjBUaGtlZjlVVlVZbnlmcjAyd0t3WWxoZUFLY3hiVkpLRVlXR1M0MFJrbzllTFNSOGZOZEFPLUZkaVdpOElIVnZhaVR6STB5MjNMdTlzNGFsdUhpN2I5UE9PZzJBc0VOaFdvSmQ3ZW9zRWs0V0FPZGtTR2o?oc=5",
+     "date": "2026-12-28",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "美洲",
+   "c": "智利",
+   "t": "智利 Diana Food 工人罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "智利 Diana Food 工人罢工，抗议公司对诉求没有回应。",
+   "date": "2026-12-28",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "FEDERACIÓN NACIONALSINDICATOS HOLDING HEINEKEN CCU",
+     "title": "Comenzó huelga de trabajadores de Diana Food Chile por nula respuesta de la empresa a demandas salariales - FEDERACIÓN NACIONALSINDICATOS HOLDING HEINEKEN CCU",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbmwxZEVRS2U4WndhUXd1UUxHYWl0MTRzZ0Y1VFNiN1lYS1VWTEFXcHZGckN2LVhrYkc0eWVfSTVYR0hMcWZEYWNzaXREMVFGWjZ2ejM0bExlOGJ4cEhKTVU5TDN2MWFtMlFHZUxTX2dzTmVfOVF3ZTVlUjdFOHZlOFg4UUFfcmF2TnRSNS10OGNMRlhmZnBsc2tCcXdGcDRYcFFJNjBCdnJ2cy1aUFp6Q2x2UDJFTE1BSWFlYnJyQUxSZnpadWVEalA4Nndud1MwNjJXem1uOEJpUQ?oc=5",
+     "date": "2026-12-28",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "欧洲",
+   "c": "西班牙",
+   "t": "西班牙 Emaya 工人威胁罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "西班牙帕尔马市政公司 Emaya 工人表示若谈判无果将罢工。",
+   "date": "2026-12-28",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "Ultima Hora",
+     "title": "Los trabajadores de Emaya alzan la voz: «Si no sale la negociación, habrá huelga» - Ultima Hora",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMDdHZ1ZDd2RoeWh1UjBsSDVhX0w4NkR2bW1VZUpMNnhqVUd1Nl8yUUtVMm1tVTllVGRXUTEybmFCeklhSk9JazNBdXFVQVpzZ2RMTlEtTzdXY3RYN2JXbVJoY3RoZ2s1TEhiOWl4Ti1FNjlJTnRqeGFwY1ZrNXV4R2Y1WjhVVTJsTndFMmFKX1BDc3BSd3E5OW02MDlvRUpRcVJORFVwOGNUeVVnS3hhQ1NEd000bTVSdTBYdEFPZlLSAcABQVVfeXFMUE1jN0N5eHc5dzlLbDd2b0ZhY052WFRDaXVldEZ5Q201SUxSbWlNbUVfRUs5dGNYVFdOa2szMC00dFJVRTB1MUhXUjZvTGlKM2JjemJNSlJRbnhrQWFTaDRoY0l5eVAxNzRIYzNZbkY2dkkwa1dHWXEtZXVCTzJFMEU4aFlPMHVOQi1nZmNNS3lrdmpsRWVqR0ZONXFianNudm9yZVJVak5uS1ZSWUxQS19OT2hLM2FDbzJ2N0RXTDFB?oc=5",
+     "date": "2026-12-28",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "欧洲",
+   "c": "西班牙",
+   "t": "西班牙 CCOO 号召 Logista 莱加内斯工人罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "西班牙 CCOO 号召 Logista 莱加内斯（Leganés）工人于 1 月举行为期四天的罢工。",
+   "date": "2026-12-28",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "Diario de Transporte",
+     "title": "CCOO convoca 4 días de huelga en Logista Leganés en enero - Diario de Transporte",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNmkzaXBMTG1OU3VpS3Fub1pXSllRdHdMRi1hWGZjT0tGRVJlU2hDdk5nZUZjdE13ZTVOaDRTeDR1cTRrVUxMVXhlRnNPUS1ZcDh6VUpIUUVHRmV3WVZpMzlQcHpqRTFmbTFRQklpMlEtbG9tOEVKYXdhTl9MOVItRzlyVTRNN3REdUlrX3ViZ2dDQ3R5UF9nRHJCTjZkNjB0a28xSEhnakdSMWY3cjZRalJYbTJlZjIzMkYxaXNuRHQ?oc=5",
+     "date": "2026-12-28",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "亚洲",
+   "c": "印度",
+   "t": "印度运输工人全邦罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "印度运输工人号召全邦罢工，多名活动人士被拘留。",
+   "date": "2026-12-28",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "The Indian Express",
+     "title": "Transport workers call statewide strike today, several activists detained - The Indian Express",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQby1WMW91aFVuZzluY2dqNmU3OXVpNEp1N09BcVgwZklMcW43NkVqSE54RGdJZXlKTjQwOTVFTllKSTlldDVlUHpYb09VWVcwR05EemQwRFhNNTBBM0p5cXVydnVpc1BrYnBZRzRYWDVfRTBNYXhGajNjc0xRNGp2TzFjLUg0c2F2bVdoWGhvR1hmQ0FKek5QYTRvSnRTNTBDTUdSSHlCU3EtWTM4WmhMVG0tcmoycWxuaWFfcGpoM2xWaVpGek130gHOAUFVX3lxTFA3WGFCWHU4SnVaWWg3VFJWY2tycGNqbkgwSjEzR3c1YXo0WUc3QVl5YnFlcXJJVEpUc1BheWs1SEtlRTlkWGJRWmJjbEdDYUtpckpPZFc0OVA4Skt5M1I1VjI5QjlZWnY1SG1NU1FwV1F5SGVEZE1WWlBFQnE5UzdFQUwtbUlSdDNLZDJnN0JhNmxYWmNBb0hsMUxsdjVEclNRbFFmSVhHNzY2NmotQ0M4UzFSU2h1SWYzTkJyemtyV2ZoUVlJM2JqTjN4dU9n?oc=5",
+     "date": "2026-12-28",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
   }
  ]
 }
