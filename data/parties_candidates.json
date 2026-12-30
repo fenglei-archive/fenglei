@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-30 07:04 UTC",
+ "fetched_at": "2026-12-30 13:04 UTC",
  "source": "Google News RSS（共产党/工人党关键词）",
  "note": "自动采集的候选动态，未经核实；由编者审核后写入 data/parties.json 的 news。",
- "count": 29,
- "zh": 10,
+ "count": 28,
+ "zh": 11,
  "items": [
   {
    "title": "古巴共产党发声 坚定捍卫革命意志 - 中华网新闻",
@@ -26,13 +26,13 @@
    "status": "待核实"
   },
   {
-   "title": "南非共产党重申反对民主联盟参与民族团结政府 - 华人头条",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVjJFZ0FPMmJiOUpNaEk4bTB6dlJNbTFHYlc5cWV4aHlBMURzekNCb1hoQlR1RVJfNUhNU0w1WXROc291Q3J5amozM29oZlRaaWViR1NEUzNrcmtwbVZJOUpEZEtpbWkzQUFqcTZpb0hGQnVvVHF5d2pUakZ0dXBfSFNXTzhUaFlh?oc=5",
-   "source": "华人头条",
-   "published": "Thu, 24 Dec 2026 01:13:33 GMT",
+   "title": "中国驻伊斯坦布尔总领事馆举办中国共产党二十届五中全会专题宣讲会 - 搜狐网",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GcTVHSTdPQWZtTERuYnRaSTBjREdmdDNCbTBYN1llcVAxcXlRQmw2eFhodjZDYkZ6aWJYUndZZmRLai1ZWGxid0llOVljUkMzcVlZUHpn?oc=5",
+   "source": "搜狐网",
+   "published": "Thu, 24 Dec 2026 03:25:00 GMT",
    "lang": "zh",
-   "query": "南非共产党",
-   "id": "5329511803e2",
+   "query": "土耳其共产党",
+   "id": "1611bf315ef8",
    "status": "待核实"
   },
   {
@@ -63,6 +63,16 @@
    "lang": "zh",
    "query": "古巴共产党",
    "id": "6499cba4a2b6",
+   "status": "待核实"
+  },
+  {
+   "title": "古巴共产党：古巴人民不会屈服于任何侵略、威胁和封锁 - 新浪网",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ZREdYYXpGazZfT0w3dFJ2UWtCLXhfaVplckZWc3dvV29FNTduSWp1QW9HMWRsc1dTLTRUaTB6aVlKX3NFOWQ1TGZmNA?oc=5",
+   "source": "新浪网",
+   "published": "Mon, 28 Dec 2026 14:42:16 GMT",
+   "lang": "zh",
+   "query": "古巴共产党",
+   "id": "78bc71e96268",
    "status": "待核实"
   },
   {
@@ -113,26 +123,6 @@
    "lang": "en",
    "query": "Communist Party of India Marxist",
    "id": "116623420e99",
-   "status": "待核实"
-  },
-  {
-   "title": "Jammu and Kashmir: CPI(M) leader flags significant drop in Muslim student enrollment in higher education - The Chenab Times",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdUc1eUNpY0dMcVRiQ2hQblgzRUVLRTZyXzlMZ2NjWnNjM09WYmFJMXBfV2t5R2pmcHZkcHhleTcxaUdTcDUxSy1mQTVjTGR3VllRWDJQdUFxVnJMRnZRNWVhX2p4cURtS2ZFXzdRNnVlbF9XVWtYUU5LZ19RZXFWXzQ1Sy1HQ0pZZzVMOWJTQ2RnbkR5MHM0eW9nOVhsUndQaEM4VEp6Q1JPWGZ4bXFoRWVkRTVTV2VGaUd1R21FOThUUjJaVFlnZkFXeWZPVVMwN0NTNHBPdw?oc=5",
-   "source": "The Chenab Times",
-   "published": "Wed, 23 Dec 2026 10:44:24 GMT",
-   "lang": "en",
-   "query": "Communist Party of India Marxist",
-   "id": "ce33de29ff1a",
-   "status": "待核实"
-  },
-  {
-   "title": "UDF govt has failed in handling pilgrim rush in Sabarimala: CPI(M) leader P. Rajeeve - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONEtYM0pSQ3VVZUo4LUI5SkdKdzVwYXhQUDloYXUycUtLbC1MRlF5djcwTXEzaVBSTGhEMEZUZEhESE56YjI5VnNaQ01jZnBoMlJNVjVjZnF0cEhkajZXM2RYY2xjRkRUM0VZVXp4MkhJeFlFeHBLX2RkblQ4S0tWS1JZZm5oRFBFYUJ6RzRIV0o5Yk85Qjl2bjhTZTJqWUU5amU3dWQ5V0JrQW5xS05KR3Z5M3EtaGVTNjA1OFBNblVXTTktdm1LR3h4dHdUTkxTWUJFNm1oODBSV3FEbm9z0gHmAUFVX3lxTE9VWWRTeXJMQVRxSVFqWjVwcW1TNTZHcFZVVk5obGxZUjBQZFZoX3VSbmhYalRzbGxNU2UyNDZnX3JRZENXTkRFdERLejdpdXg1dW9vREljUy1FTFc0VlR4ZVZyaTNrREhwQnFqNGFxSDMzdS1aeUtyMFdkTnM1blFMYlRad1JwMkFzWWhOVkwtc2ZfSkdMR28xS28wTGhxeGJPSVdZc1dXOWliYzJjOGRyMHVJcjZmbzM4aDhZbFhVQ3ZMcG5OSUJtVTNLUnY4VV85RnJGa3lUTkxSVi1yN3p3bWt6cGd3?oc=5",
-   "source": "The Hindu",
-   "published": "Wed, 23 Dec 2026 09:19:09 GMT",
-   "lang": "en",
-   "query": "Communist Party of India Marxist",
-   "id": "651f1ae33fd8",
    "status": "待核实"
   },
   {
