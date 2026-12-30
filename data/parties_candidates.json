@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-29 19:04 UTC",
+ "fetched_at": "2026-12-30 01:04 UTC",
  "source": "Google News RSS（共产党/工人党关键词）",
  "note": "自动采集的候选动态，未经核实；由编者审核后写入 data/parties.json 的 news。",
- "count": 28,
- "zh": 11,
+ "count": 31,
+ "zh": 12,
  "items": [
   {
    "title": "把手从古巴拿开！——当全世界共产党人站在同一条战线上 - 乌有之乡网刊",
@@ -26,6 +26,16 @@
    "status": "待核实"
   },
   {
+   "title": "共产党和工人党联合声明：不许干涉古巴！人民必胜！ - 乌有之乡网刊",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1qWDg0cG56TXhGMzNmWkJzMTlLcDZjTEsyUVNxYl9wN3VDeklDRGtBTjBoMHJvSC15bGtacTBXZWtyMmpZYlUtRkxfVzRDZjdHLVJiRTQyYUdxWXgxMEMwNE5WdGZXOUFIVHJkLUVRanB0YkZm?oc=5",
+   "source": "乌有之乡网刊",
+   "published": "Tue, 29 Dec 2026 00:13:15 GMT",
+   "lang": "zh",
+   "query": "德国共产党",
+   "id": "6b165136fa50",
+   "status": "待核实"
+  },
+  {
    "title": "中国驻伊斯坦布尔总领事馆举办中国共产党二十届五中全会专题宣讲会 - 搜狐网",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GcTVHSTdPQWZtTERuYnRaSTBjREdmdDNCbTBYN1llcVAxcXlRQmw2eFhodjZDYkZ6aWJYUndZZmRLai1ZWGxid0llOVljUkMzcVlZUHpn?oc=5",
    "source": "搜狐网",
@@ -33,16 +43,6 @@
    "lang": "zh",
    "query": "土耳其共产党",
    "id": "1611bf315ef8",
-   "status": "待核实"
-  },
-  {
-   "title": "南非共产党重申反对民主联盟参与民族团结政府 - 华人头条",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVjJFZ0FPMmJiOUpNaEk4bTB6dlJNbTFHYlc5cWV4aHlBMURzekNCb1hoQlR1RVJfNUhNU0w1WXROc291Q3J5amozM29oZlRaaWViR1NEUzNrcmtwbVZJOUpEZEtpbWkzQUFqcTZpb0hGQnVvVHF5d2pUakZ0dXBfSFNXTzhUaFlh?oc=5",
-   "source": "华人头条",
-   "published": "Thu, 24 Dec 2026 01:13:33 GMT",
-   "lang": "zh",
-   "query": "南非共产党",
-   "id": "5329511803e2",
    "status": "待核实"
   },
   {
@@ -73,6 +73,16 @@
    "lang": "zh",
    "query": "古巴共产党",
    "id": "6499cba4a2b6",
+   "status": "待核实"
+  },
+  {
+   "title": "古巴共产党：古巴人民不会屈服于任何侵略、威胁和封锁 - 新浪网",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ZREdYYXpGazZfT0w3dFJ2UWtCLXhfaVplckZWc3dvV29FNTduSWp1QW9HMWRsc1dTLTRUaTB6aVlKX3NFOWQ1TGZmNA?oc=5",
+   "source": "新浪网",
+   "published": "Mon, 28 Dec 2026 14:42:16 GMT",
+   "lang": "zh",
+   "query": "古巴共产党",
+   "id": "78bc71e96268",
    "status": "待核实"
   },
   {
@@ -156,10 +166,20 @@
    "status": "待核实"
   },
   {
+   "title": "Communist Party Of India (Marxist) - cpim.org",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUUtNanFmQkpWcjAzaGtLVmNKMEFZdWxYd2o5TG1CVjF0VElweWstdVduTkhaWnlXTlZfcm83MDEwWVNqLTZTMC1nbnpoRWRVVG9lRGxpVUJ4eWNPenR4S1k3VXVPVURmTjBmX2JYd0FkTlJQUFZJanpvVU8zUG5nNHJXZ3EyeTJyNFg0aVZ3?oc=5",
+   "source": "cpim.org",
+   "published": "Tue, 29 Dec 2026 17:00:10 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "963145f5da24",
+   "status": "待核实"
+  },
+  {
    "title": "Police Clash with CPI(M) Leaders During Protest Against US Action in Cuba, Former Tripura CM Manik Sarkar Among Those Allegedly Manhandled in Agartala - TRIPURAINFO",
    "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPbE1SUGtMMFlKMXdSYks0T09FZXV4M3FHWjcxaGk2b01BZkxWZHY5MTRYWFMwWnFvdlpfR0VFVzhZbnNBa3gwd19mNkw1QmFJN29MTDhKd1lFU3B6OHVELU82Y00tSHpybkxzLVBvR25iWGNlMHpCMGRDb00tZnhQb05wRS05RXJvYlNSUzlRUmx5N0pHTzFQOW9jMEd1dzlUdkN4QmtrNUVBZjZWSk1hbE5ITkVVeDFCUDJ5TGcwNFlKMDNuNU5sYkRrRlBhT3VKUUNVOXhpWmxnSUR1eUFUblhmRi1Ralk1SFctLU9iVjVzTmVKT1ozb1doQ2FKREF0VGd5VHdtcEhyOEdiaUprSVNUczk2b2lIcjlNTWgxNEw3dDFIampaZDUtODRSSzQ?oc=5",
    "source": "TRIPURAINFO",
-   "published": "Tue, 29 Dec 2026 16:44:43 GMT",
+   "published": "Tue, 29 Dec 2026 16:45:40 GMT",
    "lang": "en",
    "query": "Communist Party of India Marxist",
    "id": "946652da9986",
@@ -246,6 +266,16 @@
    "status": "待核实"
   },
   {
+   "title": "CPI(M) reaffirms solidarity with Cuba, hands ov… - United News of India",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTHc4RnlkSTlRWHpPaXNmalROb2dIUC1mX3hjRGNpSlhBMzhmVE43TzZURnRaZXFpVmJoVFhXWjEta1QzbnktOC1oOTJSZzFQMHRoZEJTNGdEWUdIaUJHRFdyR3BPMVFRcTdVbnUwSWlQY0dYTHJQMm9WeEdxbTVscVVBSTd0WURXZkRYSjI2QXBKUV9YcHlrd0JMUzFMY0hsZUR0VWlMTkdJVWFqbnFpTlllYXRmcDRzb0VvRlBOOTgyVTJI?oc=5",
+   "source": "United News of India",
+   "published": "Mon, 28 Dec 2026 18:05:00 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "24c0a79f408b",
+   "status": "待核实"
+  },
+  {
    "title": "Jayakumar faced govt pressure over Sabarimala management before death, CPI(M) and BJP say - The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQRF9HX0VETlRBTThGY2FFaFdGOU5QbHB5QUJBZjIzVU5aNUsxQnFkdUNGMHZfT2ZSYkRGNHowZDdtcXNjVURwU3YycmxZT3NKNlo1QW1PSkZyLVFvN2VFd2VBWTA0SGktUHpXckxnWVM5REdnWFdFTlEtaE5nNG9YSXRfNjlGRURyRHB5Nlo2d0tnY2VEbFRvUDdyY21aN0V1WkVxd1FFdDRzTXVSUWVMN1ZkU0hCZllkRktkUy14VmUzYV9YM1Y2dUU5aGo0cVFyaldNUlExOGdjR0xYd3p2ZlV3SVFxd1FWZzNWaHprdFFKR0ozNklmcHZCRWt0dWRmU1N1bUQySEQ3ZjRYdzUtVtIBlwJBVV95cUxOS0xHTW5rNGI2QS1JUHJjc1R4cHhxcUp5WGx0azBNOU1mdXY3dnE4dGVPMVViNFBuVDhISTgxemVfOXI3SVRzZ0hVMjNWYllVVXdveEk4VVdPWUx6TXY5aU8yUTN0U3czV2ZDdGdzNWNZaE4teDFNdFVEWGtyZ3UwMmtoM2N2TEhEd21aYXVWNFJWekk4dXNZbmFUUkQwVWVyLU95dlQ4T0Mtb0JhUWlOUVU1cGRETTZqSU0xR3d4MnR5TlJULTRRZlBqYUl3a2xya1Q2aTV0XzVWWmVrTm1SczlPbGMzZDc0NFVTaDJDb0ZZU3prczQ0WlBnbzJpZHM5LUNHMG1FXzdqQUkyRDllWnpRNGJBc2s?oc=5",
    "source": "The Indian Express",
@@ -256,23 +286,23 @@
    "status": "待核实"
   },
   {
-   "title": "CPI(M) accuses Centre, State of holding back funds for Madurai Corporation - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdnQwZW5XUjVFSWdJandzeFRiN0lSQWJPX1J4bWdkeWF6TFZGbkp0TGtjU2lTNHU2UlMxNE9hcFp4RERYdkd1U2RRdWZHTDdTQ0VlWVRHcTZrX25aSUlHbHRyc1RXTXl0d05tQkl2bm02NllmUVl4eHNyUFBtOUFfaE9rN3Q0NGEtclRXNjN5WUgxUnNSdkxTdGNsSlR3X0ZrN2dfdEpSZ00wQW9Ncm9fV0QzVDdneGRjQU5zcjlmZ1VESDg5RnpuY1NfZVNlamlydnfSAdgBQVVfeXFMTnRFLXlDSWVtaTJsb0loR0hjMWFXSkZKUlhJVWFES1JEV1FPTzk2NE5tUnJLbzdxd0NZQk1uVDZaTkRiSHgxZ3NRdUtLQnRycXZ5YjluZE5oUmZ3VHRwYVh6MkZwSjVBNkM3UUYyenRiUWN4a3hrclhuSFRINVJKNDJ5QV9INU9rakRnR1FwQjVPYmFwWWVFYzBLbDFMR04yUVpyNWdNQWRVQXRpRGM1VWJFNGZUZktDbUJpcE5JUC1YVU1xX0kwYmY0YUI4MldmNmNER3FaTW5t?oc=5",
+   "title": "Stop collecting tolls at Karuppur and Thoppur toll plazas, demands CPI(M) - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQ0dmcU5qUFZoXzFjNVAyX19LbXE5M2ZYcER2QVRRVXhiakJCZDFGWjNBbUJjYU9BS1hvZlhPUzNGTHd4RGhNQnNyZFNySTJ6RW9rQmFuc2U0R1VJWFJUUXJrTHBjdTF0eGFMUHJ3UWhOdUJSY0M5dDU1d1lieWlkMDF1X3BnZWtxMG5RVWxZWUlVSTdHVkFiczRPazJob2xuWlc5Q2FLd2lhMFpGczB1NnZaRVMxNmxBWTgtVEM3Z2xaelJRek5mV09SWnBYbUwtUjBSRNIB2wFBVV95cUxPMHR6Q2VjMkRENDI5OG5aclZPR1g4ZHRwQmFZbHAxQlZXWExuUVViSTRRZjFrVk1ZcVFnMkx0QUNJbXhBUU0xVDN0ZmpaQThBOWoyY1hkTFl1UWowQmkxVUZGZnBOb25tT0s0Y0MtcmpOODVKSnc3UWNmdmVPMlRFUHlYbTZlVTdCNWVwT3IwMlNvRk9Eam5TaW5fV0ZOcHVVdmUwVXk1QVJ4TzNCR0hScXZrcTNaX3hnSDUxeTFHRDJiNnFuNkZNbUE2MGM3MGEzeGwzRm1WRk9WWTg?oc=5",
    "source": "The Hindu",
-   "published": "Mon, 28 Dec 2026 16:18:08 GMT",
+   "published": "Mon, 28 Dec 2026 14:01:54 GMT",
    "lang": "en",
    "query": "Communist Party of India Marxist",
-   "id": "a088e39e3992",
+   "id": "a74c2931227b",
    "status": "待核实"
   },
   {
-   "title": "CPI(M) urges Karnataka government to hold public consultation before developing two islands on Phalguni river for tourism purposes - The Hindu",
+   "title": "CPI(M) seeks public consultation before developing islands on Phalguni river for tourism - The Hindu",
    "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPRWRkV2NNVmQzWmxFZFNBZG9HRGV1NWxvOHl3QjlZR1U4enJKZlhaRVI1TGJjQXZ4WHR6ZGg2TmdyNlRpSmtJaDExbGU2aWZNLXVpQzcweGFraktBNFdmSkRpdzBvZVdUekI0Vk5vLTJ2MVZkZWhiV0NyeldQQ1FPSXpDbktwcy1Wdzlmd0FwaF96cG44WmVic3N2eDhNcUxRYzJOUHQ4aHJlYnUxa1NfNEREZy1Pd1RPSWtkbUNPLVcxby11dWcwRHRkeGNZamRLU2haM2VkR2o1SnNLUHZQbElmWEU5Zmc2U2NCVmJYSWppX1pVU2tYVlpsVldnUW9vNVg1YlFZUG11bkJ4QXU1VHBGTzlSYjJNN3VzVm9aamXSAacCQVVfeXFMUGZfYnNVZFljVXRxMjh2VU80X2dieWFhZGdKSDZwZ2hPVVNRbFdRUkRzNTVTS0NuM0JsYWNVWHZxc2JaQXFOM0pxR0FxUktPX0d3Z3Q2aXlVVkdUeV9MTDNuRC0yMVF1azNXNm1RZ254R2U1WDlubzg0SEpMbmhuM1J5TktmRDN5YjM4Nk5XcVVxRm5WX2l3b0xCdzgwSjcwdEJBTWJKRDNPOGs0czJ0WnFZZ1UwTlFfSG4xZjV3MXhWRE5wZU81RGFYNGNuMGpiQXBBMGxQZGt1S0pjWTF0bzcxWTdhQjFtdU56NUpTbjh4MUpDZjZoNnZ3cFE0dXhJblBkNE9UNktWYm9jY0dXNW5qcTRwX1MzdmtvQWVEMUR3bzluQUFnTQ?oc=5",
    "source": "The Hindu",
    "published": "Mon, 28 Dec 2026 12:39:12 GMT",
    "lang": "en",
    "query": "Communist Party of India Marxist",
-   "id": "c27a1b2a22e1",
+   "id": "0dff3bffc6a3",
    "status": "待核实"
   },
   {
