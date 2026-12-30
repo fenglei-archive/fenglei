@@ -1,10 +1,30 @@
 {
- "fetched_at": "2026-12-30 13:04 UTC",
+ "fetched_at": "2026-12-30 19:04 UTC",
  "source": "Google News RSS（共产党/工人党关键词）",
  "note": "自动采集的候选动态，未经核实；由编者审核后写入 data/parties.json 的 news。",
- "count": 28,
+ "count": 27,
  "zh": 11,
  "items": [
+  {
+   "title": "白宫在美国对古巴发动军事打击后，发布事实清单阐述美国对古巴发动军事打击的原因。白宫还特别指出，古巴共产党政权已将古巴变成美国最主要外国对手的战略据点，为中国、俄罗斯、伊朗及委内瑞拉提供情报、军事合作和力量投射平台。白宫并特别关注中国利用古 - Newswav",
+   "link": "https://news.google.com/rss/articles/CBMiqAdBVV95cUxPXzFNZUMzTXNlbE1XaFJqcDlVaWh0SWxLbWpiMVFuQm5xa3Juam92WG1wSXNrLVg4YVlEZ1JDRS1rMFdUcUNLdHlUc1NFVHVGVEF6Tl82QWJGc1dTbzVFUGlJUE5aS0J5MFB4cXpKZEU5azNJb3VpNXRSOEI5NU1KSTRFVVN4S25rLW5TdjdMRDhIQnhpVVB5Z2NoeF9KdFU5X28ybHR0Nld4blJMNnBGcG1LWlpWeDF3YnFoZDU0bjFUbGVpWmlDSlNoUTREWm1sdlpmQnhSbGY5eVJzbm5CT3gwZGRwVjAya0o0eE5hTm9xVE11ckQ4TU11MFg4MFEyaDJRV3YzdWt3RVd1Q3o5NzZwRU05a3pzTUVFMElVdEpnRnFBNU5sMkNuTERfSEVYcTFCTEw1Y0FmZE5Ta1VwWnZyc2EwX2U1ZmxrWEc5UmE0eWE5R1dHaFhPa3J3Y2ZkaWRmaXQxQzRwdW45N0pMUmpuaUtKQ0xlSEEwQmpZQ1M1dHBvNzZncEFEREtnZG1UR3lqVFNhT2dweFpJdkdEZGIxMldkVUZRMXg1STlKWDdOdGw2Z0dVRFFTM1E0U0Vab1R2aV9vcHFrU0JoeUhmLWVnWm92RHFHVFlIVkVBT1JpOGdHbzNyNUNkLWRaVmFUWWhSUzd4QWRuNGJNTVJqb1FXUy0xSDQyaEZsX1FXMzhIaE1BeWhNaWc1QXJfNlp5WnpzV2JsTHFDNm1ZaHBMaXRrRDBQYUM5Y3k5bWJLX2ZQV1N2OWx5ckNhdEpTbXJQdlFQbmo4TWloMHZUeW56bzFjNWJ2TXI5OWR3YXZUY180dTdINDhPUkdhZEVDUHNieGNUeTdUWlMyNnBSbUExSjZMb1haN2lIZHo1QXBLT3pmUTlvbVpoaFZRU2hMYjlWOU5HMjJVMzBtSFRKbDJFczFib0tyZG9HaHVJRnRoZndyendoV3pQTUlhV01pVHZxVW5YZXBXUjlKNUxGZC16UGtFalNkV3VuSDh6U1h0bU1KRjNiRmVSR2pWUWhyU0MtcFRLOW1yVFpaOXJuZnVJVlBvMGlvZFRUeGx6aG1JZzlxanhrZS1aS1FtQmt0SVQ5YmEybUtucHhQWEd0ZjltZVhvRWx1czV6N0pzYURSeUVfbENvWWVTTjNGVFh2eG45MDJwQ2hOYWJnV1RsMjVfeXRNNFQ0eWFEM3BoaDRvYmNYeWxGdVM2YUIyVnhkVkdzQnFCWEZtY2Q?oc=5",
+   "source": "Newswav",
+   "published": "Wed, 30 Dec 2026 02:56:09 GMT",
+   "lang": "zh",
+   "query": "古巴共产党",
+   "id": "c1e28782a04e",
+   "status": "待核实"
+  },
+  {
+   "title": "美国对古巴动手了！五十多个共产党发声，我却想起了毛主席 - 乌有之乡网刊",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrTFdNU1B4ZG82bXd1aW5fV1ZqY3B2RG9oY2lSa3k5c3ZrZjNIRDdsWFlYZ3lMQl96OC01d1FFUEhDdXZUQ3RLMTk3eWJ6LWM1X2I0dXk3M0l1UkpGMVhpNW9lekQ2bGc?oc=5",
+   "source": "乌有之乡网刊",
+   "published": "Tue, 29 Dec 2026 08:16:05 GMT",
+   "lang": "zh",
+   "query": "古巴共产党",
+   "id": "3efeb27be4c7",
+   "status": "待核实"
+  },
   {
    "title": "古巴共产党发声 坚定捍卫革命意志 - 中华网新闻",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZVUd6YW1MVVo5TUx2Mnh6Q0kzVjVOcGdvRk0wZDEwTm1Ia1A4MVdOYUtyV0M4aGRXejNVSkVYb2RfVjZ4RmpjMWVsdEpBSHcteE4xTkZ4TGN6SlFIYUNPUUdaenFsZW1xTktpRjZ4NUE?oc=5",
@@ -23,16 +43,6 @@
    "lang": "zh",
    "query": "德国共产党",
    "id": "6b165136fa50",
-   "status": "待核实"
-  },
-  {
-   "title": "中国驻伊斯坦布尔总领事馆举办中国共产党二十届五中全会专题宣讲会 - 搜狐网",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GcTVHSTdPQWZtTERuYnRaSTBjREdmdDNCbTBYN1llcVAxcXlRQmw2eFhodjZDYkZ6aWJYUndZZmRLai1ZWGxid0llOVljUkMzcVlZUHpn?oc=5",
-   "source": "搜狐网",
-   "published": "Thu, 24 Dec 2026 03:25:00 GMT",
-   "lang": "zh",
-   "query": "土耳其共产党",
-   "id": "1611bf315ef8",
    "status": "待核实"
   },
   {
@@ -63,16 +73,6 @@
    "lang": "zh",
    "query": "古巴共产党",
    "id": "6499cba4a2b6",
-   "status": "待核实"
-  },
-  {
-   "title": "古巴共产党：古巴人民不会屈服于任何侵略、威胁和封锁 - 新浪网",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ZREdYYXpGazZfT0w3dFJ2UWtCLXhfaVplckZWc3dvV29FNTduSWp1QW9HMWRsc1dTLTRUaTB6aVlKX3NFOWQ1TGZmNA?oc=5",
-   "source": "新浪网",
-   "published": "Mon, 28 Dec 2026 14:42:16 GMT",
-   "lang": "zh",
-   "query": "古巴共产党",
-   "id": "78bc71e96268",
    "status": "待核实"
   },
   {
@@ -116,13 +116,13 @@
    "status": "待核实"
   },
   {
-   "title": "CPI(M), PDP flag 33.5% dip in enrolment of Muslim students in J&K’s higher educational institutions - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbXg3NnlZZkc4aVc2YktHam5qMzF0cUpwVXJXbjNxV1NCOE5SU29ibXJCUVMyY3JtWjY5Sk5oTkwyM0g0WVZhMDRsQzhMa2JuR21lYjc1OTVLYjM3dGQwRXQyU1VFVDByeWZsUjZ4TmNvbTlTNmdmNmh3b1hrQWpadGl3dVAtUlhEMm5RT3VZUHc2ZkVueFVCbkkxYWFlQlZua2hKY09Hd3JtRFFnbTdGNkVMMmJHeVpya0l2UEtmYWpndl84di1SU0VBWTBUYmtzMG1QVmFwYU44c2Y3SV9fTXVNVVNGNFBhM05JSmpEblAyYUlFSnNyRndiT1BEd9IBhAJBVV95cUxPWF9YRk11OE5NbkhmNHFXaGFmN1Y2enRHRUtCVDVyVkctLXZkQ3FPb3k1dURlaDhFVUtZMk14MHhvOURYdDhXMjlLUHI1ZG9ia051NkhQdEdiWjdzN1p2d3BzOHI1R1ExaV9ZekJpeVR6ODV3MlhlY2MxZUNITGhIaEZyRFZZeklSejl6azNGVW1DbTVUWkc2TXpwUVZDRzZBbHZMT3ZVV2NoRFZoRkRYdGhkelNlbm1wcUloa1NBNm1zRGRiS09uRFlLNUZfbnlsd3FNYnJPbW90QmREMDRTaUo1MXNrckdxdFZBR1FRZ1hJR2IySHdGN2xpTlZaNjBTMXI4Rg?oc=5",
+   "title": "CPI(M) to publicly censure T.I. Madhusoodanan over controversial Payyannur speech - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVW1KSG1KWm5iUk1PN2cxUDZjLUFpWTVDSEIwY0ZqcjRrb0RLbDhsd2hsVHhlX0Y2SnloT2tjMGNFR0xkbDJCQnc3MVQ5MXdVRFFxMWc0dXhKa0JBWTZRdkpPWUhLbzJiVlBUR3ZEdGtHUWk4b096ejltWjF4Ym9CMU5IMVVoWWpWVU1SUnFfYkktRmZvMEpZTUQ5UlZNV2ZOZ0FMQ1kxWjBZTVAwVm5ZTzVoaXhDOUtSUDIwVEM1NnNIcEVlbTY5dG9FbEszUjh3eklRLXJmbFVJVzDSAeIBQVVfeXFMT0tNbHQ0QzlBVWs5T2JLWFh5aVl3STNmT3RFbDI0cFoyZjB3Tmh5N1l6elh0VEExbXRzcUhMNmRfa01NSWRNelJrWk5wcjFwM3luc2NENzhqV2F0YXhQd1U5eUswQ2JrVmZXQjNtczlvZVdXTnhjMW1QTFhqYm1DOWRDWkhPYVhRZ01OZWowSjBBbWtJLVNpWWVlZFB3dTVsVU5FdkJPeHFmTHV5cmFNZmZDZFJzVGpPX294cVhuTjhGb2pSbU9nUFdmSGlDbVMzOGFaUFllSUxjOWtaWTFwZklzUQ?oc=5",
    "source": "The Hindu",
-   "published": "Wed, 23 Dec 2026 17:23:51 GMT",
+   "published": "Wed, 30 Dec 2026 13:05:03 GMT",
    "lang": "en",
    "query": "Communist Party of India Marxist",
-   "id": "116623420e99",
+   "id": "2e0b0d5bca7d",
    "status": "待核实"
   },
   {
@@ -173,16 +173,6 @@
    "lang": "en",
    "query": "Communist Party USA",
    "id": "1ebdd12b575e",
-   "status": "待核实"
-  },
-  {
-   "title": "French Communists issue an alert in defense of socialist Cuba - Prensa Latina - Latin American News Agency",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ2VBWklFYW5FRUtEdnpqTUVHeTVXUW9RQXhvVFVUc2lPNzVEWGtLZENhYjRqZUI2U0ZrOUNSREMyc2YxVUs3QkRaOG8yMFhRODBBOW5mV3JtSmxibHBHZ1l2dWU5ejVFa0tNdkExd01WV3hKQ0IxQm04Vk4zTUZmT2lOcklURHFsTW5kOW1uWmg0U2NiRDlndUhiTy15MXRGcUw1U3RnN1dFUQ?oc=5",
-   "source": "Prensa Latina - Latin American News Agency",
-   "published": "Thu, 24 Dec 2026 17:06:35 GMT",
-   "lang": "en",
-   "query": "French Communist Party",
-   "id": "dcc4cfb0446e",
    "status": "待核实"
   },
   {

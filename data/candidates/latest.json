@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-30 13:03 UTC",
+ "fetched_at": "2026-12-30 19:03 UTC",
  "source": "Google News RSS（含官媒/进步媒体定向）· 工劳网 RSS · Telegram 公开频道",
  "note": "自动采集的候选报道，未经人工核实；可能重复、失焦或误报，仅供审核线索。",
- "count": 258,
- "zh": 138,
+ "count": 264,
+ "zh": 144,
  "items": [
   {
    "title": "英国对美动武公开说不 抗议美军打击古巴 - 中华网",
@@ -14,6 +14,29 @@
    "query": "抗议 示威",
    "src": "google_news",
    "id": "345db45adff0",
+   "status": "待核实"
+  },
+  {
+   "title": "一片抗议声中，乌方被迫删了 - 风闻",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10alNCUkFtU0RYM0pqcnhRMjVsVGg4THBlM1Q4amxtdWoxT1BCMEpXUjREaEw1cWJ4WGs3clBLWDU0d2c1S0FsejFaYllwVy1TNy1HeVk2Zk1pWnNXS3ptYXRZc2RxUQ?oc=5",
+   "source": "风闻",
+   "published": "Wed, 30 Dec 2026 09:55:12 GMT",
+   "lang": "zh",
+   "query": "site:guancha.cn 抗议",
+   "src": "google_news",
+   "tag": "进步媒体",
+   "id": "4639f4bd5575",
+   "status": "待核实"
+  },
+  {
+   "title": "[中国新闻]美国多地举行抗议示威反对军事干涉古巴 - CCTV节目官网",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aWWt4ejB1bDVmYVZrc0M2NTRBam00VEc2QmtBV0libWoxZjlmU3hEeDNFVEFleXdJNHhjMGhLRUJTYmRZdmtGTWxreFVQRlN0Q0VEajVaMXFlOWg2MkdXdW9EdFFUM0NfQzZaVmdBdTBYYktEdnc?oc=5",
+   "source": "CCTV节目官网",
+   "published": "Wed, 30 Dec 2026 09:43:00 GMT",
+   "lang": "zh",
+   "query": "抗议 示威",
+   "src": "google_news",
+   "id": "717031cc7550",
    "status": "待核实"
   },
   {
@@ -36,6 +59,28 @@
    "query": "学生 抗议",
    "src": "google_news",
    "id": "3499944c23e3",
+   "status": "待核实"
+  },
+  {
+   "title": "日本各地民众举行抗议谴责美国袭击古巴 - 共同网",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80QVN0dlI2SW1sOVI0bUIzd0xOZHcwLUIwX0h4SUJkenUycGVyYVVOclFsOFBFMm9FdjRQM1N2T1ZzcThlVHpMMUtKNHo2dFVuaGs4djBUZw?oc=5",
+   "source": "共同网",
+   "published": "Wed, 30 Dec 2026 06:36:00 GMT",
+   "lang": "zh",
+   "query": "抗议 示威",
+   "src": "google_news",
+   "id": "5fe49de2493d",
+   "status": "待核实"
+  },
+  {
+   "title": "[中国新闻]美国多地举行抗议示威反对军事干涉古巴 - CCTV节目官网",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qVVVWa3pMd0p1SnVBV2x6MjY0Zk9ZUkdSTnFEdWhmSjdLWTdoV0NMbEdGdE0tMkFGNE80ZWhnREtKa2NEUHRrcTFqV2xCRnNfb240VlFHZDVfWFNraFd3dkdWODJFc2R0d1Zlak5mWjZaZXdRUFE?oc=5",
+   "source": "CCTV节目官网",
+   "published": "Wed, 30 Dec 2026 04:51:00 GMT",
+   "lang": "zh",
+   "query": "抗议 示威",
+   "src": "google_news",
+   "id": "85237ab25d92",
    "status": "待核实"
   },
   {
@@ -89,7 +134,7 @@
    "source": "中华军事",
    "published": "Wed, 30 Dec 2026 02:47:46 GMT",
    "lang": "zh",
-   "query": "游行 示威",
+   "query": "抗议 示威",
    "src": "google_news",
    "id": "6ed1977c93a0",
    "status": "待核实"
@@ -106,14 +151,48 @@
    "status": "待核实"
   },
   {
+   "title": "一片抗议声中，乌方被迫删了 - 风闻",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByR1B2WDJwYlBES0dPN1NmeEM4WktvekxFazNUYUNYZHUxUGpGbHVaMDV5Y2hoS0pVNjBnQUhDbXg1alhjVUZfdGR4cUlJNHh0bmpSQk9yNERxZHQyTVRiU3c0dG9zQQ?oc=5",
+   "source": "风闻",
+   "published": "Wed, 30 Dec 2026 01:31:51 GMT",
+   "lang": "zh",
+   "query": "site:guancha.cn 抗议",
+   "src": "google_news",
+   "tag": "进步媒体",
+   "id": "d47c111cccbf",
+   "status": "待核实"
+  },
+  {
    "title": "美国使馆已发出警告 多地示威抗议预热 - 中华军事",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5WVVBTm1URklHY0lpaXloa2RkN1o4NWJwbmNjZS1neEpJbE1COHd3UXh3czlYclA3clZLclFBelJCZnIzR0t6Q285cDdCd0tNVXFNcWRUSHpxSkNWTVJ4aFNpYWphS0M0SkVyRGp1aDE?oc=5",
    "source": "中华军事",
    "published": "Wed, 30 Dec 2026 01:09:53 GMT",
    "lang": "zh",
-   "query": "游行 示威",
+   "query": "抗议 示威",
    "src": "google_news",
    "id": "0a7c8247f26f",
+   "status": "待核实"
+  },
+  {
+   "title": "[今日环球]美国多地举行抗议示威反对军事干涉古巴 - CCTV节目官网",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56TElOTGlHTnM1bmdPSURXdkhFWEY1YjZiR2d0OGEwTzV5UXFLQnFLZjRrc0VhYjVWWVE3Tk1SY2JfTWxuZXo2RVo2ZnZhN2VlcV9UdlBTN0hsYXRCT29DVUx2RF92ci1TUzNqd0xqLVllZmZJSVE?oc=5",
+   "source": "CCTV节目官网",
+   "published": "Wed, 30 Dec 2026 00:41:00 GMT",
+   "lang": "zh",
+   "query": "抗议 示威",
+   "src": "google_news",
+   "id": "10996f330694",
+   "status": "待核实"
+  },
+  {
+   "title": "多国民众举行集会 抗议美国对古巴动武 - 中华网",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JbnVKS0dvbUtrQWNpOVM2eHY0WUpQNUVZRW5pUnd5V2FibHQyNlYwUEU0MFJvZGhlNGZQYlpob2pVclFZVm9ZRU01aDVNUjBXY05ITi1ELUQ2X1l6Q3FTbFFPR09NNzJuY0xvaVhNZHQ4UQ?oc=5",
+   "source": "中华网",
+   "published": "Wed, 30 Dec 2026 00:28:52 GMT",
+   "lang": "zh",
+   "query": "抗议 示威",
+   "src": "google_news",
+   "id": "c36e09323794",
    "status": "待核实"
   },
   {
@@ -147,17 +226,6 @@
    "query": "游行 示威",
    "src": "google_news",
    "id": "54f0c5fdd599",
-   "status": "待核实"
-  },
-  {
-   "title": "[金融显微镜] 韩国银行工会为何从反对迁址的“总罢工”转向“劝说”了？ - 아시아경제",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GMXdRSHNCc1d4d2swRXNRTXY3MGhXQ19pT2FTX3Rla0Jwd1V6eWdRcGRsYW0yY2xEWkNpLTZpX1VDM19McndJbENIMHVtNGlSeUkyamRtLXpEZTROdm15dnZIbVk?oc=5",
-   "source": "아시아경제",
-   "published": "Tue, 29 Dec 2026 21:00:00 GMT",
-   "lang": "zh",
-   "query": "工会 罢工",
-   "src": "google_news",
-   "id": "9db2bc95df8f",
    "status": "待核实"
   },
   {
@@ -261,24 +329,24 @@
   },
   {
    "title": "美国多地举行抗议示威反对军事干涉古巴 - 香港電台",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdmtsdkhPaS1RX2ZOeW1VM2NkSk95Wlp0ZjM2Y1lzZWR0dUtEbVFqeFhEbzdhZnVMdmpPVlZoT0stbGVmODBLdUhHWVBGMkdSdURpUENpaE16dGQyRENPcHl1ejB6WGNWNFpIeklpcURlRmM2eHRZM1BVd3RiZFdNT0h3SE1lUkRlRm9LUWpJLTJLRDRubnlHdDhBWW53VmpRWUI0?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONHRzZFFKYi1IdnVUNHA3VXRJRDRNaE1XY1VWWVhGSnpCSm1CTDFMYTNuOGcxd3o3cldhRDAyVzc5a3NNRzNVWEJzRDNXR0RqbzJnR3NyM2NWYmpORWVaUDRUR3NTN1BGWWZBRHJLeXFyY1ZabWloTldlVHN6Z0hwaGxGQ3dMT2s3ZnlJ?oc=5",
    "source": "香港電台",
    "published": "Tue, 29 Dec 2026 09:17:00 GMT",
    "lang": "zh",
    "query": "抗议 示威",
    "src": "google_news",
-   "id": "0589727049f6",
+   "id": "e6d87b7e7767",
    "status": "待核实"
   },
   {
    "title": "现场直击｜全球多地民众集会抗议美国突袭古巴 - 京报网",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjTUtNNTA4NXAxRzRwc3l6bnhENUdQRXpwbXBVUmJvQ0EwVmRnRURBVUE3VDZ3b3EwVE9UMW5iYWZ1V081RTNfVjM0b0JvdF9qMUlUVlJTYnRpNURCcXJMZnc2cElfaUZZVTR5SE5naWRMUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRFdvRjhveGJsZDFCUGJFcEVtUmEtdFBZcGhoYnEwaTJST1pLeTlCcW9KdGF1a0F1UExkZk0xTVAwWWk4Rmp6MXBmLVNnVWt1YmtqVldwSGNXeWdXUzRSUm5Hb013T1NGcEtCRWVodzVyNFJObUgtV2xMeUZpSUs2WjlCTTB3ZHA0NVRSbm5aNmtCQm8?oc=5",
    "source": "京报网",
    "published": "Tue, 29 Dec 2026 08:50:00 GMT",
    "lang": "zh",
    "query": "抗议 示威",
    "src": "google_news",
-   "id": "03d190602590",
+   "id": "c5988be8e7dd",
    "status": "待核实"
   },
   {
@@ -311,7 +379,7 @@
    "source": "ThePaper.cn",
    "published": "Tue, 29 Dec 2026 07:22:57 GMT",
    "lang": "zh",
-   "query": "游行 示威",
+   "query": "抗议 示威",
    "src": "google_news",
    "id": "61cd32a5ea73",
    "status": "待核实"
@@ -425,7 +493,7 @@
    "source": "搜狐网",
    "published": "Tue, 29 Dec 2026 04:13:00 GMT",
    "lang": "zh",
-   "query": "游行 示威",
+   "query": "抗议 示威",
    "src": "google_news",
    "id": "4e3583235d19",
    "status": "待核实"
@@ -464,6 +532,17 @@
    "status": "待核实"
   },
   {
+   "title": "法国、意大利、墨西哥、印度等多国爆发游行，抗议美国军事袭击古巴，巴黎示威者在共和国广场焚烧美国国旗 - QQ News",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRUi0zNzJVbFRQT1prNzdKR1pWOUc2aElocEQxY04yMnkyWDdoRHV0Q0lTdW84NEhrRW12ekprTk1vNDd0TUVKaDkxb2tFVVplOFNqN2dR?oc=5",
+   "source": "QQ News",
+   "published": "Tue, 29 Dec 2026 03:19:53 GMT",
+   "lang": "zh",
+   "query": "抗议 示威",
+   "src": "google_news",
+   "id": "396bb8ab72ee",
+   "status": "待核实"
+  },
+  {
    "title": "纽约民众抗议美国对古巴军事行动 - 新华网",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFcjlwZGQ3MUNtWVYwQk1LTTYxZUVZWkcxd0xLU2xCZmdsNGlvYWlLR2tVRHpESVlnUUhHWlZCNl9TVkYzX2RHR3dsc0hvY3A2dFFPLVJsN1JCTmVoRjcwMzFqWXFRTDd6RHFhaXpuWHUwS3hVdldrT3pndlc3TG8?oc=5",
    "source": "新华网",
@@ -485,6 +564,17 @@
    "src": "google_news",
    "tag": "官媒",
    "id": "5acaf91a8f4c",
+   "status": "待核实"
+  },
+  {
+   "title": "英国伦敦民众抗议美国对古巴军事行动 - 新浪军事",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSzY5RmdrQkRXS2c0YzJiaWkzV0VtbHloTkJnUmNLdjNDMFZiWU9Cb0tCYmV0VGRhNjVIMFZaMjJVQlFhR3EzYkRjUmdPd1o5d3N6VmlWd1JDckYtZFdpMC1aaGpKODZUVnFSYUVUTE1BZzI2eks1My1FNHpCMUU2b21DbUVJUQ?oc=5",
+   "source": "新浪军事",
+   "published": "Tue, 29 Dec 2026 02:22:44 GMT",
+   "lang": "zh",
+   "query": "抗议 示威",
+   "src": "google_news",
+   "id": "f734ce0ac837",
    "status": "待核实"
   },
   {
@@ -511,28 +601,6 @@
    "status": "待核实"
   },
   {
-   "title": "英国伦敦民众抗议美国对古巴军事行动 - 新浪军事",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lSE9RWExoUGF2UXMtYmxpZTY2cHZJRkF3U3QwSFhscl92UmxVeXN3SHlNMVVJMTJHd1E5NHdiWjU1Q3BFY2FFR0JZakRFMThjMWt5allaRFc3NDE4TWpyUXRweHpibU81V3c5SFhuNmY3M0l1UW9KRV9sZnp4Zw?oc=5",
-   "source": "新浪军事",
-   "published": "Tue, 29 Dec 2026 01:25:08 GMT",
-   "lang": "zh",
-   "query": "抗议 示威",
-   "src": "google_news",
-   "id": "9788f7da3cca",
-   "status": "待核实"
-  },
-  {
-   "title": "美国白宫前举行集会，民众抗议对古巴采取军事行动 - 北京日报",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVzJkUkw3dTRNWXNWVzdRMkNzVUNhekpuQzkxeTJ4YzBfWFFRcEVBekhweFF2OTA1MjdCV2xmOHlWdVZycnlTYUN6M3ZVR0tFd0tPamNpQmh4aGxEc19ONFRhWVkyWmhucmhSenZBYlVhQW9mdjVUdHdLbXFXVXlKMg?oc=5",
-   "source": "北京日报",
-   "published": "Tue, 29 Dec 2026 01:21:24 GMT",
-   "lang": "zh",
-   "query": "抗议 示威",
-   "src": "google_news",
-   "id": "0b055a0e2b4a",
-   "status": "待核实"
-  },
-  {
    "title": "英国伦敦民众抗议美国对古巴军事行动 - 新华网",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQSlJ4OENqNW1FVUx2VVVfbFYweW5TR1QtVFd2cWRKQVdNcUdpdk1FM2xsSlJTa0tkcHVzSnU2SFhYVC1HUWFDYlRyek90clpPUTZLZHU5OWhHaVhVNmVQMExPeGZ0QmxsU2N5VU9femRLY3FIX3I4ak1QNXlLbkk?oc=5",
    "source": "新华网",
@@ -554,6 +622,17 @@
    "src": "google_news",
    "tag": "官媒",
    "id": "ea4d08b68b98",
+   "status": "待核实"
+  },
+  {
+   "title": "美国警告：法国、西班牙、瑞士、冰岛、墨西哥、智利使领馆周边或现示威活动，可能升级为暴力事件，美国公民避开受影响区域 - QQ News",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15RV9IeHZmVFZZMjJFU21UMW9UNDFjV2VPSy1CNGJaY1NqRnd5cDZZRWNETlh5NFVxWXBYZGpkWXJsMUlId0hlblFlR0VkQzdlTVdyUEFn?oc=5",
+   "source": "QQ News",
+   "published": "Tue, 29 Dec 2026 00:54:58 GMT",
+   "lang": "zh",
+   "query": "抗议 示威",
+   "src": "google_news",
+   "id": "3389b0242c5f",
    "status": "待核实"
   },
   {
@@ -588,17 +667,6 @@
    "src": "google_news",
    "tag": "进步媒体",
    "id": "d319d1e15e5e",
-   "status": "待核实"
-  },
-  {
-   "title": "全球多地示威声援古巴 抗议美国军事打击 - 凤凰网",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FT21ENGlHU0k5WXhSeG5rT3Zyc0lKTXBFWE5yeHFNUGxPMzBqLWllQllGX19VUzRHTGFTOHBKWF9aUzJISm5vMkJ0SGRGc3E3bGc?oc=5",
-   "source": "凤凰网",
-   "published": "Tue, 29 Dec 2026 00:11:43 GMT",
-   "lang": "zh",
-   "query": "抗议 示威",
-   "src": "google_news",
-   "id": "1844ba554dee",
    "status": "待核实"
   },
   {
@@ -661,17 +729,6 @@
    "status": "待核实"
   },
   {
-   "title": "湘潭步步高员工跪地讨薪背后：中共体制如何把讨薪者变成“维稳对象”，把工人驯化成跪地奴？ - chinafocus.news",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EQVhKMUpJSkFDX3hQcmh0NHFyZXN1MkFRSnBvdmJJS2dpdFQ0dlM4bkVtY0VjdlBCR1MxU0xpYkNGTzMyOGF6TVY0ZFBRTVIzSUxod0NR?oc=5",
-   "source": "chinafocus.news",
-   "published": "Sun, 27 Dec 2026 21:14:36 GMT",
-   "lang": "zh",
-   "query": "工人 讨薪",
-   "src": "google_news",
-   "id": "add5cc29f81f",
-   "status": "待核实"
-  },
-  {
    "title": "韩国中学生及高中生集会抗议最高法院院长弹劾案 - 旅日侨网",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUEQxRmM3OTRMZkxEYWZtblhPVUVjNU1iaVRZcENCQnZsSFA3MzJkdk5aRVlyaS0xMnNUY1ZhVUNoMDJUUWFYNm9NVkNNMjVxbFNXZVRma1pWWGludE5QMTN3MEJoWjVMbHBQcnJmOWY4Rl9SWEdHNHNFZUE0Z2xtdndmejg0M3hOa1E?oc=5",
    "source": "旅日侨网",
@@ -680,28 +737,6 @@
    "query": "学生 抗议",
    "src": "google_news",
    "id": "c6186462081b",
-   "status": "待核实"
-  },
-  {
-   "title": "内塔尼亚胡支持者与以色列警方爆发冲突，艾森科特誓言采取“强硬手段”应对 - 美国之音",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdU5ONVZ6WnZnVU5IbkxjWDY1blF4Rzd2V1EtaWhKSnJNSENzQ0dITXQtTzBLN1c1VVJZZlF5R0RnTjZySkpzOWM4d25Qb3NVUkJ0dmMxZ1F6VWdRS3ZiZUhpVnlmRVJEZzBvZFNpb2Y4bXpjM3lnM0oyM2FnaXZhSFVpNEFJbVN3aS15ZGxZc2RlNHdkM3BVRHE3OTV6MWtuMVVvbERCSVlpX0RLbl9QT9IBswFBVV95cUxNNnhDM0F1U0hhTkowR1VDM3BCZFhPaFQ2WTN2LWp3eW9jMEp1c1pnOTgzNFhuTzRuQ1pPSDBTMl82M1RlNkdRMDJibk5lWjRhMWN4aEZmc3pZMzR6QXZOaWUwVEJqcDBqbGdVNDJvMDg3TGpNbkFzQjF5bjFOcGNnS3pxSlVfZ0NnU0g2cE5QVktfbDdZaHhoUml4QWhETGRGbUhaM05XWDRjbFFZQmRXZkNJMA?oc=5",
-   "source": "美国之音",
-   "published": "Sun, 27 Dec 2026 16:02:20 GMT",
-   "lang": "zh",
-   "query": "抗议 示威",
-   "src": "google_news",
-   "id": "15bfaff138a7",
-   "status": "待核实"
-  },
-  {
-   "title": "特拉维夫数千示威者抗议阿拉伯政党支持的新政府 与警方发生激烈冲突 - RFI",
-   "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxQdzFzaUhLci1Ld2JOanlfb3hMZm84TnNTS0U4ZjBzUnJTTm56SHdOTnl4ZVdyU29Ic3VNMjV6dHVMdktmaXRwbVBTR2tiZkZsUjVNcTBramo5SlZiLVpSeWpPNlZEbzZSTm1PbHFHcXFLRGNmOVhleEJTS0lRYks4VFlnM0ZCTE1Dc2tvV3cxeDVlWFczb190Sk96djI0TlJJdWR4TXlJcldRMGdiT2xfNXBvcElNeVh0NzRrVkxYd2FuTW9IdDIxR0trYUxaUVFzdk5BT3pQX3NwbzJyQXAwX05wbndrN1dURjg0UndDSnpZMk5HZUYtXzVndHhjYUdzV0d5MmFBTV9jejNjUVFBRFJOYVBLNXJyZHZPZ05pV01JcVRTNmtlVkRPOVVGYVU0SEVGZi1PZ2tIdXJVaFlNd1NKUmphd2NXdkgwcVl4cFBnWkdzUlFhODNmMDJxV3lZX0NOZUFsUFF6RmtQSm9lVHBIRHVTNnVwdnFSQlI5cTNMNG52UXo1YkFPUnZkZFVIRlJfeTdsNDY5TC1TdHRXTE51elg5SjNmR1E0R29BYmZSYl9yOWJTQ2lOWnQwQ19Ec0VHUXctR3cxeHZHd0JhR0J6ODQ?oc=5",
-   "source": "RFI",
-   "published": "Sun, 27 Dec 2026 15:32:03 GMT",
-   "lang": "zh",
-   "query": "抗议 示威",
-   "src": "google_news",
-   "id": "331979f5d6ad",
    "status": "待核实"
   },
   {
@@ -714,6 +749,17 @@
    "src": "google_news",
    "tag": "官媒",
    "id": "d1abd5cfbfde",
+   "status": "待核实"
+  },
+  {
+   "title": "美国白宫前举行集会 民众抗议对古巴采取军事行动 - QQ News",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mTGZsRWhuQXozRE9sSjg1dVk2SGNYTl9uVGVqRlFpQUZ1V2NlM3JlSVRKZERVSEZUeEZvcnRGVGNEemxQRTZfTzNEVF9rdW1Fd1hsNWdB?oc=5",
+   "source": "QQ News",
+   "published": "Mon, 28 Dec 2026 23:58:57 GMT",
+   "lang": "zh",
+   "query": "抗议 示威",
+   "src": "google_news",
+   "id": "a568429b787e",
    "status": "待核实"
   },
   {
@@ -797,6 +843,17 @@
    "status": "待核实"
   },
   {
+   "title": "欧洲多地爆发声援古巴示威 数千人抗议美国军事打击 - RFI",
+   "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQQWl6N1JTUmNPano4bEZfUmtWRmJQbzl3NzJGX0FpN1BmNDFXdWhBaTZaNDVvYmNEakx6SEU5Q1NweEdYUWUxelRhZ21USmxVQWVJMENkdkdCVmVidlhDTFNHSjlvRU0wRWdBVWU0ZXFvQnZPQ1dfb1Z6Z0lscWZNZzZFZG5US29DWEZ5YU5GYV9Tamx3aVdreU5KSkZJcURiYzdnUWJVT2NiOUxLLXpvQlNDaC1wX0xNcDFlZ3psenZEdHRZOG9WcTNtaEtTMWdqUGR2WHNuZkJQWWpIcGFONnVYdXRTczAyaGV6OXAxMXZLcUhwb2psb3BSODBEYUNCX2dVMVlwOV95OUtKLW1fMG5yNy1DanR2VHVid09aUjNYQTdjaDZoa2RORGw5dlVVX1lOaGt5YjNjaVRNQm9nOFpvSVpYR2l3S0Vza1pIRDl6LVkwN1hUenhpUFJ4ZklsN1p6X3pkWUlEMTktSy1qOHR6NUo?oc=5",
+   "source": "RFI",
+   "published": "Mon, 28 Dec 2026 21:32:28 GMT",
+   "lang": "zh",
+   "query": "抗议 示威",
+   "src": "google_news",
+   "id": "e3ce04818cb8",
+   "status": "待核实"
+  },
+  {
    "title": "声援古巴 巴西民众示威抗议美国军事行动 - 南美侨报网",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdDgtOHV0YUs4WGRnOFdlbnhYOS0tU0EwSDBmVTVVcG1fc1FwMGFkZERISmVtOGJRdXhKX3ZKZUF4MnQtR2EzZ2oyZ2lxODdqZlppNzFVNGZReHpyaFctWjVMTE1GLVhXVEZCY1hnOFFCYmw0blBEMmxJT0VfTWVOaVVOc1NoSFhkZGJkTEdR?oc=5",
    "source": "南美侨报网",
@@ -805,6 +862,17 @@
    "query": "抗议 示威",
    "src": "google_news",
    "id": "449760164218",
+   "status": "待核实"
+  },
+  {
+   "title": "湘潭步步高员工跪地讨薪背后：中共体制如何把讨薪者变成“维稳对象”，把工人驯化成跪地奴？ - chinafocus.news",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EQVhKMUpJSkFDX3hQcmh0NHFyZXN1MkFRSnBvdmJJS2dpdFQ0dlM4bkVtY0VjdlBCR1MxU0xpYkNGTzMyOGF6TVY0ZFBRTVIzSUxod0NR?oc=5",
+   "source": "chinafocus.news",
+   "published": "Mon, 28 Dec 2026 20:27:57 GMT",
+   "lang": "zh",
+   "query": "工人 讨薪",
+   "src": "google_news",
+   "id": "add5cc29f81f",
    "status": "待核实"
   },
   {
@@ -1197,7 +1265,7 @@
    "lang": "zh",
    "query": "工劳网 RSS",
    "src": "laborinfocn",
-   "extra": "劳动者处境 深度报道或非虚构写作 服务业 白领受雇者",
+   "extra": "劳动者处境 深度报道或非虚构写作 职业培训 招聘 教育与考试 就业 工作 劳动条件 企业管理 工资报酬 服务业 白领受雇者",
    "id": "264547a00249",
    "status": "待核实"
   },
@@ -1598,14 +1666,238 @@
    "status": "待核实"
   },
   {
-   "title": "Câmara de Lisboa diz que adesão à greve dos motoristas da higiene urbana foi de 34% de manhã - TSF",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdmtwQ1FRSE1rd3VrN3AwSTdwN1c3SjdmVHRleXBzenVIRF9tRHBCYUdXMDVJR0poWGVzYUZieUlIMGdYejVrcHRhVlFBZU1VUmJ1S2FKYmM5ZGc0bXhaVWVZbTlqWnhYSktWa0lLdzNZLW0yT0cwM3paWkRHcTBwTVJtd0JZV1N1SXhMRldOV29WTUVsWGg2R0h4M2dPMGdINUNtcU5uOUdBcmRxQmZ2TmxYZlFxSWZHdlE2cGxnaGN2ek5aRGlVOHdTU25aejJyYnfSAcABQVVfeXFMUHRlVEY5a18zUVQ3Wm1KbDY1Mm5oa0ZHWDI2ekxQM1lpb1dOeURIUFFCNlc1UU93bS1pdkFnSkJtdmEzQy10OXdaMzdrTjAyWC1udWZEWVVWWWVqSUdmMThBRS1zdmJ3NFBQX2l1NnlMYTZSNDZxU3VqYk92XzBzTWUtdUdRTGo1QWFYVmpVek9LQWVBNG1BbDNaVC11TmEyVnd0NVpwZjI1WHJ6c19UMzJPc0NEYU8yNVozWVlkZFBy?oc=5",
-   "source": "TSF",
-   "published": "Wed, 30 Dec 2026 12:41:00 GMT",
+   "title": "‘If they proscribe us, we get a different vehicle’: Palestine Action ban spawns new protest groups - The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMXZuOTUyZkpldjBJcGFLTGJoMGt2WkpqakJkM1h5VC1DUVFIc0RvMzNkZ0FqLUt2ekdzVzNvM1E2aU4td29JMlUxb3ozOE5TcGN4Yzl6RWliZ3o0RGdfZUpFWVp1ZDJ3MHNzZk9MUDVEYmh2OHpoTFc1YnJaaGwwcWh4c1ZQZFp0TjYtWnFzRlN4c29NSWg4?oc=5",
+   "source": "The Guardian",
+   "published": "Wed, 30 Dec 2026 17:52:00 GMT",
+   "lang": "en",
+   "query": "site:theguardian.com protest",
+   "src": "google_news",
+   "tag": "进步媒体",
+   "id": "e69142609314",
+   "status": "待核实"
+  },
+  {
+   "title": "Trabalhadores de frigoríficos do Uruguai anunciam nova greve após abates recuarem 38% na semana do Natal - Notícias Agrícolas",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQN3hQdkFXUC0yS3ROMFNCMXVlcVkycFV4Um1PWmEwNHJBVG1mQ3Rzb1dyanUxS3dXRmVYTGVRVHJVMVI4UnV1THJsdDdNZEpFbkFjUlEwc2lKQzBfcmdaN1EwWldWbzR1UDh0c0dhMFhuTWU5dG51YkZsV0lwektjckdoNnlXMnNDNDk2X2lucHV0TFZkbmpLVS16MFJoZmkwMGVmbHRTWExneTZraUxxOEg0ZjhoWVV0bV8tWmROTlBMYy1reV92Mno3aFpPZVhuQUZwWFRVMGpndnRXazJUWUJmbXR1UVhqYzFGamxqNzJPQzhhLW1DTdIB_gFBVV95cUxOeHQ3bWdXb2pqZlFCRWVuWEdPNVNESVRqUlh3WEJyMHIyUDZNLWlseTFGaTd3M3NQR3dENTZCemtuXzhZbWhWazlRWjA3ZW1Ba0N1ZTJERWRkeHdwempyZXFLbkZTOUtxSXFVZElIXzctU2NUdDFBZG93WnhKeEZveUpDYUpmZ0E0dW0yV05qN0RqaDNzX1ZLOU5IaXRhQnY0OUVqZjFBR2F4OGloaDBGcmxRYjVyZlp0UF9YX3Z1NDNGU2w2VFhpclhTdXZCMEwzTnV2MnI1RHlyUVkybHAxRUFJVy1lNnF4cW5OVmpBYUQ1b0ZyMFN5SkFHanRDQQ?oc=5",
+   "source": "Notícias Agrícolas",
+   "published": "Wed, 30 Dec 2026 17:28:34 GMT",
    "lang": "pt",
    "query": "greve trabalhadores",
    "src": "google_news",
-   "id": "5e9119f3093c",
+   "id": "03df79896b8a",
+   "status": "待核实"
+  },
+  {
+   "title": "El transporte de viajeros de León no descarta una huelga indefinida después de Reyes - La Nueva Crónica",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVkpDTkZHbmowcEZQMEp1NXdIS1o2RUtiUnhfd2NFYnFxV0I1RWN3cjdoWTNtZUtORktEZTlsUFlrS3VlM1F0Q041NkZwNnM4Y0NmOFZaYkh1dFF3UVU5ajZOVnNLX1hGUkxma2cyZE5zSDhfM2ZNb0lkNTlVbndyVFBCVm56WmxiUGd5SGhjb01HQlpORndNb284ZUZ4ZU9tQXdGX2tQXzlsWHJnWlh2Mjg0N1UwZ2FxZWltRWUyUFhGa2Jj?oc=5",
+   "source": "La Nueva Crónica",
+   "published": "Wed, 30 Dec 2026 16:59:38 GMT",
+   "lang": "es",
+   "query": "huelga trabajadores",
+   "src": "google_news",
+   "id": "f6f063f1d369",
+   "status": "待核实"
+  },
+  {
+   "title": "After authorizing a strike, unionized staff ratify new contract with Peace Coffee - NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZC1SUUxfNkFqV1gyYjhtZWJrQ2NBT2hraWdnODcwdnJLVzZHWFBhTU1OZVViU1BVQ2RjcHJsVEtQQnBmdFVaLWFub081Q19ZVElfYUJkbHNfdmc3bVo1M04tYlQ0d2x6TXdyeXpXbEpoRHFsYUNKdko5LXpDbGZOZmgtWVYtbFZTZGcxVWFoSTl0M05OT1FERGlWXzRwd2hoaHlIVWsxbEF6S0tfOUxrb0V1YWp4Q25CR0V4Q3RrT0ttNm9aY1ZsaFpyQ2JKaUJnSnJzOHdwcm1oZ29FRnc?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "published": "Wed, 30 Dec 2026 16:51:26 GMT",
+   "lang": "en",
+   "query": "workers strike",
+   "src": "google_news",
+   "id": "63e4b5f089a7",
+   "status": "待核实"
+  },
+  {
+   "title": "After authorizing a strike, unionized staff ratify new contract with Peace Coffee - Bring Me The News",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSnpPazFJNUJMMkw3aHZXeTgtd3Q2azJUQXRsemkzM3FWTThFb1I0cDlVejRLb00zOG9TVnM4aXVJaTZ2ZzlPMjdLRGNBMUxyTm94V1lTUE1KeFZEcUJlSE1ZTmsyZXk3cTJXR1BuRzliUmFMYV9FMVlRWlNqb25WMUR2QV9ldkNjWW9jYnNlOXlMWDVvQTFuLVVNZGNic0tjak1MdDhXUWF5OG1RdUZTVmZfVnZPMTUxZG5jdS1XQ0hYOHdZMlE?oc=5",
+   "source": "Bring Me The News",
+   "published": "Wed, 30 Dec 2026 16:50:31 GMT",
+   "lang": "en",
+   "query": "workers strike",
+   "src": "google_news",
+   "id": "f749a30daf93",
+   "status": "待核实"
+  },
+  {
+   "title": "Sin acuerdo en la mediación, iniciaron huelga legal en una filial de la alemana Symrise en Chile - Latam Gremial",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbzZJNkxHVW1vXzdoRllGUjkyTGZPSFJWR0JhdXBBeF81QUZ4STl2Vld0elRSRFBZbWhXMTRGUWpBMUNZUGhvUkZDMVpXVlZveHQxMjdUMV96LXdLdmlZMG9vM0FKRG8xSEtIaXpoUEZra3RwdXBNUTZaNkgwZDhkRVFLR2VEMjdwcDJ4UnVhTnU1V2M3MFNydm12ZzVlVkNMbGRMU1V5VW9IR19EbUZlQTN5V1FEZFVXTS1RUHFn?oc=5",
+   "source": "Latam Gremial",
+   "published": "Wed, 30 Dec 2026 16:35:09 GMT",
+   "lang": "es",
+   "query": "huelga trabajadores",
+   "src": "google_news",
+   "id": "1778ea146522",
+   "status": "待核实"
+  },
+  {
+   "title": "A year of US protest in 2026, from ICE Out to No Kings – in pictures - The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaXYzNjZDeVQtWFItamFjVDZldWlyMnJzZy1Ub0tfMHp5cVpsb0x3RUVmZkVZTWQzLVVwVVVoYkoyeVhickxidmJMWHF1TVM1aVJ0Qm1WWG9RQ3ltX0dUOFlRY3Ftb3hlZXNKV1poSmQ1OVpGT2xWTl9PeFd5bnk2UDFnS29kMDdP?oc=5",
+   "source": "The Guardian",
+   "published": "Wed, 30 Dec 2026 16:16:00 GMT",
+   "lang": "en",
+   "query": "site:theguardian.com protest",
+   "src": "google_news",
+   "tag": "进步媒体",
+   "id": "ba6e1bd6094c",
+   "status": "待核实"
+  },
+  {
+   "title": "Greve nos Casinos do Estoril e de Lisboa - 1 de Janeiro - CGTP-IN",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMDY0S21xaHpRRlhzbzZheE9EbVR0OFBWQWZDa0hHaFFqWDJJSzZhUFNwMjhuaEk0X1hmRGN4QnQ4aTNLa0Vna2pIenphS3RfdW92TGVnRXBTRnE0MFBwMjNHbzZWNXVJZjdld2tzZFRObzBmM0xIV0twQXBEWnJZZlJqQWZhd3pfeHp2WHhOSUtBdHBwa0VJ?oc=5",
+   "source": "CGTP-IN",
+   "published": "Wed, 30 Dec 2026 16:13:34 GMT",
+   "lang": "pt",
+   "query": "greve trabalhadores",
+   "src": "google_news",
+   "id": "48274d54f6a8",
+   "status": "待核实"
+  },
+  {
+   "title": "As some Cubans celebrate US airstrikes on Havana, hundreds of protesters flood Denver streets in outrage - Denver7",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNk5iMWJnaDNTV1VqT3pZQlI3MVBjZTE2UHVEVXdkMzJYQ2U0cnJMcjNvWTk5QVlVRVhhbnlFRGNMQUNmYjRWYXhFcDU1YVhoeTBrQkxLZDU4QUNpMjVrYlpIVlpxaC1YWXV6ZkZMblJXTDBXYU1ESGxBVG02RHNUdG1qbEsyYm5YQzhzQ3JwRE0tZ2lsME1tNkIyOGp4YkRGbFFFbFMzQXZyZW1Kc0o5elN0bkhNN2d3UVAwMzdQYm5QRkFfT1hmcTJvaEU3bERSc09FaUYyLVV3U28?oc=5",
+   "source": "Denver7",
+   "published": "Wed, 30 Dec 2026 16:10:40 GMT",
+   "lang": "en",
+   "query": "workers strike",
+   "src": "google_news",
+   "id": "d6a95d09076c",
+   "status": "待核实"
+  },
+  {
+   "title": "Los trabajadores del transporte de viajeros de León no descartan una huelga indefinida después de Reyes - León 24 Horas",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT0Q0dGVJSnlRZjFIamdmbzdiM0RIUXJYOFJ1aWxRU0d1cGlYQTdnZ19XdWVqTFVlY2hELU1VTW1WSEpHV2xXX1FQYnk3aWZkWURKSzVLRlZiT3EyaURFeG9RbWttSE8xaTVHdzBQb0NkOFZWZnk1dF9acnlucXRRYkdoS1hwWDlVZzdJbGdERW5CMHFwcUtGV1BuZFVnNGV6WW5tMW90RGllLVliUkIxcnhHc3B2Tmw0TTJxMVJHbGlrVW9rOGtHeDhESUtueXlJRDZxTw?oc=5",
+   "source": "León 24 Horas",
+   "published": "Wed, 30 Dec 2026 16:04:49 GMT",
+   "lang": "es",
+   "query": "huelga trabajadores",
+   "src": "google_news",
+   "id": "ff8c0c329fd8",
+   "status": "待核实"
+  },
+  {
+   "title": "Protest in South Africa condemns US attacks on Cuba and calls for end of Cuban blockade - AP News",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQnRqWWl3bUlITUp3OUhKbTd3RFJPRWF5aGREWkdHYmVMekROQUpRQnBVeUFKYVR4ZkFQQ3NxRHpoNWx1TWZpV1BjQmFOdUNZMFlqOWM3cWt6enM5YWV6VzNJYnVqVUJBYk8yYTdodzlMYUpRUmxVNU9tMVNQd0dLWTU3MV9IRkRXNmJaVjMwa0NCbEZKaGlES3cySkI0WnBKcDBYU0xPcXFGTmNTRFkwdk53dVYtWHI3ZFZubno0Ym5PdDdoY3QwRnpKSG42T1RaZHltSUxjOUZza0pHOGc?oc=5",
+   "source": "AP News",
+   "published": "Wed, 30 Dec 2026 15:51:00 GMT",
+   "lang": "en",
+   "query": "site:apnews.com protest",
+   "src": "google_news",
+   "tag": "官媒",
+   "id": "fa3b7a1d57fc",
+   "status": "待核实"
+  },
+  {
+   "title": "Chile. Canal 13 cede ante eventual huelga de los trabajadores quienes obtienen mejoras en todas sus demandas: Cuestión de unidad y convicción - FEDERACIÓN NACIONALSINDICATOS HOLDING HEINEKEN CCU",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNdHFKdmtZd19ZMjVwWTBYMHQxQVcyWjZNVDVCU1dIc2xya0xMMG9IUDlYREt1RUZjY3ZzOER5YnJUS19yal9YRl80OXFlSHpvZTBaNHBLbHpqdjdSanJxSmQxc2pBVE9xOFozemNPbXUwX0FhRklZbzlDX1psUG5FeHNjZG1WdFVCRkExQ2M4Wk9rQW9NeXVQbWtLWktyLWNhMm9BbjBZSmlaVGJoaFNtaVhtZHFCbkJyMXBqQndBbThNeGNVVHlJZ1JtSDlyUF9ETDM3cjd1Z1M4RUNxamowaTdwVGFJR1dRRllxUTJXQk40eVlZQkhNalo1OXQwa2NhdWtKTWg5SQ?oc=5",
+   "source": "FEDERACIÓN NACIONALSINDICATOS HOLDING HEINEKEN CCU",
+   "published": "Wed, 30 Dec 2026 15:40:25 GMT",
+   "lang": "es",
+   "query": "huelga trabajadores",
+   "src": "google_news",
+   "id": "33dbfce07540",
+   "status": "待核实"
+  },
+  {
+   "title": "'Meri jaroorat ho, mujhe bulao': Rahul Gandhi vows Congress support for student protests over... - Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLUkxYlM0M2xnMHJvd2tnaVpmQzgyTTJneF9xRWNjb2lWUjZLUGMwZUlpRzRaU1RVNElXa3BKaGRPdmQzcHVDcHNsYm5jYXd3NGtPaUc1VWYwRERxSGJtR2JxUEo5VTdnLVlSbVhEYlNtdVBsUXRoS3Eway1jZTlmR2pRY0JnWWNDQmo3MXRFVHVaY2kwOWtHY3FMZWk1d0Fzc0VfYmNOMkd1Q3ZfQmFDTldsUFY0R0FGalJBRFo2WkhfUXJvc0ZmTmkxSTdxMHI1VHZleHFUTVRTV2R4VGRJWXpRUGw1Z0hxOXfSAe8BQVVfeXFMUEVWcHJOT0s1OHpUTlVuZDBFRUU5b3ktMGcwWDNUbmF3R3hPQWFDRFZkZk1MZnpHZE5RWHY5a3NlRnRhVHdLdkhCWW9wSWdBVm8tNUtvZDVqdXJUa3NMTXRTWFNaR3k2NkJMQ3NtaktQNmZyTVJYa0FobDZCUElMdUh0cFhqQWt3NnEtNWVoWUMwbF9SWVFndk9iMlVENmxEYW1ONHZSNWVKTHBaQnFqNDhLTlhtbV9hUFAzWUtnLS1aXzEzdThwRWljLWdGNFZGSGhhZ1ZsXzE2aFF3QVhGNFFYejJsbVJlYlNuTFBKaEU?oc=5",
+   "source": "Moneycontrol.com",
+   "published": "Wed, 30 Dec 2026 15:19:32 GMT",
+   "lang": "en",
+   "query": "student protest",
+   "src": "google_news",
+   "id": "7dd74b618cad",
+   "status": "待核实"
+  },
+  {
+   "title": "Trabalhadores de empresas de ônibus encerram greve no Rio - Poder360",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcGt1a1dGRTlOTUZKRWQzT2tTdFNwNzZxM0loeW5GMkY3VU9VLUthbTlxNW9UdlRhVG5EUWFlS0QxMlQ0X0RPUVA3dExKN0RKZFktYVcxWjRkQUFEQXpqZ0ZRYUF2dXZWeW1iMjFCelZHZlZ0eldaeXdWa2xwcktTTUZIV3JuU0NfZng0SmlZc3ktZUVSRzNtbDlJanhFQ3VI?oc=5",
+   "source": "Poder360",
+   "published": "Wed, 30 Dec 2026 15:07:30 GMT",
+   "lang": "pt",
+   "query": "greve trabalhadores",
+   "src": "google_news",
+   "id": "24799634771e",
+   "status": "待核实"
+  },
+  {
+   "title": "'Meri jaroorat ho, mujhe bulao': Rahul Gandhi offers to join student protests anywhere in country - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNlJzS2psbC1hZkkxck1EalpSWGZIaWtXZkRSMndyNm0yTG0yT251ZEpFQWxSZC0wN180OURtYkhwdVBrcVlQTXAxa2hKYjdPRE1yU01sdVJRVlUzdDhxeGFkSEZZU1BTbF9zc2s5T3ZFWVJUYXMyRkJuMmdjTlhYUm40TWoyd19ra1VoUS12a205ZzhXakFyTG1XTlBmazMtWEJMd1g0VFczMWYxR2NYS2xzVWhCZVM2Q1VoS2hmaDdaV2JPVlR1MU5DMGdqS0p1cDVBTkUwdFZXVjBfNTlUTUNudG9JZmgwY19UcENISEUxUVnSAfgBQVVfeXFMTnlsRGRCYmZ1ZnVnOE9wRmZBREFyVjdkZjlTZ2dSYWlPckJITlBtVGdIQ09kOXZrcElfNG41Y1J1T0JWRWpFTVIwdWhBU19keGdDTG5EelpUQzZiZjFzUkdIWWRFTFgzSUpPTmVSQVF0bGktWFdQbHQtUDVqZmdrNzV4WE00R0dBMEppanVpX2dDa2lKV1JETzlmOFRIR1ZvZTVJVnpPeWY3ejJuRnIwU1J2VW8yNFlYeHNhSFhCSjY5d19TN2ptc1ZVUWhqcmVOMXlIZWZBMTV2ajROV001MTdTbGFrTllHdFctX0N6R0VSWnNkR1VaaTc?oc=5",
+   "source": "The Times of India",
+   "published": "Wed, 30 Dec 2026 14:33:00 GMT",
+   "lang": "en",
+   "query": "student protest",
+   "src": "google_news",
+   "id": "5ae1f8242b7b",
+   "status": "待核实"
+  },
+  {
+   "title": "FSC-CCOO convoca la segunda jornada de huelga estatal en el delivery el 1 de enero para exigir a las empresas que se sienten a negociar mejoras laborales - Tercera Información",
+   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNWV9ORmszS3c5SHlUSExwZXV3R25PTlN6TGw3M0hPcUNqUTRTTDRYclRpOXhCdDNEV2pac3NrVkJqaXNPeXhmTHhpM05tSEZBdk51cHNEdHBkM2dZaHF3WWNXNExNZXgtUG5PcjBjdDVTNXVtRUV0dWdrU2gwOGNta3BYUDhMTURrMGdlTDFWdXNFNndKazd1d0lSSGNMR3hwY0R4UUR3RkVFQnpWMnhvbGxRaHF5S05scmRGSUJiVlNyMXMzR3dKenVJdGQ4R2FhdjhPaWNjTGdoZ0poeGpuQmVVa1RNOWpUWGkxMWJSeVlUTVBRWHdvLXlXMTE2aEUzMl9KaWEtWHZaMk5jOUxPNWtUcE9lYllDem0zMGZuNkIwUS1sRjZobWVHdmdnSXFrQW5Xamd2ajc?oc=5",
+   "source": "Tercera Información",
+   "published": "Wed, 30 Dec 2026 14:32:44 GMT",
+   "lang": "es",
+   "query": "huelga trabajadores",
+   "src": "google_news",
+   "id": "76579511d00b",
+   "status": "待核实"
+  },
+  {
+   "title": "CCOO convoca una huelga de repartidores el 1 de enero en Castilla y León para exigir mejores salarios y condiciones - Heraldo-Diario de Soria",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQU3FoZUZnNTZWaXhHZEUyQ3RnM0NFZ212V0dPUGdvNzFRVzZYbDl2amFDUTBuVTROcWdPbTJTMmhxN2pOTGFMQ2xQMS1UYWNlUXFhY1dTWXBzZGdrdG11NmtIc0ZBa0lVdWhabjBpRzRRbDBZeG9nZzZDNE1Mb2liRkN2MkhPaXY4VTYzMS1ISDF3b1JucXI1QXJSUWQ2V0pQNC1PTjZleWtLQ09TNGg2TFZvYmdDVWpBYko3Y3l2SERLLXNIcXEwTnhZdjZ6R1JzNExndUpTdVlyaWdmNGFZbThndThGcnNRdGJndVJKdzlOM1XSAfgBQVVfeXFMTm51SklGek9sd3JsVnZDcUJxVUdlNk5KLTYwZzFPbEw5Y3RTOTdhRzdXYVQxZUtURnFub3BJZHgyZ2xyY1pIU0pRMkxjcFRzeDJjUHQ0cmlVRU4zV3pWNWlfN3V5V2hPSERWWm9GRk1vaGFmWDBHU24xQVBuY3hua0dzaFBfZ1puNzlLSXJpVlNxTDc0RnJMcXUtemV4bjQwQTJiTXZNdXAxcEFKaU1fNTlabEI3NFY4ZGhTTUJNQncwd0cyTGlQTkFPSGFobEJINEh5LTF1ZWpOZ01lWnpwTTJTc0VCTlJmVGVSekVGaHdmOWRHbGtncjA?oc=5",
+   "source": "Heraldo-Diario de Soria",
+   "published": "Wed, 30 Dec 2026 14:25:00 GMT",
+   "lang": "es",
+   "query": "huelga trabajadores",
+   "src": "google_news",
+   "id": "e97f8ca718e9",
+   "status": "待核实"
+  },
+  {
+   "title": "Rio airport workers may strike before New Year's Eve, but court order requires 80% staffing - Latin Times",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWWTNjY3VKbmUtRlR3by03ejZXcTNZNHg4R3Y3RzJvdnBzb1pkR3Vic0laOThwc1E1Y1hlX2ZFUGRYZThqWWoyQjV0VW14WVRGR1JFVHFudEJDeGpNSHd1WnNnWDV6cFgyMlpXYTZQeXVUWXBOR2drdk5PRFpialE?oc=5",
+   "source": "Latin Times",
+   "published": "Wed, 30 Dec 2026 14:20:23 GMT",
+   "lang": "en",
+   "query": "workers strike",
+   "src": "google_news",
+   "id": "79970f69f272",
+   "status": "待核实"
+  },
+  {
+   "title": "Aftermath of strike on Kyiv's Dnipro district which damaged nursery and residential buildings - Yahoo News Canada",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaEVockhBLXBReEpzam5ITGNGZ3NTNk9IUGlpaXE5ejRsd3lGMkNYV2J6TlFncm42T1UycHJvbGZQbzFmWlMyMkNlNGhBN2xFVG1OSXlnLVVHYnhWLXlhdzl5OVptUDNWSnY5dVBRNFY3X1M4b21Sdmd0clhJZFRfOVNTSmg0QQ?oc=5",
+   "source": "Yahoo News Canada",
+   "published": "Wed, 30 Dec 2026 14:16:52 GMT",
+   "lang": "en",
+   "query": "workers strike",
+   "src": "google_news",
+   "id": "1915610a9042",
+   "status": "待核实"
+  },
+  {
+   "title": "Hezbollah supporters close several major Beirut roads in anti-government protest - AP News",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNa01scDdoek1zWlFpWm03RjJWUWpZamZQaXp5T2pZc0RpcVNocVZ6VG5tdUlEbzBMLXlUQnhTM29UOERtVHJIT19OeU55WVp0ZzY3eS1NazU5UXVibEdpQ2lqRFJSS3Jlb01HZElrZUhiX0p0NFBuVS01bTA0dE01RlA5VGVTRHNHOEUtWG8yMHlZNDJRZnlVdWliY2lBeFNvUG5Objk5X1gzUjctcU41d3RHTFZQSE1qN3ZCNWxzSGxrY2kxZ3FpME0yQmpFS29RcHhzZQ?oc=5",
+   "source": "AP News",
+   "published": "Wed, 30 Dec 2026 13:56:00 GMT",
+   "lang": "en",
+   "query": "site:apnews.com protest",
+   "src": "google_news",
+   "tag": "官媒",
+   "id": "2c66af398a3a",
+   "status": "待核实"
+  },
+  {
+   "title": "Los trabajadores del transporte de viajeros de León decidirán después de Reyes nuevas medidas de presión - Cope Astorga",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU2g1QllKcmRHRDNMVFNMOU03RkRCVFB1SXAwaGlZemxnYl9DVEw5UXlIWTNUc3J6LUNJQlpmcWhKdE9MNy1PVTlGUHp4ZW5RdTVfYTc4YkgxLWRVTXlKYmxqOEU3Q2dUQ0xudEJtZVVoSjFyZVB5TEVkZmJSVHlHcWJ2QWd6RGp1cnFKdWowSThHeTQtWnl0d0thakI1dGpXUG5JbzJCU0N1NVFlMGk2amNCdGsxRmFLd0lsSGg0Q01rT21TNzdz?oc=5",
+   "source": "Cope Astorga",
+   "published": "Wed, 30 Dec 2026 13:35:15 GMT",
+   "lang": "es",
+   "query": "huelga trabajadores",
+   "src": "google_news",
+   "id": "74a881d4e009",
    "status": "待核实"
   },
   {
@@ -1628,6 +1920,18 @@
    "query": "huelga trabajadores",
    "src": "google_news",
    "id": "8114649eff80",
+   "status": "待核实"
+  },
+  {
+   "title": "Police investigating after rival groups clash at Cuba demonstration in Glasgow - BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqdUpsdmdDclBnYlFEdFNad0JpNEdidWFWVWtZSjVFMy0xc254dlo5azNXaklEaFpmSVFCTDlqV05NQWJVeWJhV21zOW9zN0RITzRhMXBPZDVCSHc?oc=5",
+   "source": "BBC",
+   "published": "Wed, 30 Dec 2026 12:21:35 GMT",
+   "lang": "en",
+   "query": "site:bbc.com protest",
+   "src": "google_news",
+   "tag": "官媒",
+   "id": "e641652f6ac1",
    "status": "待核实"
   },
   {
@@ -1654,14 +1958,14 @@
    "status": "待核实"
   },
   {
-   "title": "Los trabajadores del transporte de viajeros de León decidirán después de Reyes nuevas medidas de presión - Cope Astorga",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU2g1QllKcmRHRDNMVFNMOU03RkRCVFB1SXAwaGlZemxnYl9DVEw5UXlIWTNUc3J6LUNJQlpmcWhKdE9MNy1PVTlGUHp4ZW5RdTVfYTc4YkgxLWRVTXlKYmxqOEU3Q2dUQ0xudEJtZVVoSjFyZVB5TEVkZmJSVHlHcWJ2QWd6RGp1cnFKdWowSThHeTQtWnl0d0thakI1dGpXUG5JbzJCU0N1NVFlMGk2amNCdGsxRmFLd0lsSGg0Q01rT21TNzdz?oc=5",
-   "source": "Cope Astorga",
-   "published": "Wed, 30 Dec 2026 11:54:09 GMT",
+   "title": "La huelga indefinida puede llegar al transporte de viajeros de León en 2027 - Leonoticias",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlpJTXJLZEtHMEg5cnJyVC1wSk8wN0o3amsxenVtSHlDSmVJSTlIVU9ubzNwcnNBZ2ZYOHo2TWVIZDVVOWdDWkc5SlRYRFpoUXRwZGpvX3FiZ2VBczRQU0F0M0JFVmtNOENIczFLLXlMUURUUEdleDBGUlpHNldHUmdBdXlFYU4wSW9qcFlZQVM1ekdFZWw4elFldG40WldGSHZ0YnBIVktKYzVGbXo1eNIBtgFBVV95cUxOOWFXOUdIREFJOVZxODlDc2RrVUtCOTdkbWwzN0I2R3hQZWdjTnA2VHNJblNueGFSVzV6RzFBcWpuZXFwUHBCUDc0d2dGYkY2TkxjNjdHbUpGVnctbEdDSzNIUFhwbnduN19fdGllWXhqQkdNclpUS2E0cWllQ2xSQlA1NjJUTFBYcUkwT2hBTllpNXRHU2RpVHVwb1EzYk1OWVBwaUYwTnJYXzJySlRyWlpkWW5adw?oc=5",
+   "source": "Leonoticias",
+   "published": "Wed, 30 Dec 2026 11:46:26 GMT",
    "lang": "es",
    "query": "huelga trabajadores",
    "src": "google_news",
-   "id": "74a881d4e009",
+   "id": "5c285a1174e6",
    "status": "待核实"
   },
   {
@@ -1699,17 +2003,6 @@
    "status": "待核实"
   },
   {
-   "title": "Greve na higiene urbana em Lisboa com 75% de adesão no Centro Operacional de Recolha - TSF",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR2x2b1Y1QXlabXJnb0p3U0p0TVRESG1zcDNPNzdySzN3ajJiaTVHdHVXSmlIYXRQdVczeXNRUDlMMDkxay1BRkx0VFlyTnBIM2UtOXUtVXNCTm94QzlhaEFwdThoUVlYN2REMzZ0N2ZrMGY3NVROYVVYVHphbUltMXlOa3VKdkpZejBfdUQtbUZINFZkWWVRa0ZGR1NSNHNhTkFiX25DYmdnem9ZRTBhZ2dzVlFveFlWLU9hSnZlSmVNMUtvQ2Q4?oc=5",
-   "source": "TSF",
-   "published": "Wed, 30 Dec 2026 11:27:00 GMT",
-   "lang": "pt",
-   "query": "greve trabalhadores",
-   "src": "google_news",
-   "id": "ca5224e5f0be",
-   "status": "待核实"
-  },
-  {
    "title": "Los sindicatos convocan otra huelga de 'riders' para Año Nuevo - El Debate",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWWRWM0pRRU5xd2U0dC01bm9LQVA2SzRKQW81RGlrWGNGbDBnNUU1TDRoLVVfeVRXVmlocGhwU2hrb3lIOHRRVDM1blVxQ2luZ0xtY1YtWTZhX0NWanVPNWlsb0dablJUUWFPYk84WEpYSmZEVlpiNEJnQkl6NGNXaGZRTkNJRjBRZWpGWFpJazQycEhFdXJ5N3FHbGRWY3PSAaQBQVVfeXFMUFRzaFpoV0VYYUJWRTU3TG9IajBmWUE1T1d3bnJNTXpLN1VxeEJtOUJybU5SbGw3NUN1alh2UzlDYUxGRzl6TklzUk9ZS1lIVExDei11azdTY2VhZUpBYXo0ejB6bnlfVG5vbzRaS05vSmdkLXJsY2JBM20wSTRIZTlPN2JTcmlPS0d1bUNmZ3FmYVNDQkVseUhWNE9OMXBXSFF6NkM?oc=5",
    "source": "El Debate",
@@ -1732,17 +2025,6 @@
    "status": "待核实"
   },
   {
-   "title": "Câmara mede adesão de 34% à greve na higiene urbana de Lisboa - Rádio Comercial",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtOWVZMWFQVHp5aVY0WlpJSVdPOFRSY0NKR2hRODVZRnpUR0hXbW1tLTlqWDJQeHlhSTRVTXhMZWduT1NxbmdQWVJuakthbFVfbkU0ZWFhZ1VsU1VmRmNuSHh6RVJYS1AzeGVFSTBxLUN2VmE5R0FtWVRZUUQ?oc=5",
-   "source": "Rádio Comercial",
-   "published": "Wed, 30 Dec 2026 11:04:08 GMT",
-   "lang": "pt",
-   "query": "greve trabalhadores",
-   "src": "google_news",
-   "id": "1373398fa404",
-   "status": "待核实"
-  },
-  {
    "title": "Santa Casa tem déficit de R$ 5 milhões por mês e pode ter greve - Portal Verdade",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV3RXSWF6cVN4VzJYaURNYktVTTBETzJQdXM1b0dRdG00TXRSYVJ4MTFFZVZWTzNhT1ZDbFlJaUpHUlM1MFBTanNJdHFnaGJ1NkxQdGZkZzM4LVRaUklSRjRoVGZzeWZXYXNJMnh6SlBZWHE0Z2M0TTkwdzhjOVlyOWQzaDB6aUw0azVCNFIyLXJudTU1NlJj?oc=5",
    "source": "Portal Verdade",
@@ -1751,17 +2033,6 @@
    "query": "greve trabalhadores",
    "src": "google_news",
    "id": "dd3a6427fc6e",
-   "status": "待核实"
-  },
-  {
-   "title": "CCOO calls 45,000 delivery workers to the second day of strike of delivery on January 1 - Demócrata",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcDM1endGQUVfWTJ6WFlrYVJuMUxEMVUzOXFpRkhGSnNHcHFnaEhnQlJBVFJ0R0N4NlJMWXVxTEtyTGhsUW1HeXRBelNJdDl6dEc5RHFjTWhkTzN6WHRtUENzMmZ1M2FoSjlaYVpoVkFvZ0lzUGdRcjRUYm8tcEk4S19wSHJsM2FWMkVuVV9xdjlmZDIzRjg3X2tleF85NnNQY0I4LVZBQ0lfQjVUbFlLbllqVVlZYmE4SWZTb0dVVzZWUjlXeGFORVR2dHZtZ9IB0wFBVV95cUxNdl8tT1JjejBLSnJ2Smx0VVlOemF1VTdxamQ3ZnN3Mm5rcEUyazdZSWJuc1dBeHlIc1pZMUJ4VEs2WU5PQWt4VGoxbVJXSTZRQzRvRjNJN2xZbnhqbmxTWXZ3SkR4YUsyaFVIMDRFYWc4amNVaUdqb0llSVBiamQwNS1SYlg4R1BfSktYRlhrYlE1Y1Y2RmIwZnFBdUtZaUZ2OWE0el9GQzB2QVBXZm5Yd2Ywa3hSN010NHZuOUIwV194bExDVDNhSXNrdkJ5aHR3WElJ?oc=5",
-   "source": "Demócrata",
-   "published": "Wed, 30 Dec 2026 10:56:25 GMT",
-   "lang": "en",
-   "query": "workers strike",
-   "src": "google_news",
-   "id": "215ae347f91d",
    "status": "待核实"
   },
   {
@@ -1798,17 +2069,6 @@
    "status": "待核实"
   },
   {
-   "title": "Câmara de Lisboa: adesão à greve dos motoristas da higiene urbana foi de 34% de manhã - Observador",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQVhJUkxNZDl0b3dmUFJiWEdqSFItQzNSamxNX3g5X0tmMUlWS0xwNFQxQXFXQzRUeG1BVEhvbTNkRnNObUtrZnp3Q0tzRDltUXEzMjh4b1JCbWdjZHY2X041cGV2b013OHZienB2U21tT0MtaldBWFIxUzBXaEt1Xy1adjdUY3pIRFRfc19ReXBXYzF4RFdFV3VsV3NHanJ2dmVxVDNJeVdiSEJHd21ZSGUzeTBQcjFI?oc=5",
-   "source": "Observador",
-   "published": "Wed, 30 Dec 2026 10:29:00 GMT",
-   "lang": "pt",
-   "query": "greve trabalhadores",
-   "src": "google_news",
-   "id": "0b31455a4083",
-   "status": "待核实"
-  },
-  {
    "title": "Greve na higiene urbana em Lisboa com 75% de adesão no Centro Operacional de Recolha - CNN Portugal",
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMmpuQVVTTUVHei1ZRXZ0ZlhHMVZheldNQW9SQ3lHbUZCc251aFJkSnE0bnJPNDZ6cHZjb1VBN28xUU1HdEpZWDItY1FrTjlDMmZQd1V2TzVuRlB4cTN4enpNTkxQak9fTlktQk8tcGZKOTl2MFlEdTdrY2Jua3g1Zk9pTXpYbndvMHJmZ0ktSzdGeThFbS1JUi13Uk9NYjNFQTJyR25xaEFHc1VOUV96SVNxdmFrUzN1WGs5NDRGN3lDWVlFYk56U3RQanRMWGcyT1F1ODZrNFp1UXpCLWxkTEplR3JTQzFPOWZoMw?oc=5",
    "source": "CNN Portugal",
@@ -1831,17 +2091,6 @@
    "status": "待核实"
   },
   {
-   "title": "CCOO convoca una huelga de repartidores el 1 de enero en Castilla y León para exigir mejores salarios y condiciones - Diario de Castilla y León",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVmpxaTl2U0gzUHM0UmwySXdyWVZIM2FIUWJPQy1KaHh2TUFGdWkwWnpOdDhneV9PRW5LcUVDTnd1WWNYYnFpUVBScERMTVhDZzV3dTNRUUZabjRDUG03RzlDSkxUVm8wUmFqVFdhYUd2RTFZNEQ3N2FQRHVRMGlUUHg4TkE0a05YdXpfTnZpVUdrMWtfM3lSQlo0NzhGX3dRTHRRRDJOTUc1YnZuVzZ1cGwyOXVYSlhTd2lJM1VqVXVaeTVxTGxoejRVOTh1X3k5eGF0R05DYkFYZzBrUXpaWmxoRjVGOENmNUNZTWVUc2lNV2JH0gH6AUFVX3lxTE9hcDlUUWdFUHFxREpoSjRGeXJySGdkbTNPMmtkQi1iNUNZeThzUnZYU2FrMG9RYWRiSHloZm1zU2c0NjdSU3dRQmoycjNfZzBZbjVGQ2VHWGt3TF91N2hoZ0V2b3U1S2xldGxLNllsS1dFbmxkcG9MYjZZMTFXNlZpdDh6azJsbUs1MWQ5YTFmd25VazUxcEVtY0JGT0JZZGxQVHV0ZWYzWm15N09CN0lxVEdoWlZESF9CcmlSdnU0VTVLWmxHYkNiXzBTSmVXMUlJXzI5UzZFZTBoTmxXNzBZLXl0WGpfaS1PYmIwbFdmWTljU0JLSDU1NHc?oc=5",
-   "source": "Diario de Castilla y León",
-   "published": "Wed, 30 Dec 2026 09:35:27 GMT",
-   "lang": "es",
-   "query": "huelga trabajadores",
-   "src": "google_news",
-   "id": "50a1ccb72360",
-   "status": "待核实"
-  },
-  {
    "title": "School students protest in Lakshadweep's Kadamath demanding restoration of scholarships, other facilities - The South First",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUVlZS25aQmNSVFpkSFh4UGxUWjl6WjVUaDZaNVhYRDdhV3kydjItUUw4QlNROXNkdm9MaXBhQ1BLSDRKRTdxekpnaFRXRWJPV2ZzZlJjVVdqMkNMSGU0WkpXZU5WeHUxbEdJZ09zRk1NOGczeGZ1azNMLWQ2V1V5Vkx4cUFaZEQ4WE9rbmx0MXNaS1E4OWl3dVEyRE8zZVluRl9YblpzZzVKLTBBRTlTWFhXZlFyaUdDejhydmhyUmFEWnJOX000NldwTmF4RnE1R0NHcQ?oc=5",
    "source": "The South First",
@@ -1853,6 +2102,29 @@
    "status": "待核实"
   },
   {
+   "title": "London's Cubans fear for families after US strikes - BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tWG5zeFRJZU1JUFVKQjlWYWhXUHFrLWc2VnhHMGdoZ3hpV29zaWMxRUNlNms1eEx5bDEtWXppQUxnZ2dnU0JNbHNFTms0dmlwc1Z0R1RlNGhLTUU?oc=5",
+   "source": "BBC",
+   "published": "Wed, 30 Dec 2026 08:55:25 GMT",
+   "lang": "en",
+   "query": "site:bbc.com protest",
+   "src": "google_news",
+   "tag": "官媒",
+   "id": "fa557abf8e7c",
+   "status": "待核实"
+  },
+  {
+   "title": "As Radomir Saicic wins Serbia's presidency, Student List protest movement gets to work - DW.com",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR0E2eHNCbVVHM2UyQ0Y3WnliSFlUTkRrUjRKY0p3N19hVlRUYlhoa2x4LXp0SGg1X0tZMTNiZFFXOGMyV1R2WDR1eG4tUlVna0RaeWhSTXhiOC0wSUZDZERaYk9WYmN1YllfR3JEM1d2RERVSHQ0ZElfUEJpakdiOFhtOU1qMjNrR2RYU0hqS1NFX0NidjFlbUJFaE45alkx0gGgAUFVX3lxTE1sTnlXUF9Td0VCdExVQk9Xa3QzTHppdlRwWHJCRTJmWlNDekFnYjgzNjJ3bUR1eG41U1FLM0o3ZDlOOHJmTEJoNC1zVy1WVG4yeG4yTEhGallBdnhkR05mTk82UlI3dWFleEpzaFZGcTNmY0FUTUFWY2xCQkN6c29IZmU4Wkk3RjF5UnhxLXRKZEk2SjZucF9yTnZ1U2hXZFg?oc=5",
+   "source": "DW.com",
+   "published": "Wed, 30 Dec 2026 08:41:51 GMT",
+   "lang": "en",
+   "query": "student protest",
+   "src": "google_news",
+   "id": "61b2855c0c95",
+   "status": "待核实"
+  },
+  {
    "title": "Los 'riders' vuelven a parar en Año Nuevo para reclamar mejoras laborales y la actualización del convenio - Cadena SER",
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVjFmOGlRSW9RSEpLME82YkNZYUtCLUdURGdwSFpGeUFSOTNzZVRGSk5Sam1ZTHd0YmxPSEFfRzlJZnk4RFBvcUFFVkpPLThNX2RZYms4aThtMzBiXzVtS2IwWUZsNXplNlA3bTlGd2lJVTIxT1FzU1lkVnFOdVFBbEM5aDFCWmhPTVhVSGNaZXVJN19UNEMzVU9kOE5HQ2lXRlI1XzUyNzFuSEZxXzYyRjlYRHNTSklYTzYxOTgtM1NKaTV1OEJEY05fSVA0X3FFV1VRVU1zeHoxTTdDS2h3QlNxLXpGNDE3V1FN0gH_AUFVX3lxTFBPYUppU01YR3I1WW9wTzZGYUw4cjdST0NqcFo1bmtyUmw3bjNkYVptOEN0S3VlRm9KMkVEbF9fTWJvd05PWHliWE9mSUliTHlEYnZONjd5THJ3ZEthd1ljb2hMcml3TlFOQVEwRHhENE82LXJIVWtETTF2RDhSOW4xaFROLVdodDhoQV9UdjJNNTIwSTlqRnJQcGNIZlhOaW9FMkk3dWg5dk5PMTUwdWlMaC10cXRGc0stb2hlejNWdENtNkJFdkJVOFpYTXFIcUZrWUI1clJ0RzNSb0sycEJuMDlrYm44U0dYV3h5WE1CZnZNM3pyVTFSUnEtYm5NRQ?oc=5",
    "source": "Cadena SER",
@@ -1861,6 +2133,17 @@
    "query": "huelga trabajadores",
    "src": "google_news",
    "id": "75f5047f0cca",
+   "status": "待核实"
+  },
+  {
+   "title": "Student Protests in Peshawar: Non Issue or Writing on the Wall? - Brighter Kashmir",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTGUtRm1yd2luaHVKdkFWV1V4RHlDUmlxVGctMGRMYmZEU0JQek9nNWF0NWpGalhaLUFPSHpDZUZBbHZ3cVdzWW1ROEFCV3lpMTFPMEtfN3lseUI4N1NCZWdKS2FVWHNrc3FqYU1lclJzYXJLNGhzSlgyYmwxQW1uN1YxT3lBMEJ2dXR2U0RVTWNyQ1U?oc=5",
+   "source": "Brighter Kashmir",
+   "published": "Wed, 30 Dec 2026 07:59:06 GMT",
+   "lang": "en",
+   "query": "student protest",
+   "src": "google_news",
+   "id": "343370f3d061",
    "status": "待核实"
   },
   {
@@ -1883,18 +2166,6 @@
    "query": "huelga trabajadores",
    "src": "google_news",
    "id": "f99f8c969122",
-   "status": "待核实"
-  },
-  {
-   "title": "Trump says US talking to Cuba 'on daily basis' after strikes - BBC",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWYkN5STZ3SENHN2R1U0tUa2s1TDB2anl3d2V2eXh4bkhibE9paUNHQkhBZjBlMlhFckJrS3VOQzNNV3lFYW5FVFZiTXhpbFlTdEdlc2dFQmZUeEk?oc=5",
-   "source": "BBC",
-   "published": "Wed, 30 Dec 2026 07:34:28 GMT",
-   "lang": "en",
-   "query": "site:bbc.com protest",
-   "src": "google_news",
-   "tag": "官媒",
-   "id": "0bad542dddf1",
    "status": "待核实"
   },
   {
@@ -2001,17 +2272,6 @@
    "status": "待核实"
   },
   {
-   "title": "As some Cubans celebrate US airstrikes on Havana, hundreds of protesters flood Denver streets in outrage - Denver7",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNk5iMWJnaDNTV1VqT3pZQlI3MVBjZTE2UHVEVXdkMzJYQ2U0cnJMcjNvWTk5QVlVRVhhbnlFRGNMQUNmYjRWYXhFcDU1YVhoeTBrQkxLZDU4QUNpMjVrYlpIVlpxaC1YWXV6ZkZMblJXTDBXYU1ESGxBVG02RHNUdG1qbEsyYm5YQzhzQ3JwRE0tZ2lsME1tNkIyOGp4YkRGbFFFbFMzQXZyZW1Kc0o5elN0bkhNN2d3UVAwMzdQYm5QRkFfT1hmcTJvaEU3bERSc09FaUYyLVV3U28?oc=5",
-   "source": "Denver7",
-   "published": "Wed, 30 Dec 2026 04:35:50 GMT",
-   "lang": "en",
-   "query": "workers strike",
-   "src": "google_news",
-   "id": "d6a95d09076c",
-   "status": "待核实"
-  },
-  {
    "title": "La huelga de repartidores alcanza a 40 trabajadores - Diario Palentino",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZDJJanU3NVc0QXdremRBY3FnWG1jZ1FDNDNmZEFZSnNiZER3X1JNRzhEWmNsMWpTSl9GV1NpaHp1d3dHUFU0b3hkakQzMlo3c1Jrb2lNWWxYdVlxZG9zZmlyQ3FjaDNQU3FVY3FHM2dFWllORi05eW16SnI2MzMyVy1fZmRTUmNlSjZvNUwwN0IxbTI2akhJaXloczVkcHR2UEpHdlVJdzh6enJUdW0tZGdYWDM2YWNCOGptbTJDeldKMl9oWUUyTXF1LVhTc0k?oc=5",
    "source": "Diario Palentino",
@@ -2057,6 +2317,28 @@
    "status": "待核实"
   },
   {
+   "title": "Hongik student criticizes Kim Ou-joon over remarks on young protesters - Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS3ZJMi1UcnlyczUtaXZTVkhBLWVKSm5WNFhWSllTYThQTnRCUTE1RExxWXVNUkpqWElGbHYzVTZQTEdIUXo5OU1mOEg5Z2RXRFAwaGFvU01ZQVViUGZySlFVSVZYTVZIM3NKWnJPQlFFSjVETGNHTTBKU3YzTDNVctIBlAFBVV95cUxQWnBuVmdmRkFRLVRyTkRYU0FNM3kzaXA0SUF4M3JLMGk0MjM2SHVCLXpuLTNuVDJ2dTNSRDVMOE56b1lnbXROaUtGSG9pRHV4cW1nYm1xeEFtX2E1Y29jd24tODhVSmZRN1VWS3ZDejlVQjNieDdiMzYwQTZWVFU2NzJ1QWxqZ3R5dFJPY1B4VURUVnZn?oc=5",
+   "source": "Chosunbiz",
+   "published": "Wed, 30 Dec 2026 01:53:00 GMT",
+   "lang": "en",
+   "query": "student protest",
+   "src": "google_news",
+   "id": "5ff601e5b558",
+   "status": "待核实"
+  },
+  {
+   "title": "Jang Dong-hyuk Calls Student Protests a Generational Shift - Seoul Economic Daily",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMTFxYnFvcGxaMF9KVzhxZFR2UkxEM2RETHBrd0ZoRG5PMzl3Yk5kOE5YTjBpeDFtUTdRRnhjTEI1MEJ5aENsdVpmbC1BLUxNb0ptZjRLUGZ0SHJmYWhOclk5cmJGSThibENKeVdyekI5WHNwWXh5bGcwNUJOVTE2RWVXOGRFNHZFU2d6MFctSnJDcjZLblJuUXhBX1JURnBvRG93?oc=5",
+   "source": "Seoul Economic Daily",
+   "published": "Wed, 30 Dec 2026 01:45:44 GMT",
+   "lang": "en",
+   "query": "student protest",
+   "src": "google_news",
+   "id": "a80a44a31667",
+   "status": "待核实"
+  },
+  {
    "title": "4 arrested after incidents caught on video at AGNE picket line - WMUR",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pU2RNWE8tWmlkYmM0dE1KNlBqbkFCVC0teXVhdy1OUi1XNS14MVU2dVhacmhja2YxZjlTN3EyRFo3NzIxOE9VbEpqei04clQ1ZXJIblcwQUxlQ3FfNTQ5MWFfQW80eWJrWWVCdTVsNTNINWU2R2hZdXNn?oc=5",
    "source": "WMUR",
@@ -2065,17 +2347,6 @@
    "query": "workers strike",
    "src": "google_news",
    "id": "6a7e95fb669a",
-   "status": "待核实"
-  },
-  {
-   "title": "Richmond protesters oppose U.S. strike on Cuba - Richmond Times-Dispatch",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVmdfV1czWjFqSV82bGdqbHJ2dUQ1eWFJSTdNVXUwbzhxM1dnZUVBTldRNXVnMU1BSmFsQXJHZlQzUHRfay1aOWh0eDc1aEFwQ3pnU0pRQnpZdFMwakRaTlVybXlNMDFXYi1aMjV5eG5NMzlQdk1mLW1oSE9DUlJodmE4MGhTdE9L?oc=5",
-   "source": "Richmond Times-Dispatch",
-   "published": "Wed, 30 Dec 2026 01:15:00 GMT",
-   "lang": "en",
-   "query": "workers strike",
-   "src": "google_news",
-   "id": "8dd5c293db44",
    "status": "待核实"
   },
   {
@@ -2202,17 +2473,6 @@
    "status": "待核实"
   },
   {
-   "title": "CCOO pide más personal y garantías laborales en el Zambrana - Tribuna de Valladolid.",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNXhycEctSnM3UEdxdzNZQnQ4TVZtMzdNdGxpaWdMbk53TzU1VmF0MlIwQ1J5bWswandyQVc1UlJWdXF1a1pJdXF4cEhiZTNxWHNqQ3JpSmljc0w0dm01SEN2azVQaF9pWDBIWGxMSDZRUkM2dzdvUzByU0gtOGZGTFkySDJhYWFQUHp0MzFRdGtYeDZTUDFVSTZCU3BhZTN3dUpUQzA3THpNZ000NWc?oc=5",
-   "source": "Tribuna de Valladolid.",
-   "published": "Tue, 29 Dec 2026 20:49:03 GMT",
-   "lang": "es",
-   "query": "huelga trabajadores",
-   "src": "google_news",
-   "id": "5fb6e2112b8b",
-   "status": "待核实"
-  },
-  {
    "title": "Hezbollah supporters block Beirut’s Ring Bridge with burning tires in fresh protest - Anadolu Ajansı",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMkRxVTNTT29JTXJkMGtzcHp5bFF2azU2NVFtbnJ5U2VfaWNxLU96V2JpR2hwbDZ2Si0wc0Vfbm5uWDRLcGJVaE1sdWR5R3pwb0hpZTRkNXdOZ1VzYWNFSlVaMzRkT3dQN0h1VGF4c1M3b0lWendwMFR1WnRKbktZS0p0SEZsek1OaHBTamVxM3p1bGdYSVhMLUw5a1MwdTY4WWhZLW94WkZiRDNmNW04bmJsaGJIaUxDVGI2eGpoQXFOZw?oc=5",
    "source": "Anadolu Ajansı",
@@ -2222,29 +2482,6 @@
    "src": "google_news",
    "tag": "官媒",
    "id": "0a1b0234c923",
-   "status": "待核实"
-  },
-  {
-   "title": "As Radomir Saicic wins Serbia's presidency, Student List protest movement gets to work - DW.com",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR0E2eHNCbVVHM2UyQ0Y3WnliSFlUTkRrUjRKY0p3N19hVlRUYlhoa2x4LXp0SGg1X0tZMTNiZFFXOGMyV1R2WDR1eG4tUlVna0RaeWhSTXhiOC0wSUZDZERaYk9WYmN1YllfR3JEM1d2RERVSHQ0ZElfUEJpakdiOFhtOU1qMjNrR2RYU0hqS1NFX0NidjFlbUJFaE45alkx0gGgAUFVX3lxTE1sTnlXUF9Td0VCdExVQk9Xa3QzTHppdlRwWHJCRTJmWlNDekFnYjgzNjJ3bUR1eG41U1FLM0o3ZDlOOHJmTEJoNC1zVy1WVG4yeG4yTEhGallBdnhkR05mTk82UlI3dWFleEpzaFZGcTNmY0FUTUFWY2xCQkN6c29IZmU4Wkk3RjF5UnhxLXRKZEk2SjZucF9yTnZ1U2hXZFg?oc=5",
-   "source": "DW.com",
-   "published": "Tue, 29 Dec 2026 20:31:35 GMT",
-   "lang": "en",
-   "query": "student protest",
-   "src": "google_news",
-   "id": "61b2855c0c95",
-   "status": "待核实"
-  },
-  {
-   "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes - The Guardian",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZnZWd1pJcFpIZVNnV29xeUtPUnhSeVVKczdaMWQ1c2NNZmNwTlZ1YkdNSGJYX05BUV9wWVNkOWM3TmJZeUcxUVM5a3c3NTdLQkRSbnQ2MnR5b0tuSDZEc0YzS0lBdmwxSHo0YWs4aUhncFZpYXFwc0FSMTA4RjI1ekxJa25FVEhGLWdrZ2xOYldZTTZIR3pXMldIVWluWFR0?oc=5",
-   "source": "The Guardian",
-   "published": "Tue, 29 Dec 2026 20:16:00 GMT",
-   "lang": "en",
-   "query": "site:theguardian.com protest",
-   "src": "google_news",
-   "tag": "进步媒体",
-   "id": "a860563f9597",
    "status": "待核实"
   },
   {
@@ -2268,6 +2505,18 @@
    "query": "greve trabalhadores",
    "src": "google_news",
    "id": "40e4515a368d",
+   "status": "待核实"
+  },
+  {
+   "title": "Brazil calls US justification for Cuba strike fiction at UN Security Council - TASS",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE44OXpJQWdVYk9GY1VxNzNKRmc5ZGg5TVdDNnhFRktRMElXRmp2VVVBRFpTUkRPQ2F0U1AzVEhBcENhOUxO0gFKQVVfeXFMT2hybDhRdGU2M25NVVQ4ZGRSNU1sdktVQU9FWVMyRWFJWWRBSkg5NFJLbWlicVhkTjBKV1E1bzBVNi1nRmlNemQzVUE?oc=5",
+   "source": "TASS",
+   "published": "Tue, 29 Dec 2026 19:09:44 GMT",
+   "lang": "en",
+   "query": "site:tass.com strike",
+   "src": "google_news",
+   "tag": "官媒",
+   "id": "3a8b9c87e772",
    "status": "待核实"
   },
   {
@@ -2318,25 +2567,13 @@
    "status": "待核实"
   },
   {
-   "title": "La huelga de recogida de residuos del sureste se congela hasta después de Reyes - Canarias7",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTUk0WVZwMnc1b2tmenc1Z0doSk5sUVFKWEg0NEhIclczVm04dUY2eEFGcWppYUJMZDNyWXhfeWZzcHBnMHNLU2dFQzRJZlU3TmpfbGZBdEVKZ2hlMExIaXhJUWVzZ2x5VDdNNS1nZFg3M0xod0V0Sm5FdEl2cTR0eWpXVGJVMmNabGx5LVdqcVF5VWpEVTQ1UmVDNkdnMk1aMEpVMl8wdmdGN251OUxZRU1pbTdJS2V5d3hvTXVCZ3JJd9IBxwFBVV95cUxPZm1Fa0l5cFd3Nmhackp0VWk1TEJ5ZmlWX3pLUTh3UEF4R1h2ZnpFQ1oxRGlXSDZVRzV2dE45QWJic1dITDVGOFc5YU81Y25LeDV1OXMwWFVrWGU1eDJxanpmM3BEVFcwNUl0bG52ZTBCZHBnWG9wMDVtb0twNEpvMUtpSzRVbmwzTmdNbnZ0S09DVk95akpIcGt0ZG9jZ1FGT2ZRaGJrOUlrVUpXSGZ2ekR6dF9zc1pwSVNiNk5rc0xUcF9hYWU0?oc=5",
-   "source": "Canarias7",
-   "published": "Tue, 29 Dec 2026 18:23:05 GMT",
-   "lang": "es",
-   "query": "huelga trabajadores",
-   "src": "google_news",
-   "id": "b992f2cab8eb",
-   "status": "待核实"
-  },
-  {
    "title": "In pictures: How France's youth movement sparked protests across Europe - France 24",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVlBDalBBVVBaY3FXSUFQYklvdFp5ZkFlU2Y5b2tLQ2RKalRsWEdKTnptM3FyUnB2aGZqOVJ2S20wblpNeTRIS1otSlFrUGhZNENHaHJlMVZNaFNQZzJtRzFOcUVlVW52UGdidklaYWcybWU4bU5VM2N1YWlDbFhIXzlFMFRPOFRKd3R5WXJ6QUo0YUxaSEl3cmpEOVpTNG53SVhxRUNPYWFYNGQ0Q3VZdE1R?oc=5",
    "source": "France 24",
    "published": "Tue, 29 Dec 2026 18:00:02 GMT",
    "lang": "en",
-   "query": "site:france24.com protest",
+   "query": "student protest",
    "src": "google_news",
-   "tag": "官媒",
    "id": "a514c5153e37",
    "status": "待核实"
   },
@@ -2352,25 +2589,14 @@
    "status": "待核实"
   },
   {
-   "title": "Hospital Santo Amaro atrasa parcela do 13º; trabalhadores não descartam greve - Jornal da Orla",
+   "title": "Hospital Santos Amaro, em Guarujá, atrasa pagamento do 13º - Jornal da Orla",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMTF6Ti01N3Rnbk9ud3ZMX3VrSGVrbnRwU2wtUGprOExFdk84aDY5OW9kbUlVTWwyTGxBMk1ELVZuMnQtQ3VDRDZGTzJxc3FPUHVodmJBbndtczVneEVNUXNBNVRaZzZSUVdfRmQwUkQ3UUpPdkhmUGtoWFVENjFWSGpVSWg5LWpHb2k3c2lkdVRwbmYtS291RDJtMkRlXzg3RzVPUHIxenlhQkxxTEhLdkh0Y1U?oc=5",
    "source": "Jornal da Orla",
    "published": "Tue, 29 Dec 2026 17:00:00 GMT",
    "lang": "pt",
    "query": "greve trabalhadores",
    "src": "google_news",
-   "id": "8fa986820363",
-   "status": "待核实"
-  },
-  {
-   "title": "Utah student group condemns strikes on Cuba in Provo protest rally - FOX 13 News Utah",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR2dzWldWY0lpdlZhZGo1Q3RKMDMyd2FIMVpKVjAzRVlDZTR2UVdKQ3gyUUZLcDM3eEFyM3hHZGNuNy1RcV9KVldtUjF3M1oxd1Ffbmo4NzlILTlUN1Z6cEloVTNXRkI3RWFhd2ZZOWstbWZwQ1B6NDBUVHpXdTRHZ1lDVTNJc1BCNFBteGc1Ul9teDBaSW5FSHl2SktETThWaXBERzRpcWNQa1A4eTJhX29hMEJSTGFreklJ?oc=5",
-   "source": "FOX 13 News Utah",
-   "published": "Tue, 29 Dec 2026 16:58:21 GMT",
-   "lang": "en",
-   "query": "student protest",
-   "src": "google_news",
-   "id": "5ec3e3486f78",
+   "id": "d93c07e5bbe6",
    "status": "待核实"
   },
   {
@@ -2382,17 +2608,6 @@
    "query": "huelga trabajadores",
    "src": "google_news",
    "id": "ca38175e840c",
-   "status": "待核实"
-  },
-  {
-   "title": "Another exam protest hits Yogi govt: Teacher aspirants demand re-test over ‘AI paper’ - The Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZ24xRl9DRlBrYlQ5ZXJ2SUlCcFR5RnVoT0c3eGtsOVNLZ0p3dUJFTTdBc1VMWlpjSnl0cW45NkNGVDJ0NmpNN2c0ZWtwb3FxODc0OURzX3NrYVc3YUhUWmFvWFJBNFZKS2VNdHhCVmVlNXVlUHVXeVY2TGdYMkhwSjlvM1RzSTZzUXBJVGRtR0F5RXo3bXczWU05R3FYWlItZnVoc1BwNXlxTnEzZDRsOTcyS3MwWW44U256SXktMEtVWE5NQVctZml0RUhlYjNsZXlqRi1HU3BrdnZTS3p3MXJiclVGbXZkUUZyd2E2bTgwX0t6MEJiWkNsdm03LW_SAYYCQVVfeXFMTWFJNEd0elZaSkRWOEZ1a0ozV3pVTF9Fb2p5XzlYdThVS2xRN0VkamZQckxzdjlOamZZNklwV1k2VF8wYjZZMEFHRlBfc3k5cUNWOXpBNkNkV01keHdxS1dPaVZvSlZqZVJTazNhdDBDaVVMZlpVUzMxU0lpbzZRYWd5VkV6TXNwS2NEXzE4S0JaaW1ESE8wQXVLQVhabndXREc4X2gyWUxfVldiNUVoVXFPV0Z1bEJ6WVlxZi1rX1VHM0R4RTBQblNvN014TVNGY0VGSUlMMFM2c1piOTg2TFJUMDg5cGZnc2VuMC1lVTd2OXZfSktscXNQUHk1UmFWb3dIS0ludw?oc=5",
-   "source": "The Indian Express",
-   "published": "Tue, 29 Dec 2026 16:43:20 GMT",
-   "lang": "en",
-   "query": "student protest",
-   "src": "google_news",
-   "id": "2909af83b47c",
    "status": "待核实"
   },
   {
@@ -2415,6 +2630,17 @@
    "query": "greve trabalhadores",
    "src": "google_news",
    "id": "d89a82794578",
+   "status": "待核实"
+  },
+  {
+   "title": "Archive - IndustriALL Global Union",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXRwZTlGTHlaTm1WM1BPUlA2Nk1sUVpXV0NGRGlucUxmZVZGVHZLNHhSQnZubW5WOUp6UExkTDloRFFFN1oxSEdIU19DTUY2ZFpFbEVsMl9KZjVTM0o2TE5iWFUwblFZY2xqbEZKVHQyMXdqM2FuUjQ2MXdUcXRVaWhacHh3Qm5lSU5wc1NpX3RvckZoZjdCNi1zbjNRWGpWYlVTRzh3NUt5SllHWHc?oc=5",
+   "source": "IndustriALL Global Union",
+   "published": "Tue, 29 Dec 2026 16:08:10 GMT",
+   "lang": "en",
+   "query": "site:industriall-union.org strike",
+   "src": "google_news",
+   "id": "441dccd14e91",
    "status": "待核实"
   },
   {
@@ -2475,17 +2701,6 @@
    "status": "待核实"
   },
   {
-   "title": "La huelga de los trabajadores del servicio de limpieza urbana de Lisboa afectará a la recogida de residuos hasta 2027 - The Portugal News",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNWlZEV1VRNGRqWE80NFZQaUUxZHowLUUyM2tIQXVFYmtnbTlyVGNmNXNLYl93Wkw3VXh1Z3I0OEMzNE9zY0pIWnI3aW1LNmVpWmg0dkxKejV2VklPM29NRzg1SEZGbVBHMGc3ZVJTMHAtS2xNdW5tOVdSeFlpTGVQd2hOZmlJSVZQODhTVXNUWTNPb0pXcUZBT0dGcS1FdkdMNFh3bHB2c1J4b0RsdEZsZnN0dFFaV1RDU01xT0NfaWpEVHBhc3lDazhoaXR0VGFYUkI3Q3hiZEg4ejNMVWN0cFJscFdqYlFQUTZMOUt2RkhfVE1jbUpsWjJ2UHFMekNf?oc=5",
-   "source": "The Portugal News",
-   "published": "Tue, 29 Dec 2026 15:00:00 GMT",
-   "lang": "es",
-   "query": "huelga trabajadores",
-   "src": "google_news",
-   "id": "bdc0ab1d6177",
-   "status": "待核实"
-  },
-  {
    "title": "Greve dos ônibus em Foz foi cancelada? Entenda o que os trabalhadores decidiram - Clickfoz",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTWE3WUs2UXBaNjFfUGVRcFNlVnBYNzJIaDRzMXpLWFhTSnVDZmxQNXdRS250YkZ1OEtwQm9wT2xLSm0zR1UwQ3g2MEM0bENVQnhQTzhiWFl2Vm1mNVFyanp3V0JVRVgzTV9jT3R3UTR1eE5LY0E0QnBXMk1oZ0U2MU5VTVZHdw?oc=5",
    "source": "Clickfoz",
@@ -2528,17 +2743,6 @@
    "query": "student protest",
    "src": "google_news",
    "id": "6a573ec16cf4",
-   "status": "待核实"
-  },
-  {
-   "title": "Retrospectiva: Santa Casa fecha ano com escândalo milionário, greve e crise no atendimento - Midiamax",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGRYb1c1enZ1bEFxQllKYjlsSkIxRFZra1JPQWZFUHAxUy1KbThWS19KZlJDMjRSdVZld1l0eDhLVGstanFGcDBuMzhRcG5kUjRxbnJNUU1lVWhkeEVZNHFQb1I5ZTh2OTYweXZBOUFtSEphalpNWjc2ZlhIZ0RSand6WDRBWjJ0bjB1cVAzcW9VMXZJVk42RUdlNDlVWFBaX1c0Vk1ITkE5NlVWLTh3WmlwMC1xcmVrMEJR?oc=5",
-   "source": "Midiamax",
-   "published": "Tue, 29 Dec 2026 13:50:00 GMT",
-   "lang": "pt",
-   "query": "greve trabalhadores",
-   "src": "google_news",
-   "id": "befafd7947df",
    "status": "待核实"
   },
   {
@@ -2599,17 +2803,6 @@
    "status": "待核实"
   },
   {
-   "title": "Una huelga general para enfrentar la pobreza con salarios dignos - Letra P",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb2ZYbTkwUVk4c09aekdJRGU2OWhqZXhBZUZzZ3ViLW5uUDUyTTlWTm5ub1FRbVVwbElKVS1iaklBUlRxNGthcmE1SUNmc3ZhVkZJa3p2LVdEanh2andGb0FkZDdPNGpGbDFONFhrendONXdiM3JwbW9TOVc2dzRadnZDQ014S0dlTkp2Ri1JNXBVdlhZcGhRWjZ5LXgyeUHSAaQBQVVfeXFMTUpvY0tJV1RWLTNHa0xDdFVzLXROMkdqMVFXLUZXdDZHcjUzZEFkNXdpM2lITnRYY0VzOEFvV3JRQ1BMRlpvU2JHSU9mTHlES0ZqTWVTVW1qMWZqa0hOZThlcEtlUGZlX1hsRzY0cGlwandBc3pBc3NSVXU2NUExQ21LNnJNLXhUbzRmWjM5MjVFZmgyNU1MMTVLR051bUxpY2E2cGo?oc=5",
-   "source": "Letra P",
-   "published": "Tue, 29 Dec 2026 12:05:00 GMT",
-   "lang": "es",
-   "query": "huelga trabajadores",
-   "src": "google_news",
-   "id": "dd7d39e1bd64",
-   "status": "待核实"
-  },
-  {
    "title": "US strikes destroy or damage eight buildings in Cuba — NYT - TASS",
    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBTblZrWmRPc3hSTU9zenliRjFFemExQWZLQkVlR3MwZm1FRW9LQWNaaFVFaVBpMkFRQUFMUWpfZFd1bjhX0gFKQVVfeXFMTnlpTGRoTUJwdzdvajZrUUdzSVR4RUZBalV4dkdwVEJIUm9oMUVPT083aHMtQ0RvZWVvOGdSTHBIbjVDUW5rWnVsaHc?oc=5",
    "source": "TASS",
@@ -2657,28 +2850,6 @@
    "status": "待核实"
   },
   {
-   "title": "Greve dos trabalhadores da higiene urbana em Lisboa com 62% de adesão - Observador",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZUl4QnpBdTNXQXhGTkg1YlprRmIwdEJES24zMGZ5UUN3a3hTRVlrUUZ0cG5VNGRDb1dlRXFtRXJXbjhfa19oTHIyQ19FSHBWd2lORTE4THh1bWh5ZWFka1BqdzFHekRTZFV4Ykx2d1hNNXRLSUl0VG02ektpM2JDVGduMFpvcjRaeDVCZldMTEd1aEFsWXBIQm51S2lPQVNvRDBvWQ?oc=5",
-   "source": "Observador",
-   "published": "Tue, 29 Dec 2026 11:07:00 GMT",
-   "lang": "pt",
-   "query": "greve trabalhadores",
-   "src": "google_news",
-   "id": "b713fc98b115",
-   "status": "待核实"
-  },
-  {
-   "title": "USO niega que haya una huelga en el tranvía de Tenerife y alerta de que basta una ausencia sin cubrir para paralizarlo - El Espejo Canario",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQcFJTNTg2SWNHYXJLQ2o5Q0MxYkg4RTNvMFMtdWdCbGh3ZHFrbmZyWlJyX2RsZkxHN3JLWDMwVTJpOU9hM3ktSlpUQVk1V1RzZ3k1bXJPd0JxZ0FzY2hqT0FXRmp4aFpTalRVQW9lTEtqWm9wdUxBLXhLSDN5SzhsNTZRR1RpVWNWX0doelpWeHo1a09KTGk4TEtzaXc1WUNlTHVJdzBZaVlUazB5SUtmYUh2R2ZtODN0T243V0RGdkFiUnB6ck1yb0NNVEhtdFUxU2Y4VWtsazF6bVNhU2taMGc3Zkk0QkkwM3Z1S25ZNDhXM3Y3a3pqS0QtVWJfdw?oc=5",
-   "source": "El Espejo Canario",
-   "published": "Tue, 29 Dec 2026 10:40:41 GMT",
-   "lang": "es",
-   "query": "huelga trabajadores",
-   "src": "google_news",
-   "id": "3f4e1ba1f677",
-   "status": "待核实"
-  },
-  {
    "title": "M.A. Baby, Left leaders protest U.S. military strike on Cuba in Delhi; several detained - The Hindu",
    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQWpiQ2NSSjNiczlGNXFwZzJpSGx3Zy16OG15RFJqaGg1MjVKYU5KUlI2WVBDSHFQZjBWMVVUamFwTjBoLVdicEpCRkh3YTdrX0NUY3FvMTd5U2x2YXdkZXFDOFlhQnR2dEZNcHhSWWhpMmFBSndRdEYyR29SNEh0NnZTcF9kUHhnbE00ZHlFTXJnc3ptNVVwWHFISmRZMFN5U1pMbjkwQWx4ZXNaSWZ4VTkxQ0UtbHEtR3Q3bjIyOE81c3dyd1NTaTd3bEFBMmdkc2RYZEZFbC1kWVIzc001M01QMmJiRnhmOXhlY0c1VUtZLWpZ0gH7AUFVX3lxTE9XRmY0SmJpR290MTluMnhQbmg0WGVobEExU0Z5R002d0xRN3VSMWp4eU9TSVk1QkxxMk5GM3ZaNFAwODZ2ZDczeHpuVTZfZkpkS2Q3YXVYZ0phWDhlWE8wMk1vc3RJQnh6YWxJQldPLVNjZ28wNkFkM3BKb3JzQjJCS3NrMGRUM0pSM0J4ejVMbFduOGZIN0U4U0JiQUVySk5UWjJ4cnlqTFdoQngxaWRqTEtoWmdESWw4UDFXejI1dU12U0V5TzhSRFJWTldRRVg4Vndfam9EVndIamZNZ0ZmdWNfc0FnQlR6bmlIcXVCN2NuNFNWd3V2Q1ln?oc=5",
    "source": "The Hindu",
@@ -2702,17 +2873,6 @@
    "status": "待核实"
   },
   {
-   "title": "Terceirizados da saúde mantêm greve e protestam por 13º salário em Natal - BNews RN",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNF90eDBiQUJmbXZLNjVVb1ZIUW5DMTRvclJYeEtoY3lsYncxT0RmRGFDdTJKOHlidjRmRHdPUm1HZk9uTkFuS2ZJV210UWlZN29jck83dFJyUEpZSUpoRU5BRS1NOFhuTnlHeW4tVHJiRVB3OFZ1Y2Uza2ZJencyWWUtMllSc1p1aGpib01VajJyUjhBdnYxNmZwb3FHeC1WMTFtaDFtNEwtNnRyZG1nbTRERnh6cWRwTW5nR9IBwgFBVV95cUxQWDhSZVN1NHlTTFUwSlpnTHNfekdGWXlOM0lfWV9xUWNpUmRjVldUVDFyVndaYkxOeWxLNHdxSHpxaFNEZ0lFT2JtRHRUM0FLekY5d2lrZGt2VWJuVUc2bzY1bWllS0FFeTFBVWk2enN5cEZMd0gzdm1TbE1iVnZsZHRtQmlYR2tRY2NzV1FKYkl3ZURkZHN0VURuWDBtVmZQbTNFN2JzMWNDV3p5NVZsd0RFZzRfR0p3aHYzQXRMalZVdw?oc=5",
-   "source": "BNews RN",
-   "published": "Tue, 29 Dec 2026 09:49:33 GMT",
-   "lang": "pt",
-   "query": "greve trabalhadores",
-   "src": "google_news",
-   "id": "1fc26e218b95",
-   "status": "待核实"
-  },
-  {
    "title": "Empresa é condenada a pagar R$ 100 mil por desviar ônibus de empregados para impedir greve em refinaria da Petrobras - Jornal Correio",
    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOV2pxNmF6d1BiZkhOQ05lR1JFSEVQb2pQRFZCNEhCY2VUWDZCYmZMd1J6Vk1pTC1BRFZYcmlWR1VUNUgzTzRFb0tXcHU1TjVhMWtZdy10MEVucndBR0tyZl9qTjVmLWo3QUhRUEhfeXJKWndVc1JiVUF3SzhpOXVSVWwtOWYyWkhnVGQxQjU1cjB3QUNiNUNJcTBrNHJLdmxIemJqWVNHN1VSYTVHSk1iNXoyTUxCamF6N0F4MzAxeFJCU0Nac1FtTW9rX2pVZmhLb2NfNU9sOWZuenBPMXlyU0UxbkRmNmFoM29PQmhJaEZ4eEU?oc=5",
    "source": "Jornal Correio",
@@ -2721,28 +2881,6 @@
    "query": "greve trabalhadores",
    "src": "google_news",
    "id": "23588b2b8244",
-   "status": "待核实"
-  },
-  {
-   "title": "Greve dos trabalhadores da higiene urbana em Lisboa com 62% de adesão - Sindicato - LUSA",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaVV4TnFlUjJwb19YbmxCOVk2clRyOWR3Uy1XREluNWptV0E4RTJmaVhMekJOR2oxVmgzRldvSE8ya21wc25zOWZsVFVpRXdRWGo1T0NkZ1NCaTh0RUJQZnQyS3ROZG5FeWphck44cEFQQUczS3JHUlZvR2VpWWpjNU5NbkNDcXUwU0lWZUlZbEVCdm5kN1RMeWlfWnNXUkdxdUxDOEVBeHUzRnZZNFZRbVJHcVVYc0Z0Uk15THY0TE1sSDZjRDlYRHJ3U2I1NV9EWlBRTFBMVQ?oc=5",
-   "source": "LUSA",
-   "published": "Tue, 29 Dec 2026 09:23:00 GMT",
-   "lang": "pt",
-   "query": "greve trabalhadores",
-   "src": "google_news",
-   "id": "239c1370ce74",
-   "status": "待核实"
-  },
-  {
-   "title": "Greve dos trabalhadores da higiene urbana em Lisboa com 62% de adesão - Renascença",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT3VuaWFwZTJGN0tCTjQwTk54cHpkaDNJa1dPQVVVV2NxM1NDVzQ4Zjh0azIzQmRNbkxObzFRWTh6OGRzVi1ObURZX2x5Nk41RkJZaHdoVHYxTUlfN2ZHaFNLUDNxUEhOVWpzUXFWUVhsYWRwN1Rhamg0MU4xckhjc05BSnFnSEFZWTREM1NaQjJYb0R2UzZ3ejR1WTZaWlJUWHJka0VIVEM2eml1bDFRd3A2RFfSAboBQVVfeXFMTzZlNUpLR3BNSDBOUFU5azJXX2Z5blAxby1fc2MyMlNQMWhpVTVneENHcjFKTVJ6VGFKcnRpX25rWlZ4cUhzdUtSODVMY1FPNWpMUmhwZzhCUFFWbkNMS0l5NGJ5VjFOVFlIMDZmTDh4VnRtclFFd08wNjZvbUpaZ3dYSUhsMGFWd3JBZHlZNFktOG55SVJMUmhkM2taSDVuUW9XX0RVdVNlbHpUN2w2a1dxUGtrN3JMRndR?oc=5",
-   "source": "Renascença",
-   "published": "Tue, 29 Dec 2026 08:46:00 GMT",
-   "lang": "pt",
-   "query": "greve trabalhadores",
-   "src": "google_news",
-   "id": "b61fbe7f2e01",
    "status": "待核实"
   },
   {
@@ -2793,6 +2931,17 @@
    "status": "待核实"
   },
   {
+   "title": "[COVER STORY] Int'l students impressed by Korean peers' resolve to speak out - The Korea Times",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQREJGdkkwd1FLREw0RXhncUJnelNPMGV0ZGR5Ym9NYTlsWTlmalBtWDlNSUNZaVFlSG9Ib2IzRkZ4ZU9vdkIwS2x0M09SaTNYUW91US1MY0Fjb2pMc1FCM1B6T1ptZ1dWZlBUeGVVa0RiYnJ2cEp5aUdsYkF5LUhITk5PNi13MTcwak94QjZSOXdha0Y0ME5TQ1dnRUEwc1FfVHZ3cjhjQzExU2t4bDBKTVJzV3pWX2FpNDNxT0Jsc1E5WlVHdllqUjZn0gHPAUFVX3lxTE05clotYVRFOWZCbzIxQ3hGdFhrUnFGQ1dDV1gzemI2U0N3aVNILV9NTmR0Y1RkbmZfUWFGNTlTaHRzZXpVMGtrM3Rvc3lzTmxwSkljN0lBeE94bng3RVpuOHJqNkNfZUNDbEdVOEVuX2JPUGZKSjVscHVkRVF2VG9aOUVfWHV6SFp5SFYweFc5OExQRTlvX1pYS3dzTUdWSFRaWUJtdWhsR2xsMXl5WEp3b3N3RnU0djhaNDhMMnFXcUJ0SHk0WWg1REszbGRBNA?oc=5",
+   "source": "The Korea Times",
+   "published": "Tue, 29 Dec 2026 06:37:02 GMT",
+   "lang": "en",
+   "query": "student protest",
+   "src": "google_news",
+   "id": "73d3ce8cd459",
+   "status": "待核实"
+  },
+  {
    "title": "US strikes four warehouses in Cuba, destroys two — newspaper - TASS",
    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1GbC1nUzRhWnNYY1R5UEhheWYwNU5MSV9OSHdnd05lVmVDWWZrcU9TOGk5RnQ3YmNMcFpMRUFUc1lxWnNO0gFKQVVfeXFMUHZyWWZOTkg3YTRtLTgyalNHQXBxOVViUFJwTjh2dDNLcmptTUNjQWVEVUdYTzNCeFJibTQwZDFzcU83Vjg0VmlNUnc?oc=5",
    "source": "TASS",
@@ -2813,6 +2962,17 @@
    "query": "huelga trabajadores",
    "src": "google_news",
    "id": "e4299e8e7098",
+   "status": "待核实"
+  },
+  {
+   "title": "Utah student group condemns strikes on Cuba in Provo protest rally - FOX 13 News Utah",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR2dzWldWY0lpdlZhZGo1Q3RKMDMyd2FIMVpKVjAzRVlDZTR2UVdKQ3gyUUZLcDM3eEFyM3hHZGNuNy1RcV9KVldtUjF3M1oxd1Ffbmo4NzlILTlUN1Z6cEloVTNXRkI3RWFhd2ZZOWstbWZwQ1B6NDBUVHpXdTRHZ1lDVTNJc1BCNFBteGc1Ul9teDBaSW5FSHl2SktETThWaXBERzRpcWNQa1A4eTJhX29hMEJSTGFreklJ?oc=5",
+   "source": "FOX 13 News Utah",
+   "published": "Tue, 29 Dec 2026 05:30:39 GMT",
+   "lang": "en",
+   "query": "student protest",
+   "src": "google_news",
+   "id": "5ec3e3486f78",
    "status": "待核实"
   },
   {
@@ -2859,101 +3019,6 @@
    "query": "workers strike",
    "src": "google_news",
    "id": "0eda85ab8d3d",
-   "status": "待核实"
-  },
-  {
-   "title": "Protests held in Los Angeles and New York after US strikes Cuba in major escalation - AP News",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSi1JUi13N3FrU1FsMFBFUlJ6YmVkbVA2ZndpZGRyMEF2eU13VnNFaE50UkdYZWVmQzZOWTFzWW9sUHcwQUdZOWNSeHhka0FxTmpKUkZpa3hOc2VUTEViRHk0XzVHX3NWTW9DUlVFbVB4eUZWenA3T0xzWDcyTjBiMmpvWEh4bDNOd2xpWUthN1Q2aFRzOVEwM2NrQ1YyZjlUeTNmUS1SVmxVZnJEclZZdXdiMnV3eFJ0U1pNbjFaUWJHdlh0NTVYRWJ6Z1FXamxlVHFYTmZ2MGo?oc=5",
-   "source": "AP News",
-   "published": "Tue, 29 Dec 2026 03:48:00 GMT",
-   "lang": "en",
-   "query": "site:apnews.com protest",
-   "src": "google_news",
-   "tag": "官媒",
-   "id": "0af653330b75",
-   "status": "待核实"
-  },
-  {
-   "title": "Thousands protest river pollution from Chile copper mine - France 24",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd1ltSTVlRUhMWlZlUGd3WE5UMlVQRHhYcWpOdWo1Yi1CdTdjaWJ1bC13ZjJNTDJnc05fMmI3VVJLTTdkQ1FGd0ZhQTVBN3hSM1R4MkR3d2Nub2Z1UU10dnZ3U1pXOTNfdndnZk02a2ZUYXBLWFF0bXRlMG5sbjU4Z04xS0tkbXpWNW1nUjFRakFob1NUc0RpbHhHLWZjVGs1Y1U3akx3?oc=5",
-   "source": "France 24",
-   "published": "Tue, 29 Dec 2026 02:22:04 GMT",
-   "lang": "en",
-   "query": "site:france24.com protest",
-   "src": "google_news",
-   "tag": "官媒",
-   "id": "3436b1e4ea24",
-   "status": "待核实"
-  },
-  {
-   "title": "US congressman calls for Trump's impeachment over Cuba strikes - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbkZ1MGlxUGY4LXRxYnRNUzQ3TFVHZWdoX2xKOVpRdDllaDJ5TERFTE9QNUJJNkdIME1CclNaRG5ib1RmXzdLV1RoekFNZ1FfRVI0VlNCVGxQeVFvUnVTLW9iTXdyeEpOX3d0TkF6aVZoUGlqR05hOUY5amV6Wk9lSG53WmdIdDZZbUZlX1E4NnB0c0NvSkdhLXN2R0MxZ2ZDOGRRRjRR?oc=5",
-   "source": "Anadolu Ajansı",
-   "published": "Tue, 29 Dec 2026 02:12:41 GMT",
-   "lang": "en",
-   "query": "site:aa.com.tr protest",
-   "src": "google_news",
-   "tag": "官媒",
-   "id": "55cab1b4deb7",
-   "status": "待核实"
-  },
-  {
-   "title": "Trump blames Cuba for funding Black Lives Matter protests - Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSkRqSHk5RWVTaHlHaGxnNkNvYWZzTXpQYVluYVNmV1BfZl9oVWdPeFZVeUJEWV9HbDZtalM2b1lZVDRlMFpxVUxBS1ZBSWNDUFpvVnRwTk9LdURlLWFFelNuZTJuRnFFTnpDbk8za21nTkg0aHRndmxpaE9mSko3U3JmSExrOGN3YTRjT094dGF1RHF0aEptM2o5OUtOZW5DMll5aFI2aExoZE1zdUHSAbMBQVVfeXFMTVNGWk9UbjIxLXRDd0I1Y3prVm1od1dyX2sxeU5WTGJ4RWVmcE1XNlRBMEZyQ1NiTXZLTkE0LUUyXzJZZEFEMlJTOVF3ZHZzVjZDQmVDcDJVMTgzeWtjQjZzNjVKTm56alNNdGhCTHVPS2NGN2tRamdrLTJ1Zk5hSFdwUHJvWEZUQzRhZkhuSGJLTVhuZS1lM2c1Ui1GZGE2WE5FVFU1WjBRZm1JZFJSSXpiV00?oc=5",
-   "source": "Al Jazeera",
-   "published": "Tue, 29 Dec 2026 00:52:53 GMT",
-   "lang": "en",
-   "query": "site:aljazeera.com protest",
-   "src": "google_news",
-   "tag": "官媒",
-   "id": "cd2849e1bbc2",
-   "status": "待核实"
-  },
-  {
-   "title": "Slovakia did not support EU statement on Cuba without condemnation of US strikes - TASS",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1RZkdVVnZvM0l3ZFIwaUJCN0s2QTV6VllGblBBMGJwdzU4cERLRHBzUi1CR25ldmZULVNGTS1ZVDdRV3Iw0gFKQVVfeXFMTW1fU05pUnV6ZFJtMWdKNWFpTEFPRXMtSmlwTkRHYzMzalcyN1pWYng2ZzBjOXFmRVRod1ZsLXJYZC04MG9wT2g4X1E?oc=5",
-   "source": "TASS",
-   "published": "Tue, 29 Dec 2026 00:51:34 GMT",
-   "lang": "en",
-   "query": "site:tass.com strike",
-   "src": "google_news",
-   "tag": "官媒",
-   "id": "e1eb5efbd7e8",
-   "status": "待核实"
-  },
-  {
-   "title": "Workers Struggles: The Americas - World Socialist Web Site",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zOWJobjFMVi1yTUNzb3A3dkJrR2pITXhHNGdpaDRKN0V2TUNMdEFsT2h2Y1ZYVFpiNERYaGNDejFxY1d5M3ZPb3ZCMmYyX1Z0ZUF6Y1lldERhR2NoUFlzUzgwLUpiU2Qw?oc=5",
-   "source": "World Socialist Web Site",
-   "published": "Tue, 29 Dec 2026 00:35:55 GMT",
-   "lang": "en",
-   "query": "workers strike",
-   "src": "google_news",
-   "id": "69a9bbd24a67",
-   "status": "待核实"
-  },
-  {
-   "title": "World Business Report | Will US strikes impact Cuba's economy? - BBC",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxNlIxSUxKVWUxdGc3MVI2a0NrTjIwVWlvWk1nUHBveGtjcUhYdkVCMUFwQ05uOUxzeXRiVk0wY2NWMUlEeU9OaEhFTUVhcHRS?oc=5",
-   "source": "BBC",
-   "published": "Tue, 29 Dec 2026 00:28:44 GMT",
-   "lang": "en",
-   "query": "site:bbc.com protest",
-   "src": "google_news",
-   "tag": "官媒",
-   "id": "c2853bfae4e2",
-   "status": "待核实"
-  },
-  {
-   "title": "Israel’s Eisenkot orders creation of taskforce to address violence amid protests - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSnUyNTBUS1lEQ1BNWDJPeUtJRG9iZzg2b0xqcG5UNF8xZFp0UFoyOWFmeENJY19mXzlOQ0RiNXU0MWNhVEl1RFBvSkJMNEVkTURMNG84T2I2LTFUT0YxR2VMYjB4NFZJalRobGN4WFMwcnlwUzRRZDhxalM5OFVIOE82WWFwbjBKVWNHZkJmczVyRGZNMkhVbm1QNFNCMEt1SFE1eUdoQnJPak5sWTU4dzlyV29TOEMzNlZNNFdB?oc=5",
-   "source": "Anadolu Ajansı",
-   "published": "Sun, 27 Dec 2026 23:55:45 GMT",
-   "lang": "en",
-   "query": "site:aa.com.tr protest",
-   "src": "google_news",
-   "tag": "官媒",
-   "id": "b846e023f2a7",
    "status": "待核实"
   }
  ]
