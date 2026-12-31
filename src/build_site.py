@@ -1152,9 +1152,9 @@ _release_banner = ('<div style="margin:8px 0 12px;padding:12px 10px;text-align:c
                    '</div>')
 
 _cuba_banner = ('<div class="chart" style="margin:12px 0 0;border:1px solid var(--red);background:var(--banner-bg);text-align:center">'
-  '<div style="font-size:15px;font-weight:800;color:var(--banner-ink)">要古巴，不要美国！——声援古巴人民，谴责美帝国主义对古巴的军事打击</div>'
-  '<div style="font-size:12px;color:var(--banner-sub);margin:4px 0 8px">12 月 28 日美军空袭哈瓦那；谴责侵略，声援古巴人民。</div>'
-  '<a href="commentary.html" style="display:inline-block;background:var(--red);color:var(--on-accent);padding:6px 18px;border-radius:999px;font-size:12.5px;font-weight:700;text-decoration:none">查看时事评论 →</a>'
+  '<div style="font-size:17px;font-weight:800;color:var(--banner-ink)">祝各位同志2027新年快乐</div>'
+  '<div style="font-size:12px;color:var(--banner-sub);margin:4px 0 8px">二〇二七年新年献词 · 林长宜</div>'
+  '<a href="commentary-2027-newyear.html" style="display:inline-block;background:var(--red);color:var(--on-accent);padding:6px 18px;border-radius:999px;font-size:12.5px;font-weight:700;text-decoration:none">阅读新年献词 →</a>'
   '</div>\n')
 
 _cuba_body = '''<p><a href="commentary.html">← 返回时事评论</a></p>
@@ -1170,6 +1170,8 @@ _cuba_body = '''<p><a href="commentary.html">← 返回时事评论</a></p>
 
 _commentary_body = ('<p style="font-size:12.5px;color:var(--muted)">对当前国际局势的声明与评论。</p>'
   '<div class="entry-grid">'
+  '<a class="entry" href="commentary-2027-newyear.html"><b>二〇二七年新年献词</b>'
+  '<span>2026-12-31 · 作者：林长宜</span></a>'
   '<a class="entry" href="solidarity-cuba.html"><b>要古巴，不要美国！——声援古巴人民，谴责美帝国主义对古巴的军事打击</b>'
   '<span>2026-12-28 · 作者：林长宜</span></a>'
   '</div>')
@@ -1574,6 +1576,10 @@ for _i, _p in enumerate(_poems):
     (ROOT / f'poem-{_p["id"]}.html').write_text(_page(_pt + " · 革命诗歌 · " + _name, "songs.html", _pdetail, sub=(_p.get("author", "") + " · " + _p.get("year", "")).strip(" ·"), toolbar=False), encoding="utf-8")
 
 (ROOT / "commentary.html").write_text(_page("时事评论 · " + _name, "commentary.html", _commentary_body, sub="时事评论与声明", toolbar=False), encoding="utf-8")
+_ny_path = ROOT / "data" / "commentary-2027-newyear.html"
+if _ny_path.exists():
+    _ny_html = '<p><a href="commentary.html">← 返回时事评论</a></p>' + _ny_path.read_text(encoding="utf-8")
+    (ROOT / "commentary-2027-newyear.html").write_text(_page("二〇二七年新年献词 · 时事评论 · " + _name, "commentary.html", _ny_html, sub="时事评论 · 林长宜 · 2026-12-31"), encoding="utf-8")
 (ROOT / "solidarity-cuba.html").write_text(_page("要古巴，不要美国！——声援古巴人民，谴责美帝国主义对古巴的军事打击", "commentary.html", _cuba_body, sub="时事评论 · 林长宜 · 2026-12-28"), encoding="utf-8")
 (ROOT / "library.html").write_text(_page("经典文献 · " + _name, "library.html", _library_body, sub=f"{len(_library_books)} 部著作全文 · {len(_library_pdfs)} 份 PDF 原文 · 站内阅读"), encoding="utf-8")
 (ROOT / "about.html").write_text(_page("关于 · " + _name, "about.html", _about_body, sub="关于本站 · 立场 · 口径 · 修订日志"), encoding="utf-8")
@@ -1701,7 +1707,7 @@ def _rfc(d):
     except Exception:
         return ""
 
-_sm = [SITE_URL + p for p in ["index.html", "events.html", "flash.html", "parties.html", "parties-news.html", "parties-candidates.html", "parties-list.html", "parties-solidnet-cuba.html", "songs.html", "culture-songs.html", "poems.html", "library.html", "about.html", "support.html", "solidarity-cuba.html", "commentary.html", "pdf.html"]]
+_sm = [SITE_URL + p for p in ["index.html", "events.html", "flash.html", "parties.html", "parties-news.html", "parties-candidates.html", "parties-list.html", "parties-solidnet-cuba.html", "songs.html", "culture-songs.html", "poems.html", "library.html", "about.html", "support.html", "solidarity-cuba.html", "commentary.html", "commentary-2027-newyear.html", "pdf.html"]]
 _sm += [SITE_URL + f"e{e['id']}.html" for e in events]
 _sm += [SITE_URL + f"song-{x['id']}.html" for x in _songs]
 _sm += [SITE_URL + f"poem-{p['id']}.html" for p in _poems]
