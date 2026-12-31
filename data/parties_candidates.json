@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-31 13:04 UTC",
+ "fetched_at": "2026-12-31 19:04 UTC",
  "source": "Google News RSS（共产党/工人党关键词）",
  "note": "自动采集的候选动态，未经核实；由编者审核后写入 data/parties.json 的 news。",
- "count": 32,
+ "count": 36,
  "zh": 11,
  "items": [
   {
@@ -13,6 +13,16 @@
    "lang": "zh",
    "query": "古巴共产党",
    "id": "3efeb27be4c7",
+   "status": "待核实"
+  },
+  {
+   "title": "共产党和工人党联合声明：不许干涉古巴！人民必胜！ - 乌有之乡网刊",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzdkFTRWhOM0c3bFduVW1jNmJvTHRjaFRMVmtqU2ZoUkcxWTdqX1NJT284N3owZEN2MV8wandmT0RSdXQ1VndqZDJJVzRjSG5tbTYzOEhKM0RXMWp3OWNXVXpiM1JZRUE?oc=5",
+   "source": "乌有之乡网刊",
+   "published": "Tue, 29 Dec 2026 03:18:04 GMT",
+   "lang": "zh",
+   "query": "希腊共产党",
+   "id": "e494df1c13bf",
    "status": "待核实"
   },
   {
@@ -37,22 +47,12 @@
   },
   {
    "title": "美国施压古巴结束共产党统治 古巴总统誓言绝不屈服 - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOTZ3V2Y3VnNCNm54Y3dkT1R5SU1yTUFwS0xJVGZYMTZ5dWFkaVdpVlRlRU95aE13SlUtZDllX045bnE1SUJXY1VtN2wzYUFhcE10LVgzMXRCaHpvSjl0Vl9DMWdHVE9NelM3TDdIcVRDa1hoVmlYZGtKRkJ3aDdUS1BpdjUtcGc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtVDR0cXQyQkxIdkZFanBkTnNNQlpJYkJ3a1JqSGNTVWw4cGpTeTNZc2VPTmpmSkhnbTN5ZDJKTkFXTUhxZlJycEN6aEp4RWF1NFNkbjlOZThTZV9jX01NZnVCY1pPNVpGMDNn?oc=5",
    "source": "联合早报",
    "published": "Thu, 31 Dec 2026 10:29:10 GMT",
    "lang": "zh",
    "query": "古巴共产党",
-   "id": "e37ddfe795e6",
-   "status": "待核实"
-  },
-  {
-   "title": "共产党和工人党联合声明：不许干涉古巴！人民必胜！ - 乌有之乡网刊",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzdkFTRWhOM0c3bFduVW1jNmJvTHRjaFRMVmtqU2ZoUkcxWTdqX1NJT284N3owZEN2MV8wandmT0RSdXQ1VndqZDJJVzRjSG5tbTYzOEhKM0RXMWp3OWNXVXpiM1JZRUE?oc=5",
-   "source": "乌有之乡网刊",
-   "published": "Mon, 28 Dec 2026 23:43:09 GMT",
-   "lang": "zh",
-   "query": "希腊共产党",
-   "id": "e494df1c13bf",
+   "id": "32c26e51cb98",
    "status": "待核实"
   },
   {
@@ -166,6 +166,66 @@
    "status": "待核实"
   },
   {
+   "title": "Communist Control Act and DSA: White House Review, 1954 Law Explained - www.mcgoo.com.au",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORGJ5UUZsbjZVQXIwVDM2eGdkY2lmMFBfOGRwVWtZcFVrdmhHUFhrejljbFRjeUhlREItTzhqMm52RlRnaFhRbC1WblhJWEptZUNyM2Znd3p6RXdTS0VnbVpIMW9WZFJzblc1c255d2VqX1kxXy03XzBTODlmck9zUmlIZWdjMzVtT3dLOHJPOUotNFNuZHJkYQ?oc=5",
+   "source": "www.mcgoo.com.au",
+   "published": "Thu, 31 Dec 2026 18:49:41 GMT",
+   "lang": "en",
+   "query": "Communist Party USA",
+   "id": "36046887542e",
+   "status": "待核实"
+  },
+  {
+   "title": "Keralam CM V.D. Satheesan faces criticism from Congress, CPI(M) leaders for alleged ties with right wing lawyer - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNbkVZU3M2bGpLR3BYdjV6c0FmN0FReUFyWGpidTZ3aGpfR1VjRllJNzZhTFI2MG9ncEZqSklMc1RWM0MxSjhOTFhjWDVKZ3dPTU5QOXlSNTlXSDl2amJEbXV4SFdSbWk1VENFNV92ZzAzWTNjczB6Mk82Tnd6eUJzYmI1NzlCbXpUYTl5eGt4Q2daV2hITzM3YWtOSzM2VkdKWjVNV0RCZDhaelZqOW5RWkhZTnQweEs3dzN6Z0tmUmZFcWtjZFM1eHFPemVwM2NnREdCRTR4dHJwVThRVjRJMnhzWUVaTXQ3TzBnOXpiaVdEekJ4RzBpaXN4SlV4N0RPVkHSAYgCQVVfeXFMTXNhWFdLMXdxb0FSY1F4LTJBMlFVcnR2ZFFuc0NieEtxWmRubHRmX3ctZ2pQYVhzZk9BSkRDMTVSLXNFdjJWNkhJTVBUSHhBanhySWd6OVpuNUVmNUNzeTcydVV1TGdZYm43TTZud0o2U20xUjQyNmY1LTFEZEtLd1pQVTM3azJHTVdmWTU3V0dKVGl3M3dxT1QwV1ZEZVdpd25NR2IxSnk4YUFLWnk4UUpDamhKMEo4NGN3VGpOM2dTemhjSmNCZUM0TXZkRUxGa0pDYldnaHM4SVc2V01JRXdCWl9XbWcwSjJrVDJPWlVGNkt5Q18yNmw3QjRNUHdjWVNsVVJQajRM?oc=5",
+   "source": "The Hindu",
+   "published": "Thu, 31 Dec 2026 15:21:47 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "81d0a9d7e356",
+   "status": "待核实"
+  },
+  {
+   "title": "CPI(M) seeks withdrawal of Delimitation Commission notification, demands all-party consultation - The Tribune",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdW1UQVJqd0F1ek40X1BSQWNkcE1tQ1VEVF9kb0tiRUhQOTR5NkNJRW5oN3RIdXlIOU1mTFFiaEdZdU9pRjJzX1lGY1VRemtWajB4RTJaak9UNzhCOVl0Wlh6TXJ3V05CX19DbnVBMFl6bE4tbkpKUFFsNG9QMmdkTjJad3M0ZXJYWUxra1o2XzZydTVHUW5PVjY5eUpRV1ozQlF3WWRKbFBsN2VWMmRhUmMxajlvNVlfdDE5TV9UMG1lQlU4MGRBZmw0S1VNQdIB0gFBVV95cUxQMVhkVnRMb3VBeHRTd24tUWtKZTV3UmNmYTlISmU5Vm1NMFNxU0FNaGN1TjhIaU5mUGtQVjJLUDBTQjNZdzl2dmtkZG5nSm5KdHAwcWNhNk1ST3JKeVVVWkpFemh2amF2TUVnOGpjLWgyLTVhc3AxS005TjdnbFQ4NVk1STVzcG5vNklrNWQ2OUJrUGt4N2V3a3hMMXdRQXhSWFV6U0NoSWVrVng1VEZOTzJ4U1l4ZEZyN3pJWG5Ga0x0c29HeHhJLWRORHVxdVdWamc?oc=5",
+   "source": "The Tribune",
+   "published": "Thu, 31 Dec 2026 14:14:59 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "68a9cabd97ee",
+   "status": "待核实"
+  },
+  {
+   "title": "White House Eyes 1954 Anti-Communist Law After DSA Backs Cuba - The South Shore Press",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdUNkVk9SaDBGMkVJUHhjempkc3F3Z0RxUElWU2stczlyZF83UmRaSWsxRkF2X1VzQVY1aVlZNVhGZ0hRSGNYbUdsVzNiYzg3MlRaSnIzb3VZNUVNNkRKYjB5Y0k3cGtBd25PWmJnMlVndU1xQkh2OGNsQlZIaURnZHJaeFJUb3VzSFJFajdGdncyTlBTYXlHdC1GUHVBN1RFTWJmYVVwbEJBQTFSX0FN?oc=5",
+   "source": "The South Shore Press",
+   "published": "Thu, 31 Dec 2026 14:06:51 GMT",
+   "lang": "en",
+   "query": "Communist Party USA",
+   "id": "7cda9865c93e",
+   "status": "待核实"
+  },
+  {
+   "title": "Trump Plots Going After DSA Under Communist Control Act - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZGhyQ3lrWUVMQk90LVJka1BRa1dxeUxyMjIxYlBvNjI3UDI3ZEs2YWVEZnJ3SDZEeXp4TS1OR1JnMWtzal9GdXNra09rdjNrcFZ2VlZTbXBYWlFobmROYkZYQmgwX0ZzdkdCY0pJWlg4aWEzNm5POVgtVlZBMWdHTHpJZTgzSF9ZdDVlaldtcFU?oc=5",
+   "source": "Yahoo",
+   "published": "Thu, 31 Dec 2026 13:52:12 GMT",
+   "lang": "en",
+   "query": "Communist Party USA",
+   "id": "2dd643f6a8c0",
+   "status": "待核实"
+  },
+  {
+   "title": "CPI(M) accuses BJP-led Thiruvananthapuram Corporation of making politically motivated moves against AKG centre - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOd29IUEZ3SWc5Q3Uxb3FJVU5hclJ4QzZjQ2V4MExhTXRadUdrQ2R0N3hpQ1JmZzVWc1p3SUpNLVR2NWJqRzNjSGptWmRDcFdrMU1zNkFrNThYb2pud3VHZGtjcExwZ3l0dkNrdWNpUFo0RFpoSlVTQWw2RDRWbHRscTJQLTAtU3B1VldEcFJJY1c3QXhsOGFFMFJoYU13NVVkemIzWUZsaWlTTnJGYUNVN2ViV1hYdXZHZFRnWjhrNXFTT3JRcmRlR2FHZmtvTFlqWUN4RFd3dGI0UWVZX2RSX09JT1RHWnptenZYODlGQjFfQ0xsQnNPVTRma3RuQklhdS1GddIBiwJBVV95cUxPZHh0RktfMkM5ZkVyUFVGZnNXejE0cl9PMXA0OFBVU09ncWhJV3lUOXk1b0VYbzB3WWdGMUVFeDlYYkMtLUszY0dzbHpnVGZOWVRFaVA2RDVMS0V2Tm9ORVJhWFNQLUtyUDJGRkNVZGhnODlETldGQ3VlZ1ZGdDVjeDVDdFJkeWx1OGVBTUVwd1haWmszemxYYzJ4OHRlT3VDRWZQQTFiamhYRjhxbTRNOURyZEpReExIT1dabGxEbXZ6dENiVWdWVFhkV2x0RndBR3Z2R2tXQjNMeFJ6Um85akJyVlZZdzFwbk9fVkM4X0liSFBCY2hEcENDeGxqcndEYmNVRHRURTV1S2s?oc=5",
+   "source": "The Hindu",
+   "published": "Thu, 31 Dec 2026 13:51:16 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "2a4a94828767",
+   "status": "待核实"
+  },
+  {
    "title": "How the Communist Control Act Could Be Used Against the DSA - Newsweek",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2TXZqZUU5RGdxbVJiaUpXeXR1Ym1IX3FQcGNDT2NSdlRtbXBzRmY3dkhmbjlyZThFQUNCN0FGTTNUREFwUHBnaTI4eW5fX3NlQ21zVnhZNExGN19YdnFyWnhzRXNldHhDYlJz?oc=5",
    "source": "Newsweek",
@@ -236,16 +296,6 @@
    "status": "待核实"
   },
   {
-   "title": "Licensable picture: A supporter of Communist Party of India-Marxist looks on as she attends a protest after Indian government agreed to sell stakes in oil refiner BPCL on outskirts of Kochi - Reuters Connect",
-   "link": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxNV0dzZ0pvdFREZ2ZJM3dxVlNmQXEyTFpIWk5Tdkt0QXBkOVB5R0NHR3I2R3BpYi1YRlJTWnYtcUNGaGlmckZyT2RFb0JSZEhBRXcwUENhaUtRa0VmZEhLU3ItY0RtZVZIdHNWQk5KSFVQLUdnYV9CS0c4d3BwYzR1ZFdVUDNkdTQwLTI4TVF3emNUcXF6YVBCbUFzNzZZcHZBREFuVUFGc0VseWJxNkw5TDdSVVNVc0lVd2pnZkpwM09wSVJRNlE4dHh0NzZZNXZTeHBSRnVDS2VqbjZQQ0RJSTVERzVUOUlndThHcG9talJGUC1sQjB6alRrcUZtOUZNQy1veHhzdkZOZnpEbkRwbF8yZ3I1ZnpaLXo1OEFfWDhZZmZROFpsREJQa0Jyd2NhMEZvNkh5ejNoenpOemw1R25VSkNHZ0VYbHlMRUlXcUpOZW9DS241RW80M2dpTlZSdU9iZlpYcmZlNUlZWTl5YW9qOE9DSTlKTzE4X2hNckxYbURkVUlackVYTklIa003LXl5RjVlR0dVeHdOMXhfQm5BQzhMRHNBMTUwZTFqUmlVbFUxeWIzZVNHZVhzSHQyMkdORU1mYmxGSlRlZDVTSmFGbURzNU5yM1ludGNB?oc=5",
-   "source": "Reuters Connect",
-   "published": "Sun, 27 Dec 2026 13:47:36 GMT",
-   "lang": "en",
-   "query": "Communist Party of India Marxist",
-   "id": "e921dad11d06",
-   "status": "待核实"
-  },
-  {
    "title": "Communist Party Of India (Marxist) - cpim.org",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiMkhNM2ZJSWhGb2NFNjgzNzZ6MWw5VFdTNVpLZWtqMnRHalJ0cWQ5eGh3aEJkQXpkbUdfa2taWEZsYXlMa2l3NkVsZ08xQkVnYks1N0RSY3Focmp4U2cwX0ItcnozVkszSHBPSTZLSzdEc21sOWlUVHZ6U2RKT2c?oc=5",
    "source": "cpim.org",
@@ -253,16 +303,6 @@
    "lang": "en",
    "query": "Communist Party of India Marxist",
    "id": "cc151a16007a",
-   "status": "待核实"
-  },
-  {
-   "title": "CPI(M) launches Statewide house visit programme in Keralam - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVUNFR0FLV0RaSFhRRHZUcC1FME9CRVJuSFNwR0JDRi1iM2tNU19TSWprMEthNEs1TFdDUlg2alJydjF2cUZrX2lSX0Y3ZkxpREY3TVZ4UFpDR1YzUjVuUkV0bGpSdXdkNWV1eFUwWE5KYl9YRjZOc1ByaXZXazFFWDVNeWI4U25zMEY1NUVGMEJSN2xZMTNJWUdKbW8tQlUwcDdPUHF5LWlxSEtPTjVpdGtDN1pITXJkeUkwalpEUdIBxgFBVV95cUxOQ2RTeUZVblpaUnlBZ1pMUWNfS0UyRkVTYVdFc2pvRWhxTFRCSGtXamNEVEFiWXNhRkNtQ3FoQWNjajY3dmlURmJvUWcyUUlaZmFtUVhJaVZLNld2TnVEcTNVUE1RY2NYMlVjZ1BGMnBvMTZicXg4VWo1UzdsUXJDU3ZVZjBFRVdfcFl2dmhWM2ZwQlN6cGY0cXFIWUkwSVFkWklxUi04YjB4OWhtbzROYjdtMTVrbVVqb1pMQkg4c1BXRlo3REE?oc=5",
-   "source": "The Hindu",
-   "published": "Sat, 26 Dec 2026 14:09:50 GMT",
-   "lang": "en",
-   "query": "Communist Party of India Marxist",
-   "id": "5151cac6c717",
    "status": "待核实"
   },
   {
