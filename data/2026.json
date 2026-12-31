@@ -6011,6 +6011,366 @@
     }
    ],
    "y": "2026"
+  },
+  {
+   "r": "亚洲",
+   "c": "日本",
+   "t": "日本各地抗议美国袭击古巴",
+   "a": "公民",
+   "th": [
+    "反战与军费"
+   ],
+   "d": "日本各地民众举行抗议，谴责美国袭击古巴。",
+   "date": "2026-12-30",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "共同网",
+     "title": "日本各地民众举行抗议谴责美国袭击古巴 - 共同网",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80QVN0dlI2SW1sOVI0bUIzd0xOZHcwLUIwX0h4SUJkenUycGVyYVVOclFsOFBFMm9FdjRQM1N2T1ZzcThlVHpMMUtKNHo2dFVuaGs4djBUZw?oc=5",
+     "date": "2026-12-30",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "美洲",
+   "c": "墨西哥",
+   "t": "墨西哥城声援古巴集会",
+   "a": "公民",
+   "th": [
+    "反战与军费"
+   ],
+   "d": "墨西哥城民众举行集会声援古巴。",
+   "date": "2026-12-29",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "新华网",
+     "title": "墨西哥城民众举行集会声援古巴 - 新华网",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtUUxxMTdUQmxzNHd6blhpZ1gyQlQ3UEcyTjBPd1U2dnhaQWdxWXI5M2ZEZFZmdE9JU21sZS00TVZuTnNwM3JQLXEtdnMtenRTWW5wLXk3bTJvaWhzOGljR0NxNUZaUGljQmQyTGxoTFNkUTVqTWVLM09nQnFiYXM?oc=5",
+     "date": "2026-12-29",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "非洲",
+   "c": "南非",
+   "t": "南非抗议美国袭击古巴",
+   "a": "公民",
+   "th": [
+    "反战与军费"
+   ],
+   "d": "南非民众举行抗议，谴责美国袭击古巴并要求结束对古巴的封锁。",
+   "date": "2026-12-30",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "AP News",
+     "title": "Protest in South Africa condemns US attacks on Cuba and calls for end of Cuban blockade - AP News",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQnRqWWl3bUlITUp3OUhKbTd3RFJPRWF5aGREWkdHYmVMekROQUpRQnBVeUFKYVR4ZkFQQ3NxRHpoNWx1TWZpV1BjQmFOdUNZMFlqOWM3cWt6enM5YWV6VzNJYnVqVUJBYk8yYTdodzlMYUpRUmxVNU9tMVNQd0dLWTU3MV9IRkRXNmJaVjMwa0NCbEZKaGlES3cySkI0WnBKcDBYU0xPcXFGTmNTRFkwdk53dVYtWHI3ZFZubno0Ym5PdDdoY3QwRnpKSG42T1RaZHltSUxjOUZza0pHOGc?oc=5",
+     "date": "2026-12-30",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "美洲",
+   "c": "阿根廷",
+   "t": "阿根廷民众抗议美国空袭古巴",
+   "a": "公民",
+   "th": [
+    "反战与军费"
+   ],
+   "d": "阿根廷民众抗议美国空袭古巴，谴责特朗普。",
+   "date": "2026-12-30",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "AP News",
+     "title": "Protesters in Argentina and Brazil condemn U.S. airstrikes on Cuba and denounce Trump - AP News",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWS0ydGxOdmtBRzYtejZ1U3hrcjRDZUtHaW9wT2Nxenc4SWltcF9fM0VmbHE5Y3dPaERyRzU1UE1iRk9Rel9ISEtfcnk5TUl1Wm93WExuLVBMOFM4ZjRjX2tTSjlRQWMxSzJ4V1M4X01TVmpNeFNMTkJGWnZ1N2VpU1NEVVdlQTIwQU8tUmlWWUlNdmMycXk2MW82aGk4M0xBZk5iOTRoYm0yYThJdmppZWRuWUt6RlpPcXd0VUx0SW5OM2VsaTJMZEJaZy1KbEpYdTNvY3hiclB5Zw?oc=5",
+     "date": "2026-12-30",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "亚洲",
+   "c": "泰国",
+   "t": "泰国抗议燃油价格",
+   "a": "公民",
+   "th": [
+    "生活成本与燃油"
+   ],
+   "d": "泰国抗议燃油价格的示威营地持续；泰国总理阿努廷前往探访。",
+   "date": "2026-12-30",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "东盟头条",
+     "title": "泰国总理阿努廷探访抗议燃油价格示威营地 吹奏《新年祝福》 - 东盟头条",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5HdjZRUTBRTWdrVWxCY1RUTmxVZkRLQ0ptclRmZUJOaXgyeGswY2FZV3dBazZDVnZuRDZwRjBLb29Sc0MzbDhzNWxDRQ?oc=5",
+     "date": "2026-12-30",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "欧洲",
+   "c": "塞尔维亚",
+   "t": "塞尔维亚学生运动要求解散安全情报局",
+   "a": "学生",
+   "th": [
+    "政治与反腐"
+   ],
+   "d": "塞尔维亚学生运动要求解散安全情报局（BIA）、公开档案并在新政府第一次会议上更换领导层。",
+   "date": "2026-12-30",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "KoSSev",
+     "title": "学生运动要求解散BIA，公开档案（包括1990年代战争的档案），并在新政府的第一届会议上更换领导层。 - KoSSev",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNWmJpc09LNWVrcXdOSGhQb013UWN0NThfQXo1WUd6YVhXRGdFUTlTeEJnRTdQcW5McnpaQ3QwcGxYTnlkNHBfdmVfVnI3aVVTYXpObzdJelR3bl82M3pmM0lnNGtmdUU0WHpULWREb2wtV2JrbEk1SldxWVFmTVRzWHJQY1RrN05sZXY5Y0owN3FhaExqN1hNaFExY0NQYjJ0c1pJdHVlQ3BjS0FzSUtUTnF6OEl3YmZfbWpiLTI0cEpsQTU2OUhwUktnXzdoZWxWa2FVUDYwVVZ0czZDc29kYXhYQjA2X19iZDdhVEc2ZFJmSURaRlE1OGlTNWNDY2FGS0hBazFB?oc=5",
+     "date": "2026-12-30",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "美洲",
+   "c": "乌拉圭",
+   "t": "乌拉圭肉类加工厂工人新罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "乌拉圭肉类加工厂工人宣布新罢工，此前一周屠宰量下降 38%。",
+   "date": "2026-12-30",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "Notícias Agrícolas",
+     "title": "Trabalhadores de frigoríficos do Uruguai anunciam nova greve após abates recuarem 38% na semana do Natal - Notícias Agrícolas",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQN3hQdkFXUC0yS3ROMFNCMXVlcVkycFV4Um1PWmEwNHJBVG1mQ3Rzb1dyanUxS3dXRmVYTGVRVHJVMVI4UnV1THJsdDdNZEpFbkFjUlEwc2lKQzBfcmdaN1EwWldWbzR1UDh0c0dhMFhuTWU5dG51YkZsV0lwektjckdoNnlXMnNDNDk2X2lucHV0TFZkbmpLVS16MFJoZmkwMGVmbHRTWExneTZraUxxOEg0ZjhoWVV0bV8tWmROTlBMYy1reV92Mno3aFpPZVhuQUZwWFRVMGpndnRXazJUWUJmbXR1UVhqYzFGamxqNzJPQzhhLW1DTdIB_gFBVV95cUxOeHQ3bWdXb2pqZlFCRWVuWEdPNVNESVRqUlh3WEJyMHIyUDZNLWlseTFGaTd3M3NQR3dENTZCemtuXzhZbWhWazlRWjA3ZW1Ba0N1ZTJERWRkeHdwempyZXFLbkZTOUtxSXFVZElIXzctU2NUdDFBZG93WnhKeEZveUpDYUpmZ0E0dW0yV05qN0RqaDNzX1ZLOU5IaXRhQnY0OUVqZjFBR2F4OGloaDBGcmxRYjVyZlp0UF9YX3Z1NDNGU2w2VFhpclhTdXZCMEwzTnV2MnI1RHlyUVkybHAxRUFJVy1lNnF4cW5OVmpBYUQ1b0ZyMFN5SkFHanRDQQ?oc=5",
+     "date": "2026-12-30",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "美洲",
+   "c": "智利",
+   "t": "智利 Symrise 子公司工人合法罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "智利德国 Symrise 子公司工人调解未达成协议，开始合法罢工。",
+   "date": "2026-12-30",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "Latam Gremial",
+     "title": "Sin acuerdo en la mediación, iniciaron huelga legal en una filial de la alemana Symrise en Chile - Latam Gremial",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbzZJNkxHVW1vXzdoRllGUjkyTGZPSFJWR0JhdXBBeF81QUZ4STl2Vld0elRSRFBZbWhXMTRGUWpBMUNZUGhvUkZDMVpXVlZveHQxMjdUMV96LXdLdmlZMG9vM0FKRG8xSEtIaXpoUEZra3RwdXBNUTZaNkgwZDhkRVFLR2VEMjdwcDJ4UnVhTnU1V2M3MFNydm12ZzVlVkNMbGRMU1V5VW9IR19EbUZlQTN5V1FEZFVXTS1RUHFn?oc=5",
+     "date": "2026-12-30",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "欧洲",
+   "c": "葡萄牙",
+   "t": "葡萄牙埃斯托里尔与里斯本赌场工人元旦罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "葡萄牙埃斯托里尔与里斯本赌场工人于 1 月 1 日举行罢工。",
+   "date": "2026-12-30",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "CGTP-IN",
+     "title": "Greve nos Casinos do Estoril e de Lisboa - 1 de Janeiro - CGTP-IN",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMDY0S21xaHpRRlhzbzZheE9EbVR0OFBWQWZDa0hHaFFqWDJJSzZhUFNwMjhuaEk0X1hmRGN4QnQ4aTNLa0Vna2pIenphS3RfdW92TGVnRXBTRnE0MFBwMjNHbzZWNXVJZjdld2tzZFRObzBmM0xIV0twQXBEWnJZZlJqQWZhd3pfeHp2WHhOSUtBdHBwa0VJ?oc=5",
+     "date": "2026-12-30",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "欧洲",
+   "c": "西班牙",
+   "t": "西班牙外卖骑手元旦再次全国罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "西班牙 FSC-CCOO 等号召外卖骑手于 1 月 1 日再次举行全国罢工，要求改善劳动条件。",
+   "date": "2026-12-30",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "Tercera Información",
+     "title": "FSC-CCOO convoca la segunda jornada de huelga estatal en el delivery el 1 de enero para exigir a las empresas que se sienten a negociar mejoras laborales - Tercera Información",
+     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNWV9ORmszS3c5SHlUSExwZXV3R25PTlN6TGw3M0hPcUNqUTRTTDRYclRpOXhCdDNEV2pac3NrVkJqaXNPeXhmTHhpM05tSEZBdk51cHNEdHBkM2dZaHF3WWNXNExNZXgtUG5PcjBjdDVTNXVtRUV0dWdrU2gwOGNta3BYUDhMTURrMGdlTDFWdXNFNndKazd1d0lSSGNMR3hwY0R4UUR3RkVFQnpWMnhvbGxRaHF5S05scmRGSUJiVlNyMXMzR3dKenVJdGQ4R2FhdjhPaWNjTGdoZ0poeGpuQmVVa1RNOWpUWGkxMWJSeVlUTVBRWHdvLXlXMTE2aEUzMl9KaWEtWHZaMk5jOUxPNWtUcE9lYllDem0zMGZuNkIwUS1sRjZobWVHdmdnSXFrQW5Xamd2ajc?oc=5",
+     "date": "2026-12-30",
+     "kind": "媒体",
+     "match": "相关"
+    },
+    {
+     "pub": "Heraldo-Diario de Soria",
+     "title": "CCOO convoca una huelga de repartidores el 1 de enero en Castilla y León para exigir mejores salarios y condiciones - Heraldo-Diario de Soria",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQU3FoZUZnNTZWaXhHZEUyQ3RnM0NFZ212V0dPUGdvNzFRVzZYbDl2amFDUTBuVTROcWdPbTJTMmhxN2pOTGFMQ2xQMS1UYWNlUXFhY1dTWXBzZGdrdG11NmtIc0ZBa0lVdWhabjBpRzRRbDBZeG9nZzZDNE1Mb2liRkN2MkhPaXY4VTYzMS1ISDF3b1JucXI1QXJSUWQ2V0pQNC1PTjZleWtLQ09TNGg2TFZvYmdDVWpBYko3Y3l2SERLLXNIcXEwTnhZdjZ6R1JzNExndUpTdVlyaWdmNGFZbThndThGcnNRdGJndVJKdzlOM1XSAfgBQVVfeXFMTm51SklGek9sd3JsVnZDcUJxVUdlNk5KLTYwZzFPbEw5Y3RTOTdhRzdXYVQxZUtURnFub3BJZHgyZ2xyY1pIU0pRMkxjcFRzeDJjUHQ0cmlVRU4zV3pWNWlfN3V5V2hPSERWWm9GRk1vaGFmWDBHU24xQVBuY3hua0dzaFBfZ1puNzlLSXJpVlNxTDc0RnJMcXUtemV4bjQwQTJiTXZNdXAxcEFKaU1fNTlabEI3NFY4ZGhTTUJNQncwd0cyTGlQTkFPSGFobEJINEh5LTF1ZWpOZ01lWnpwTTJTc0VCTlJmVGVSekVGaHdmOWRHbGtncjA?oc=5",
+     "date": "2026-12-30",
+     "kind": "媒体",
+     "match": "相关"
+    },
+    {
+     "pub": "El Debate",
+     "title": "Los sindicatos convocan otra huelga de 'riders' para Año Nuevo - El Debate",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWWRWM0pRRU5xd2U0dC01bm9LQVA2SzRKQW81RGlrWGNGbDBnNUU1TDRoLVVfeVRXVmlocGhwU2hrb3lIOHRRVDM1blVxQ2luZ0xtY1YtWTZhX0NWanVPNWlsb0dablJUUWFPYk84WEpYSmZEVlpiNEJnQkl6NGNXaGZRTkNJRjBRZWpGWFpJazQycEhFdXJ5N3FHbGRWY3PSAaQBQVVfeXFMUFRzaFpoV0VYYUJWRTU3TG9IajBmWUE1T1d3bnJNTXpLN1VxeEJtOUJybU5SbGw3NUN1alh2UzlDYUxGRzl6TklzUk9ZS1lIVExDei11azdTY2VhZUpBYXo0ejB6bnlfVG5vbzRaS05vSmdkLXJsY2JBM20wSTRIZTlPN2JTcmlPS0d1bUNmZ3FmYVNDQkVseUhWNE9OMXBXSFF6NkM?oc=5",
+     "date": "2026-12-30",
+     "kind": "媒体",
+     "match": "相关"
+    },
+    {
+     "pub": "Cadena SER",
+     "title": "Los 'riders' vuelven a parar en Año Nuevo para reclamar mejoras laborales y la actualización del convenio - Cadena SER",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVjFmOGlRSW9RSEpLME82YkNZYUtCLUdURGdwSFpGeUFSOTNzZVRGSk5Sam1ZTHd0YmxPSEFfRzlJZnk4RFBvcUFFVkpPLThNX2RZYms4aThtMzBiXzVtS2IwWUZsNXplNlA3bTlGd2lJVTIxT1FzU1lkVnFOdVFBbEM5aDFCWmhPTVhVSGNaZXVJN19UNEMzVU9kOE5HQ2lXRlI1XzUyNzFuSEZxXzYyRjlYRHNTSklYTzYxOTgtM1NKaTV1OEJEY05fSVA0X3FFV1VRVU1zeHoxTTdDS2h3QlNxLXpGNDE3V1FN0gH_AUFVX3lxTFBPYUppU01YR3I1WW9wTzZGYUw4cjdST0NqcFo1bmtyUmw3bjNkYVptOEN0S3VlRm9KMkVEbF9fTWJvd05PWHliWE9mSUliTHlEYnZONjd5THJ3ZEthd1ljb2hMcml3TlFOQVEwRHhENE82LXJIVWtETTF2RDhSOW4xaFROLVdodDhoQV9UdjJNNTIwSTlqRnJQcGNIZlhOaW9FMkk3dWg5dk5PMTUwdWlMaC10cXRGc0stb2hlejNWdENtNkJFdkJVOFpYTXFIcUZrWUI1clJ0RzNSb0sycEJuMDlrYm44U0dYV3h5WE1CZnZNM3pyVTFSUnEtYm5NRQ?oc=5",
+     "date": "2026-12-30",
+     "kind": "媒体",
+     "match": "相关"
+    },
+    {
+     "pub": "Diario Palentino",
+     "title": "La huelga de repartidores alcanza a 40 trabajadores - Diario Palentino",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZDJJanU3NVc0QXdremRBY3FnWG1jZ1FDNDNmZEFZSnNiZER3X1JNRzhEWmNsMWpTSl9GV1NpaHp1d3dHUFU0b3hkakQzMlo3c1Jrb2lNWWxYdVlxZG9zZmlyQ3FjaDNQU3FVY3FHM2dFWllORi05eW16SnI2MzMyVy1fZmRTUmNlSjZvNUwwN0IxbTI2akhJaXloczVkcHR2UEpHdlVJdzh6enJUdW0tZGdYWDM2YWNCOGptbTJDeldKMl9oWUUyTXF1LVhTc0k?oc=5",
+     "date": "2026-12-30",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "美洲",
+   "c": "美国",
+   "t": "美国罗切斯特大学员工 24 小时罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "美国罗切斯特大学员工举行为期 24 小时的罢工。",
+   "date": "2026-12-30",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "Campus Reform",
+     "title": "University of Rochester employees stage 24-hour strike over 'anti-discrimination protections' - Campus Reform",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcHh4OHF3Mm82bFdtYjF0dXEyVUNzUEJucmFCajRtbndVbF9EYmJ4b2JlUEQtel9UUmZMb195NzR2VVBqeGhWM0NYS3h3c09ob0Q2YTl5V3NFVDhNZjk5V1NFdGVIa3BLMGhmRmltelJUOU9ndFRvRVhDOEtOMnR4eUtXbUJwVU4wWmhpdW9kdjltMHNDX0JndlMzN242blJBSDZDaGNwa0FYU3o1NnNmUlVEcmZUU0M1LTVhMXBUOTh3dDlz?oc=5",
+     "date": "2026-12-30",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "美洲",
+   "c": "美国",
+   "t": "美国 Lorain County JFS 工人罢工",
+   "a": "工人",
+   "th": [
+    "薪资与劳工权益"
+   ],
+   "d": "美国俄亥俄州洛雷恩县 JFS 工人举行罢工。",
+   "date": "2026-12-30",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "Ideastream",
+     "title": "'No one wants this': Lorain County leaders of the past, present and future confer JFS strike - Ideastream",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcFBIb3ZzUWQwbThNVUx4LWNzMTUxTFBKN0FJQ2R5QzJWNnh0Z2dhUjRzWndmdXRsRHhzOWVMMTFpT3FxS3hPTnFaRkpyMkR2ZzAyNmlSS3BVdkVGTUVLMUQ1TTUwREJsOExRaXNzTW90LXpJQkpXZlBMOUtHbHVsZ1FTTTc2M3U2WVhFX25qRnhBSk5aX1NxdUhHQ0E4ODl3dEJsLVZ4ZmJPbV9IcnBRcldIdDYzQVI4aFNRYkRuX3NiX3JjTmp0UmNia2xJYnM?oc=5",
+     "date": "2026-12-30",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
+  },
+  {
+   "r": "亚洲",
+   "c": "印度",
+   "t": "印度拉克沙群岛学生抗议",
+   "a": "学生",
+   "th": [
+    "教育与科研"
+   ],
+   "d": "印度拉克沙群岛学生和女性抗议物资运输限制导致岛上商店货架空空，要求恢复奖学金等。",
+   "date": "2026-12-30",
+   "st": "未注明",
+   "tier": "",
+   "srcs": [
+    {
+     "pub": "The South First",
+     "title": "School students protest in Lakshadweep's Kadamath demanding restoration of scholarships, other facilities - The South First",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUVlZS25aQmNSVFpkSFh4UGxUWjl6WjVUaDZaNVhYRDdhV3kydjItUUw4QlNROXNkdm9MaXBhQ1BLSDRKRTdxekpnaFRXRWJPV2ZzZlJjVVdqMkNMSGU0WkpXZU5WeHUxbEdJZ09zRk1NOGczeGZ1azNMLWQ2V1V5Vkx4cUFaZEQ4WE9rbmx0MXNaS1E4OWl3dVEyRE8zZVluRl9YblpzZzVKLTBBRTlTWFhXZlFyaUdDejhydmhyUmFEWnJOX000NldwTmF4RnE1R0NHcQ?oc=5",
+     "date": "2026-12-30",
+     "kind": "媒体",
+     "match": "相关"
+    },
+    {
+     "pub": "Al Jazeera",
+     "title": "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves - Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNXV2dTVmVlk5M1hBSFAxZzh6VTZPVDA1WFJ5eWJCSlNYQjBfZndySlhNSTh2SlVYemZDZndvWFMzTWxwdXBTX0FfWlZjUkp3cHZqTFJWTTFaREkxak1TU0pNaXhheEdrNUFCSGRUSVRLeFF5bnZTdUUxTFlPeFBlZ2RqS0lRV19aU0cwanRiZkZoeWd6SnY2Z1g3WFpqSUd6SUVYQ1FOa21WeHJfUlduOHc3dG42UdIBuwFBVV95cUxNMm8wRTNFOGlGVnBnUFFKWURxWjJVMkpPTzJNME9Ld2huUENMU1g5SXUtSEV4aGhMVEMtRHV3OU8xVlJiOFowcC1FczRrSjdfQkxXWGhkdGtyd1BySnJ3eFYxb2xsdDVMcFFZc191VkFzRDVnWjZVamgtRVNGNlR3aGlqUGJYczdVYUpoSFRxOENBX3F6SzFudjdwenpRd0o5RjNKeEllYUNBX2tDaUQ5T1RUUllJZnZySFB3?oc=5",
+     "date": "2026-12-30",
+     "kind": "媒体",
+     "match": "相关"
+    },
+    {
+     "pub": "Maktoob",
+     "title": "Hundreds of Lakshadweep women take to the streets over cargo curbs choking island supplies, students join protests - Maktoob",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdEoxSjdaVDVSNVd0VGtKenFDTmxySTFyOVNMMXd5TFdHdkFtQmNUdWFwRy1wX19oNVkweUl3YVRnNjk4T29XX2JFQjZ0c3N6TTBubFBUR1VzdWFLR1NNbnVMQ3hXMF9hTVNGUkdrSE9qcnlxa0x1dmV1MjJSdFNvZzdVQm02ajZaM0ZTS3lIbEFmN3ZqUmd4bk5EWmFsR0ExODRfbHc2ZUR0aFpLVWRRdzhwR1huZW1SN1VwWTNMRjk3Y00ydkxDNExjdHVNWVJSNjZKQmNHSG5GVi1pQXVOSm8xRTM3OXRhS1FTMV9uYw?oc=5",
+     "date": "2026-12-30",
+     "kind": "媒体",
+     "match": "相关"
+    }
+   ],
+   "y": "2026"
   }
  ]
 }
