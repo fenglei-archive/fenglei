@@ -1,20 +1,10 @@
 {
- "fetched_at": "2026-12-31 07:04 UTC",
+ "fetched_at": "2026-12-31 13:04 UTC",
  "source": "Google News RSS（共产党/工人党关键词）",
  "note": "自动采集的候选动态，未经核实；由编者审核后写入 data/parties.json 的 news。",
- "count": 27,
+ "count": 32,
  "zh": 11,
  "items": [
-  {
-   "title": "白宫在美国对古巴发动军事打击后，发布事实清单阐述美国对古巴发动军事打击的原因。白宫还特别指出，古巴共产党政权已将古巴变成美国最主要外国对手的战略据点，为中国、俄罗斯、伊朗及委内瑞拉提供情报、军事合作和力量投射平台。白宫并特别关注中国利用古 - Newswav",
-   "link": "https://news.google.com/rss/articles/CBMiqAdBVV95cUxPXzFNZUMzTXNlbE1XaFJqcDlVaWh0SWxLbWpiMVFuQm5xa3Juam92WG1wSXNrLVg4YVlEZ1JDRS1rMFdUcUNLdHlUc1NFVHVGVEF6Tl82QWJGc1dTbzVFUGlJUE5aS0J5MFB4cXpKZEU5azNJb3VpNXRSOEI5NU1KSTRFVVN4S25rLW5TdjdMRDhIQnhpVVB5Z2NoeF9KdFU5X28ybHR0Nld4blJMNnBGcG1LWlpWeDF3YnFoZDU0bjFUbGVpWmlDSlNoUTREWm1sdlpmQnhSbGY5eVJzbm5CT3gwZGRwVjAya0o0eE5hTm9xVE11ckQ4TU11MFg4MFEyaDJRV3YzdWt3RVd1Q3o5NzZwRU05a3pzTUVFMElVdEpnRnFBNU5sMkNuTERfSEVYcTFCTEw1Y0FmZE5Ta1VwWnZyc2EwX2U1ZmxrWEc5UmE0eWE5R1dHaFhPa3J3Y2ZkaWRmaXQxQzRwdW45N0pMUmpuaUtKQ0xlSEEwQmpZQ1M1dHBvNzZncEFEREtnZG1UR3lqVFNhT2dweFpJdkdEZGIxMldkVUZRMXg1STlKWDdOdGw2Z0dVRFFTM1E0U0Vab1R2aV9vcHFrU0JoeUhmLWVnWm92RHFHVFlIVkVBT1JpOGdHbzNyNUNkLWRaVmFUWWhSUzd4QWRuNGJNTVJqb1FXUy0xSDQyaEZsX1FXMzhIaE1BeWhNaWc1QXJfNlp5WnpzV2JsTHFDNm1ZaHBMaXRrRDBQYUM5Y3k5bWJLX2ZQV1N2OWx5ckNhdEpTbXJQdlFQbmo4TWloMHZUeW56bzFjNWJ2TXI5OWR3YXZUY180dTdINDhPUkdhZEVDUHNieGNUeTdUWlMyNnBSbUExSjZMb1haN2lIZHo1QXBLT3pmUTlvbVpoaFZRU2hMYjlWOU5HMjJVMzBtSFRKbDJFczFib0tyZG9HaHVJRnRoZndyendoV3pQTUlhV01pVHZxVW5YZXBXUjlKNUxGZC16UGtFalNkV3VuSDh6U1h0bU1KRjNiRmVSR2pWUWhyU0MtcFRLOW1yVFpaOXJuZnVJVlBvMGlvZFRUeGx6aG1JZzlxanhrZS1aS1FtQmt0SVQ5YmEybUtucHhQWEd0ZjltZVhvRWx1czV6N0pzYURSeUVfbENvWWVTTjNGVFh2eG45MDJwQ2hOYWJnV1RsMjVfeXRNNFQ0eWFEM3BoaDRvYmNYeWxGdVM2YUIyVnhkVkdzQnFCWEZtY2Q?oc=5",
-   "source": "Newswav",
-   "published": "Wed, 30 Dec 2026 02:56:09 GMT",
-   "lang": "zh",
-   "query": "古巴共产党",
-   "id": "c1e28782a04e",
-   "status": "待核实"
-  },
   {
    "title": "美国对古巴动手了！五十多个共产党发声，我却想起了毛主席 - 乌有之乡网刊",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrTFdNU1B4ZG82bXd1aW5fV1ZqY3B2RG9oY2lSa3k5c3ZrZjNIRDdsWFlYZ3lMQl96OC01d1FFUEhDdXZUQ3RLMTk3eWJ6LWM1X2I0dXk3M0l1UkpGMVhpNW9lekQ2bGc?oc=5",
@@ -43,6 +33,16 @@
    "lang": "zh",
    "query": "德国共产党",
    "id": "6b165136fa50",
+   "status": "待核实"
+  },
+  {
+   "title": "美国施压古巴结束共产党统治 古巴总统誓言绝不屈服 - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOTZ3V2Y3VnNCNm54Y3dkT1R5SU1yTUFwS0xJVGZYMTZ5dWFkaVdpVlRlRU95aE13SlUtZDllX045bnE1SUJXY1VtN2wzYUFhcE10LVgzMXRCaHpvSjl0Vl9DMWdHVE9NelM3TDdIcVRDa1hoVmlYZGtKRkJ3aDdUS1BpdjUtcGc?oc=5",
+   "source": "联合早报",
+   "published": "Thu, 31 Dec 2026 10:29:10 GMT",
+   "lang": "zh",
+   "query": "古巴共产党",
+   "id": "e37ddfe795e6",
    "status": "待核实"
   },
   {
@@ -107,12 +107,12 @@
   },
   {
    "title": "战争部长皮特·赫格塞思刚刚对古巴共产党政权抛出了这番话“我不会向观众透露[军事计划]……”古巴政权修改了其紧急防御计划 - 网易新闻客户端",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81cy14aVZmYVRvQjFoeWR4RU81UlE0YkZQeTdRVUtDY1pmYjJsb2IxQnFLTzhpdVA4V1BJc3U2TjJTUUFGdHdDdHhrdzB5U3M0WkpZ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83Y1NaekNrLUtqM0xrMEpEb0RIN1diZF9ScnQ1eHdOTFdKX0t1a0R5Mmxydkp3ZzdsUEhtaEdxWE5yZTZZUUhEc3N1ZWJMLVA3eklYaWFrUUtNSUNjQWtjLThqTXc?oc=5",
    "source": "网易新闻客户端",
-   "published": "Mon, 28 Dec 2026 03:53:15 GMT",
+   "published": "Mon, 28 Dec 2026 03:18:05 GMT",
    "lang": "zh",
    "query": "古巴共产党",
-   "id": "6c44f036e248",
+   "id": "7c5954ceaa34",
    "status": "待核实"
   },
   {
@@ -123,6 +123,16 @@
    "lang": "en",
    "query": "Communist Party of India Marxist",
    "id": "2e0b0d5bca7d",
+   "status": "待核实"
+  },
+  {
+   "title": "Licensable picture: French Communists Rally In Caen In Solidarity With Cuba - Reuters Connect",
+   "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPdDhicmVpa2YxeW1vVE5rRWZubkFpcjdHUFE2cXJ3bDBXbTRYTlBSS1l3VlAtS2RHdzFpcy1lZlJGYlhiYnBmcTN0QmFVNTQxSnMxanFIZnlYSElMM2RoQlltQnpBTHQ3a21pM0F5blp2X3pVcHJMMk8xSkM2R3NreE8welAtam9jV3pqVVhVQjRhWk9OMlFXTWtGNGZCRlRMOXVzVmh2WW5UcVFCZk9pREoxVVE2VC13OVVzdm9BRE9ZR0lMYXRXV2dMZ0VzR0tBQVJNZW1VYlN2a0VHYnRrN3kwVHNNNWVzc1VrMnNDZ1BnSzVJSTVGQlNrT04yWnJRbFBmVkVuTW1PZlItejAwNnEwWldtREYyaXVFMlg4aDBGeEpVMXozdVFvZExFaFlyMnJqZE9JaC13cmlaX3FMLUlqa0tpQXFqdWpoT2t2N1BtTjJCbl90UGgzZw?oc=5",
+   "source": "Reuters Connect",
+   "published": "Tue, 29 Dec 2026 20:13:00 GMT",
+   "lang": "en",
+   "query": "French Communist Party",
+   "id": "ed08b5996b65",
    "status": "待核实"
   },
   {
@@ -156,13 +166,43 @@
    "status": "待核实"
   },
   {
-   "title": "YCL: Stand with Cuba! - Communist Party USA",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ISVN1bmpzRHVXT0lHNnpOUVJINVVqUjVfZ2NuNHdDN2szaHUwNGhsR1dvRGVuTV8ybW1ISUt4WEVzYmd0X2M3MlNBS3FpXzYyTzFjZlpjX05Mdw?oc=5",
-   "source": "Communist Party USA",
-   "published": "Tue, 29 Dec 2026 00:46:08 GMT",
+   "title": "How the Communist Control Act Could Be Used Against the DSA - Newsweek",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2TXZqZUU5RGdxbVJiaUpXeXR1Ym1IX3FQcGNDT2NSdlRtbXBzRmY3dkhmbjlyZThFQUNCN0FGTTNUREFwUHBnaTI4eW5fX3NlQ21zVnhZNExGN19YdnFyWnhzRXNldHhDYlJz?oc=5",
+   "source": "Newsweek",
+   "published": "Thu, 31 Dec 2026 11:06:00 GMT",
    "lang": "en",
    "query": "Communist Party USA",
-   "id": "1ebdd12b575e",
+   "id": "0cd98edaa056",
+   "status": "待核实"
+  },
+  {
+   "title": "MLA V. Kunhikrishnan dismisses CPI(M)’s public censure of T.I. Madhusoodhanan as ‘bid to mislead people’ - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOaWJrazlfeEdfWmhCdmNnWEhwaDg3cFFDa3o5a0twc2pDVXFheHVKSFhGcjJUZlgxM3UtRmJ6SFl2ZlNWQTAxZzZIZFVhclJqcGpvb0laazB5VXJkQUcxREs0OVNpcVZwX2o0TEdlOEJ3LVp3SGFBUWk5NmJBZHFhWGQxTjZaSW9IQ2tPaGJWMnJZc0ZQMjAwS0lfUlYzT1BSZ2RmUkNLZXdiUW1xUVFzeGs2WENhRWRTVjNRTW9wc0djdmUxeERkQ0RDRzEyZmhXeUV5emdPTDdNWDZ1T2hpYkJjUnBLR0lGLXRuQ21vRFlmWk5N0gH7AUFVX3lxTE13ZUdtUENvTFdIR1d4WDhrZGlaRUFFQWx4NjZfMzhwRW54NjhCNmxveXN5bDluTGU4WEljUlJsT29EcGE1UVhGbERQZk1VNXJXLTV6VHZDV0VPU0p1dXBwYjA4cnJvY2UtQ0ZnYWljQWxKTlZySTV5SXY3a054SDNvVWd0ZzFiMnN4VHlUbC1kZ2tUMlRjWkpmS1VSZnprMU14MGRaNlVzbkdBR1o0Y2ozWTc3dWo2UEVpaERtdnhRR1JlbXJSbXJFeGxfUHk2VWhUdENVMFN3by0tMkNQb2J0bUhTejZPdnF6c3RWVm1icTBHb2JGUUVSUzZB?oc=5",
+   "source": "The Hindu",
+   "published": "Thu, 31 Dec 2026 10:20:21 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "2ec82cadee5c",
+   "status": "待核实"
+  },
+  {
+   "title": "CPI(M)’s P. Jayarajan flays Keralam CM Satheesan over ‘Manavaseva Madhavaseva’ remark at Sivagiri - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeHVNUm9nQkpXemMzYlRSTGlIbllKTzMwTkc3dlpsRTctdVRJU3JiTG1qZENOWkdvYTZlZks0N0xoODJ6QURIUXl2a2gxb1dVSjcybWUyaTZ6cmxNMmk0cEZwODV6aC1fcExTRXlOODdJVUNfNHBicndOdFhZTDZzMkhfdDFsR3dsdnZORDdGMXRhaWZOcU9hcC1CanUtbUs5TlN5WmVOVW5QdjJFMlEtNTlYUlV0VlNzUWpPMzl4dnN5QVlFZDNRakRSRW91anFTMDlkbmN5b0psMERucFhaREJWYlV0VlJoa0ZOX0pB0gH0AUFVX3lxTFBzM2FURmw5dDVULVZPUVE0ZFlSRXFrVVJ5VjNyb3Ata2ZaN0tjY3JPVEtEM0MyTFA4eUp3eHJLU0w4OTI1V2o1WUUtTFhvLTUtLTJkRl96REs1YnNVbExjMUxFb3lmUEZiU3FINlR1bkZCUXQ3MWRyaTBrWFVvVnZJT1M2eE5iRWVlOTFDbzhLRm9QWXlfZkxqT1pXdHU2OVl0U1A0LUczNkhGc2pXUlBNOXJuSWNJNUZnQVJ2Z0tIdFVwWVRUaWxJZllYbU42T0pXdEYyVGFuQkJJbm9jU29ocWlUTWtGRGdFdGk2Q1d3QkJJMkk?oc=5",
+   "source": "The Hindu",
+   "published": "Thu, 31 Dec 2026 08:56:38 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "07d9f1b883a2",
+   "status": "待核实"
+  },
+  {
+   "title": "CPI(M) has documents to prove AKG Centre land ownership - Mathrubhumi English",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRkdrQU4zV2JnejZmdU9VTHYyakx6a3VtYkx2US0xdUxxN3IyRDVMSXhVUDJiRkFsaTMwckQ2U1pDMExWeDJ6RS00Rk8yRlRPM2NjNTJKVk5uVkVQcDhfcDJScWFfanRtb21HanVDejlkcWlkZDNZSzJOczlFTWNnd0o0SzI3blp3Sk9nWHp3aVJ3clMzT01XdVNCZEhNOFA2N21oQXUwdUtzck42a2lOcXRpWWdtRVdvemxPeWtB0gHDAUFVX3lxTE12V2hIN1RjSnFmb2hlSmhzdGwzTnhCMldmRTc0ZFdieVVadGFDMGp1WTFxQUhjZGZOME04V0dTUExIaDNtVldIaHd2TDZJZmhud2tWdTdTU2Y4YUJCQzNNTjBvcWkzODg0RzBLLU1ybUZONEg2azQxTW9IWVNxOWJ6SDRqeTByUWpkYV91Yi1GdzB0bWVZbHRTd3dOTXhyV1BuZ3dScXE4ZEo2akZvc0draG1SU3YzS2puMTRBbm9IX2FTUQ?oc=5",
+   "source": "Mathrubhumi English",
+   "published": "Thu, 31 Dec 2026 08:27:32 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "b86016af6f12",
    "status": "待核实"
   },
   {
@@ -183,16 +223,6 @@
    "lang": "en",
    "query": "Communist Party of India Marxist",
    "id": "21948479edeb",
-   "status": "待核实"
-  },
-  {
-   "title": "COMMUNIST PARTY OF POLAND SIGNS DECLARATION BY COMMUNIST AND WORKERS' PARTIES IN SUPPORT OF CUBA - Ministerio de Relaciones Exteriores de Cuba",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc0ZVQmd0cGt1cUZtUWFUbmZRS1FmdUtybnBSWTBQSG1NOE1wUnVIU1BSekthLWNQN205TmFoYWhwTFBNcFlzZlBUckJTbG5MczhBTXd5dWJkN21UY1VMZUs5Q19sUDRnZUtFM3F4UDI5a3dac3JQczFIcGVrMkNBRVhmZXBaTG16MVRuU2l4MGFyYUV2Y3NkLXlpcTdQRmFmSjZhbHBua2o2dVk1dGprM211Ty1SZEVKWDJHU0V5UGN3dFYx?oc=5",
-   "source": "Ministerio de Relaciones Exteriores de Cuba",
-   "published": "Thu, 24 Dec 2026 10:31:31 GMT",
-   "lang": "en",
-   "query": "Communist and Workers' Parties",
-   "id": "00ec06b40149",
    "status": "待核实"
   },
   {
@@ -236,6 +266,16 @@
    "status": "待核实"
   },
   {
+   "title": "Licensable picture: Greek communists hold Cuba solidarity rally in Thessaloniki - Reuters Connect",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWk1iLUJ4cGNoa0h6LTdDdDN6cmdJb1ZzbUx5TVF5WlhzRnBfVGZIZTZxNXRGb2w2YWFpZ285OUFRSjZER3FYY3F6OTZsa1VTU1FUZ0lGWXI0Z1dqTnRnRWhQTVZWZ0xmWnRLWFRPalVHRmFDSnJVbVhCY2pZWFVmWkY3TjJYejctN21IYkxUSllrSzdBYVVBb1RuM1JKV2UzMDJJTGpkaWZtLXVHTmhTa0dzdmhaYUllZTNPeWdBdTJGdE5JWno4VkdmMS1mamRoZ2xQZ1lJUl9wWS1ndXdORURUcy0?oc=5",
+   "source": "Reuters Connect",
+   "published": "Mon, 28 Dec 2026 18:56:00 GMT",
+   "lang": "en",
+   "query": "Communist Party of Greece",
+   "id": "ee78d86ea7b1",
+   "status": "待核实"
+  },
+  {
    "title": "CPI(M) reaffirms solidarity with Cuba, hands ov… - United News of India",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTHc4RnlkSTlRWHpPaXNmalROb2dIUC1mX3hjRGNpSlhBMzhmVE43TzZURnRaZXFpVmJoVFhXWjEta1QzbnktOC1oOTJSZzFQMHRoZEJTNGdEWUdIaUJHRFdyR3BPMVFRcTdVbnUwSWlQY0dYTHJQMm9WeEdxbTVscVVBSTd0WURXZkRYSjI2QXBKUV9YcHlrd0JMUzFMY0hsZUR0VWlMTkdJVWFqbnFpTlllYXRmcDRzb0VvRlBOOTgyVTJI?oc=5",
    "source": "United News of India",
@@ -263,6 +303,16 @@
    "lang": "en",
    "query": "Communist Party of India Marxist",
    "id": "a74c2931227b",
+   "status": "待核实"
+  },
+  {
+   "title": "Stand with Cuba! Resist US Imperialist Aggression! - Communist Party of India (Marxist-Leninist) Liberation",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ0tLZGROdkF0Sk9saUhqdXM4cHl3ckd0UkItT014WlByU1lkWUo5WUgwVXFPaVFydTYwS3pfdURCNVg3QzdsSnZoSXNnLV80R0hUN1BDN2p2Y1Itd3A3VGVKMmdXaFp4YzhUbUxiNThrMzRBS2xsbWFRRHpVeU1RMUpLMzUzXzZld2hXQm1R?oc=5",
+   "source": "Communist Party of India (Marxist-Leninist) Liberation",
+   "published": "Mon, 28 Dec 2026 12:01:44 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "ee1817a1dbf5",
    "status": "待核实"
   },
   {
