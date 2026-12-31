@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-30 19:04 UTC",
+ "fetched_at": "2026-12-31 01:04 UTC",
  "source": "Google News RSS（共产党/工人党关键词）",
  "note": "自动采集的候选动态，未经核实；由编者审核后写入 data/parties.json 的 news。",
- "count": 27,
- "zh": 11,
+ "count": 25,
+ "zh": 10,
  "items": [
   {
    "title": "白宫在美国对古巴发动军事打击后，发布事实清单阐述美国对古巴发动军事打击的原因。白宫还特别指出，古巴共产党政权已将古巴变成美国最主要外国对手的战略据点，为中国、俄罗斯、伊朗及委内瑞拉提供情报、军事合作和力量投射平台。白宫并特别关注中国利用古 - Newswav",
@@ -13,16 +13,6 @@
    "lang": "zh",
    "query": "古巴共产党",
    "id": "c1e28782a04e",
-   "status": "待核实"
-  },
-  {
-   "title": "美国对古巴动手了！五十多个共产党发声，我却想起了毛主席 - 乌有之乡网刊",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrTFdNU1B4ZG82bXd1aW5fV1ZqY3B2RG9oY2lSa3k5c3ZrZjNIRDdsWFlYZ3lMQl96OC01d1FFUEhDdXZUQ3RLMTk3eWJ6LWM1X2I0dXk3M0l1UkpGMVhpNW9lekQ2bGc?oc=5",
-   "source": "乌有之乡网刊",
-   "published": "Tue, 29 Dec 2026 08:16:05 GMT",
-   "lang": "zh",
-   "query": "古巴共产党",
-   "id": "3efeb27be4c7",
    "status": "待核实"
   },
   {
@@ -107,12 +97,12 @@
   },
   {
    "title": "战争部长皮特·赫格塞思刚刚对古巴共产党政权抛出了这番话“我不会向观众透露[军事计划]……”古巴政权修改了其紧急防御计划 - 网易新闻客户端",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83Y1NaekNrLUtqM0xrMEpEb0RIN1diZF9ScnQ1eHdOTFdKX0t1a0R5Mmxydkp3ZzdsUEhtaEdxWE5yZTZZUUhEc3N1ZWJMLVA3eklYaWFrUUtNSUNjQWtjLThqTXc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81cy14aVZmYVRvQjFoeWR4RU81UlE0YkZQeTdRVUtDY1pmYjJsb2IxQnFLTzhpdVA4V1BJc3U2TjJTUUFGdHdDdHhrdzB5U3M0WkpZ?oc=5",
    "source": "网易新闻客户端",
-   "published": "Mon, 28 Dec 2026 03:18:05 GMT",
+   "published": "Mon, 28 Dec 2026 03:53:15 GMT",
    "lang": "zh",
    "query": "古巴共产党",
-   "id": "7c5954ceaa34",
+   "id": "6c44f036e248",
    "status": "待核实"
   },
   {
@@ -123,16 +113,6 @@
    "lang": "en",
    "query": "Communist Party of India Marxist",
    "id": "2e0b0d5bca7d",
-   "status": "待核实"
-  },
-  {
-   "title": "Communist Party Of India (Marxist) - cpim.org",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUUtNanFmQkpWcjAzaGtLVmNKMEFZdWxYd2o5TG1CVjF0VElweWstdVduTkhaWnlXTlZfcm83MDEwWVNqLTZTMC1nbnpoRWRVVG9lRGxpVUJ4eWNPenR4S1k3VXVPVURmTjBmX2JYd0FkTlJQUFZJanpvVU8zUG5nNHJXZ3EyeTJyNFg0aVZ3?oc=5",
-   "source": "cpim.org",
-   "published": "Tue, 29 Dec 2026 17:00:10 GMT",
-   "lang": "en",
-   "query": "Communist Party of India Marxist",
-   "id": "963145f5da24",
    "status": "待核实"
   },
   {
@@ -196,6 +176,16 @@
    "status": "待核实"
   },
   {
+   "title": "Licensable picture: A supporter of Communist Party of India-Marxist looks on as she attends a protest after Indian government agreed to sell stakes in oil refiner BPCL on outskirts of Kochi - Reuters Connect",
+   "link": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxNV0dzZ0pvdFREZ2ZJM3dxVlNmQXEyTFpIWk5Tdkt0QXBkOVB5R0NHR3I2R3BpYi1YRlJTWnYtcUNGaGlmckZyT2RFb0JSZEhBRXcwUENhaUtRa0VmZEhLU3ItY0RtZVZIdHNWQk5KSFVQLUdnYV9CS0c4d3BwYzR1ZFdVUDNkdTQwLTI4TVF3emNUcXF6YVBCbUFzNzZZcHZBREFuVUFGc0VseWJxNkw5TDdSVVNVc0lVd2pnZkpwM09wSVJRNlE4dHh0NzZZNXZTeHBSRnVDS2VqbjZQQ0RJSTVERzVUOUlndThHcG9talJGUC1sQjB6alRrcUZtOUZNQy1veHhzdkZOZnpEbkRwbF8yZ3I1ZnpaLXo1OEFfWDhZZmZROFpsREJQa0Jyd2NhMEZvNkh5ejNoenpOemw1R25VSkNHZ0VYbHlMRUlXcUpOZW9DS241RW80M2dpTlZSdU9iZlpYcmZlNUlZWTl5YW9qOE9DSTlKTzE4X2hNckxYbURkVUlackVYTklIa003LXl5RjVlR0dVeHdOMXhfQm5BQzhMRHNBMTUwZTFqUmlVbFUxeWIzZVNHZVhzSHQyMkdORU1mYmxGSlRlZDVTSmFGbURzNU5yM1ludGNB?oc=5",
+   "source": "Reuters Connect",
+   "published": "Sun, 27 Dec 2026 13:47:36 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "e921dad11d06",
+   "status": "待核实"
+  },
+  {
    "title": "Communist Party Of India (Marxist) - cpim.org",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiMkhNM2ZJSWhGb2NFNjgzNzZ6MWw5VFdTNVpLZWtqMnRHalJ0cWQ5eGh3aEJkQXpkbUdfa2taWEZsYXlMa2l3NkVsZ08xQkVnYks1N0RSY3Focmp4U2cwX0ItcnozVkszSHBPSTZLSzdEc21sOWlUVHZ6U2RKT2c?oc=5",
    "source": "cpim.org",
@@ -253,16 +243,6 @@
    "lang": "en",
    "query": "Communist Party of India Marxist",
    "id": "a74c2931227b",
-   "status": "待核实"
-  },
-  {
-   "title": "CPI(M) seeks public consultation before developing islands on Phalguni river for tourism - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPRWRkV2NNVmQzWmxFZFNBZG9HRGV1NWxvOHl3QjlZR1U4enJKZlhaRVI1TGJjQXZ4WHR6ZGg2TmdyNlRpSmtJaDExbGU2aWZNLXVpQzcweGFraktBNFdmSkRpdzBvZVdUekI0Vk5vLTJ2MVZkZWhiV0NyeldQQ1FPSXpDbktwcy1Wdzlmd0FwaF96cG44WmVic3N2eDhNcUxRYzJOUHQ4aHJlYnUxa1NfNEREZy1Pd1RPSWtkbUNPLVcxby11dWcwRHRkeGNZamRLU2haM2VkR2o1SnNLUHZQbElmWEU5Zmc2U2NCVmJYSWppX1pVU2tYVlpsVldnUW9vNVg1YlFZUG11bkJ4QXU1VHBGTzlSYjJNN3VzVm9aamXSAacCQVVfeXFMUGZfYnNVZFljVXRxMjh2VU80X2dieWFhZGdKSDZwZ2hPVVNRbFdRUkRzNTVTS0NuM0JsYWNVWHZxc2JaQXFOM0pxR0FxUktPX0d3Z3Q2aXlVVkdUeV9MTDNuRC0yMVF1azNXNm1RZ254R2U1WDlubzg0SEpMbmhuM1J5TktmRDN5YjM4Nk5XcVVxRm5WX2l3b0xCdzgwSjcwdEJBTWJKRDNPOGs0czJ0WnFZZ1UwTlFfSG4xZjV3MXhWRE5wZU81RGFYNGNuMGpiQXBBMGxQZGt1S0pjWTF0bzcxWTdhQjFtdU56NUpTbjh4MUpDZjZoNnZ3cFE0dXhJblBkNE9UNktWYm9jY0dXNW5qcTRwX1MzdmtvQWVEMUR3bzluQUFnTQ?oc=5",
-   "source": "The Hindu",
-   "published": "Mon, 28 Dec 2026 12:39:12 GMT",
-   "lang": "en",
-   "query": "Communist Party of India Marxist",
-   "id": "0dff3bffc6a3",
    "status": "待核实"
   },
   {
