@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-31 01:04 UTC",
+ "fetched_at": "2026-12-31 07:04 UTC",
  "source": "Google News RSS（共产党/工人党关键词）",
  "note": "自动采集的候选动态，未经核实；由编者审核后写入 data/parties.json 的 news。",
- "count": 25,
- "zh": 10,
+ "count": 27,
+ "zh": 11,
  "items": [
   {
    "title": "白宫在美国对古巴发动军事打击后，发布事实清单阐述美国对古巴发动军事打击的原因。白宫还特别指出，古巴共产党政权已将古巴变成美国最主要外国对手的战略据点，为中国、俄罗斯、伊朗及委内瑞拉提供情报、军事合作和力量投射平台。白宫并特别关注中国利用古 - Newswav",
@@ -13,6 +13,16 @@
    "lang": "zh",
    "query": "古巴共产党",
    "id": "c1e28782a04e",
+   "status": "待核实"
+  },
+  {
+   "title": "美国对古巴动手了！五十多个共产党发声，我却想起了毛主席 - 乌有之乡网刊",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrTFdNU1B4ZG82bXd1aW5fV1ZqY3B2RG9oY2lSa3k5c3ZrZjNIRDdsWFlYZ3lMQl96OC01d1FFUEhDdXZUQ3RLMTk3eWJ6LWM1X2I0dXk3M0l1UkpGMVhpNW9lekQ2bGc?oc=5",
+   "source": "乌有之乡网刊",
+   "published": "Tue, 29 Dec 2026 08:16:05 GMT",
+   "lang": "zh",
+   "query": "古巴共产党",
+   "id": "3efeb27be4c7",
    "status": "待核实"
   },
   {
@@ -156,6 +166,26 @@
    "status": "待核实"
   },
   {
+   "title": "\"We will not be cowed down\": CPI(M) condemns police manhandling of Manik Sarkar during Cuba solidarity march - Maktoob",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTm5pZmlkaXBJYjlCTUpMQlhGaFVFemV2SXZ0ZWhnWEVtWHhqUUFhUzM0aFM1Y1lSLTN3U3Zyb2E0NEtMMTc0bkxpZWV4alpJZnFGbnA1WnpaOXJaZlFsUkhTelVHZXFpQUdDMkJweEZoWk1fVGMtZjYxSUMwRnBnR0RNVU03ZUZScy00aTVDakZTMHlRa2VXU2pQX0J0d0ViLTA3SmZaVnBPZXh6U19kaEVTcVEtRHBXYlQ2Wjg4b01KVEd5TWdRNll4U3pscnpxWGJYREx3cG9rX2QwbHpIMUJR?oc=5",
+   "source": "Maktoob",
+   "published": "Thu, 31 Dec 2026 06:47:47 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "fa9677d50de7",
+   "status": "待核实"
+  },
+  {
+   "title": "Kannur Mayor questions delay in action against CPI(M) office functioning without occupancy certificate - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRHlCOEc2WEkySUlZU25EQTd3clQ5TWRUNUFSTTNRdWhOdXc3cjhsM2UtUjZVWEx6VFR5OWJJRm9mSTR3alBpWnBOOWZLY09vVUZIQ0RBTDF2Zl9tTjg2Z1dGUmVJQUVQRnU3VlVuT0pmZDEzcmVMOTJqa0xneW82VkhNcDZiWVl2X1hhODQ0Y01qSXg1VHF5bFd5T3E2NmdRd1hCRE9iU3hBLVJCV2F3RHdOZ1ZlRDlpb1NURnVxV3JnWVh2MFhNODV6dlRaZnVJZkZGUDRndlVOTXhxQ29NOU9GdmFjQUVjLWM0WWxZdGg1emN5SHhLTE930gGAAkFVX3lxTE0tcUF3QXhLNnhIc0dUSXBqZTBYVVZTNFBoazRGOXZjQXE1bTFjcXUwM1prMkY0b01DZ2IxR2hubHlvODFfMXpHdjdjcERDYWF6YmlXV1ItYmpZZmF0Vi1HTV9lN2U1b0laNXNaZzlSbG9qTnZ0LXVTLTJtSjRfOFVqMGsyYV90cjgwQjdLNjR2QTRIbkZIUlhobV9IZF9jMHJhS3hkV3ZXRWxTTGp1X2RGbDlfQXJYc0Zoa28wUVpacTdmRXZuYzlBcDM1ejFvVklyUGZIbkxaU2g4cE8zcTM5V2pXaHVCbzBLTm9JRnp0TDlHc3ZaS2JaTEluekhfNFQ?oc=5",
+   "source": "The Hindu",
+   "published": "Thu, 31 Dec 2026 01:30:00 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "21948479edeb",
+   "status": "待核实"
+  },
+  {
    "title": "COMMUNIST PARTY OF POLAND SIGNS DECLARATION BY COMMUNIST AND WORKERS' PARTIES IN SUPPORT OF CUBA - Ministerio de Relaciones Exteriores de Cuba",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc0ZVQmd0cGt1cUZtUWFUbmZRS1FmdUtybnBSWTBQSG1NOE1wUnVIU1BSekthLWNQN205TmFoYWhwTFBNcFlzZlBUckJTbG5MczhBTXd5dWJkN21UY1VMZUs5Q19sUDRnZUtFM3F4UDI5a3dac3JQczFIcGVrMkNBRVhmZXBaTG16MVRuU2l4MGFyYUV2Y3NkLXlpcTdQRmFmSjZhbHBua2o2dVk1dGprM211Ty1SZEVKWDJHU0V5UGN3dFYx?oc=5",
    "source": "Ministerio de Relaciones Exteriores de Cuba",
@@ -223,16 +253,6 @@
    "lang": "en",
    "query": "Communist Party of India Marxist",
    "id": "f87a5df48646",
-   "status": "待核实"
-  },
-  {
-   "title": "CPI(M) accuses Centre, State of holding back funds for Madurai Corporation - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdnQwZW5XUjVFSWdJandzeFRiN0lSQWJPX1J4bWdkeWF6TFZGbkp0TGtjU2lTNHU2UlMxNE9hcFp4RERYdkd1U2RRdWZHTDdTQ0VlWVRHcTZrX25aSUlHbHRyc1RXTXl0d05tQkl2bm02NllmUVl4eHNyUFBtOUFfaE9rN3Q0NGEtclRXNjN5WUgxUnNSdkxTdGNsSlR3X0ZrN2dfdEpSZ00wQW9Ncm9fV0QzVDdneGRjQU5zcjlmZ1VESDg5RnpuY1NfZVNlamlydnfSAdgBQVVfeXFMTnRFLXlDSWVtaTJsb0loR0hjMWFXSkZKUlhJVWFES1JEV1FPTzk2NE5tUnJLbzdxd0NZQk1uVDZaTkRiSHgxZ3NRdUtLQnRycXZ5YjluZE5oUmZ3VHRwYVh6MkZwSjVBNkM3UUYyenRiUWN4a3hrclhuSFRINVJKNDJ5QV9INU9rakRnR1FwQjVPYmFwWWVFYzBLbDFMR04yUVpyNWdNQWRVQXRpRGM1VWJFNGZUZktDbUJpcE5JUC1YVU1xX0kwYmY0YUI4MldmNmNER3FaTW5t?oc=5",
-   "source": "The Hindu",
-   "published": "Mon, 28 Dec 2026 16:18:08 GMT",
-   "lang": "en",
-   "query": "Communist Party of India Marxist",
-   "id": "a088e39e3992",
    "status": "待核实"
   },
   {
