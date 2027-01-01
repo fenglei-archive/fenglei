@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01 01:04 UTC",
+ "fetched_at": "2027-01-01 07:04 UTC",
  "source": "Google News RSS（共产党/工人党关键词）",
  "note": "自动采集的候选动态，未经核实；由编者审核后写入 data/parties.json 的 news。",
  "count": 36,
@@ -61,7 +61,7 @@
    "source": "DW.com",
    "published": "Mon, 28 Dec 2026 16:00:22 GMT",
    "lang": "zh",
-   "query": "古巴共产党",
+   "query": "德国共产党",
    "id": "0073ca14a1a9",
    "status": "待核实"
   },
@@ -116,6 +116,16 @@
    "status": "待核实"
   },
   {
+   "title": "Communist Party leader's New Year message: 'With a much stronger KKE, a rock and beacon of popular hope' - Μακεδονικό Πρακτορείο Ειδήσεων",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZzhWMjV6ZmFObFg0MmxlT1JDblhGTS1TeGlrUFNtYmdLd2kzVngzaFE5M2tIMjZvSjFPSzQtaVZwYzhlRjlpUWxVTk1LM2ZIVmx4MlFYYVVBN1lPbFJtTVRta1hpTUg4cE9DRzJjc3hfM1VuT1puY2VOSWtkWUJ4RWpLNUx6eVFJRUR6NkVUUlQxNWt2aDdheEo5NU5QLWhreGJka1dSTm1JLVhFWkpqVTRPR0tsOUs0MU5WbUc3R3pEUGJEMXhfcldhckNoclVLSGNIWU45NnJEQUU?oc=5",
+   "source": "Μακεδονικό Πρακτορείο Ειδήσεων",
+   "published": "Wed, 30 Dec 2026 08:00:00 GMT",
+   "lang": "en",
+   "query": "Communist Party of Greece",
+   "id": "1cc1c3f2167f",
+   "status": "待核实"
+  },
+  {
    "title": "Licensable picture: French Communists Rally In Caen In Solidarity With Cuba - Reuters Connect",
    "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPdDhicmVpa2YxeW1vVE5rRWZubkFpcjdHUFE2cXJ3bDBXbTRYTlBSS1l3VlAtS2RHdzFpcy1lZlJGYlhiYnBmcTN0QmFVNTQxSnMxanFIZnlYSElMM2RoQlltQnpBTHQ3a21pM0F5blp2X3pVcHJMMk8xSkM2R3NreE8welAtam9jV3pqVVhVQjRhWk9OMlFXTWtGNGZCRlRMOXVzVmh2WW5UcVFCZk9pREoxVVE2VC13OVVzdm9BRE9ZR0lMYXRXV2dMZ0VzR0tBQVJNZW1VYlN2a0VHYnRrN3kwVHNNNWVzc1VrMnNDZ1BnSzVJSTVGQlNrT04yWnJRbFBmVkVuTW1PZlItejAwNnEwWldtREYyaXVFMlg4aDBGeEpVMXozdVFvZExFaFlyMnJqZE9JaC13cmlaX3FMLUlqa0tpQXFqdWpoT2t2N1BtTjJCbl90UGgzZw?oc=5",
    "source": "Reuters Connect",
@@ -166,16 +176,6 @@
    "status": "待核实"
   },
   {
-   "title": "Communist Party leader's New Year message: 'With a much stronger KKE, a rock and beacon of popular hope' - Μακεδονικό Πρακτορείο Ειδήσεων",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZzhWMjV6ZmFObFg0MmxlT1JDblhGTS1TeGlrUFNtYmdLd2kzVngzaFE5M2tIMjZvSjFPSzQtaVZwYzhlRjlpUWxVTk1LM2ZIVmx4MlFYYVVBN1lPbFJtTVRta1hpTUg4cE9DRzJjc3hfM1VuT1puY2VOSWtkWUJ4RWpLNUx6eVFJRUR6NkVUUlQxNWt2aDdheEo5NU5QLWhreGJka1dSTm1JLVhFWkpqVTRPR0tsOUs0MU5WbUc3R3pEUGJEMXhfcldhckNoclVLSGNIWU45NnJEQUU?oc=5",
-   "source": "Μακεδονικό Πρακτορείο Ειδήσεων",
-   "published": "Thu, 31 Dec 2026 19:37:59 GMT",
-   "lang": "en",
-   "query": "Communist Party of Greece",
-   "id": "1cc1c3f2167f",
-   "status": "待核实"
-  },
-  {
    "title": "Keralam CM V.D. Satheesan faces criticism from Congress, CPI(M) leaders for alleged ties with right wing lawyer - The Hindu",
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNbkVZU3M2bGpLR3BYdjV6c0FmN0FReUFyWGpidTZ3aGpfR1VjRllJNzZhTFI2MG9ncEZqSklMc1RWM0MxSjhOTFhjWDVKZ3dPTU5QOXlSNTlXSDl2amJEbXV4SFdSbWk1VENFNV92ZzAzWTNjczB6Mk82Tnd6eUJzYmI1NzlCbXpUYTl5eGt4Q2daV2hITzM3YWtOSzM2VkdKWjVNV0RCZDhaelZqOW5RWkhZTnQweEs3dzN6Z0tmUmZFcWtjZFM1eHFPemVwM2NnREdCRTR4dHJwVThRVjRJMnhzWUVaTXQ3TzBnOXpiaVdEekJ4RzBpaXN4SlV4N0RPVkHSAYgCQVVfeXFMTXNhWFdLMXdxb0FSY1F4LTJBMlFVcnR2ZFFuc0NieEtxWmRubHRmX3ctZ2pQYVhzZk9BSkRDMTVSLXNFdjJWNkhJTVBUSHhBanhySWd6OVpuNUVmNUNzeTcydVV1TGdZYm43TTZud0o2U20xUjQyNmY1LTFEZEtLd1pQVTM3azJHTVdmWTU3V0dKVGl3M3dxT1QwV1ZEZVdpd25NR2IxSnk4YUFLWnk4UUpDamhKMEo4NGN3VGpOM2dTemhjSmNCZUM0TXZkRUxGa0pDYldnaHM4SVc2V01JRXdCWl9XbWcwSjJrVDJPWlVGNkt5Q18yNmw3QjRNUHdjWVNsVVJQajRM?oc=5",
    "source": "The Hindu",
@@ -193,16 +193,6 @@
    "lang": "en",
    "query": "Communist Party of India Marxist",
    "id": "68a9cabd97ee",
-   "status": "待核实"
-  },
-  {
-   "title": "White House Eyes 1954 Anti-Communist Law After DSA Backs Cuba - The South Shore Press",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdUNkVk9SaDBGMkVJUHhjempkc3F3Z0RxUElWU2stczlyZF83UmRaSWsxRkF2X1VzQVY1aVlZNVhGZ0hRSGNYbUdsVzNiYzg3MlRaSnIzb3VZNUVNNkRKYjB5Y0k3cGtBd25PWmJnMlVndU1xQkh2OGNsQlZIaURnZHJaeFJUb3VzSFJFajdGdncyTlBTYXlHdC1GUHVBN1RFTWJmYVVwbEJBQTFSX0FN?oc=5",
-   "source": "The South Shore Press",
-   "published": "Thu, 31 Dec 2026 14:06:51 GMT",
-   "lang": "en",
-   "query": "Communist Party USA",
-   "id": "7cda9865c93e",
    "status": "待核实"
   },
   {
@@ -266,16 +256,6 @@
    "status": "待核实"
   },
   {
-   "title": "Kannur Mayor questions delay in action against CPI(M) office functioning without occupancy certificate - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRHlCOEc2WEkySUlZU25EQTd3clQ5TWRUNUFSTTNRdWhOdXc3cjhsM2UtUjZVWEx6VFR5OWJJRm9mSTR3alBpWnBOOWZLY09vVUZIQ0RBTDF2Zl9tTjg2Z1dGUmVJQUVQRnU3VlVuT0pmZDEzcmVMOTJqa0xneW82VkhNcDZiWVl2X1hhODQ0Y01qSXg1VHF5bFd5T3E2NmdRd1hCRE9iU3hBLVJCV2F3RHdOZ1ZlRDlpb1NURnVxV3JnWVh2MFhNODV6dlRaZnVJZkZGUDRndlVOTXhxQ29NOU9GdmFjQUVjLWM0WWxZdGg1emN5SHhLTE930gGAAkFVX3lxTE0tcUF3QXhLNnhIc0dUSXBqZTBYVVZTNFBoazRGOXZjQXE1bTFjcXUwM1prMkY0b01DZ2IxR2hubHlvODFfMXpHdjdjcERDYWF6YmlXV1ItYmpZZmF0Vi1HTV9lN2U1b0laNXNaZzlSbG9qTnZ0LXVTLTJtSjRfOFVqMGsyYV90cjgwQjdLNjR2QTRIbkZIUlhobV9IZF9jMHJhS3hkV3ZXRWxTTGp1X2RGbDlfQXJYc0Zoa28wUVpacTdmRXZuYzlBcDM1ejFvVklyUGZIbkxaU2g4cE8zcTM5V2pXaHVCbzBLTm9JRnp0TDlHc3ZaS2JaTEluekhfNFQ?oc=5",
-   "source": "The Hindu",
-   "published": "Thu, 31 Dec 2026 01:30:00 GMT",
-   "lang": "en",
-   "query": "Communist Party of India Marxist",
-   "id": "21948479edeb",
-   "status": "待核实"
-  },
-  {
    "title": "CPI(M) Condemns US Action Against Cuba, Calls f… - United News of India",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbkViR3pLTVBmNzJZaTBjMFExX1k0RmJFYWtVeEpwaXFCbzB4Ym5xaF9oOVNud1ZTZXFZWVlIaEoyZGtaeHZfOVJSUjM2eXVhYnJWWXZNWEhHUktsbC1vWGJ1bGNLQ20zbHZvTXhDRGc3d3Q2OU1FVS0xR1R6YlVnUU5QWVBsT2trOVJEdVpURGVsSDlTUEZ1di1xX0R4amk3d2RHckpFUU83cXc?oc=5",
    "source": "United News of India",
@@ -336,16 +316,6 @@
    "status": "待核实"
   },
   {
-   "title": "Communist Party leader's New Year message: 'With a much stronger KKE, a rock and beacon of popular hope' - Μακεδονικό Πρακτορείο Ειδήσεων",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMEx4VXhocXpRd1FTcDlwaE0xWlVOR29XYTVIQV9XTTV3dnlsSFBaeTRORzRXM2ZFT2I1X1Q0SUduRUZtRkxrVHk2a29jd0k5UUtkcTM0NTlVbGk0QjdKSnZ6QWlpUTdkVmJJMEN6TTFEdlQtX2FfNnhsc1R4LTZfeUw2Mk1lY1p4MjFmNzBnOWFac09YT1RGRHlOTVpxVXdjUjdaWHVNWHdxdGFRVFpTNHRtQmtyU2xOVW82dTJJM2I2Mk5fbU9feFl2RzlxNTd2M3pkaGpn?oc=5",
-   "source": "Μακεδονικό Πρακτορείο Ειδήσεων",
-   "published": "Mon, 28 Dec 2026 08:00:00 GMT",
-   "lang": "en",
-   "query": "Communist Party of Greece",
-   "id": "bda23940d6d4",
-   "status": "待核实"
-  },
-  {
    "title": "Lu Kang Meets with a Delegation of the French Communist Party - 中共中央对外联络部",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WRXdvb3Z5cTZNMWhZXy1IbnRia3g2Wm1pR0lKbUxjOGFqU0ZVb0pfOVBMTDhoc0tBaVRieXJBVDBPYmRxbndPV2dDWVpNa2hudHY0SnVocnMtTHl4UnlZaXRrOUp2Y2xZWE9WT2pULWNYY29SZXNFLVBB?oc=5",
    "source": "中共中央对外联络部",
@@ -356,6 +326,26 @@
    "status": "待核实"
   },
   {
+   "title": "Vigilance summons CPI(M) leader P.P. Divya in corruption case - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORkM1SGxOZjJpZkRtcWlFQ3FfVS1RLUgzdTFOVGxTRzlyOTQzS1E3STJNdnYweFVYNjF3UlVjM2VRSW0wMDVEbERCR0Z1OTRMdndrdHRST2RuR3VEMjFJdVV5RHZWaXpHN3U0a2xMQU5WeUVVNUpITzBYTG5LOVhBNWNVS2Y5YXBRYXhPTEtyZ0hpcy1kQjhSa3gyek1tTjZkcEkwTGZTdFYtRHhsdjdOeG1ncThiaFBJS2NfLXFuZC3SAccBQVVfeXFMTVIxZXRPTUhNaUd4MnBLUk1CNnFFV3JPNDJyYzc3ZGt6WXJpVEpmRXhabHZUblQ0T2ppdEtTdzNGNXNEcHFPUkU4dlVJLWoxRTBCM0t2Y0Q4eGRQeWJrNE4zOGNRY3NIcHlCWlV3YkRGaXpGT24wWURkZmRBQS13WGFWdkxMci1lMEtBSk40NUh0Vi10LUNyUEZ0WGFHR2dxa3ByVDRodUVldTJkZjh0d2J5RVE3ck0wTEVqV0ZvR084amRkX2lYZw?oc=5",
+   "source": "The Hindu",
+   "published": "Fri, 01 Jan 2027 06:34:07 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "30b611d11dbd",
+   "status": "待核实"
+  },
+  {
+   "title": "CPI(M) slams Government over Delimitation Commission, seeks withdrawal of notification - The Pioneer",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYWZCdWtwU1g3NzU5dDBhdkZReTBrMU5WeElXRzJXdTYzQkpUYmw1UUtNeDU5bVgwUjg3QVVGRVZyRTgya2x3WkltM25qVHhaYnp2RVFrc1ZiMnVJWGF2WVZJYUROSXctY1lBbGdlSW81bFBlU1otanpZSWFiLVZQTm5oX3RIdFNPajI3SWpPaGhuVUNaZUg4NlBnYzM3WG90RlNoMkI5dlVJTEZoVERyX3FvU3nSAcIBQVVfeXFMT0d0V2M0MHhQc0FIV3Q2aWlYXzh1S20tMFZ3RlBpdWFIaW1YbFI1ZWoxemNsd3FFR29ZS2JOSFZac3Y0UTVOem5nMVpzY2sxbFdWRzQxMmpTNXNzTHRLWFJhSkQ2MXZfLVBlcU12SWttM1ZqYk1aQ2JFcENOWGVOZ0VoNXJNOUtRclhfZXFZdXE3bmdOZFNQUDRscmJjYWczMGtSY2ZrbWxHS1VxVFlPdnJyT2RLb3VvNnV3SnpVc3F2aXc?oc=5",
+   "source": "The Pioneer",
+   "published": "Fri, 01 Jan 2027 03:07:31 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "f39e356d717e",
+   "status": "待核实"
+  },
+  {
    "title": "Is the Communist Control Act still in effect? What courts have said about the 1954 law - Nacionale",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcEM3UUZZQWtIc1ZYVm5DekdZdW5ScVBZc01yd1BsZ2QzbTdfSXppNUV4UXktNC1BZ2NVMW9DMUhVV1NVR05laHNHbFFzYXZRYk16T1Ztak9DeGRrSG1ucnRXcHU3OG9OSmp0bDJCYkdNYkpReFFtcmdGSmU0QW03QUY5UmlxRWczanV4NUIyT1E3WDQxaWttSmNjUWNUbU9uNzRGeGRrN1JUWUszeXJzMHpVTQ?oc=5",
    "source": "Nacionale",
@@ -363,6 +353,16 @@
    "lang": "en",
    "query": "Communist Party USA",
    "id": "4ba5c9330f1c",
+   "status": "待核实"
+  },
+  {
+   "title": "Trump brings back 1954 law that sought to ban the Communist Party - NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbW5Tb2xSVzcwcFVWQWp2eTAxOExzcFk3cGZIM1hDNzRIMGk0c05jQ0hfRzN0eXh6XzhYMDNCWHVWUk8wenZWc0lwNUV6Z0xZd1BMTVZwSWZnRWhSdDQtU0E4Q0cyY1NwMlNSRmhFSzZuUEhtYk5nWl9xVl9DVTV1Q1Fqal9jVTNIV0szNkhQSmFWSkZOMGIza2prdWZXVG5POGVKMkJLSmkyTFpMM2VPVXdTRlVpenlVWFA0VVJQemdZZmVFMFE?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "published": "Fri, 01 Jan 2027 00:22:30 GMT",
+   "lang": "en",
+   "query": "Communist Party USA",
+   "id": "141b38e46778",
    "status": "待核实"
   }
  ]
