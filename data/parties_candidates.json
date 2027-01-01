@@ -1,8 +1,8 @@
 {
- "fetched_at": "2027-01-01 07:04 UTC",
+ "fetched_at": "2027-01-01 13:04 UTC",
  "source": "Google News RSS（共产党/工人党关键词）",
  "note": "自动采集的候选动态，未经核实；由编者审核后写入 data/parties.json 的 news。",
- "count": 36,
+ "count": 37,
  "zh": 10,
  "items": [
   {
@@ -41,7 +41,7 @@
    "source": "乌有之乡网刊",
    "published": "Tue, 29 Dec 2026 00:13:15 GMT",
    "lang": "zh",
-   "query": "德国共产党",
+   "query": "印度共产党 马克思主义",
    "id": "6b165136fa50",
    "status": "待核实"
   },
@@ -61,7 +61,7 @@
    "source": "DW.com",
    "published": "Mon, 28 Dec 2026 16:00:22 GMT",
    "lang": "zh",
-   "query": "德国共产党",
+   "query": "古巴共产党",
    "id": "0073ca14a1a9",
    "status": "待核实"
   },
@@ -103,16 +103,6 @@
    "lang": "zh",
    "query": "日本共产党",
    "id": "e449333e2981",
-   "status": "待核实"
-  },
-  {
-   "title": "CPI(M) to publicly censure T.I. Madhusoodanan over controversial Payyannur speech - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVW1KSG1KWm5iUk1PN2cxUDZjLUFpWTVDSEIwY0ZqcjRrb0RLbDhsd2hsVHhlX0Y2SnloT2tjMGNFR0xkbDJCQnc3MVQ5MXdVRFFxMWc0dXhKa0JBWTZRdkpPWUhLbzJiVlBUR3ZEdGtHUWk4b096ejltWjF4Ym9CMU5IMVVoWWpWVU1SUnFfYkktRmZvMEpZTUQ5UlZNV2ZOZ0FMQ1kxWjBZTVAwVm5ZTzVoaXhDOUtSUDIwVEM1NnNIcEVlbTY5dG9FbEszUjh3eklRLXJmbFVJVzDSAeIBQVVfeXFMT0tNbHQ0QzlBVWs5T2JLWFh5aVl3STNmT3RFbDI0cFoyZjB3Tmh5N1l6elh0VEExbXRzcUhMNmRfa01NSWRNelJrWk5wcjFwM3luc2NENzhqV2F0YXhQd1U5eUswQ2JrVmZXQjNtczlvZVdXTnhjMW1QTFhqYm1DOWRDWkhPYVhRZ01OZWowSjBBbWtJLVNpWWVlZFB3dTVsVU5FdkJPeHFmTHV5cmFNZmZDZFJzVGpPX294cVhuTjhGb2pSbU9nUFdmSGlDbVMzOGFaUFllSUxjOWtaWTFwZklzUQ?oc=5",
-   "source": "The Hindu",
-   "published": "Wed, 30 Dec 2026 13:05:03 GMT",
-   "lang": "en",
-   "query": "Communist Party of India Marxist",
-   "id": "2e0b0d5bca7d",
    "status": "待核实"
   },
   {
@@ -326,6 +316,26 @@
    "status": "待核实"
   },
   {
+   "title": "CPI(M) Opposes Hike In Court Fees, Stamp Duty; Backs Advocates' Agitation - Outlook India",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMkFDR3dyNk8tME9RVUs2Mm4zM2dNTGhDbnVOQkphaFFuRzFVakx4cUNxZFhUUE9vNUVXemtJd2l5YkZhV3BESGozSlNSSlllaUxWRE5Xa2JpVENoXzczVnlUUVMtaGc4b1lJSnlRVmJyQUlyeXBSY3dVS1RsOEowbkRHbTBldGlMVTJTVmQ1Uk94Y240b3VCdV9pclRHM1c0TUZXWmNUN0VnRGfSAbgBQVVfeXFMUDl4R2lGSkMtTTBhSmQ1cEVtQUhWbncwZ2lmX0hyaWxIZUtDY0ZLTlB2NUE2ODlRVXNIbG9uc1doUzBfZWUtWXNqOXRmNlRRM053WlJKUFBRSEJ2dHYtcW53Q3VWSGc1dW5HRGIwcXRDSm5qSWdmREUyUkJQOWpNUTJyYnoxLXV6b2FBZGg5RTQ5bkVMSFJtNEk5WmVhdFFRMlJXMVRFZTVJSGdyd0xsTjg4Q0Rqa1B0SQ?oc=5",
+   "source": "Outlook India",
+   "published": "Fri, 01 Jan 2027 10:31:39 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "b0562f544d3e",
+   "status": "待核实"
+  },
+  {
+   "title": "CPI(M) opposes hike in court fees, stamp duty; backs advocates’ agitation - ThePrint",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd0FIN1I4MENmQlMwWW9KYjVRYWFkS084TE5zZDRxQ29ZbFVGemF1QURCTWtJdl9jdGlhejFqWmx3a2t6VjZtQmVDZjZFaGFDa04xWHBLM0ZZcWg4c2lrV003a25qX0FZTzZmbjBsUEE0elkzeFRGdUpuRHlFODV4ZFA3Y3pDM3pNZWd2RzlabWtFVERzdVl3WGlLcFJ0X054YUtRQUVn0gGrAUFVX3lxTE11bE9ucG1Ib2tLaDRtQk9CQ2pTQmY1cTVvWXlXUDZUSUJPcDRrV1BRcVJjNUlfZ3g3Z0Z0blZsd1hncjJBeGhScXI1NVJyQUFETUk1TlBRVVd6Z1JydVBLWmprZVpuc2lKTW1NX1dJZVI2eUczUTNJOG9nUGlaODY3Q0VZYkRUTEhuY0k5NFVVMU9UY3JrV0Q4MEpRakVtYnB0RHVPTEZJRFFNbw?oc=5",
+   "source": "ThePrint",
+   "published": "Fri, 01 Jan 2027 07:50:48 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "d85bfc4acdf9",
+   "status": "待核实"
+  },
+  {
    "title": "Vigilance summons CPI(M) leader P.P. Divya in corruption case - The Hindu",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORkM1SGxOZjJpZkRtcWlFQ3FfVS1RLUgzdTFOVGxTRzlyOTQzS1E3STJNdnYweFVYNjF3UlVjM2VRSW0wMDVEbERCR0Z1OTRMdndrdHRST2RuR3VEMjFJdVV5RHZWaXpHN3U0a2xMQU5WeUVVNUpITzBYTG5LOVhBNWNVS2Y5YXBRYXhPTEtyZ0hpcy1kQjhSa3gyek1tTjZkcEkwTGZTdFYtRHhsdjdOeG1ncThiaFBJS2NfLXFuZC3SAccBQVVfeXFMTVIxZXRPTUhNaUd4MnBLUk1CNnFFV3JPNDJyYzc3ZGt6WXJpVEpmRXhabHZUblQ0T2ppdEtTdzNGNXNEcHFPUkU4dlVJLWoxRTBCM0t2Y0Q4eGRQeWJrNE4zOGNRY3NIcHlCWlV3YkRGaXpGT24wWURkZmRBQS13WGFWdkxMci1lMEtBSk40NUh0Vi10LUNyUEZ0WGFHR2dxa3ByVDRodUVldTJkZjh0d2J5RVE3ck0wTEVqV0ZvR084amRkX2lYZw?oc=5",
    "source": "The Hindu",
@@ -349,7 +359,7 @@
    "title": "Is the Communist Control Act still in effect? What courts have said about the 1954 law - Nacionale",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcEM3UUZZQWtIc1ZYVm5DekdZdW5ScVBZc01yd1BsZ2QzbTdfSXppNUV4UXktNC1BZ2NVMW9DMUhVV1NVR05laHNHbFFzYXZRYk16T1Ztak9DeGRrSG1ucnRXcHU3OG9OSmp0bDJCYkdNYkpReFFtcmdGSmU0QW03QUY5UmlxRWczanV4NUIyT1E3WDQxaWttSmNjUWNUbU9uNzRGeGRrN1JUWUszeXJzMHpVTQ?oc=5",
    "source": "Nacionale",
-   "published": "Fri, 01 Jan 2027 00:33:12 GMT",
+   "published": "Fri, 01 Jan 2027 00:33:00 GMT",
    "lang": "en",
    "query": "Communist Party USA",
    "id": "4ba5c9330f1c",
