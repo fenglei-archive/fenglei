@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-31 19:04 UTC",
+ "fetched_at": "2027-01-01 01:04 UTC",
  "source": "Google News RSS（共产党/工人党关键词）",
  "note": "自动采集的候选动态，未经核实；由编者审核后写入 data/parties.json 的 news。",
  "count": 36,
- "zh": 11,
+ "zh": 10,
  "items": [
   {
    "title": "美国对古巴动手了！五十多个共产党发声，我却想起了毛主席 - 乌有之乡网刊",
@@ -106,16 +106,6 @@
    "status": "待核实"
   },
   {
-   "title": "战争部长皮特·赫格塞思刚刚对古巴共产党政权抛出了这番话“我不会向观众透露[军事计划]……”古巴政权修改了其紧急防御计划 - 网易新闻客户端",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83Y1NaekNrLUtqM0xrMEpEb0RIN1diZF9ScnQ1eHdOTFdKX0t1a0R5Mmxydkp3ZzdsUEhtaEdxWE5yZTZZUUhEc3N1ZWJMLVA3eklYaWFrUUtNSUNjQWtjLThqTXc?oc=5",
-   "source": "网易新闻客户端",
-   "published": "Mon, 28 Dec 2026 03:18:05 GMT",
-   "lang": "zh",
-   "query": "古巴共产党",
-   "id": "7c5954ceaa34",
-   "status": "待核实"
-  },
-  {
    "title": "CPI(M) to publicly censure T.I. Madhusoodanan over controversial Payyannur speech - The Hindu",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVW1KSG1KWm5iUk1PN2cxUDZjLUFpWTVDSEIwY0ZqcjRrb0RLbDhsd2hsVHhlX0Y2SnloT2tjMGNFR0xkbDJCQnc3MVQ5MXdVRFFxMWc0dXhKa0JBWTZRdkpPWUhLbzJiVlBUR3ZEdGtHUWk4b096ejltWjF4Ym9CMU5IMVVoWWpWVU1SUnFfYkktRmZvMEpZTUQ5UlZNV2ZOZ0FMQ1kxWjBZTVAwVm5ZTzVoaXhDOUtSUDIwVEM1NnNIcEVlbTY5dG9FbEszUjh3eklRLXJmbFVJVzDSAeIBQVVfeXFMT0tNbHQ0QzlBVWs5T2JLWFh5aVl3STNmT3RFbDI0cFoyZjB3Tmh5N1l6elh0VEExbXRzcUhMNmRfa01NSWRNelJrWk5wcjFwM3luc2NENzhqV2F0YXhQd1U5eUswQ2JrVmZXQjNtczlvZVdXTnhjMW1QTFhqYm1DOWRDWkhPYVhRZ01OZWowSjBBbWtJLVNpWWVlZFB3dTVsVU5FdkJPeHFmTHV5cmFNZmZDZFJzVGpPX294cVhuTjhGb2pSbU9nUFdmSGlDbVMzOGFaUFllSUxjOWtaWTFwZklzUQ?oc=5",
    "source": "The Hindu",
@@ -166,13 +156,23 @@
    "status": "待核实"
   },
   {
-   "title": "Communist Control Act and DSA: White House Review, 1954 Law Explained - www.mcgoo.com.au",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORGJ5UUZsbjZVQXIwVDM2eGdkY2lmMFBfOGRwVWtZcFVrdmhHUFhrejljbFRjeUhlREItTzhqMm52RlRnaFhRbC1WblhJWEptZUNyM2Znd3p6RXdTS0VnbVpIMW9WZFJzblc1c255d2VqX1kxXy03XzBTODlmck9zUmlIZWdjMzVtT3dLOHJPOUotNFNuZHJkYQ?oc=5",
-   "source": "www.mcgoo.com.au",
-   "published": "Thu, 31 Dec 2026 18:49:41 GMT",
+   "title": "What is the Communist Control Act of 1954? The Red Scare law Trump wants used over Cuba ties - Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOFBDTnBxQ2pzVTVJLUx0YjRuREduMmctcE5CRDMzdXNFQWxXRkNBX0dhcHpGZkhhbzVxclFyUWdJbktjYXMySWlJM0lTaHVYVGJOVWowS2xsOE9XQ19TRURsalRKaS1neHNCa0ZwS3FTUGdjRkt6S0VXNy1tSG52UC1IeElFcXJMVG1VTWpVeHJTbFNKd3dSMlVIMA?oc=5",
+   "source": "Nacionale",
+   "published": "Thu, 31 Dec 2026 23:26:22 GMT",
    "lang": "en",
    "query": "Communist Party USA",
-   "id": "36046887542e",
+   "id": "4e0240472ed2",
+   "status": "待核实"
+  },
+  {
+   "title": "Communist Party leader's New Year message: 'With a much stronger KKE, a rock and beacon of popular hope' - Μακεδονικό Πρακτορείο Ειδήσεων",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZzhWMjV6ZmFObFg0MmxlT1JDblhGTS1TeGlrUFNtYmdLd2kzVngzaFE5M2tIMjZvSjFPSzQtaVZwYzhlRjlpUWxVTk1LM2ZIVmx4MlFYYVVBN1lPbFJtTVRta1hpTUg4cE9DRzJjc3hfM1VuT1puY2VOSWtkWUJ4RWpLNUx6eVFJRUR6NkVUUlQxNWt2aDdheEo5NU5QLWhreGJka1dSTm1JLVhFWkpqVTRPR0tsOUs0MU5WbUc3R3pEUGJEMXhfcldhckNoclVLSGNIWU45NnJEQUU?oc=5",
+   "source": "Μακεδονικό Πρακτορείο Ειδήσεων",
+   "published": "Thu, 31 Dec 2026 19:37:59 GMT",
+   "lang": "en",
+   "query": "Communist Party of Greece",
+   "id": "1cc1c3f2167f",
    "status": "待核实"
   },
   {
@@ -203,16 +203,6 @@
    "lang": "en",
    "query": "Communist Party USA",
    "id": "7cda9865c93e",
-   "status": "待核实"
-  },
-  {
-   "title": "Trump Plots Going After DSA Under Communist Control Act - Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZGhyQ3lrWUVMQk90LVJka1BRa1dxeUxyMjIxYlBvNjI3UDI3ZEs2YWVEZnJ3SDZEeXp4TS1OR1JnMWtzal9GdXNra09rdjNrcFZ2VlZTbXBYWlFobmROYkZYQmgwX0ZzdkdCY0pJWlg4aWEzNm5POVgtVlZBMWdHTHpJZTgzSF9ZdDVlaldtcFU?oc=5",
-   "source": "Yahoo",
-   "published": "Thu, 31 Dec 2026 13:52:12 GMT",
-   "lang": "en",
-   "query": "Communist Party USA",
-   "id": "2dd643f6a8c0",
    "status": "待核实"
   },
   {
@@ -336,16 +326,6 @@
    "status": "待核实"
   },
   {
-   "title": "Stop collecting tolls at Karuppur and Thoppur toll plazas, demands CPI(M) - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQ0dmcU5qUFZoXzFjNVAyX19LbXE5M2ZYcER2QVRRVXhiakJCZDFGWjNBbUJjYU9BS1hvZlhPUzNGTHd4RGhNQnNyZFNySTJ6RW9rQmFuc2U0R1VJWFJUUXJrTHBjdTF0eGFMUHJ3UWhOdUJSY0M5dDU1d1lieWlkMDF1X3BnZWtxMG5RVWxZWUlVSTdHVkFiczRPazJob2xuWlc5Q2FLd2lhMFpGczB1NnZaRVMxNmxBWTgtVEM3Z2xaelJRek5mV09SWnBYbUwtUjBSRNIB2wFBVV95cUxPMHR6Q2VjMkRENDI5OG5aclZPR1g4ZHRwQmFZbHAxQlZXWExuUVViSTRRZjFrVk1ZcVFnMkx0QUNJbXhBUU0xVDN0ZmpaQThBOWoyY1hkTFl1UWowQmkxVUZGZnBOb25tT0s0Y0MtcmpOODVKSnc3UWNmdmVPMlRFUHlYbTZlVTdCNWVwT3IwMlNvRk9Eam5TaW5fV0ZOcHVVdmUwVXk1QVJ4TzNCR0hScXZrcTNaX3hnSDUxeTFHRDJiNnFuNkZNbUE2MGM3MGEzeGwzRm1WRk9WWTg?oc=5",
-   "source": "The Hindu",
-   "published": "Mon, 28 Dec 2026 14:01:54 GMT",
-   "lang": "en",
-   "query": "Communist Party of India Marxist",
-   "id": "a74c2931227b",
-   "status": "待核实"
-  },
-  {
    "title": "Stand with Cuba! Resist US Imperialist Aggression! - Communist Party of India (Marxist-Leninist) Liberation",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ0tLZGROdkF0Sk9saUhqdXM4cHl3ckd0UkItT014WlByU1lkWUo5WUgwVXFPaVFydTYwS3pfdURCNVg3QzdsSnZoSXNnLV80R0hUN1BDN2p2Y1Itd3A3VGVKMmdXaFp4YzhUbUxiNThrMzRBS2xsbWFRRHpVeU1RMUpLMzUzXzZld2hXQm1R?oc=5",
    "source": "Communist Party of India (Marxist-Leninist) Liberation",
@@ -356,6 +336,16 @@
    "status": "待核实"
   },
   {
+   "title": "Communist Party leader's New Year message: 'With a much stronger KKE, a rock and beacon of popular hope' - Μακεδονικό Πρακτορείο Ειδήσεων",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMEx4VXhocXpRd1FTcDlwaE0xWlVOR29XYTVIQV9XTTV3dnlsSFBaeTRORzRXM2ZFT2I1X1Q0SUduRUZtRkxrVHk2a29jd0k5UUtkcTM0NTlVbGk0QjdKSnZ6QWlpUTdkVmJJMEN6TTFEdlQtX2FfNnhsc1R4LTZfeUw2Mk1lY1p4MjFmNzBnOWFac09YT1RGRHlOTVpxVXdjUjdaWHVNWHdxdGFRVFpTNHRtQmtyU2xOVW82dTJJM2I2Mk5fbU9feFl2RzlxNTd2M3pkaGpn?oc=5",
+   "source": "Μακεδονικό Πρακτορείο Ειδήσεων",
+   "published": "Mon, 28 Dec 2026 08:00:00 GMT",
+   "lang": "en",
+   "query": "Communist Party of Greece",
+   "id": "bda23940d6d4",
+   "status": "待核实"
+  },
+  {
    "title": "Lu Kang Meets with a Delegation of the French Communist Party - 中共中央对外联络部",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WRXdvb3Z5cTZNMWhZXy1IbnRia3g2Wm1pR0lKbUxjOGFqU0ZVb0pfOVBMTDhoc0tBaVRieXJBVDBPYmRxbndPV2dDWVpNa2hudHY0SnVocnMtTHl4UnlZaXRrOUp2Y2xZWE9WT2pULWNYY29SZXNFLVBB?oc=5",
    "source": "中共中央对外联络部",
@@ -363,6 +353,16 @@
    "lang": "en",
    "query": "French Communist Party",
    "id": "055f3a265a45",
+   "status": "待核实"
+  },
+  {
+   "title": "Is the Communist Control Act still in effect? What courts have said about the 1954 law - Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcEM3UUZZQWtIc1ZYVm5DekdZdW5ScVBZc01yd1BsZ2QzbTdfSXppNUV4UXktNC1BZ2NVMW9DMUhVV1NVR05laHNHbFFzYXZRYk16T1Ztak9DeGRrSG1ucnRXcHU3OG9OSmp0bDJCYkdNYkpReFFtcmdGSmU0QW03QUY5UmlxRWczanV4NUIyT1E3WDQxaWttSmNjUWNUbU9uNzRGeGRrN1JUWUszeXJzMHpVTQ?oc=5",
+   "source": "Nacionale",
+   "published": "Fri, 01 Jan 2027 00:33:12 GMT",
+   "lang": "en",
+   "query": "Communist Party USA",
+   "id": "4ba5c9330f1c",
    "status": "待核实"
   }
  ]
