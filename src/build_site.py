@@ -1029,7 +1029,8 @@ details.fold-section>summary::before{content:"▸ ";color:var(--red)}
 details.fold-section[open]>summary::before{content:"▾ "}
 """
 SUBMITBAR = ('<details class="submitbar"><summary>投稿 / 联系 · 点击查看联系方式</summary>'
-  '<div class="submitpanel"><span><b>微信号：</b>Lcy-maoism</span><span><b>QQ号：</b>3992385450</span><span><b>备注来意</b></span></div>'
+  '<div class="submitpanel"><span><b>微信号：</b>Lcy-maoism</span><span><b>QQ号：</b>3992385450</span><span><b>备注来意</b></span>'
+  '<a class="submitmail" href="mailto:ok20090704@outlook.com?subject=%E6%8A%95%E7%A8%BF">发邮件</a></div>'
   '</details>')
 
 FOLD_TOOLBAR = '<div class="foldbar" id="foldbar">\n  <input id="pageSearch" type="search" placeholder="本页检索关键词…">\n  <button class="btn" id="unfoldAll" type="button">展开全部</button>\n  <button class="btn" id="foldAll" type="button">折叠全部</button>\n  <span id="foldCount" class="foldcount"></span>\n</div>'
@@ -1069,6 +1070,7 @@ EXTRA_CSS = """
 .submitbar[open]>summary::before{content:"▾"}
 .submitpanel{padding:2px 12px 9px;font-size:12.5px;line-height:1.9;color:var(--ink2);display:flex;flex-wrap:wrap;gap:4px 18px}
 .submitpanel b{color:var(--ink)}
+.submitpanel a.submitmail{display:inline-block;padding:1px 12px;border-radius:999px;background:var(--red);color:var(--on-accent);text-decoration:none;font-size:12px}
 """
 EXTRA_CSS += FOLD_CSS
 THEME_CSS = """
