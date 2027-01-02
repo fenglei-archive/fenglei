@@ -156,6 +156,13 @@ footer{font-size:11px;color:var(--ink4);margin-top:24px;line-height:1.7}
 .culture-row:hover{background:var(--chip-hover)}
 .culture-row b{font-size:15px;color:var(--ink);font-weight:700}
 .culture-row .meta{display:block;font-size:11.5px;color:var(--ink3);margin-top:3px;line-height:1.5}
+.submitbar{margin:0 0 8px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:12.5px}
+.submitbar>summary{cursor:pointer;list-style:none;padding:6px 12px;color:var(--ink2);display:flex;align-items:center;gap:6px}
+.submitbar>summary::-webkit-details-marker{display:none}
+.submitbar>summary::before{content:"▸";color:var(--red);font-size:11px}
+.submitbar[open]>summary::before{content:"▾"}
+.submitpanel{padding:2px 12px 9px;font-size:12.5px;line-height:1.9;color:var(--ink2);display:flex;flex-wrap:wrap;gap:4px 18px}
+.submitpanel b{color:var(--ink)}
 
 .foldbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}
 .foldbar input{flex:1;min-width:120px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;font-size:13px;background:var(--card);outline:none}
@@ -186,7 +193,8 @@ input::placeholder{color:var(--ink3)}
   <div class="sub" style="margin-top:2px;font-size:12.5px">全球工人学生斗争纪事与革命文献库</div>
   <div class="sub">2026-12-30 · 葡萄牙 · 事件详情</div>
 </header>
-<nav class="mainnav" aria-label="主导航"><a href="index.html?v=v5.17" class="">首页</a><a href="events.html?v=v5.17" class="on" aria-current="page">斗争纪事</a><a href="flash.html?v=v5.17" class="">快讯</a><a href="commentary.html?v=v5.17" class="">时事评论</a><a href="parties.html?v=v5.17" class="">国际共运</a><a href="songs.html?v=v5.17" class="">革命文化</a><a href="library.html?v=v5.17" class="">经典文献</a><a href="about.html?v=v5.17" class="">关于</a></nav>
+<nav class="mainnav" aria-label="主导航"><a href="index.html?v=v5.18" class="">首页</a><a href="events.html?v=v5.18" class="on" aria-current="page">斗争纪事</a><a href="flash.html?v=v5.18" class="">快讯</a><a href="commentary.html?v=v5.18" class="">时事评论</a><a href="parties.html?v=v5.18" class="">国际共运</a><a href="songs.html?v=v5.18" class="">革命文化</a><a href="library.html?v=v5.18" class="">经典文献</a><a href="about.html?v=v5.18" class="">关于</a></nav>
+<details class="submitbar"><summary>投稿 / 联系 · 点击查看联系方式</summary><div class="submitpanel"><span><b>微信号：</b>Lcy-maoism</span><span><b>QQ号：</b>3992385450</span><span><b>备注来意</b></span></div></details>
 <div class="foldbar" id="foldbar">
   <input id="pageSearch" type="search" placeholder="本页检索关键词…">
   <button class="btn" id="unfoldAll" type="button">展开全部</button>
@@ -205,7 +213,7 @@ input::placeholder{color:var(--ink3)}
 <div class="chart"><ul style="font-size:12px;line-height:1.9;color:var(--ink2)"><li><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxNMDY0S21xaHpRRlhzbzZheE9EbVR0OFBWQWZDa0hHaFFqWDJJSzZhUFNwMjhuaEk0X1hmRGN4QnQ4aTNLa0Vna2pIenphS3RfdW92TGVnRXBTRnE0MFBwMjNHbzZWNXVJZjdld2tzZFRObzBmM0xIV0twQXBEWnJZZlJqQWZhd3pfeHp2WHhOSUtBdHBwa0VJ?oc=5" target="_blank" rel="noopener">CGTP-IN：Greve nos Casinos do Estoril e de Lisboa - 1 de Janeiro - CGTP-IN</a> <span style="color:var(--ink3)">· 2026-12-30 · 媒体 · 相关</span></li></ul><p style="font-size:11.5px;color:var(--ink3);margin-top:4px">来源标记：直接＝事件直接相关报道；相关＝间接/补充报道；背景＝百科或追踪数据库 · 来源核验：2027-01-02</p></div>
 <h2>相关事件</h2>
 <div class="chart"><ul class="plainlist"><li><a href="e261.html">里斯本等地垃圾清运工人罢工</a> <span style="color:var(--ink3)">· 葡萄牙</span></li><li><a href="e262.html">零售业工人圣诞夜24小时罢工</a> <span style="color:var(--ink3)">· 葡萄牙</span></li><li><a href="e281.html">葡萄牙瑞安航空地勤工人罢工</a> <span style="color:var(--ink3)">· 葡萄牙</span></li></ul></div>
-<footer>风雷 FENGLEI · WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · v5.17 · 数据截至 2027-01-01 · <a href="feed.xml">RSS</a> · <a href="support.html">支持本站</a> · https://fenglei-archive.github.io/fenglei/</footer>
+<footer>风雷 FENGLEI · WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · v5.18 · 数据截至 2027-01-01 · <a href="feed.xml">RSS</a> · <a href="support.html">支持本站</a> · https://fenglei-archive.github.io/fenglei/</footer>
 </div>
 <button id="topBtn" title="回到顶部">↑</button>
 <button id="themeBtn" title="切换深色/浅色模式" aria-label="切换深色/浅色模式">🌙</button>

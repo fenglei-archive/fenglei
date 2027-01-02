@@ -156,6 +156,13 @@ footer{font-size:11px;color:var(--ink4);margin-top:24px;line-height:1.7}
 .culture-row:hover{background:var(--chip-hover)}
 .culture-row b{font-size:15px;color:var(--ink);font-weight:700}
 .culture-row .meta{display:block;font-size:11.5px;color:var(--ink3);margin-top:3px;line-height:1.5}
+.submitbar{margin:0 0 8px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:12.5px}
+.submitbar>summary{cursor:pointer;list-style:none;padding:6px 12px;color:var(--ink2);display:flex;align-items:center;gap:6px}
+.submitbar>summary::-webkit-details-marker{display:none}
+.submitbar>summary::before{content:"▸";color:var(--red);font-size:11px}
+.submitbar[open]>summary::before{content:"▾"}
+.submitpanel{padding:2px 12px 9px;font-size:12.5px;line-height:1.9;color:var(--ink2);display:flex;flex-wrap:wrap;gap:4px 18px}
+.submitpanel b{color:var(--ink)}
 
 .foldbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}
 .foldbar input{flex:1;min-width:120px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;font-size:13px;background:var(--card);outline:none}
@@ -186,7 +193,8 @@ input::placeholder{color:var(--ink3)}
   <div class="sub" style="margin-top:2px;font-size:12.5px">全球工人学生斗争纪事与革命文献库</div>
   <div class="sub">中国与国际革命歌曲 · 62 首</div>
 </header>
-<nav class="mainnav" aria-label="主导航"><a href="index.html?v=v5.17" class="">首页</a><a href="events.html?v=v5.17" class="">斗争纪事</a><a href="flash.html?v=v5.17" class="">快讯</a><a href="commentary.html?v=v5.17" class="">时事评论</a><a href="parties.html?v=v5.17" class="">国际共运</a><a href="songs.html?v=v5.17" class="on" aria-current="page">革命文化</a><a href="library.html?v=v5.17" class="">经典文献</a><a href="about.html?v=v5.17" class="">关于</a></nav>
+<nav class="mainnav" aria-label="主导航"><a href="index.html?v=v5.18" class="">首页</a><a href="events.html?v=v5.18" class="">斗争纪事</a><a href="flash.html?v=v5.18" class="">快讯</a><a href="commentary.html?v=v5.18" class="">时事评论</a><a href="parties.html?v=v5.18" class="">国际共运</a><a href="songs.html?v=v5.18" class="on" aria-current="page">革命文化</a><a href="library.html?v=v5.18" class="">经典文献</a><a href="about.html?v=v5.18" class="">关于</a></nav>
+<details class="submitbar"><summary>投稿 / 联系 · 点击查看联系方式</summary><div class="submitpanel"><span><b>微信号：</b>Lcy-maoism</span><span><b>QQ号：</b>3992385450</span><span><b>备注来意</b></span></div></details>
 
 <p><a href="songs.html">← 返回革命文化</a></p><div class="chart" style="font-size:13px;line-height:1.9;color:var(--ink2)"><p><b>革命歌曲</b>：目前收录各国工人运动与革命歌曲，共 <b>62</b> 首 —— 中国歌曲 <b>26</b> 首、国际歌曲 <b>36</b> 首。</p><p style="font-size:12px;color:var(--ink3)">歌词版本可能因流传而有差异；欢迎纠错补充：<a href="mailto:ok20090704@outlook.com" style="color:var(--blue)">ok20090704@outlook.com</a></p></div><div class="chart" style="font-size:13px;line-height:1.9;color:var(--ink2);margin-top:8px"><div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center"><input id="songSearch" type="search" placeholder="搜索歌名、歌词、演唱者、背景、国家…" style="flex:1;min-width:170px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-size:13px"><button class="btn" id="songClear" type="button">清除</button></div><div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:6px"><span class="flab">范围</span><span class="song-chips chips"><button class="chip on" data-v="全部" type="button">全部</button><button class="chip" data-v="中国" type="button">中国</button><button class="chip" data-v="国际" type="button">国际</button></span><span class="flab">语种</span><select id="songLang" class="sel"><option value="全部">全部语种</option><option value="乌克兰语">乌克兰语</option><option value="他加禄语">他加禄语</option><option value="俄语">俄语</option><option value="土耳其语">土耳其语</option><option value="德语">德语</option><option value="意大利语">意大利语</option><option value="日语">日语</option><option value="汉语">汉语</option><option value="法语">法语</option><option value="波兰语">波兰语</option><option value="英语">英语</option><option value="葡萄牙语">葡萄牙语</option><option value="西班牙语">西班牙语</option></select><span id="songCount" style="font-size:11.5px;color:var(--ink3)"></span></div></div><div class="song-group" id="grp-cn"><h3 style="font-size:16px;margin:22px 0 8px">中国歌曲 · <span id="cnt-cn" style="font-size:12px;font-weight:400;color:var(--ink3)">26 首</span></h3><a class="song-item culture-row" href="song-s2.html" data-group="中国" data-country="中国" data-lang="汉语" data-search="义勇军进行曲 中国  起来！不愿做奴隶的人们！
 把我们的血肉，筑成我们新的长城！
@@ -1565,7 +1573,7 @@ varsa cesaretiniz gelin 土耳其乐队 grup ekin 的歌曲《varsa cesaretiniz 
   if(document.readyState === 'loading'){ window.addEventListener('load', init); } else { setTimeout(init, 0); }
 })();
 </script>
-<footer>风雷 FENGLEI · WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · v5.17 · 数据截至 2027-01-01 · <a href="feed.xml">RSS</a> · <a href="support.html">支持本站</a> · https://fenglei-archive.github.io/fenglei/</footer>
+<footer>风雷 FENGLEI · WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · v5.18 · 数据截至 2027-01-01 · <a href="feed.xml">RSS</a> · <a href="support.html">支持本站</a> · https://fenglei-archive.github.io/fenglei/</footer>
 </div>
 <button id="topBtn" title="回到顶部">↑</button>
 <button id="themeBtn" title="切换深色/浅色模式" aria-label="切换深色/浅色模式">🌙</button>

@@ -156,6 +156,13 @@ footer{font-size:11px;color:var(--ink4);margin-top:24px;line-height:1.7}
 .culture-row:hover{background:var(--chip-hover)}
 .culture-row b{font-size:15px;color:var(--ink);font-weight:700}
 .culture-row .meta{display:block;font-size:11.5px;color:var(--ink3);margin-top:3px;line-height:1.5}
+.submitbar{margin:0 0 8px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:12.5px}
+.submitbar>summary{cursor:pointer;list-style:none;padding:6px 12px;color:var(--ink2);display:flex;align-items:center;gap:6px}
+.submitbar>summary::-webkit-details-marker{display:none}
+.submitbar>summary::before{content:"▸";color:var(--red);font-size:11px}
+.submitbar[open]>summary::before{content:"▾"}
+.submitpanel{padding:2px 12px 9px;font-size:12.5px;line-height:1.9;color:var(--ink2);display:flex;flex-wrap:wrap;gap:4px 18px}
+.submitpanel b{color:var(--ink)}
 
 .foldbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}
 .foldbar input{flex:1;min-width:120px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;font-size:13px;background:var(--card);outline:none}
@@ -186,7 +193,8 @@ input::placeholder{color:var(--ink3)}
   <div class="sub" style="margin-top:2px;font-size:12.5px">全球工人学生斗争纪事与革命文献库</div>
   <div class="sub">2026-12-30 · 印度 · 事件详情</div>
 </header>
-<nav class="mainnav" aria-label="主导航"><a href="index.html?v=v5.17" class="">首页</a><a href="events.html?v=v5.17" class="on" aria-current="page">斗争纪事</a><a href="flash.html?v=v5.17" class="">快讯</a><a href="commentary.html?v=v5.17" class="">时事评论</a><a href="parties.html?v=v5.17" class="">国际共运</a><a href="songs.html?v=v5.17" class="">革命文化</a><a href="library.html?v=v5.17" class="">经典文献</a><a href="about.html?v=v5.17" class="">关于</a></nav>
+<nav class="mainnav" aria-label="主导航"><a href="index.html?v=v5.18" class="">首页</a><a href="events.html?v=v5.18" class="on" aria-current="page">斗争纪事</a><a href="flash.html?v=v5.18" class="">快讯</a><a href="commentary.html?v=v5.18" class="">时事评论</a><a href="parties.html?v=v5.18" class="">国际共运</a><a href="songs.html?v=v5.18" class="">革命文化</a><a href="library.html?v=v5.18" class="">经典文献</a><a href="about.html?v=v5.18" class="">关于</a></nav>
+<details class="submitbar"><summary>投稿 / 联系 · 点击查看联系方式</summary><div class="submitpanel"><span><b>微信号：</b>Lcy-maoism</span><span><b>QQ号：</b>3992385450</span><span><b>备注来意</b></span></div></details>
 <div class="foldbar" id="foldbar">
   <input id="pageSearch" type="search" placeholder="本页检索关键词…">
   <button class="btn" id="unfoldAll" type="button">展开全部</button>
@@ -205,7 +213,7 @@ input::placeholder{color:var(--ink3)}
 <div class="chart"><ul style="font-size:12px;line-height:1.9;color:var(--ink2)"><li><a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUVlZS25aQmNSVFpkSFh4UGxUWjl6WjVUaDZaNVhYRDdhV3kydjItUUw4QlNROXNkdm9MaXBhQ1BLSDRKRTdxekpnaFRXRWJPV2ZzZlJjVVdqMkNMSGU0WkpXZU5WeHUxbEdJZ09zRk1NOGczeGZ1azNMLWQ2V1V5Vkx4cUFaZEQ4WE9rbmx0MXNaS1E4OWl3dVEyRE8zZVluRl9YblpzZzVKLTBBRTlTWFhXZlFyaUdDejhydmhyUmFEWnJOX000NldwTmF4RnE1R0NHcQ?oc=5" target="_blank" rel="noopener">The South First：School students protest in Lakshadweep&#x27;s Kadamath demanding restoration of scholarships, other facilities - The South First</a> <span style="color:var(--ink3)">· 2026-12-30 · 媒体 · 相关</span></li><li><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxQNXV2dTVmVlk5M1hBSFAxZzh6VTZPVDA1WFJ5eWJCSlNYQjBfZndySlhNSTh2SlVYemZDZndvWFMzTWxwdXBTX0FfWlZjUkp3cHZqTFJWTTFaREkxak1TU0pNaXhheEdrNUFCSGRUSVRLeFF5bnZTdUUxTFlPeFBlZ2RqS0lRV19aU0cwanRiZkZoeWd6SnY2Z1g3WFpqSUd6SUVYQ1FOa21WeHJfUlduOHc3dG42UdIBuwFBVV95cUxNMm8wRTNFOGlGVnBnUFFKWURxWjJVMkpPTzJNME9Ld2huUENMU1g5SXUtSEV4aGhMVEMtRHV3OU8xVlJiOFowcC1FczRrSjdfQkxXWGhkdGtyd1BySnJ3eFYxb2xsdDVMcFFZc191VkFzRDVnWjZVamgtRVNGNlR3aGlqUGJYczdVYUpoSFRxOENBX3F6SzFudjdwenpRd0o5RjNKeEllYUNBX2tDaUQ5T1RUUllJZnZySFB3?oc=5" target="_blank" rel="noopener">Al Jazeera：Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves - Al Jazeera</a> <span style="color:var(--ink3)">· 2026-12-30 · 媒体 · 相关</span></li><li><a href="https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdEoxSjdaVDVSNVd0VGtKenFDTmxySTFyOVNMMXd5TFdHdkFtQmNUdWFwRy1wX19oNVkweUl3YVRnNjk4T29XX2JFQjZ0c3N6TTBubFBUR1VzdWFLR1NNbnVMQ3hXMF9hTVNGUkdrSE9qcnlxa0x1dmV1MjJSdFNvZzdVQm02ajZaM0ZTS3lIbEFmN3ZqUmd4bk5EWmFsR0ExODRfbHc2ZUR0aFpLVWRRdzhwR1huZW1SN1VwWTNMRjk3Y00ydkxDNExjdHVNWVJSNjZKQmNHSG5GVi1pQXVOSm8xRTM3OXRhS1FTMV9uYw?oc=5" target="_blank" rel="noopener">Maktoob：Hundreds of Lakshadweep women take to the streets over cargo curbs choking island supplies, students join protests - Maktoob</a> <span style="color:var(--ink3)">· 2026-12-30 · 媒体 · 相关</span></li></ul><p style="font-size:11.5px;color:var(--ink3);margin-top:4px">来源标记：直接＝事件直接相关报道；相关＝间接/补充报道；背景＝百科或追踪数据库 · 来源核验：2027-01-02</p></div>
 <h2>相关事件</h2>
 <div class="chart"><ul class="plainlist"><li><a href="e145.html">NEET-UG考试泄题全国学生抗议</a> <span style="color:var(--ink3)">· 印度</span></li><li><a href="e147.html">多所大学学生饥饿罢工</a> <span style="color:var(--ink3)">· 印度</span></li><li><a href="e148.html">比哈尔、拉贾斯坦、贾坎德学生抗议</a> <span style="color:var(--ink3)">· 印度</span></li></ul></div>
-<footer>风雷 FENGLEI · WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · v5.17 · 数据截至 2027-01-01 · <a href="feed.xml">RSS</a> · <a href="support.html">支持本站</a> · https://fenglei-archive.github.io/fenglei/</footer>
+<footer>风雷 FENGLEI · WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · v5.18 · 数据截至 2027-01-01 · <a href="feed.xml">RSS</a> · <a href="support.html">支持本站</a> · https://fenglei-archive.github.io/fenglei/</footer>
 </div>
 <button id="topBtn" title="回到顶部">↑</button>
 <button id="themeBtn" title="切换深色/浅色模式" aria-label="切换深色/浅色模式">🌙</button>
