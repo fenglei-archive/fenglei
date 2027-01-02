@@ -1,10 +1,20 @@
 {
- "fetched_at": "2027-01-02 01:04 UTC",
+ "fetched_at": "2027-01-02 07:04 UTC",
  "source": "Google News RSS（共产党/工人党关键词）",
  "note": "自动采集的候选动态，未经核实；由编者审核后写入 data/parties.json 的 news。",
- "count": 44,
- "zh": 10,
+ "count": 50,
+ "zh": 12,
  "items": [
+  {
+   "title": "美国对古巴动手了！五十多个共产党发声，我却想起了毛主席 - 乌有之乡网刊",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrTFdNU1B4ZG82bXd1aW5fV1ZqY3B2RG9oY2lSa3k5c3ZrZjNIRDdsWFlYZ3lMQl96OC01d1FFUEhDdXZUQ3RLMTk3eWJ6LWM1X2I0dXk3M0l1UkpGMVhpNW9lekQ2bGc?oc=5",
+   "source": "乌有之乡网刊",
+   "published": "Tue, 29 Dec 2026 08:16:05 GMT",
+   "lang": "zh",
+   "query": "古巴共产党",
+   "id": "3efeb27be4c7",
+   "status": "待核实"
+  },
   {
    "title": "共产党和工人党联合声明：不许干涉古巴！人民必胜！ - 乌有之乡网刊",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzdkFTRWhOM0c3bFduVW1jNmJvTHRjaFRMVmtqU2ZoUkcxWTdqX1NJT284N3owZEN2MV8wandmT0RSdXQ1VndqZDJJVzRjSG5tbTYzOEhKM0RXMWp3OWNXVXpiM1JZRUE?oc=5",
@@ -53,6 +63,16 @@
    "lang": "zh",
    "query": "古巴共产党",
    "id": "32c26e51cb98",
+   "status": "待核实"
+  },
+  {
+   "title": "特朗普推动针对亲古巴势力适用《共产党人管制法》展开调查 - 재경일보",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mLUUzQkJFekd4Sjh2Nmg0NDVVUmd1UEdrZGZGR0FBYjF1ZDd3OGszaFFpVDRUZGpna2lvcHcyQmp6SmtiSlRTQWxxbEJDNE9YR3UwUzdXaFp2RHoxRXpxMHN3?oc=5",
+   "source": "재경일보",
+   "published": "Sat, 02 Jan 2027 02:35:08 GMT",
+   "lang": "zh",
+   "query": "美国共产党",
+   "id": "86ce591b0b18",
    "status": "待核实"
   },
   {
@@ -166,6 +186,16 @@
    "status": "待核实"
   },
   {
+   "title": "What is the Communist Control Act of 1954? The Red Scare law Trump wants used over Cuba ties - Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOFBDTnBxQ2pzVTVJLUx0YjRuREduMmctcE5CRDMzdXNFQWxXRkNBX0dhcHpGZkhhbzVxclFyUWdJbktjYXMySWlJM0lTaHVYVGJOVWowS2xsOE9XQ19TRURsalRKaS1neHNCa0ZwS3FTUGdjRkt6S0VXNy1tSG52UC1IeElFcXJMVG1VTWpVeHJTbFNKd3dSMlVIMA?oc=5",
+   "source": "Nacionale",
+   "published": "Thu, 31 Dec 2026 23:26:22 GMT",
+   "lang": "en",
+   "query": "Communist Party USA",
+   "id": "4e0240472ed2",
+   "status": "待核实"
+  },
+  {
    "title": "Keralam CM V.D. Satheesan faces criticism from Congress, CPI(M) leaders for alleged ties with right wing lawyer - The Hindu",
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNbkVZU3M2bGpLR3BYdjV6c0FmN0FReUFyWGpidTZ3aGpfR1VjRllJNzZhTFI2MG9ncEZqSklMc1RWM0MxSjhOTFhjWDVKZ3dPTU5QOXlSNTlXSDl2amJEbXV4SFdSbWk1VENFNV92ZzAzWTNjczB6Mk82Tnd6eUJzYmI1NzlCbXpUYTl5eGt4Q2daV2hITzM3YWtOSzM2VkdKWjVNV0RCZDhaelZqOW5RWkhZTnQweEs3dzN6Z0tmUmZFcWtjZFM1eHFPemVwM2NnREdCRTR4dHJwVThRVjRJMnhzWUVaTXQ3TzBnOXpiaVdEekJ4RzBpaXN4SlV4N0RPVkHSAYgCQVVfeXFMTXNhWFdLMXdxb0FSY1F4LTJBMlFVcnR2ZFFuc0NieEtxWmRubHRmX3ctZ2pQYVhzZk9BSkRDMTVSLXNFdjJWNkhJTVBUSHhBanhySWd6OVpuNUVmNUNzeTcydVV1TGdZYm43TTZud0o2U20xUjQyNmY1LTFEZEtLd1pQVTM3azJHTVdmWTU3V0dKVGl3M3dxT1QwV1ZEZVdpd25NR2IxSnk4YUFLWnk4UUpDamhKMEo4NGN3VGpOM2dTemhjSmNCZUM0TXZkRUxGa0pDYldnaHM4SVc2V01JRXdCWl9XbWcwSjJrVDJPWlVGNkt5Q18yNmw3QjRNUHdjWVNsVVJQajRM?oc=5",
    "source": "The Hindu",
@@ -276,6 +306,36 @@
    "status": "待核实"
   },
   {
+   "title": "CPI(M) Announces Nine Candidates for SVP Municipal Polls - The Wave Andaman",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRXFCWnJvQTNoNFZuaXZobUJuTTJXVnQ0dG1URUNGWFYyc3NCcW5kME5STWVOVUNVemNVSGR0bGRrdG5vcVFCYlFnR1hhVXRyb216clRpSUNnOGxKWkRlUnU0dWtrUl82QzFLZVQ2dmRjLWtxaTZucDliaW9vWGV1Qmh1bHhMSmQxOWt6UEVB?oc=5",
+   "source": "The Wave Andaman",
+   "published": "Sat, 02 Jan 2027 02:38:09 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "968934a51a86",
+   "status": "待核实"
+  },
+  {
+   "title": "Trump Pushes to Invoke \"Communist Control Act\" Against Groups Linked to Cuba - 재경일보",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE54VGxmZmhrWFpjVjhiTWF5ZG5KVlhTQjhXendwSzVnbmRESHhFSTlZZVhHemtmLW1NSldpYTVtTk51OTc0QnFmNVFBZjJfaXN2MEpJOGVYRjdUejNuM2dxdTdn?oc=5",
+   "source": "재경일보",
+   "published": "Sat, 02 Jan 2027 02:35:04 GMT",
+   "lang": "en",
+   "query": "Communist Party USA",
+   "id": "78afb47dbe16",
+   "status": "待核实"
+  },
+  {
+   "title": "Trump invokes 1954 Communist Control Act against Cuba, citing security threat - The New Voice of Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmNqWnBiLTROSS0xNVJfQVFJek9sSEdreVExM25Odi1FenpGZ0h5Ti1DcTRVVld1NUt2eEwwbGljaTNwYXA4emUwZUx4M1Bnbkw2d2t1MUpxSDNjVGdoTmRrY2FxNUhodHYtQUtNYlUtaHZRaUlvVVh3d0ZORGlFMUFkZjQ4VzFLbUczbU1TNHBrU2drMjVQM3RXRjRTdjNFVTA4T3oySUR4anV4ZnRid3ZFZEdFSkdvMGRRWkpwMFRnd9IBvgFBVV95cUxOWi1RQmxtVUFIR0dXM2FuRUZsUG9OTXZYUjJLeHVJaF9WTk9KaHhrY2tyeVNvcFVCMUhkb29CSUJtaWNEUU4wUGtweGxGVkw4WjFrWkk0UFd2TU4tYnZ4SlFHVEpwNGRRWXpCdkQybEdHZjZwdzZBWXVJcktNRUtKeXExeHNsc05IWlE4RnJuYkJrS3doc01zbEZ6dS1JSUt4bWJqVWE1U3hSdUE4d2Eyc1lMbDAyblNjUmJYNmdB?oc=5",
+   "source": "The New Voice of Ukraine",
+   "published": "Sat, 02 Jan 2027 01:00:00 GMT",
+   "lang": "en",
+   "query": "Communist Party USA",
+   "id": "0ac9a752670c",
+   "status": "待核实"
+  },
+  {
    "title": "CPI(M) reaffirms solidarity with Cuba, hands ov… - United News of India",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTHc4RnlkSTlRWHpPaXNmalROb2dIUC1mX3hjRGNpSlhBMzhmVE43TzZURnRaZXFpVmJoVFhXWjEta1QzbnktOC1oOTJSZzFQMHRoZEJTNGdEWUdIaUJHRFdyR3BPMVFRcTdVbnUwSWlQY0dYTHJQMm9WeEdxbTVscVVBSTd0WURXZkRYSjI2QXBKUV9YcHlrd0JMUzFMY0hsZUR0VWlMTkdJVWFqbnFpTlllYXRmcDRzb0VvRlBOOTgyVTJI?oc=5",
    "source": "United News of India",
@@ -326,20 +386,10 @@
    "status": "待核实"
   },
   {
-   "title": "Communist Control Act of 1954: Is It Still in Effect, and Who Can Trump Target? - Diplomacy and Law",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yUTYyVEx1Tmd3endZZ0xXUXhua2UxV0M3Y2lCZkp2VkNnZzBYRjlNdVBxTEhrMVBqM2tOOFpMU0VHRkZVSkNTQTNzNERaWHl1NkxvVEtBVUg2TXJaRW5jNF9jbWFJMURlSjlmMmtBa2diNnJ1?oc=5",
-   "source": "Diplomacy and Law",
-   "published": "Fri, 01 Jan 2027 19:57:33 GMT",
-   "lang": "en",
-   "query": "Communist Party USA",
-   "id": "39a8d8f4eb1e",
-   "status": "待核实"
-  },
-  {
    "title": "Exclusive: DOJ plans anti-communist Cuba 'hunt' centered in South Florida - Axios",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vV2RlNTB6UHJyTEpPOFRQOXNQalE0aXBfWU8yTi16dUJsc0NRdHNmZXJCVERpcmFjM0FjTWEwb045QlpGUjc5LUhBM1hXWEM1Uk1KcjZnNWxuNThhNFdwU2pTWTVoaW5CTWhQbzNycXctTXh6?oc=5",
    "source": "Axios",
-   "published": "Fri, 01 Jan 2027 18:58:27 GMT",
+   "published": "Fri, 01 Jan 2027 19:00:05 GMT",
    "lang": "en",
    "query": "Communist Party USA",
    "id": "5b04217e8506",
@@ -359,10 +409,20 @@
    "title": "CPI(M) Fields Nine Candidates for Sri Vijaya Puram Municipal Council Elections - ANDAMAN SHEEKHA",
    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9JZkdzYXphU0VmNkFsTEZ3QzZZeDNHdjBLY3Vyb2J0U1gtWHNTdnBrei01b0xxNVlTRWQ5NU9TM3czVkpSQ2F4Nk1B?oc=5",
    "source": "ANDAMAN SHEEKHA",
-   "published": "Fri, 01 Jan 2027 18:05:08 GMT",
+   "published": "Fri, 01 Jan 2027 18:05:23 GMT",
    "lang": "en",
    "query": "Communist Party of India Marxist",
    "id": "a0688200e92a",
+   "status": "待核实"
+  },
+  {
+   "title": "Communist Control Act of 1954: Is It Still in Effect, and Who Can Trump Target? - Diplomacy and Law",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yUTYyVEx1Tmd3endZZ0xXUXhua2UxV0M3Y2lCZkp2VkNnZzBYRjlNdVBxTEhrMVBqM2tOOFpMU0VHRkZVSkNTQTNzNERaWHl1NkxvVEtBVUg2TXJaRW5jNF9jbWFJMURlSjlmMmtBa2diNnJ1?oc=5",
+   "source": "Diplomacy and Law",
+   "published": "Fri, 01 Jan 2027 17:52:55 GMT",
+   "lang": "en",
+   "query": "Communist Party USA",
+   "id": "39a8d8f4eb1e",
    "status": "待核实"
   },
   {
