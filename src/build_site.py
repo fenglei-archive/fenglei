@@ -83,6 +83,15 @@ if data_files:
         e["id"] = e.get("sid", i)
     years = sorted({e["y"] for e in events})
     year_label = "、".join(years)
+    _dates = [e.get("date", "") for e in events if e.get("date")]
+    if _dates:
+        UPDATED = max(_dates)
+    _src_urls = set()
+    for e in events:
+        for _s in e.get("srcs", []):
+            if _s.get("url"):
+                _src_urls.add(_s["url"])
+    _n_sources = len(_src_urls)
 else:
     events = []
     for i, e in enumerate(E):
@@ -97,6 +106,10 @@ else:
                        "y": (date or "")[:4] or "2026"})
     years = sorted({e["y"] for e in events})
     year_label = "、".join(years)
+    _dates = [e.get("date", "") for e in events if e.get("date")]
+    if _dates:
+        UPDATED = max(_dates)
+    _n_sources = len(SOURCES)
 
 # ---------- 汇总 ----------
 reg_cnt = collections.Counter(e["r"] for e in events)
@@ -681,7 +694,7 @@ footer{{font-size:11px;color:var(--ink4);margin-top:24px;line-height:1.7}}
   <div style="margin-top:10px;font-size:12px;color:var(--ink2)"><a href="mailto:ok20090704@outlook.com?subject=%E6%8A%97%E8%AE%AE%E5%9B%BE%E8%B0%B1%E7%BA%A0%E9%94%99%E4%B8%8E%E8%A1%A5%E5%85%85&body=%E6%83%B3%E5%8F%8D%E9%A6%88%E7%9A%84%E6%9D%A1%E7%9B%AE%E7%BC%96%E5%8F%B7%EF%BC%88%E5%A6%82E128%EF%BC%89%EF%BC%9A%0A%E9%97%AE%E9%A2%98%E6%88%96%E8%A1%A5%E5%85%85%EF%BC%9A%0A%E6%9D%A5%E6%BA%90%E9%93%BE%E6%8E%A5%EF%BC%9A%0A" style="color:var(--blue)">反馈 / 纠错</a>：请在邮件中写明条目编号（如 #E128）、问题与来源链接。反馈邮箱：<b>ok20090704@outlook.com</b>（点击后邮件应用的收件人、主题与模板已预填）。</div>
 </div>
 
-<footer>风雷 FENGLEI · WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · {VERSION} · 数据截至 {UPDATED} · 来源 {len(SOURCES)} 条 · <a href="feed.xml">RSS</a> · <a href="support.html">支持本站</a> · {SITE_URL} · 镜像 {MIRROR_URL}</footer>
+<footer>风雷 FENGLEI · WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · {VERSION} · 数据截至 {UPDATED} · 来源 {_n_sources} 条 · <a href="feed.xml">RSS</a> · <a href="support.html">支持本站</a> · {SITE_URL} · 镜像 {MIRROR_URL}</footer>
 </div>
 
 <dialog id="shareDlg">
