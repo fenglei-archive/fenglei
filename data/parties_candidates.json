@@ -1,20 +1,10 @@
 {
- "fetched_at": "2027-01-01 19:04 UTC",
+ "fetched_at": "2027-01-02 01:04 UTC",
  "source": "Google News RSS（共产党/工人党关键词）",
  "note": "自动采集的候选动态，未经核实；由编者审核后写入 data/parties.json 的 news。",
- "count": 46,
- "zh": 11,
+ "count": 44,
+ "zh": 10,
  "items": [
-  {
-   "title": "美国对古巴动手了！五十多个共产党发声，我却想起了毛主席 - 乌有之乡网刊",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrTFdNU1B4ZG82bXd1aW5fV1ZqY3B2RG9oY2lSa3k5c3ZrZjNIRDdsWFlYZ3lMQl96OC01d1FFUEhDdXZUQ3RLMTk3eWJ6LWM1X2I0dXk3M0l1UkpGMVhpNW9lekQ2bGc?oc=5",
-   "source": "乌有之乡网刊",
-   "published": "Tue, 29 Dec 2026 08:16:05 GMT",
-   "lang": "zh",
-   "query": "古巴共产党",
-   "id": "3efeb27be4c7",
-   "status": "待核实"
-  },
   {
    "title": "共产党和工人党联合声明：不许干涉古巴！人民必胜！ - 乌有之乡网刊",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzdkFTRWhOM0c3bFduVW1jNmJvTHRjaFRMVmtqU2ZoUkcxWTdqX1NJT284N3owZEN2MV8wandmT0RSdXQ1VndqZDJJVzRjSG5tbTYzOEhKM0RXMWp3OWNXVXpiM1JZRUE?oc=5",
@@ -66,6 +56,16 @@
    "status": "待核实"
   },
   {
+   "title": "魔鬼也说“同一条船”：川普重启《共产党管制法》 中国人如何下船？ - 全球退党服务中心",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQangzR0VKUlMxQXZHb3N0T2IxSWZYdmRuMHA5enZTWlhqOVZ1R1dGSTZuN0ZOMWdkSS1haHUxYzUzYzFmVXlMMlotMmJoSVpIeTN6Zy1oQThnOVl4aEE0YlR5UGZ1WVdYLUtlUGwzcEhiMUdXLUVlMjhBV0VXeXZOQ0tWWUNRbnR6cmRUWU5NVW9INFFETEZxUVRIemJKY041M2NqVnM0YVhzVnNwcDlja280SW0yV1ZNYnc?oc=5",
+   "source": "全球退党服务中心",
+   "published": "Sat, 02 Jan 2027 00:13:57 GMT",
+   "lang": "zh",
+   "query": "美国共产党",
+   "id": "be6a24d39a87",
+   "status": "待核实"
+  },
+  {
    "title": "美国对古巴军事设施发动空袭，古巴仍是共产党一党执政的五国之一，其余为中国、老挝、朝鲜、越南 - DW.com",
    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOOE0tVFd1RXI1S1Noei1Mb2NEcDdnNjQ2NVhCS0lvbmxRTmxabWdSMF9nejJuRHRUR2RJXy1OSTVKSnlZU1pyck41cFFMdHNzWGRjZ2FvWnBBNGtjcE9iWHp1MlFfQVRwOUx2T1hyUzYzNHo1MlBRZjk4UTNWNE1nY2xvYTRxdm5jTTdaREhUUDk4Nm5vSjNUd2VVX0RNQzV5ZDh5SFNfdEVMc1RWNU03bkFENjR2M09XNU54SkcxYVMtWkMyZUs2aU1nbDdwOHlvMWRiSXRiNFg0QXBSSWpNYXNIREJwTmRHbVdsMnBMTjVreUdpQlAwV0hGZURxUdIB_gFBVV95cUxOcDNMeWRFcEo3NzRyaHpfdWM2cGVpQ25WN2Y0dU1WeVdiV1pVRGZXRHkwbndodmZtU0RUZk5LMFBNbC1ZdTNuWEhELXBHRGxzTFpxb0M4N19CVFM0TmVPUVJCdXkwaEN2SDB6TndrVUtVNUpiWHpPZGRhZndWZHJ0WFhuYWJacVJ2ZTQxdXhnUjFuM19raXJEbTJqYkhFVldsRzVXbnRJQWJOT2hWd0c3NEk5X1VOREJ5Wl9helhEVG1EcnFDTUFuRzlMNTlmSkZjVWVfWkZMRzRIVzB4bGllTUZmandnQzVoaVNlOXZ5Z2d1Y0NMODN2cng5MThzQQ?oc=5",
    "source": "DW.com",
@@ -96,16 +96,6 @@
    "status": "待核实"
   },
   {
-   "title": "从世界各国共产党到欧洲……美国空袭古巴遭批“别插手”“违反国际法”，批评声浪扩大- 阿视亚经济 - 아시아경제",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhNUtIS0xJV2VrWEYzRE9FTWtxVFVzblZ5bDZYYTZFdHpUWUtPZzBqMV8yQkZwUDBoWUUxUDRHa3RwS2VYV0VMSVpxaDhjV3ZuNURMY2l5dnRBVTg0WXBBOTgwOE8?oc=5",
-   "source": "아시아경제",
-   "published": "Mon, 28 Dec 2026 12:10:17 GMT",
-   "lang": "zh",
-   "query": "法国共产党",
-   "id": "7b302c5d1ed2",
-   "status": "待核实"
-  },
-  {
    "title": "舆论调查显示：高市政权不支持率高于支持率 共产党支持率居在野党之首 - RFI",
    "link": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxOS25zRENycWVRVUk2eHlPSk5WODVnMDdfMEUtUHBuaExPQnROSzl6M2NTaEkzWFhKLURDVk9zM3RhY29oMFl4LWVfaHdhMGVHbVNEUm9feFAwSGJWQUhBWXdVRlhKSkdSSHUyMHF0LW90WENLOG1oTVZJLXhLYUE4LVdMZlhIR2FkX1Z2ZUx4b0I1UlpfUHFRVExHNnh5N1V6eTBUX1RhTHVpWEs0cnNmWXlQTXZBLTN6dXRNblZYSnBlM2szY19yazE3b0ZBS3NxQ25nQlZCY0R0MTlnZDZQWklzLVM2MHI2aFFKOUxfak0yOEJYaHkwTjBVV2duRFg2TE93QnpUWC1GZUMxNEdZRHlnRXRLUmpRZHFJZndnZS1TVXhQTC1HdW9kcHFPWi10V3g0ZmxIeF9Nck1qY1p2MWVHNEJGTm9DbUN4MTNoM1Q3U0pMaHR6VEdfNmhzQXVjdnVBVU1aR0pVZHBfQjlYbVhVNEdNRDFwNUc5NXFYWldNWDBIdlBMa0w0NE5qRVZsRzR3ZDJQdi1HRHNLUEdoaloyWmJlMjdlRDg3QnlkYnhzSE4xcERqaTU3eXpsVnZlODdjc1o3UVdVTUI4ak1jTFRfM1RfUQ?oc=5",
    "source": "RFI",
@@ -113,6 +103,16 @@
    "lang": "zh",
    "query": "日本共产党",
    "id": "e449333e2981",
+   "status": "待核实"
+  },
+  {
+   "title": "CPI(M) to publicly censure T.I. Madhusoodanan over controversial Payyannur speech - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVW1KSG1KWm5iUk1PN2cxUDZjLUFpWTVDSEIwY0ZqcjRrb0RLbDhsd2hsVHhlX0Y2SnloT2tjMGNFR0xkbDJCQnc3MVQ5MXdVRFFxMWc0dXhKa0JBWTZRdkpPWUhLbzJiVlBUR3ZEdGtHUWk4b096ejltWjF4Ym9CMU5IMVVoWWpWVU1SUnFfYkktRmZvMEpZTUQ5UlZNV2ZOZ0FMQ1kxWjBZTVAwVm5ZTzVoaXhDOUtSUDIwVEM1NnNIcEVlbTY5dG9FbEszUjh3eklRLXJmbFVJVzDSAeIBQVVfeXFMT0tNbHQ0QzlBVWs5T2JLWFh5aVl3STNmT3RFbDI0cFoyZjB3Tmh5N1l6elh0VEExbXRzcUhMNmRfa01NSWRNelJrWk5wcjFwM3luc2NENzhqV2F0YXhQd1U5eUswQ2JrVmZXQjNtczlvZVdXTnhjMW1QTFhqYm1DOWRDWkhPYVhRZ01OZWowSjBBbWtJLVNpWWVlZFB3dTVsVU5FdkJPeHFmTHV5cmFNZmZDZFJzVGpPX294cVhuTjhGb2pSbU9nUFdmSGlDbVMzOGFaUFllSUxjOWtaWTFwZklzUQ?oc=5",
+   "source": "The Hindu",
+   "published": "Wed, 30 Dec 2026 13:05:03 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "2e0b0d5bca7d",
    "status": "待核实"
   },
   {
@@ -276,16 +276,6 @@
    "status": "待核实"
   },
   {
-   "title": "Licensable picture: Greek communists hold Cuba solidarity rally in Thessaloniki - Reuters Connect",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWk1iLUJ4cGNoa0h6LTdDdDN6cmdJb1ZzbUx5TVF5WlhzRnBfVGZIZTZxNXRGb2w2YWFpZ285OUFRSjZER3FYY3F6OTZsa1VTU1FUZ0lGWXI0Z1dqTnRnRWhQTVZWZ0xmWnRLWFRPalVHRmFDSnJVbVhCY2pZWFVmWkY3TjJYejctN21IYkxUSllrSzdBYVVBb1RuM1JKV2UzMDJJTGpkaWZtLXVHTmhTa0dzdmhaYUllZTNPeWdBdTJGdE5JWno4VkdmMS1mamRoZ2xQZ1lJUl9wWS1ndXdORURUcy0?oc=5",
-   "source": "Reuters Connect",
-   "published": "Mon, 28 Dec 2026 18:56:00 GMT",
-   "lang": "en",
-   "query": "Communist Party of Greece",
-   "id": "ee78d86ea7b1",
-   "status": "待核实"
-  },
-  {
    "title": "CPI(M) reaffirms solidarity with Cuba, hands ov… - United News of India",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTHc4RnlkSTlRWHpPaXNmalROb2dIUC1mX3hjRGNpSlhBMzhmVE43TzZURnRaZXFpVmJoVFhXWjEta1QzbnktOC1oOTJSZzFQMHRoZEJTNGdEWUdIaUJHRFdyR3BPMVFRcTdVbnUwSWlQY0dYTHJQMm9WeEdxbTVscVVBSTd0WURXZkRYSjI2QXBKUV9YcHlrd0JMUzFMY0hsZUR0VWlMTkdJVWFqbnFpTlllYXRmcDRzb0VvRlBOOTgyVTJI?oc=5",
    "source": "United News of India",
@@ -296,13 +286,13 @@
    "status": "待核实"
   },
   {
-   "title": "Jayakumar faced govt pressure over Sabarimala management before death, CPI(M) and BJP say - The Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQRF9HX0VETlRBTThGY2FFaFdGOU5QbHB5QUJBZjIzVU5aNUsxQnFkdUNGMHZfT2ZSYkRGNHowZDdtcXNjVURwU3YycmxZT3NKNlo1QW1PSkZyLVFvN2VFd2VBWTA0SGktUHpXckxnWVM5REdnWFdFTlEtaE5nNG9YSXRfNjlGRURyRHB5Nlo2d0tnY2VEbFRvUDdyY21aN0V1WkVxd1FFdDRzTXVSUWVMN1ZkU0hCZllkRktkUy14VmUzYV9YM1Y2dUU5aGo0cVFyaldNUlExOGdjR0xYd3p2ZlV3SVFxd1FWZzNWaHprdFFKR0ozNklmcHZCRWt0dWRmU1N1bUQySEQ3ZjRYdzUtVtIBlwJBVV95cUxOS0xHTW5rNGI2QS1JUHJjc1R4cHhxcUp5WGx0azBNOU1mdXY3dnE4dGVPMVViNFBuVDhISTgxemVfOXI3SVRzZ0hVMjNWYllVVXdveEk4VVdPWUx6TXY5aU8yUTN0U3czV2ZDdGdzNWNZaE4teDFNdFVEWGtyZ3UwMmtoM2N2TEhEd21aYXVWNFJWekk4dXNZbmFUUkQwVWVyLU95dlQ4T0Mtb0JhUWlOUVU1cGRETTZqSU0xR3d4MnR5TlJULTRRZlBqYUl3a2xya1Q2aTV0XzVWWmVrTm1SczlPbGMzZDc0NFVTaDJDb0ZZU3prczQ0WlBnbzJpZHM5LUNHMG1FXzdqQUkyRDllWnpRNGJBc2s?oc=5",
-   "source": "The Indian Express",
-   "published": "Mon, 28 Dec 2026 16:32:35 GMT",
+   "title": "CPI(M) accuses Centre, State of holding back funds for Madurai Corporation - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdnQwZW5XUjVFSWdJandzeFRiN0lSQWJPX1J4bWdkeWF6TFZGbkp0TGtjU2lTNHU2UlMxNE9hcFp4RERYdkd1U2RRdWZHTDdTQ0VlWVRHcTZrX25aSUlHbHRyc1RXTXl0d05tQkl2bm02NllmUVl4eHNyUFBtOUFfaE9rN3Q0NGEtclRXNjN5WUgxUnNSdkxTdGNsSlR3X0ZrN2dfdEpSZ00wQW9Ncm9fV0QzVDdneGRjQU5zcjlmZ1VESDg5RnpuY1NfZVNlamlydnfSAdgBQVVfeXFMTnRFLXlDSWVtaTJsb0loR0hjMWFXSkZKUlhJVWFES1JEV1FPTzk2NE5tUnJLbzdxd0NZQk1uVDZaTkRiSHgxZ3NRdUtLQnRycXZ5YjluZE5oUmZ3VHRwYVh6MkZwSjVBNkM3UUYyenRiUWN4a3hrclhuSFRINVJKNDJ5QV9INU9rakRnR1FwQjVPYmFwWWVFYzBLbDFMR04yUVpyNWdNQWRVQXRpRGM1VWJFNGZUZktDbUJpcE5JUC1YVU1xX0kwYmY0YUI4MldmNmNER3FaTW5t?oc=5",
+   "source": "The Hindu",
+   "published": "Mon, 28 Dec 2026 16:18:08 GMT",
    "lang": "en",
    "query": "Communist Party of India Marxist",
-   "id": "f87a5df48646",
+   "id": "a088e39e3992",
    "status": "待核实"
   },
   {
@@ -326,10 +316,30 @@
    "status": "待核实"
   },
   {
+   "title": "CPI(M) opposes hike in court fees, stamp duty - The Pioneer",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVVpzN2V4OTdCdFdxTjZnMVhRazVzbEY2VWkzb2VTNzFpbkxGZ1ZZYXVLaVlpZk1sY1YyelVLRWh1cDVremkwSGdpM2pxejNIa2hJNFVybDdCaHpzNTZBcDc4ejFwSzF4U0FCV0Q4YmJMVE9kMlFwV1dyeWZGVEg1aWxKNkpWUdIBkwFBVV95cUxPRFFZLU5ONWJDYmxkVE9ra0JDbGE0QjUweVA4YUhYVXlBbEJnbkZoSUJlTjh0LUZyWUZWNk9VQzJTY2U2YkZmRnJ6RVpmTUNVbDdsVExEazZZdU53dVBtczd6aElLM3I1VHA1TGdRNGVERWNvSnRmR3pIT0Rjd3JHbE9Wd25kM1dwaEx2V1FpMG4zalE?oc=5",
+   "source": "The Pioneer",
+   "published": "Fri, 01 Jan 2027 23:25:50 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "7aa5922c2038",
+   "status": "待核实"
+  },
+  {
+   "title": "Communist Control Act of 1954: Is It Still in Effect, and Who Can Trump Target? - Diplomacy and Law",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yUTYyVEx1Tmd3endZZ0xXUXhua2UxV0M3Y2lCZkp2VkNnZzBYRjlNdVBxTEhrMVBqM2tOOFpMU0VHRkZVSkNTQTNzNERaWHl1NkxvVEtBVUg2TXJaRW5jNF9jbWFJMURlSjlmMmtBa2diNnJ1?oc=5",
+   "source": "Diplomacy and Law",
+   "published": "Fri, 01 Jan 2027 19:57:33 GMT",
+   "lang": "en",
+   "query": "Communist Party USA",
+   "id": "39a8d8f4eb1e",
+   "status": "待核实"
+  },
+  {
    "title": "Exclusive: DOJ plans anti-communist Cuba 'hunt' centered in South Florida - Axios",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vV2RlNTB6UHJyTEpPOFRQOXNQalE0aXBfWU8yTi16dUJsc0NRdHNmZXJCVERpcmFjM0FjTWEwb045QlpGUjc5LUhBM1hXWEM1Uk1KcjZnNWxuNThhNFdwU2pTWTVoaW5CTWhQbzNycXctTXh6?oc=5",
    "source": "Axios",
-   "published": "Fri, 01 Jan 2027 18:45:54 GMT",
+   "published": "Fri, 01 Jan 2027 18:58:27 GMT",
    "lang": "en",
    "query": "Communist Party USA",
    "id": "5b04217e8506",
@@ -349,30 +359,20 @@
    "title": "CPI(M) Fields Nine Candidates for Sri Vijaya Puram Municipal Council Elections - ANDAMAN SHEEKHA",
    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9JZkdzYXphU0VmNkFsTEZ3QzZZeDNHdjBLY3Vyb2J0U1gtWHNTdnBrei01b0xxNVlTRWQ5NU9TM3czVkpSQ2F4Nk1B?oc=5",
    "source": "ANDAMAN SHEEKHA",
-   "published": "Fri, 01 Jan 2027 18:01:05 GMT",
+   "published": "Fri, 01 Jan 2027 18:05:08 GMT",
    "lang": "en",
    "query": "Communist Party of India Marxist",
    "id": "a0688200e92a",
    "status": "待核实"
   },
   {
-   "title": "Communist Control Act of 1954: Is It Still in Effect, and Who Can Trump Target? - Diplomacy and Law",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yUTYyVEx1Tmd3endZZ0xXUXhua2UxV0M3Y2lCZkp2VkNnZzBYRjlNdVBxTEhrMVBqM2tOOFpMU0VHRkZVSkNTQTNzNERaWHl1NkxvVEtBVUg2TXJaRW5jNF9jbWFJMURlSjlmMmtBa2diNnJ1?oc=5",
-   "source": "Diplomacy and Law",
-   "published": "Fri, 01 Jan 2027 16:08:34 GMT",
+   "title": "‘Bring It On F*ckers’: Democratic State Rep. Tears Into ‘Fascist Pricks’ in Trump Admin Over Communist Control Act - Mediaite",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQLVlEZzFjZFRDWXV4dHFxWVFEYkVpVVRJa3AwNmplTU56WVdWOEFvaUZBdTdrNHFubEN1MGZNMDM5TkdSQlVTNlpQV1hmMEx0Smlma3p1MEMzd0JTYmtWS3prNDlvX1lqeTllTGJvOHNVR2N0SHJzc1QxSEdodGFhTlNnZWFOZ2RreVFuem83RUE5Ym9nQUp6LXI5OXJ6MnNJYzhNWV9vWnJHNkk2YjQtSHhVRmNJbXNFNW5vRmZ3cjV3Y2ZvdWxURzZOMDZ6NDFNNmpqTjA2ZHUydw?oc=5",
+   "source": "Mediaite",
+   "published": "Fri, 01 Jan 2027 15:41:00 GMT",
    "lang": "en",
    "query": "Communist Party USA",
-   "id": "39a8d8f4eb1e",
-   "status": "待核实"
-  },
-  {
-   "title": "‘Bring It On F*ckers’: Democratic State Rep. Tears Into ‘Fascist Pricks’ in Trump Admin Over Communist Control Act - Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTHAtYTZtV3hyc0xNeTFHR002eXVwd0FMRVBHTkwzVFE1THpySW93WXBpV2Itb2hvbXVPYURrOGYzNUZNa1ljOGlLNndZcUZsWWFKMXNMVG9yVDhNeUVpd1JSQk0zWUFFbWtkRFZlYnp4QXl2aWI5blhsUUVqRHRGcm9DX3NWTUllVEV1Zi1wSldra0pq?oc=5",
-   "source": "Yahoo",
-   "published": "Fri, 01 Jan 2027 15:41:13 GMT",
-   "lang": "en",
-   "query": "Communist Party USA",
-   "id": "fac707250184",
+   "id": "c6bc513997c0",
    "status": "待核实"
   },
   {
@@ -396,23 +396,13 @@
    "status": "待核实"
   },
   {
-   "title": "CPI(M) Opposes Hike In Court Fees, Stamp Duty; Backs Advocates' Agitation - Outlook India",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMkFDR3dyNk8tME9RVUs2Mm4zM2dNTGhDbnVOQkphaFFuRzFVakx4cUNxZFhUUE9vNUVXemtJd2l5YkZhV3BESGozSlNSSlllaUxWRE5Xa2JpVENoXzczVnlUUVMtaGc4b1lJSnlRVmJyQUlyeXBSY3dVS1RsOEowbkRHbTBldGlMVTJTVmQ1Uk94Y240b3VCdV9pclRHM1c0TUZXWmNUN0VnRGfSAbgBQVVfeXFMUDl4R2lGSkMtTTBhSmQ1cEVtQUhWbncwZ2lmX0hyaWxIZUtDY0ZLTlB2NUE2ODlRVXNIbG9uc1doUzBfZWUtWXNqOXRmNlRRM053WlJKUFBRSEJ2dHYtcW53Q3VWSGc1dW5HRGIwcXRDSm5qSWdmREUyUkJQOWpNUTJyYnoxLXV6b2FBZGg5RTQ5bkVMSFJtNEk5WmVhdFFRMlJXMVRFZTVJSGdyd0xsTjg4Q0Rqa1B0SQ?oc=5",
-   "source": "Outlook India",
-   "published": "Fri, 01 Jan 2027 10:31:39 GMT",
+   "title": "Trump Signs Memo to Enforce Communist Control Act Over Cuba Ties - ClashReport",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ2FlNzhiSGdEMHBBZVBpMnV6NGgyVXgyLVFJMjJLOW9BZUdOOV9CRDg5ZzJKWWRvZ1ZfTkVxbjBwMGRtUlNvaGlpOXZUcGNfS2VQaHROTjh5bDZXT3ozVE9selBFV1JUS0RlRXJBWFFlZWJpWVRDc09hcWRBX29iUTZoNjYzN1VET3FnNnZHMWhEU1FNMVBZTlhnb3NBVk5XNDhXYlZjN3VtVmstUzRaZ3U1UkZraEp5UzlWUkhGV0NLaXM?oc=5",
+   "source": "ClashReport",
+   "published": "Fri, 01 Jan 2027 09:49:00 GMT",
    "lang": "en",
-   "query": "Communist Party of India Marxist",
-   "id": "b0562f544d3e",
-   "status": "待核实"
-  },
-  {
-   "title": "CPI(M) opposes hike in court fees, stamp duty; backs advocates’ agitation - ThePrint",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd0FIN1I4MENmQlMwWW9KYjVRYWFkS084TE5zZDRxQ29ZbFVGemF1QURCTWtJdl9jdGlhejFqWmx3a2t6VjZtQmVDZjZFaGFDa04xWHBLM0ZZcWg4c2lrV003a25qX0FZTzZmbjBsUEE0elkzeFRGdUpuRHlFODV4ZFA3Y3pDM3pNZWd2RzlabWtFVERzdVl3WGlLcFJ0X054YUtRQUVn0gGrAUFVX3lxTE11bE9ucG1Ib2tLaDRtQk9CQ2pTQmY1cTVvWXlXUDZUSUJPcDRrV1BRcVJjNUlfZ3g3Z0Z0blZsd1hncjJBeGhScXI1NVJyQUFETUk1TlBRVVd6Z1JydVBLWmprZVpuc2lKTW1NX1dJZVI2eUczUTNJOG9nUGlaODY3Q0VZYkRUTEhuY0k5NFVVMU9UY3JrV0Q4MEpRakVtYnB0RHVPTEZJRFFNbw?oc=5",
-   "source": "ThePrint",
-   "published": "Fri, 01 Jan 2027 07:50:48 GMT",
-   "lang": "en",
-   "query": "Communist Party of India Marxist",
-   "id": "d85bfc4acdf9",
+   "query": "Communist Party USA",
+   "id": "99c4910980c0",
    "status": "待核实"
   },
   {
@@ -443,16 +433,6 @@
    "lang": "en",
    "query": "Communist Party USA",
    "id": "4ba5c9330f1c",
-   "status": "待核实"
-  },
-  {
-   "title": "Trump brings back 1954 law that sought to ban the Communist Party - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbW5Tb2xSVzcwcFVWQWp2eTAxOExzcFk3cGZIM1hDNzRIMGk0c05jQ0hfRzN0eXh6XzhYMDNCWHVWUk8wenZWc0lwNUV6Z0xZd1BMTVZwSWZnRWhSdDQtU0E4Q0cyY1NwMlNSRmhFSzZuUEhtYk5nWl9xVl9DVTV1Q1Fqal9jVTNIV0szNkhQSmFWSkZOMGIza2prdWZXVG5POGVKMkJLSmkyTFpMM2VPVXdTRlVpenlVWFA0VVJQemdZZmVFMFE?oc=5",
-   "source": "NewsBreak: Local News & Alerts",
-   "published": "Fri, 01 Jan 2027 00:22:30 GMT",
-   "lang": "en",
-   "query": "Communist Party USA",
-   "id": "141b38e46778",
    "status": "待核实"
   },
   {
