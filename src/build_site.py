@@ -1189,7 +1189,7 @@ _commentary_body = ('<p style="font-size:12.5px;color:var(--muted)">对当前国
   '<span>2026-12-28 · 作者：林长宜</span></a>'
   '</div>')
 
-_index_body = f'''{_release_banner}{_cuba_banner}
+_index_body = f'''{_cuba_banner}
 <h2>栏目导航</h2>
 <p style="font-size:12.5px;color:var(--muted);margin:-4px 2px 8px">六个板块，点击卡片进入。</p>
 <div class="entry-grid">
