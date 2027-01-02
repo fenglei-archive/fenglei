@@ -297,7 +297,7 @@ for cn, lon, lat, n in dots:
     paths.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.6" style="fill:var(--red);stroke:var(--paper)" stroke-width="1.2" '
                  f'class="mcountry" data-cn="{esc(cn)}"><title>{esc(cn)} · {n} 条</title></circle>')
 map_svg = (f'<svg viewBox="0 0 {W} {HH}" xmlns="http://www.w3.org/2000/svg" role="img" '
-           f'aria-label="2026 年抗议行动地理分布">' + "".join(paths) + "</svg>")
+           f'aria-label="{years[-1]} 年抗议行动地理分布">' + "".join(paths) + "</svg>")
 
 cc = collections.Counter()
 for e in events:
@@ -1511,7 +1511,7 @@ _about_body = f'''<h2>立场声明</h2>
 </div>
 <h2>口径说明</h2>
 <div class="chart" style="font-size:12.5px;line-height:1.9;color:var(--ink2)">
-数据范围：2020–2026 年，共 {total} 条事件记录（数据存于 data/2020.json 至 data/2026.json）。以事件记录为单位，一条多国联合行动计 1 条（含 {reg_cnt["全球"]} 组跨国行动）；国家/地区数 {len(countries)} 个（含中国、中国台湾、中国香港、中国澳门，澳门 0 条）。<br>
+数据范围：{years[0]}–{years[-1]} 年，共 {total} 条事件记录（数据存于 data/{years[0]}.json 至 data/{years[-1]}.json）。以事件记录为单位，一条多国联合行动计 1 条（含 {reg_cnt["全球"]} 组跨国行动）；国家/地区数 {len(countries)} 个（含中国、中国台湾、中国香港、中国澳门，澳门 0 条）。<br>
 日期与规模取自所附来源，未注明者为空白；主题、行动者归类为编表判断，未作独立核验。中国（含台港澳）仅收录规模 100 人以上、有公开报道可查证的行动。<br>
 来源分「直接 / 相关 / 背景」三级，逐条附在事件卡片底部。收录标准：以工人、学生、农民、妇女、移民等劳动群众和进步民众的斗争（罢工、罢课、抗议、集会等）为主；不收录右翼、极右翼、法西斯、种族主义、排外、反平权及宗教保守等反动集会与政治动员（必要时仅作背景说明）。2020–2025 历史条目已补充部分直接/相关报道链接；目前仅 1 条（新西兰毛利权利抗议）仍只有背景来源。
 </div>
