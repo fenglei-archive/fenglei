@@ -1187,6 +1187,8 @@ _commentary_body = ('<p style="font-size:12.5px;color:var(--muted)">对当前国
   '<span>2026-12-31 · 作者：林长宜</span></a>'
   '<a class="entry" href="solidarity-cuba.html"><b>要古巴，不要美国！——声援古巴人民，谴责美帝国主义对古巴的军事打击</b>'
   '<span>2026-12-28 · 作者：林长宜</span></a>'
+  '<a class="entry" href="mailto:ok20090704@outlook.com?subject=%E6%97%B6%E4%BA%8B%E8%AF%84%E8%AE%BA%E6%8A%95%E7%A8%BF"><b>投稿入口</b>'
+  '<span>欢迎投稿评论、声明与文艺作品，来稿请注明作者与联系方式</span></a>'
   '</div>')
 
 _index_body = f'''{_cuba_banner}
