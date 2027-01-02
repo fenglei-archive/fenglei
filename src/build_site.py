@@ -1028,6 +1028,10 @@ details.fold-section>summary::-webkit-details-marker{display:none}
 details.fold-section>summary::before{content:"▸ ";color:var(--red)}
 details.fold-section[open]>summary::before{content:"▾ "}
 """
+SUBMITBAR = ('<details class="submitbar"><summary>投稿 / 联系 · 点击查看联系方式</summary>'
+  '<div class="submitpanel"><span><b>微信号：</b>Lcy-maoism</span><span><b>QQ号：</b>3992385450</span><span><b>备注来意</b></span></div>'
+  '</details>')
+
 FOLD_TOOLBAR = '<div class="foldbar" id="foldbar">\n  <input id="pageSearch" type="search" placeholder="本页检索关键词…">\n  <button class="btn" id="unfoldAll" type="button">展开全部</button>\n  <button class="btn" id="foldAll" type="button">折叠全部</button>\n  <span id="foldCount" class="foldcount"></span>\n</div>'
 FOLD_JS = "<script>\n(function(){\n  function init(){\n    var root = document.querySelector('.wrap') || document.body;\n    var hs = Array.prototype.slice.call(root.querySelectorAll('h2')).filter(function(h){\n      return !h.closest('header,nav,footer,details.fold-section');\n    });\n    if(!hs.length) return;\n    var sections = [];\n    hs.forEach(function(h){\n      var d = document.createElement('details');\n      d.className = 'fold-section';\n      var sm = document.createElement('summary');\n      sm.innerHTML = h.innerHTML;\n      var k = h.getAttribute('data-i18n'); if(k) sm.setAttribute('data-i18n', k);\n      d.appendChild(sm);\n      h.parentNode.insertBefore(d, h);\n      h.parentNode.removeChild(h);\n      var n = d.nextSibling, keep = false;\n      while(n && !(n.nodeType===1 && (n.tagName==='H2' || n.tagName==='FOOTER'))){\n        if(n.nodeType===1 && (n.id==='grid' || n.id==='filterbar' || (n.querySelector && n.querySelector('#grid')))) keep = true;\n        var nx = n.nextSibling; d.appendChild(n); n = nx;\n      }\n      if(sections.length === 0) keep = true;\n      d.open = keep;\n      d.dataset.defaultOpen = keep ? '1' : '0';\n      sections.push(d);\n    });\n    var bar = document.getElementById('foldbar');\n    if(!bar) return;\n    var inp = document.getElementById('pageSearch');\n    var cnt = document.getElementById('foldCount');\n    function apply(){\n      var q = ((inp && inp.value) || '').trim().toLowerCase();\n      var shown = 0;\n      sections.forEach(function(d){\n        if(!q){ d.style.display=''; d.open = d.dataset.defaultOpen==='1'; shown++; return; }\n        var hit = d.textContent.toLowerCase().indexOf(q) >= 0;\n        d.style.display = hit ? '' : 'none';\n        if(hit){ d.open = true; shown++; }\n      });\n      if(cnt) cnt.textContent = q ? ('匹配 ' + shown + ' 个栏目') : '';\n    }\n    var b1 = document.getElementById('unfoldAll'), b2 = document.getElementById('foldAll');\n    if(b1) b1.onclick = function(){ sections.forEach(function(d){ d.style.display=''; d.open = true; }); };\n    if(b2) b2.onclick = function(){ sections.forEach(function(d){ d.style.display=''; d.open = false; }); };\n    if(inp) inp.addEventListener('input', apply);\n  }\n  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();\n})();\n</script>"
 THEME_JS = """<script>(function(){var b=document.getElementById('themeBtn');if(!b)return;function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀️':'🌙';b.title=d?'切换到浅色模式':'切换到深色模式';b.setAttribute('aria-label',b.title);}b.addEventListener('click',function(){var cur=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',cur);try{localStorage.setItem('dsh-theme',cur);}catch(e){}upd();});upd();})();</script>"""
@@ -1058,6 +1062,13 @@ EXTRA_CSS = """
 .culture-row:hover{background:var(--chip-hover)}
 .culture-row b{font-size:15px;color:var(--ink);font-weight:700}
 .culture-row .meta{display:block;font-size:11.5px;color:var(--ink3);margin-top:3px;line-height:1.5}
+.submitbar{margin:0 0 8px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:12.5px}
+.submitbar>summary{cursor:pointer;list-style:none;padding:6px 12px;color:var(--ink2);display:flex;align-items:center;gap:6px}
+.submitbar>summary::-webkit-details-marker{display:none}
+.submitbar>summary::before{content:"▸";color:var(--red);font-size:11px}
+.submitbar[open]>summary::before{content:"▾"}
+.submitpanel{padding:2px 12px 9px;font-size:12.5px;line-height:1.9;color:var(--ink2);display:flex;flex-wrap:wrap;gap:4px 18px}
+.submitpanel b{color:var(--ink)}
 """
 EXTRA_CSS += FOLD_CSS
 THEME_CSS = """
@@ -1093,7 +1104,7 @@ def _asset_v(p):
         return VERSION
 BANNER = f'<div class="banner"><img src="assets/mentors.png?v={_asset_v("assets/mentors.png")}" alt="马克思 恩格斯 列宁 斯大林 毛泽东" decoding="async" fetchpriority="high"></div><div class="wordmark"><img src="assets/fenglei-mao.png?v=2" alt="风雷（毛体）" decoding="async"></div>'
 html = html.replace("<header>", "<header>\n  " + BANNER, 1)
-html = html.replace("</header>", "</header>\n" + nav_html("events.html") + FOLD_TOOLBAR, 1)
+html = html.replace("</header>", "</header>\n" + nav_html("events.html") + SUBMITBAR + FOLD_TOOLBAR, 1)
 html = html.replace("</body>", FOLD_JS + "\n" + CF_ANALYTICS + "\n</body>", 1)
 
 _name = "风雷"
@@ -1129,6 +1140,7 @@ def _page(title, active, body, desc=None, path=None, image="og.png", sub=None, t
   <div class="sub">{_sub}</div>
 </header>
 {nav_html(active)}
+{SUBMITBAR}
 {_foldbar}
 {body}
 <footer>风雷 FENGLEI · WORKER-STUDENT STRUGGLE CHRONICLE &amp; REVOLUTIONARY ARCHIVES · {VERSION} · 数据截至 {UPDATED} · <a href="feed.xml">RSS</a> · <a href="support.html">支持本站</a> · {SITE_URL}</footer>
@@ -1187,8 +1199,6 @@ _commentary_body = ('<p style="font-size:12.5px;color:var(--muted)">对当前国
   '<span>2026-12-31 · 作者：林长宜</span></a>'
   '<a class="entry" href="solidarity-cuba.html"><b>要古巴，不要美国！——声援古巴人民，谴责美帝国主义对古巴的军事打击</b>'
   '<span>2026-12-28 · 作者：林长宜</span></a>'
-  '<a class="entry" href="mailto:ok20090704@outlook.com?subject=%E6%97%B6%E4%BA%8B%E8%AF%84%E8%AE%BA%E6%8A%95%E7%A8%BF"><b>投稿入口</b>'
-  '<span>欢迎投稿评论、声明与文艺作品，来稿请注明作者与联系方式</span></a>'
   '</div>')
 
 _index_body = f'''{_cuba_banner}
