@@ -1,20 +1,10 @@
 {
- "fetched_at": "2027-01-02 07:04 UTC",
+ "fetched_at": "2027-01-02 13:04 UTC",
  "source": "Google News RSS（共产党/工人党关键词）",
  "note": "自动采集的候选动态，未经核实；由编者审核后写入 data/parties.json 的 news。",
- "count": 50,
+ "count": 48,
  "zh": 12,
  "items": [
-  {
-   "title": "美国对古巴动手了！五十多个共产党发声，我却想起了毛主席 - 乌有之乡网刊",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrTFdNU1B4ZG82bXd1aW5fV1ZqY3B2RG9oY2lSa3k5c3ZrZjNIRDdsWFlYZ3lMQl96OC01d1FFUEhDdXZUQ3RLMTk3eWJ6LWM1X2I0dXk3M0l1UkpGMVhpNW9lekQ2bGc?oc=5",
-   "source": "乌有之乡网刊",
-   "published": "Tue, 29 Dec 2026 08:16:05 GMT",
-   "lang": "zh",
-   "query": "古巴共产党",
-   "id": "3efeb27be4c7",
-   "status": "待核实"
-  },
   {
    "title": "共产党和工人党联合声明：不许干涉古巴！人民必胜！ - 乌有之乡网刊",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzdkFTRWhOM0c3bFduVW1jNmJvTHRjaFRMVmtqU2ZoUkcxWTdqX1NJT284N3owZEN2MV8wandmT0RSdXQ1VndqZDJJVzRjSG5tbTYzOEhKM0RXMWp3OWNXVXpiM1JZRUE?oc=5",
@@ -113,6 +103,16 @@
    "lang": "zh",
    "query": "西班牙共产党",
    "id": "05abc355c59b",
+   "status": "待核实"
+  },
+  {
+   "title": "日本最新民调：高市内阁不支持率反超支持率，日本共产党支持率居在野党首位 - news.qq.com",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fUFBrQ1l2SThsMU92cjNuOUlIQlNDM3BuV282andpUDF6WUZrMUdySVF4YUQ0dHVUamdCQjlldkdHMEYxekhCZks1alFHYXlqOFB0bEdR?oc=5",
+   "source": "news.qq.com",
+   "published": "Mon, 28 Dec 2026 12:10:39 GMT",
+   "lang": "zh",
+   "query": "日本共产党",
+   "id": "68c6ed047e20",
    "status": "待核实"
   },
   {
@@ -256,26 +256,6 @@
    "status": "待核实"
   },
   {
-   "title": "CPI(M) has documents to prove AKG Centre land ownership - Mathrubhumi English",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRkdrQU4zV2JnejZmdU9VTHYyakx6a3VtYkx2US0xdUxxN3IyRDVMSXhVUDJiRkFsaTMwckQ2U1pDMExWeDJ6RS00Rk8yRlRPM2NjNTJKVk5uVkVQcDhfcDJScWFfanRtb21HanVDejlkcWlkZDNZSzJOczlFTWNnd0o0SzI3blp3Sk9nWHp3aVJ3clMzT01XdVNCZEhNOFA2N21oQXUwdUtzck42a2lOcXRpWWdtRVdvemxPeWtB0gHDAUFVX3lxTE12V2hIN1RjSnFmb2hlSmhzdGwzTnhCMldmRTc0ZFdieVVadGFDMGp1WTFxQUhjZGZOME04V0dTUExIaDNtVldIaHd2TDZJZmhud2tWdTdTU2Y4YUJCQzNNTjBvcWkzODg0RzBLLU1ybUZONEg2azQxTW9IWVNxOWJ6SDRqeTByUWpkYV91Yi1GdzB0bWVZbHRTd3dOTXhyV1BuZ3dScXE4ZEo2akZvc0draG1SU3YzS2puMTRBbm9IX2FTUQ?oc=5",
-   "source": "Mathrubhumi English",
-   "published": "Thu, 31 Dec 2026 08:27:32 GMT",
-   "lang": "en",
-   "query": "Communist Party of India Marxist",
-   "id": "b86016af6f12",
-   "status": "待核实"
-  },
-  {
-   "title": "\"We will not be cowed down\": CPI(M) condemns police manhandling of Manik Sarkar during Cuba solidarity march - Maktoob",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTm5pZmlkaXBJYjlCTUpMQlhGaFVFemV2SXZ0ZWhnWEVtWHhqUUFhUzM0aFM1Y1lSLTN3U3Zyb2E0NEtMMTc0bkxpZWV4alpJZnFGbnA1WnpaOXJaZlFsUkhTelVHZXFpQUdDMkJweEZoWk1fVGMtZjYxSUMwRnBnR0RNVU03ZUZScy00aTVDakZTMHlRa2VXU2pQX0J0d0ViLTA3SmZaVnBPZXh6U19kaEVTcVEtRHBXYlQ2Wjg4b01KVEd5TWdRNll4U3pscnpxWGJYREx3cG9rX2QwbHpIMUJR?oc=5",
-   "source": "Maktoob",
-   "published": "Thu, 31 Dec 2026 06:47:47 GMT",
-   "lang": "en",
-   "query": "Communist Party of India Marxist",
-   "id": "fa9677d50de7",
-   "status": "待核实"
-  },
-  {
    "title": "Kannur Mayor questions delay in action against CPI(M) office functioning without occupancy certificate - The Hindu",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRHlCOEc2WEkySUlZU25EQTd3clQ5TWRUNUFSTTNRdWhOdXc3cjhsM2UtUjZVWEx6VFR5OWJJRm9mSTR3alBpWnBOOWZLY09vVUZIQ0RBTDF2Zl9tTjg2Z1dGUmVJQUVQRnU3VlVuT0pmZDEzcmVMOTJqa0xneW82VkhNcDZiWVl2X1hhODQ0Y01qSXg1VHF5bFd5T3E2NmdRd1hCRE9iU3hBLVJCV2F3RHdOZ1ZlRDlpb1NURnVxV3JnWVh2MFhNODV6dlRaZnVJZkZGUDRndlVOTXhxQ29NOU9GdmFjQUVjLWM0WWxZdGg1emN5SHhLTE930gGAAkFVX3lxTE0tcUF3QXhLNnhIc0dUSXBqZTBYVVZTNFBoazRGOXZjQXE1bTFjcXUwM1prMkY0b01DZ2IxR2hubHlvODFfMXpHdjdjcERDYWF6YmlXV1ItYmpZZmF0Vi1HTV9lN2U1b0laNXNaZzlSbG9qTnZ0LXVTLTJtSjRfOFVqMGsyYV90cjgwQjdLNjR2QTRIbkZIUlhobV9IZF9jMHJhS3hkV3ZXRWxTTGp1X2RGbDlfQXJYc0Zoa28wUVpacTdmRXZuYzlBcDM1ejFvVklyUGZIbkxaU2g4cE8zcTM5V2pXaHVCbzBLTm9JRnp0TDlHc3ZaS2JaTEluekhfNFQ?oc=5",
    "source": "The Hindu",
@@ -283,16 +263,6 @@
    "lang": "en",
    "query": "Communist Party of India Marxist",
    "id": "21948479edeb",
-   "status": "待核实"
-  },
-  {
-   "title": "CPI(M) Condemns US Action Against Cuba, Calls f… - United News of India",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbkViR3pLTVBmNzJZaTBjMFExX1k0RmJFYWtVeEpwaXFCbzB4Ym5xaF9oOVNud1ZTZXFZWVlIaEoyZGtaeHZfOVJSUjM2eXVhYnJWWXZNWEhHUktsbC1vWGJ1bGNLQ20zbHZvTXhDRGc3d3Q2OU1FVS0xR1R6YlVnUU5QWVBsT2trOVJEdVpURGVsSDlTUEZ1di1xX0R4amk3d2RHckpFUU83cXc?oc=5",
-   "source": "United News of India",
-   "published": "Sun, 27 Dec 2026 20:13:00 GMT",
-   "lang": "en",
-   "query": "Communist Party of India Marxist",
-   "id": "ec6fc21c9bda",
    "status": "待核实"
   },
   {
@@ -306,13 +276,33 @@
    "status": "待核实"
   },
   {
-   "title": "CPI(M) Announces Nine Candidates for SVP Municipal Polls - The Wave Andaman",
+   "title": "Ayodhya consecration day row: Pinarayi Vijayan holds CM responsible, CPI(M)'s Riyas demands apology - ANI News",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPX0xUVTBpcVNQbzZ4T3pRUU1DSC1ScER0UnZnNExaWTJtWEt2X1hmS3gwX3NfVWlxVkpZOU93LUpNY1g2WTNoa0J0MWxoR1l0Vm1CQnYxR0tyaFkyWVEydS1GS0RLc1BNcDhsWGZBYXhDdW5Ic2hUSXJqM2FhY2o3LWJUVkJKTm1zX0Uyc0g3d2FPb1hlcWQwcDA2Wl9OWGpsNlJyNzhFVVBybzkwRXlWcHU3UEdXYW9URzRUc2MxVE5zXzlaSW9HZzZ0SzFiczFRU0prOXQ1WE93TllDY0YwOWhFMFNLdmd4R0JV?oc=5",
+   "source": "ANI News",
+   "published": "Sat, 02 Jan 2027 11:51:00 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "dfa5dea13056",
+   "status": "待核实"
+  },
+  {
+   "title": "Keralam calendar row: CPI(M) says Ayodhya inclusion reflects CM’s ‘Sangh Parivar leanings’ - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSkFaZ0cwdE5uZTBMTnlSUkJzQ2R6WTA0U3lNdWx2eWVUSzdpZUVrZHNyM3dTWGsyOWw3ZGJkbEk4X1NfV2NsdWV1NE1NejJTSm5vNWd4eWxmZjcwSlNyNnpXSkVJSUtEVUlyVXlCcVZXT3NoMGRhTHBtMkd6bENpXzk0bnItOHBUcHFlc01Xd1FEVHprTlhrUGExdkhvel9KcHI5YnBVNHctMnNvM095eVVhSWhSd3FSZHFTa3NKNjd6VjIyWjdhUU8tYk1mUzhod19vdmZfWDhQdDZ6Ty0wSGVvNkjSAesBQVVfeXFMT1V4ZnBFNHRsTHBLY2tyOC1Yd2M0b0tRYUR2TlY1dnpYeTRTTU9tQUdxMHNGaVJnd1A3blRmYThoQXY4U0NjV05rOTlZS0R5VURnbERSV01qNVJuYUg3YXo5cDdYeEtBX3hVMFFFSTlUZ1VINnN3N2thOFo0ZVkyNXRZbG5UdDUxbjctTl91cHBLZmpaYVk5YkRDZVl1SDBxWWJKUElaNDlMUk5pUWlYcWd4X2tna25rZi00eWg0c0RIblNrTEs0QUxrdDRhbHhVRy1vSjRuNk1obXRjQ3c3ZUxPVklrTkt4WUZ4RQ?oc=5",
+   "source": "The Hindu",
+   "published": "Sat, 02 Jan 2027 09:42:36 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "5e8df3bb1110",
+   "status": "待核实"
+  },
+  {
+   "title": "CPI(M) Announces Nine Candidates for Sri Vijaya Puram Municipal Polls - The Wave Andaman",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRXFCWnJvQTNoNFZuaXZobUJuTTJXVnQ0dG1URUNGWFYyc3NCcW5kME5STWVOVUNVemNVSGR0bGRrdG5vcVFCYlFnR1hhVXRyb216clRpSUNnOGxKWkRlUnU0dWtrUl82QzFLZVQ2dmRjLWtxaTZucDliaW9vWGV1Qmh1bHhMSmQxOWt6UEVB?oc=5",
    "source": "The Wave Andaman",
    "published": "Sat, 02 Jan 2027 02:38:09 GMT",
    "lang": "en",
    "query": "Communist Party of India Marxist",
-   "id": "968934a51a86",
+   "id": "b4bcd9a7cc21",
    "status": "待核实"
   },
   {
@@ -346,16 +336,6 @@
    "status": "待核实"
   },
   {
-   "title": "CPI(M) accuses Centre, State of holding back funds for Madurai Corporation - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdnQwZW5XUjVFSWdJandzeFRiN0lSQWJPX1J4bWdkeWF6TFZGbkp0TGtjU2lTNHU2UlMxNE9hcFp4RERYdkd1U2RRdWZHTDdTQ0VlWVRHcTZrX25aSUlHbHRyc1RXTXl0d05tQkl2bm02NllmUVl4eHNyUFBtOUFfaE9rN3Q0NGEtclRXNjN5WUgxUnNSdkxTdGNsSlR3X0ZrN2dfdEpSZ00wQW9Ncm9fV0QzVDdneGRjQU5zcjlmZ1VESDg5RnpuY1NfZVNlamlydnfSAdgBQVVfeXFMTnRFLXlDSWVtaTJsb0loR0hjMWFXSkZKUlhJVWFES1JEV1FPTzk2NE5tUnJLbzdxd0NZQk1uVDZaTkRiSHgxZ3NRdUtLQnRycXZ5YjluZE5oUmZ3VHRwYVh6MkZwSjVBNkM3UUYyenRiUWN4a3hrclhuSFRINVJKNDJ5QV9INU9rakRnR1FwQjVPYmFwWWVFYzBLbDFMR04yUVpyNWdNQWRVQXRpRGM1VWJFNGZUZktDbUJpcE5JUC1YVU1xX0kwYmY0YUI4MldmNmNER3FaTW5t?oc=5",
-   "source": "The Hindu",
-   "published": "Mon, 28 Dec 2026 16:18:08 GMT",
-   "lang": "en",
-   "query": "Communist Party of India Marxist",
-   "id": "a088e39e3992",
-   "status": "待核实"
-  },
-  {
    "title": "Stand with Cuba! Resist US Imperialist Aggression! - Communist Party of India (Marxist-Leninist) Liberation",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ0tLZGROdkF0Sk9saUhqdXM4cHl3ckd0UkItT014WlByU1lkWUo5WUgwVXFPaVFydTYwS3pfdURCNVg3QzdsSnZoSXNnLV80R0hUN1BDN2p2Y1Itd3A3VGVKMmdXaFp4YzhUbUxiNThrMzRBS2xsbWFRRHpVeU1RMUpLMzUzXzZld2hXQm1R?oc=5",
    "source": "Communist Party of India (Marxist-Leninist) Liberation",
@@ -386,10 +366,20 @@
    "status": "待核实"
   },
   {
+   "title": "CPI(M) Fields Nine Candidates for SVPMC Elections and Over 100 Candidates for Panchayat Polls Across Islands - Nicobar Times",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNkVqd0NqLWpMaExfd0J0V0VUb1F6T1NaMjJOdTRoNDFyNE9mMXZGdHRHRlc2NTl0a1QtV0FWaC15TVJTRnpJZ1pKVmRuN1VnMHZOcFpoZGxhcHJkalNvd1dRbDd0OXVJUnloemdnX0haRGxTRm1fV1BkYUM4QWtmWkxfYk9yajdfVTZULVR5UTBYWjFrdTRNT3BiSWY3SzZubElTckJPUkVBNGFIUGNFd1NuOURBV3Q2NXpvU0Nnb29FZDJyWEFsbDcxcFJxYkhXV3VLQnFjR1JSdXfSAdsBQVVfeXFMTzZFandDai1qTGhMX3dCdFdFVG9Rek9TWjIyTnU0aDQxcjRPZjF2RnR0R0ZXNjU5dGtULVdBVmgteU1SU0Z6SWdaSlZkbjdVZzB2TnBaaGRsYXByZGpTb3dXUWw3dDl1SVJ5aHpnZ19IWkRsU0ZtX1dQZGFDOEFrZlpMX2JPcmo3X1U2VC1UeVEwWFoxa3U0TU9wYklmN0s2bmxJU3JCT1JFQTRhSFBjRXdTbjlEQVd0NjV6b1NDZ29vRWQyclhBbGw3MXBScWJIV1d1S0JxY0dSUnV3?oc=5",
+   "source": "Nicobar Times",
+   "published": "Fri, 01 Jan 2027 22:07:35 GMT",
+   "lang": "en",
+   "query": "Communist Party of India Marxist",
+   "id": "f5ab795af13d",
+   "status": "待核实"
+  },
+  {
    "title": "Exclusive: DOJ plans anti-communist Cuba 'hunt' centered in South Florida - Axios",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vV2RlNTB6UHJyTEpPOFRQOXNQalE0aXBfWU8yTi16dUJsc0NRdHNmZXJCVERpcmFjM0FjTWEwb045QlpGUjc5LUhBM1hXWEM1Uk1KcjZnNWxuNThhNFdwU2pTWTVoaW5CTWhQbzNycXctTXh6?oc=5",
    "source": "Axios",
-   "published": "Fri, 01 Jan 2027 19:00:05 GMT",
+   "published": "Fri, 01 Jan 2027 19:03:13 GMT",
    "lang": "en",
    "query": "Communist Party USA",
    "id": "5b04217e8506",
@@ -426,13 +416,13 @@
    "status": "待核实"
   },
   {
-   "title": "‘Bring It On F*ckers’: Democratic State Rep. Tears Into ‘Fascist Pricks’ in Trump Admin Over Communist Control Act - Mediaite",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQLVlEZzFjZFRDWXV4dHFxWVFEYkVpVVRJa3AwNmplTU56WVdWOEFvaUZBdTdrNHFubEN1MGZNMDM5TkdSQlVTNlpQV1hmMEx0Smlma3p1MEMzd0JTYmtWS3prNDlvX1lqeTllTGJvOHNVR2N0SHJzc1QxSEdodGFhTlNnZWFOZ2RreVFuem83RUE5Ym9nQUp6LXI5OXJ6MnNJYzhNWV9vWnJHNkk2YjQtSHhVRmNJbXNFNW5vRmZ3cjV3Y2ZvdWxURzZOMDZ6NDFNNmpqTjA2ZHUydw?oc=5",
-   "source": "Mediaite",
-   "published": "Fri, 01 Jan 2027 15:41:00 GMT",
+   "title": "‘Bring It On F*ckers’: Democratic State Rep. Tears Into ‘Fascist Pricks’ in Trump Admin Over Communist Control Act - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTHAtYTZtV3hyc0xNeTFHR002eXVwd0FMRVBHTkwzVFE1THpySW93WXBpV2Itb2hvbXVPYURrOGYzNUZNa1ljOGlLNndZcUZsWWFKMXNMVG9yVDhNeUVpd1JSQk0zWUFFbWtkRFZlYnp4QXl2aWI5blhsUUVqRHRGcm9DX3NWTUllVEV1Zi1wSldra0pq?oc=5",
+   "source": "Yahoo",
+   "published": "Fri, 01 Jan 2027 15:41:13 GMT",
    "lang": "en",
    "query": "Communist Party USA",
-   "id": "c6bc513997c0",
+   "id": "fac707250184",
    "status": "待核实"
   },
   {
@@ -453,16 +443,6 @@
    "lang": "en",
    "query": "Communist Party of India Marxist",
    "id": "1bfb7b185e14",
-   "status": "待核实"
-  },
-  {
-   "title": "Trump Signs Memo to Enforce Communist Control Act Over Cuba Ties - ClashReport",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ2FlNzhiSGdEMHBBZVBpMnV6NGgyVXgyLVFJMjJLOW9BZUdOOV9CRDg5ZzJKWWRvZ1ZfTkVxbjBwMGRtUlNvaGlpOXZUcGNfS2VQaHROTjh5bDZXT3ozVE9selBFV1JUS0RlRXJBWFFlZWJpWVRDc09hcWRBX29iUTZoNjYzN1VET3FnNnZHMWhEU1FNMVBZTlhnb3NBVk5XNDhXYlZjN3VtVmstUzRaZ3U1UkZraEp5UzlWUkhGV0NLaXM?oc=5",
-   "source": "ClashReport",
-   "published": "Fri, 01 Jan 2027 09:49:00 GMT",
-   "lang": "en",
-   "query": "Communist Party USA",
-   "id": "99c4910980c0",
    "status": "待核实"
   },
   {
